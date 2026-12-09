@@ -1,0 +1,467 @@
+{
+ "id": "ATL:00744",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "La unidad AI-Vision de CS2023 cubre la percepción computacional en visión por computador, reconocimiento de audio y habla, tacto, propiocepción y otras modalidades, junto con la modularidad y el reconocimiento de patrones. En visión y habla, las redes neuronales convolucionales sustituyeron el diseño manual de filtros al aprender jerarquías de características mediante campos receptivos locales, pesos compartidos y agrupamiento, mientras que técnicas clásicas como K-means ilustran la segmentación por color y la cuantización vectorial.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "En el currículo CS2023, la unidad AI-Vision (Percepción y visión por computador) es no troncal (Non-core) y abarca la visión por computador, el reconocimiento de audio y habla, el tacto y la propiocepción, otras modalidades como el olfato, la modularidad en el reconocimiento y los enfoques de reconocimiento de patrones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Vision, Non-core 1-6, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "1. Computer vision 2. Audio and speech recognition 3. Touch and proprioception 4. Other modalities (e.g., olfaction) 5. Modularity in recognition 6. Approaches to pattern recognition",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Dentro de la visión por computador, CS2023 incluye la adquisición, representación, procesamiento y propiedades de la imagen, la representación de formas, el reconocimiento de objetos y la segmentación, el análisis de movimiento y los modelos generativos, y destaca la importancia del reconocimiento de imágenes y objetos y sus aplicaciones relevantes en inteligencia artificial.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Vision, Non-core 1a-1d y resultado 1, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a. Image acquisition, representation, processing, and properties b. Shape representation, object recognition, and segmentation c. Motion analysis d. Generative models; outcome 1: Summarize the importance of image and object recognition in AI",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En el aprendizaje profundo para visión, una imagen en color se representa mediante tres canales de color correspondientes a arreglos bidimensionales de intensidades o valores de píxeles.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "secc. Convolutional neural networks, p. 439"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3 y 10.3.1, pp. 406-407, 409"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a colour image composed of three 2D arrays containing pixel intensities in the three colour channels (LeCun); three channels represented by a three-dimensional feature map (James)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "En sus resultados de aprendizaje ilustrativos para visión, CS2023 propone listar al menos tres enfoques de segmentación de imágenes (como umbralización, algoritmos basados en bordes y basados en regiones) con sus características, fortalezas y debilidades, implementar reconocimiento de objetos en 2D mediante representaciones de forma basadas en contornos o en regiones, extraer características como detectores de bordes o esquinas en imágenes, y combinar características en perceptos de mayor nivel como un contorno o polígono a partir de primitivas visuales.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Vision, resultados 2, 3, 6 y 7, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "List at least three image-segmentation approaches, such as thresholding, edge-based and region-based algorithms; Implement 2d object recognition based on contour-based and/or region-based shape representations",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según Bishop, el objetivo de la segmentación de imágenes es particionar una imagen en regiones con una apariencia visual razonablemente homogénea o que correspondan a objetos o partes de objetos; como ilustración sencilla con el algoritmo K-means, puede tratarse cada píxel como un punto en el espacio tridimensional de las intensidades de los canales rojo, azul y verde y redibujar la imagen sustituyendo cada píxel por el triplete {R, G, B} del centro μ_k al que fue asignado.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 9, secc. 9.1.1, p. 428"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The goal of segmentation is to partition an image into regions each of which has a reasonably homogeneous visual appearance or which corresponds to objects or parts of objects",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Bishop advierte que aplicar K-means píxel a píxel sobre el color no es un enfoque particularmente sofisticado de segmentación porque ignora la proximidad espacial entre píxeles y la segmentación de imágenes es en general un problema extremadamente difícil; en cambio, ese mismo procedimiento ilustra la compresión de datos con pérdida mediante cuantización vectorial, que introduce un compromiso entre grado de compresión y calidad de imagen al transmitir índices de K vectores de código en lugar de 24 bits por píxel.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 9, secc. 9.1.1, pp. 428-430"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "this use of K-means is not a particularly sophisticated approach to image segmentation, not least because it takes no account of the spatial proximity of different pixels",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "A diferencia del enfoque clásico de diseñar o predefinir manualmente extractores o filtros de características, en las redes neuronales convolucionales los filtros o características se aprenden durante el entrenamiento en lugar de fijarse a mano.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "pp. 436, 439"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3.1, p. 409"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Using predefined filters in this way is standard practice in image processing. By contrast, with CNNs the filters are learned (James); layers of features are not designed by human engineers (LeCun)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Las redes neuronales convolucionales aprovechan dos propiedades clave de las imágenes: los píxeles cercanos o grupos locales de valores están fuertemente correlacionados, y una característica o motivo local útil en una región de la imagen puede aparecer en otras regiones.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.5.6, pp. 267-268"
+    },
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "secc. Convolutional neural networks, p. 439"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "local groups of values are often highly correlated ... if a motif can appear in one part of the image, it could appear anywhere (LeCun); nearby pixels are more strongly correlated (Bishop)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "La arquitectura de una red neuronal convolucional combina capas convolucionales, en las que cada unidad recibe entrada de una región o parche local de la capa anterior y todas las unidades de un mapa de características comparten los mismos pesos, con capas de agrupamiento o submuestreo (pooling o subsampling).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.5.6, pp. 268-269"
+    },
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "secc. Convolutional neural networks, p. 439"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3, 10.3.1 y 10.3.2, pp. 407, 409-410"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "local receptive fields, weight sharing, and subsampling ... Units in a feature map each take inputs only from a small subregion ... share the same weight values (Bishop)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En una capa convolucional, la aplicación de un filtro de pesos compartidos sobre cada parche local equivale a una convolución que calcula una suma ponderada local seguida típicamente de una no linealidad como ReLU, y emplear varios filtros distintos genera múltiples mapas de características.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "secc. Convolutional neural networks, p. 439"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3.1, pp. 408-410"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "local weighted sum is then passed through a non-linearity such as a ReLU ... Different feature maps in a layer use different filter banks (LeCun)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "La capa de submuestreo o agrupamiento (pooling) resume regiones locales de un mapa de características en una representación de menor resolución espacial, lo que aporta cierta invarianza frente a pequeños desplazamientos de la entrada.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.5.6, p. 269"
+    },
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "secc. Convolutional neural networks, p. 439"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3.2, p. 410"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "creating an invariance to small shifts and distortions (LeCun); relatively insensitive to small shifts of the image (Bishop)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En visión por computador, las redes neuronales convolucionales construyen una jerarquía de características: las primeras capas detectan rasgos simples de bajo nivel como bordes, y las capas posteriores los combinan en características de nivel superior (como partes de objetos) que permiten clasificar la imagen.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "pp. 436, 439"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3, p. 407"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "low-level features ... small edges ... combined to form higher-level features, such as parts of ears, eyes (James); local combinations of edges form motifs, motifs assemble into parts (LeCun)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Tras varias etapas de convolución y agrupamiento o submuestreo, las arquitecturas típicas de CNN desembocan en al menos una capa totalmente conectada y una salida con función softmax para clasificación multiclase.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.5.6, p. 269"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3.3, pp. 410-411"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The final layer of the network would typically be a fully connected, fully adaptive layer, with a softmax output nonlinearity in the case of multiclass classification (Bishop)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Una red neuronal convolucional completa puede entrenarse mediante retropropagación de gradientes para ajustar los pesos compartidos de sus capas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.5.6, p. 269"
+    },
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "secc. Convolutional neural networks, p. 439"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The whole network can be trained by error minimization using backpropagation (Bishop); Backpropagating gradients through a ConvNet ... all the weights in all the filter banks to be trained (LeCun)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En el modelado de imágenes con CNN se emplean técnicas de aumento de datos (data augmentation) que generan ejemplos de entrenamiento adicionales deformando o distorsionando las imágenes existentes.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "secc. Image understanding with deep convolutional networks, p. 440"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3.4, pp. 411-412"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "techniques to generate more training examples by deforming the existing ones (LeCun); each training image is replicated many times, with each replicate randomly distorted (James)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según LeCun, Bengio y Hinton, desde principios de la década de 2000 las CNN se han aplicado con gran éxito a la detección, segmentación y reconocimiento de objetos y regiones (incluyendo señales de tráfico, imágenes biológicas, rostros, texto y peatones, además del etiquetado a nivel de píxel, que señalan tendrá aplicaciones en robots móviles autónomos y vehículos autónomos), y tras casi reducir a la mitad las tasas de error en ImageNet en 2012 mediante GPU, ReLU, dropout y aumento de datos, pasaron a ser el enfoque dominante para casi todas las tareas de reconocimiento y detección.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "secc. Image understanding with deep convolutional networks, pp. 439-440"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Since the early 2000s, ConvNets have been applied with great success to the detection, segmentation and recognition of objects and regions ... almost halving the error rates ... dominant approach for almost all recognition and detection tasks",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Según James et al., los filtros convolucionales aprendidos en grandes corpus como ImageNet (por ejemplo en ResNet50) pueden reutilizarse como extractores de características para problemas nuevos de clasificación de imágenes con conjuntos de entrenamiento mucho más pequeños, congelando los pesos de las capas ocultas preentrenadas y entrenando solo las últimas capas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3.5, p. 412"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "One can use these pretrained hidden layers for new problems with much smaller training sets (weight freezing), and just train the last few layers of the network",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En la percepción auditiva, CS2023 incluye el reconocimiento de audio y habla, distinguiendo los objetivos del reconocimiento de sonidos, del reconocimiento del habla y del reconocimiento del hablante (y cómo se trata de forma distinta la señal de audio cruda en cada caso), así como la extracción de características como vectores de coeficientes de Fourier sobre fragmentos cortos de señal y su combinación en hipótesis de fonemas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Vision, Non-core 2 y resultados 4, 6 y 7, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "4. Distinguish the goals of sound-recognition, speech-recognition, and speaker-recognition ...; 6. ... vectors of Fourier coefficients describing a short slice of audio signal; 7. ... phoneme hypotheses from an audio signal",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "LeCun, Bengio y Hinton señalan que el habla comparte con las imágenes una estructura jerárquica composicional (de sonidos a fonos, fonemas, sílabas y palabras), y documentan aplicaciones del aprendizaje profundo al reconocimiento del habla: redes preentrenadas en 2009 que mapeaban ventanas temporales cortas de coeficientes acústicos a fragmentos del habla, redes neuronales de retardo temporal (CNN 1D primitivas) para fonemas y palabras simples, y el uso de arreglos 2D en CNN para espectrogramas de audio.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 439"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Similar hierarchies exist in speech and text from sounds to phones, phonemes, syllables, words; In 2009 ... map short temporal windows of coefficients extracted from a sound wave; time-delay neural net",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Más allá de la vista y el oído, la unidad AI-Vision de CS2023 contempla el tacto y la propiocepción, otras modalidades sensoriales como el olfato y la modularidad en el reconocimiento, y propone como resultado de aprendizaje ilustrativo proporcionar al menos dos ejemplos de transformación de una fuente de datos de un dominio sensorial a otro, por ejemplo interpretando datos táctiles como imágenes 2D de una sola banda.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Vision, Non-core 3-5 y resultado 5, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "3. Touch and proprioception 4. Other modalities (e.g., olfaction) 5. Modularity in recognition; 5. Provide at least two examples of a transformation of a data source from one sensory domain to another",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "En los enfoques de reconocimiento de patrones, CS2023 remite a AI-ML e incluye algoritmos de clasificación y medidas de calidad de la clasificación, técnicas estadísticas y técnicas de aprendizaje profundo; sus resultados de aprendizaje piden implementar y evaluar soluciones de aprendizaje profundo en visión (como reconocimiento de objetos o escenas), evaluar cuantitativamente algoritmos de clasificación y comparar el aporte de distintas técnicas de extracción de características.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Vision, Non-core 6 y resultados 8-11, pp. 20-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "6. Approaches to pattern recognition (See also: AI-ML) a. Classification algorithms and measures of classification quality b. Statistical techniques c. Deep learning techniques; 8-11",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una red neuronal convolucional inspeccionando una fotografía se parece a un grupo de revisores que examinan un mosaico con la misma lupa pequeña, casilla por casilla: primero anotan trazos simples como bordes, luego un segundo equipo resume cada zona pequeña y otro combina esos trazos en partes reconocibles hasta decidir qué muestra el mosaico entero.",
+  "donde_falla": "La imagen del mosaico fijo no refleja que en el entrenamiento de una CNN la lupa no viene predefinida por un ingeniero, sino que sus pesos compartidos se aprenden mediante retropropagación a partir de los datos, y tampoco capta el aumento de datos con deformaciones naturales ni otras modalidades de percepción como el audio o el tacto."
+ },
+ "para_pensar": [
+  "Si en lugar de una red convolucional usáramos K-means píxel a píxel sobre los valores {R, G, B} de una fotografía y luego la dividiéramos en mitades, ¿por qué ese método ignoraría la forma de los objetos? ¿Qué propiedad de las imágenes sí aprovecha una CNN mediante sus campos receptivos locales?"
+ ],
+ "mirada_critica": "Interpretación: mientras CS2023 concibe AI-Vision como un panorama amplio que integra visión clásica y profunda, audio y habla, tacto, propiocepción y olfato, la bibliografía complementaria de nivel A disponible en este capítulo se concentra sobre todo en las redes neuronales convolucionales y la clasificación o segmentación de imágenes. Quizá ese contraste explique por qué conviven en la unidad enfoques tan distintos: desde la segmentación básica con K-means, que según Bishop ignora la proximidad espacial entre píxeles, hasta las CNN, que explotan precisamente esa correlación local y la invarianza espacial para aprender jerarquías de características sin diseño manual de filtros.",
+ "vacios": [
+  "El análisis de movimiento (motion analysis), los modelos generativos visuales y las técnicas clásicas de visión (umbralización, detección de bordes o esquinas, segmentación basada en bordes o regiones y reconocimiento de formas 2D por contornos o regiones) solo figuran en CS2023 y carecen de segunda fuente de nivel A o B entre las 12 fuentes admitidas.",
+  "En audio y habla, la distinción entre reconocimiento de sonidos, habla y hablante, la extracción de coeficientes de Fourier y las hipótesis de fonemas y fonética detallada solo cuentan con CS2023 como referencia directa, más allá del resumen general en LeCun, Bengio y Hinton (2015) sobre jerarquías del habla, ventanas acústicas, TDNN 1D y espectrogramas 2D.",
+  "Las modalidades sensoriales no visuales ni auditivas (tacto, propiocepción, olfato), la modularidad en el reconocimiento y las transformaciones entre dominios sensoriales solo aparecen en CS2023 y no tienen segunda fuente en el bloque."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 5, secc. 5.5.7, pp. 269-270 (compartición suave de pesos) y cap. 9, secc. 9.2, pp. 430-431 (modelos de mezcla)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada a partir de CS2023 (unidad AI-Vision, pp. 20-21) y las fuentes complementarias de nivel A LeCun, Bengio y Hinton (2015), James et al. (2023) y Bishop (2006). Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 21 afirmaciones."
+  }
+ ]
+}

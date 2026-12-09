@@ -1,0 +1,944 @@
+{
+ "area": "ATL:00016",
+ "nodos": [
+  {
+   "id": "ATL:00016",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 15,
+   "titulo": {
+    "en": "Software Engineering Economics",
+    "es": "Economía de la ingeniería de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15",
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00534",
+   "tipo": "tema",
+   "padre": "ATL:00016",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Engineering Economics Fundamentals",
+    "es": "Fundamentos de economía de la ingeniería de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00535",
+   "tipo": "subtema",
+   "padre": "ATL:00534",
+   "orden": 1,
+   "titulo": {
+    "en": "Proposals",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00536",
+   "tipo": "subtema",
+   "padre": "ATL:00534",
+   "orden": 2,
+   "titulo": {
+    "en": "Cash Flow",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00537",
+   "tipo": "subtema",
+   "padre": "ATL:00534",
+   "orden": 3,
+   "titulo": {
+    "en": "Time-Value of Money",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00538",
+   "tipo": "subtema",
+   "padre": "ATL:00534",
+   "orden": 4,
+   "titulo": {
+    "en": "Equivalence",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00539",
+   "tipo": "subtema",
+   "padre": "ATL:00534",
+   "orden": 5,
+   "titulo": {
+    "en": "Bases for Comparison",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 1.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00540",
+   "tipo": "subtema",
+   "padre": "ATL:00534",
+   "orden": 6,
+   "titulo": {
+    "en": "Alternatives",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 1.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00541",
+   "tipo": "subtema",
+   "padre": "ATL:00534",
+   "orden": 7,
+   "titulo": {
+    "en": "Intangible Assets",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 1.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00542",
+   "tipo": "subtema",
+   "padre": "ATL:00534",
+   "orden": 8,
+   "titulo": {
+    "en": "Business Model",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 1.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00543",
+   "tipo": "tema",
+   "padre": "ATL:00016",
+   "orden": 2,
+   "titulo": {
+    "en": "The Engineering Decision-Making Process",
+    "es": "El proceso de decisión en ingeniería"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00544",
+   "tipo": "subtema",
+   "padre": "ATL:00543",
+   "orden": 1,
+   "titulo": {
+    "en": "Process Overview",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00545",
+   "tipo": "subtema",
+   "padre": "ATL:00543",
+   "orden": 2,
+   "titulo": {
+    "en": "Understand the Real Problem",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00546",
+   "tipo": "subtema",
+   "padre": "ATL:00543",
+   "orden": 3,
+   "titulo": {
+    "en": "Identify All Reasonable Technically Feasible Solutions",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00547",
+   "tipo": "subtema",
+   "padre": "ATL:00543",
+   "orden": 4,
+   "titulo": {
+    "en": "Define the Selection Criteria",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00548",
+   "tipo": "subtema",
+   "padre": "ATL:00543",
+   "orden": 5,
+   "titulo": {
+    "en": "Evaluate Each Alternative Against the Selection Criteria",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 2.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00549",
+   "tipo": "subtema",
+   "padre": "ATL:00543",
+   "orden": 6,
+   "titulo": {
+    "en": "Select the Preferred Alternative",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 2.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00550",
+   "tipo": "subtema",
+   "padre": "ATL:00543",
+   "orden": 7,
+   "titulo": {
+    "en": "Monitor the Performance of the Selected Alternative",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 2.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00551",
+   "tipo": "tema",
+   "padre": "ATL:00016",
+   "orden": 3,
+   "titulo": {
+    "en": "For-Profit Decision-Making",
+    "es": "Decisiones con fines de lucro"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00552",
+   "tipo": "subtema",
+   "padre": "ATL:00551",
+   "orden": 1,
+   "titulo": {
+    "en": "Minimum Acceptable Rate of Return",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00553",
+   "tipo": "subtema",
+   "padre": "ATL:00551",
+   "orden": 2,
+   "titulo": {
+    "en": "Economic Life",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00554",
+   "tipo": "subtema",
+   "padre": "ATL:00551",
+   "orden": 3,
+   "titulo": {
+    "en": "Planning Horizon",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00555",
+   "tipo": "subtema",
+   "padre": "ATL:00551",
+   "orden": 4,
+   "titulo": {
+    "en": "Replacement Decisions",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00556",
+   "tipo": "subtema",
+   "padre": "ATL:00551",
+   "orden": 5,
+   "titulo": {
+    "en": "Retirement Decisions",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 3.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00557",
+   "tipo": "subtema",
+   "padre": "ATL:00551",
+   "orden": 6,
+   "titulo": {
+    "en": "Advanced For-Profit Decision Considerations",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 3.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00558",
+   "tipo": "tema",
+   "padre": "ATL:00016",
+   "orden": 4,
+   "titulo": {
+    "en": "Nonprofit Decision-Making",
+    "es": "Decisiones sin fines de lucro"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00559",
+   "tipo": "subtema",
+   "padre": "ATL:00558",
+   "orden": 1,
+   "titulo": {
+    "en": "Benefit-Cost Analysis",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00560",
+   "tipo": "subtema",
+   "padre": "ATL:00558",
+   "orden": 2,
+   "titulo": {
+    "en": "Cost-Effectiveness Analysis",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00561",
+   "tipo": "tema",
+   "padre": "ATL:00016",
+   "orden": 5,
+   "titulo": {
+    "en": "Present Economy Decision-Making",
+    "es": "Decisiones de economía presente"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00562",
+   "tipo": "subtema",
+   "padre": "ATL:00561",
+   "orden": 1,
+   "titulo": {
+    "en": "Break-Even Analysis",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 5.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00563",
+   "tipo": "subtema",
+   "padre": "ATL:00561",
+   "orden": 2,
+   "titulo": {
+    "en": "Optimization Analysis",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 5.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00564",
+   "tipo": "tema",
+   "padre": "ATL:00016",
+   "orden": 6,
+   "titulo": {
+    "en": "Multiple-Attribute Decision-Making",
+    "es": "Decisiones multiatributo"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00565",
+   "tipo": "subtema",
+   "padre": "ATL:00564",
+   "orden": 1,
+   "titulo": {
+    "en": "Compensatory Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 6.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00566",
+   "tipo": "subtema",
+   "padre": "ATL:00564",
+   "orden": 2,
+   "titulo": {
+    "en": "Non-Compensatory Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 6.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00567",
+   "tipo": "tema",
+   "padre": "ATL:00016",
+   "orden": 7,
+   "titulo": {
+    "en": "Identifying and Characterizing Intangible Assets",
+    "es": "Identificación y caracterización de activos intangibles"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00568",
+   "tipo": "subtema",
+   "padre": "ATL:00567",
+   "orden": 1,
+   "titulo": {
+    "en": "Identify Processes and Define Business Goals",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 7.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00569",
+   "tipo": "subtema",
+   "padre": "ATL:00567",
+   "orden": 2,
+   "titulo": {
+    "en": "Identify Intangible Assets Linked with Business Goal",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 7.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00570",
+   "tipo": "subtema",
+   "padre": "ATL:00567",
+   "orden": 3,
+   "titulo": {
+    "en": "Identify Software Products That Support Intangible Assets",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 7.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00571",
+   "tipo": "subtema",
+   "padre": "ATL:00567",
+   "orden": 4,
+   "titulo": {
+    "en": "Define and Measure Indicators",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 7.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00572",
+   "tipo": "subtema",
+   "padre": "ATL:00567",
+   "orden": 5,
+   "titulo": {
+    "en": "Intangible Asset Characterization",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 7.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00573",
+   "tipo": "subtema",
+   "padre": "ATL:00567",
+   "orden": 6,
+   "titulo": {
+    "en": "Link Specific Intangible Assets with the Business Model",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 7.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00574",
+   "tipo": "subtema",
+   "padre": "ATL:00567",
+   "orden": 7,
+   "titulo": {
+    "en": "Decision-Making",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 7.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00575",
+   "tipo": "tema",
+   "padre": "ATL:00016",
+   "orden": 8,
+   "titulo": {
+    "en": "Estimation",
+    "es": "Estimación"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00576",
+   "tipo": "subtema",
+   "padre": "ATL:00575",
+   "orden": 1,
+   "titulo": {
+    "en": "Expert Judgment",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 8.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00577",
+   "tipo": "subtema",
+   "padre": "ATL:00575",
+   "orden": 2,
+   "titulo": {
+    "en": "Analogy",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 8.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00578",
+   "tipo": "subtema",
+   "padre": "ATL:00575",
+   "orden": 3,
+   "titulo": {
+    "en": "Decomposition",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 8.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00579",
+   "tipo": "subtema",
+   "padre": "ATL:00575",
+   "orden": 4,
+   "titulo": {
+    "en": "Parametric",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 8.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00580",
+   "tipo": "subtema",
+   "padre": "ATL:00575",
+   "orden": 5,
+   "titulo": {
+    "en": "Multiple Estimates",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 8.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00581",
+   "tipo": "tema",
+   "padre": "ATL:00016",
+   "orden": 9,
+   "titulo": {
+    "en": "Practical Considerations",
+    "es": "Consideraciones prácticas"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00582",
+   "tipo": "subtema",
+   "padre": "ATL:00581",
+   "orden": 1,
+   "titulo": {
+    "en": "Business Case",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 9.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00583",
+   "tipo": "subtema",
+   "padre": "ATL:00581",
+   "orden": 2,
+   "titulo": {
+    "en": "Multiple-Currency Analysis",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 9.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00584",
+   "tipo": "subtema",
+   "padre": "ATL:00581",
+   "orden": 3,
+   "titulo": {
+    "en": "Systems Thinking",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 9.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00585",
+   "tipo": "tema",
+   "padre": "ATL:00016",
+   "orden": 10,
+   "titulo": {
+    "en": "Related Concepts",
+    "es": "Conceptos relacionados"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00586",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 1,
+   "titulo": {
+    "en": "Accounting",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00587",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 2,
+   "titulo": {
+    "en": "Cost and Costing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00588",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 3,
+   "titulo": {
+    "en": "Finance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00589",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 4,
+   "titulo": {
+    "en": "Controlling",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00590",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 5,
+   "titulo": {
+    "en": "Efficiency and Effectiveness",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00591",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 6,
+   "titulo": {
+    "en": "Productivity",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00592",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 7,
+   "titulo": {
+    "en": "Product or Service",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00593",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 8,
+   "titulo": {
+    "en": "Project",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00594",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 9,
+   "titulo": {
+    "en": "Program",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00595",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 10,
+   "titulo": {
+    "en": "Portfolio",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.10",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00596",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 11,
+   "titulo": {
+    "en": "Product Life Cycle",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.11",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00597",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 12,
+   "titulo": {
+    "en": "Project Life Cycle",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.12",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00598",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 13,
+   "titulo": {
+    "en": "Price and Pricing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.13",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00599",
+   "tipo": "subtema",
+   "padre": "ATL:00585",
+   "orden": 14,
+   "titulo": {
+    "en": "Prioritization",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 15, secc. 10.14",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

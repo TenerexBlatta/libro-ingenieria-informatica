@@ -1,0 +1,677 @@
+{
+ "area": "ATL:00005",
+ "nodos": [
+  {
+   "id": "ATL:00005",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 4,
+   "titulo": {
+    "en": "Software Construction",
+    "es": "Construcción de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4",
+    "acm_ccs2012": null
+   },
+   "relaciones": [
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00004",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 4, introducción, p. 4-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00006",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 4, introducción, p. 4-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00009",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 4, introducción, p. 4-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00010",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 4, introducción, p. 4-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00013",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 4, introducción, p. 4-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00017",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 4, introducción, p. 4-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    }
+   ]
+  },
+  {
+   "id": "ATL:00131",
+   "tipo": "tema",
+   "padre": "ATL:00005",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Construction Fundamentals",
+    "es": "Fundamentos de la construcción"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00132",
+   "tipo": "subtema",
+   "padre": "ATL:00131",
+   "orden": 1,
+   "titulo": {
+    "en": "Minimizing Complexity",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00133",
+   "tipo": "subtema",
+   "padre": "ATL:00131",
+   "orden": 2,
+   "titulo": {
+    "en": "Anticipating and Embracing Change",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00134",
+   "tipo": "subtema",
+   "padre": "ATL:00131",
+   "orden": 3,
+   "titulo": {
+    "en": "Constructing for Verification",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00135",
+   "tipo": "subtema",
+   "padre": "ATL:00131",
+   "orden": 4,
+   "titulo": {
+    "en": "Reusing Assets",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00136",
+   "tipo": "subtema",
+   "padre": "ATL:00131",
+   "orden": 5,
+   "titulo": {
+    "en": "Applying Standards in Construction",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 1.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00137",
+   "tipo": "tema",
+   "padre": "ATL:00005",
+   "orden": 2,
+   "titulo": {
+    "en": "Managing Construction",
+    "es": "Gestión de la construcción"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00138",
+   "tipo": "subtema",
+   "padre": "ATL:00137",
+   "orden": 1,
+   "titulo": {
+    "en": "Construction in Life Cycle Models",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00139",
+   "tipo": "subtema",
+   "padre": "ATL:00137",
+   "orden": 2,
+   "titulo": {
+    "en": "Construction Planning",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00140",
+   "tipo": "subtema",
+   "padre": "ATL:00137",
+   "orden": 3,
+   "titulo": {
+    "en": "Construction Measurement",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00141",
+   "tipo": "subtema",
+   "padre": "ATL:00137",
+   "orden": 4,
+   "titulo": {
+    "en": "Managing Dependencies",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00142",
+   "tipo": "tema",
+   "padre": "ATL:00005",
+   "orden": 3,
+   "titulo": {
+    "en": "Practical Considerations",
+    "es": "Consideraciones prácticas"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00143",
+   "tipo": "subtema",
+   "padre": "ATL:00142",
+   "orden": 1,
+   "titulo": {
+    "en": "Construction Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00144",
+   "tipo": "subtema",
+   "padre": "ATL:00142",
+   "orden": 2,
+   "titulo": {
+    "en": "Construction Languages",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00145",
+   "tipo": "subtema",
+   "padre": "ATL:00142",
+   "orden": 3,
+   "titulo": {
+    "en": "Coding",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00146",
+   "tipo": "subtema",
+   "padre": "ATL:00142",
+   "orden": 4,
+   "titulo": {
+    "en": "Construction Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00147",
+   "tipo": "subtema",
+   "padre": "ATL:00142",
+   "orden": 5,
+   "titulo": {
+    "en": "Reuse in Construction",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 3.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00148",
+   "tipo": "subtema",
+   "padre": "ATL:00142",
+   "orden": 6,
+   "titulo": {
+    "en": "Construction Quality",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 3.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00149",
+   "tipo": "subtema",
+   "padre": "ATL:00142",
+   "orden": 7,
+   "titulo": {
+    "en": "Integration",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 3.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00150",
+   "tipo": "subtema",
+   "padre": "ATL:00142",
+   "orden": 8,
+   "titulo": {
+    "en": "Cross-Platform Development and Migration",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 3.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00151",
+   "tipo": "tema",
+   "padre": "ATL:00005",
+   "orden": 4,
+   "titulo": {
+    "en": "Construction Technologies",
+    "es": "Tecnologías de construcción"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00152",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 1,
+   "titulo": {
+    "en": "API Design and Use",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00153",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 2,
+   "titulo": {
+    "en": "Object-Oriented Runtime Issues",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00154",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 3,
+   "titulo": {
+    "en": "Parameterization, Templates, and Generics",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00155",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 4,
+   "titulo": {
+    "en": "Assertions, Design by Contract, and Defensive Programming",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00156",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 5,
+   "titulo": {
+    "en": "Error Handling, Exception Handling, and Fault Tolerance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00157",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 6,
+   "titulo": {
+    "en": "Executable Models",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00158",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 7,
+   "titulo": {
+    "en": "State-Based and Table-Driven Construction Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00159",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 8,
+   "titulo": {
+    "en": "Runtime Configuration and Internationalization",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00160",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 9,
+   "titulo": {
+    "en": "Grammar-Based Input Processing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00161",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 10,
+   "titulo": {
+    "en": "Concurrency Primitives",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.10",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00162",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 11,
+   "titulo": {
+    "en": "Middleware",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.11",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00163",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 12,
+   "titulo": {
+    "en": "Construction Methods for Distributed and Cloud-Based Software",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.12",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00164",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 13,
+   "titulo": {
+    "en": "Constructing Heterogeneous Systems",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.13",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00165",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 14,
+   "titulo": {
+    "en": "Performance Analysis and Tuning",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.14",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00166",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 15,
+   "titulo": {
+    "en": "Platform Standards",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.15",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00167",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 16,
+   "titulo": {
+    "en": "Test-First Programming",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.16",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00168",
+   "tipo": "subtema",
+   "padre": "ATL:00151",
+   "orden": 17,
+   "titulo": {
+    "en": "Feedback Loop for Construction",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 4.17",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00169",
+   "tipo": "tema",
+   "padre": "ATL:00005",
+   "orden": 5,
+   "titulo": {
+    "en": "Software Construction Tools",
+    "es": "Herramientas de construcción"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00170",
+   "tipo": "subtema",
+   "padre": "ATL:00169",
+   "orden": 1,
+   "titulo": {
+    "en": "Development Environments",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 5.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00171",
+   "tipo": "subtema",
+   "padre": "ATL:00169",
+   "orden": 2,
+   "titulo": {
+    "en": "Visual Programming and Low-Code/Zero-Code Platforms",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 5.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00172",
+   "tipo": "subtema",
+   "padre": "ATL:00169",
+   "orden": 3,
+   "titulo": {
+    "en": "Unit Testing Tools",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 5.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00173",
+   "tipo": "subtema",
+   "padre": "ATL:00169",
+   "orden": 4,
+   "titulo": {
+    "en": "Profiling, Performance Analysis, and Slicing Tools",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 4, secc. 5.4",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

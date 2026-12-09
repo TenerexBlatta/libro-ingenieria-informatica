@@ -1,0 +1,330 @@
+{
+ "id": "ATL:00690",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "La probabilidad describe matemáticamente el azar. Un modelo probabilístico tiene un espacio muestral y una forma de asignar probabilidades a los eventos; una variable aleatoria asigna un número a cada resultado, y si es discreta su distribución se describe con una tabla, fórmula o gráfica cuyas probabilidades están entre 0 y 1 y suman 1. La media y la varianza resumen esa distribución, y los promedios de experimentos repetidos tienden a acercarse al valor esperado.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según el SWEBOK, la probabilidad es la descripción matemática de la aleatoriedad.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Probability is the mathematical description of randomness.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En la presentación del SWEBOK, un modelo probabilístico es una descripción matemática de un fenómeno aleatorio que consta de dos partes: un espacio muestral S y una forma de asignar probabilidades a eventos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a mathematical description of a random phenomenon consisting of two parts: a sample space S and a way of assigning probabilities to events",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Según el SWEBOK, el espacio muestral define el conjunto de todos los resultados posibles, y un evento es un subconjunto del espacio muestral que representa un resultado posible o un conjunto de resultados.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The sample space defines the set of all possible outcomes, whereas an event is a subset of a sample space",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "El SWEBOK define una variable aleatoria como una función o regla que asigna un número a cada resultado, y añade que básicamente es un símbolo que representa el resultado de un experimento; por ejemplo, X podría ser el número de caras al lanzar una moneda n veces.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A random variable is a function or rule that assigns a number to each outcome. Basically, it is a symbol that represents the outcome of an experiment.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según el SWEBOK, los valores de una variable aleatoria pueden ser discretos o continuos, según el experimento: una variable aleatoria discreta puede contener todos los valores posibles (es decir, representar todos los resultados posibles) sin omitir ninguno, aunque podría llevar un tiempo infinito, mientras que una variable aleatoria continua sirve para medir una cantidad no numerable de valores aunque se disponga de un tiempo infinito.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A discrete random variable can hold all possible values ... without missing any, although it might take an infinite amount of time.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "En el ejemplo del SWEBOK, si la variable aleatoria X representa un resultado que es un número real entre 1 y 100, X puede tener un número infinito de valores y no se pueden listar todos sus resultados posibles aunque se permita un tiempo infinito, así que X es continua; en cambio, para el mismo intervalo de 1 a 100, otra variable aleatoria Y puede servir para listar todos los valores enteros del rango, y Y es discreta.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "for the same interval of 1 to 100, another random variable Y can be used to list all integer values in the range. Here, Y is a discrete random variable.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En la notación del SWEBOK, una letra mayúscula, por ejemplo X, representa el nombre de la variable aleatoria y su minúscula, x, representa el valor de la variable; la probabilidad de que X sea igual a x se escribe P(X = x) o, más sencillamente, P(x).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An uppercase letter, say X, will represent the name of the random variable. Its lowercase counterpart, x, will represent the value",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "El SWEBOK llama función de distribución (densidad) de probabilidad (PDF, por sus siglas en inglés) a una tabla, fórmula o gráfica que describe los valores de una variable aleatoria y las probabilidades asociadas a esos valores.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A Probability Distribution (Density) Function (PDF) is a table, formula or graph that describes the values of a random variable and the probabilities",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según el SWEBOK, las probabilidades asociadas a variables aleatorias discretas cumplen dos propiedades: 0 ≤ P(x) ≤ 1 para todo x, y la suma de todos los P(x) es 1.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, pp. 17-17 y 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Probabilities associated with discrete random variables have the following properties: ... 0 ≤ P(x) ≤ 1 for all x; ΣP(x) = 1",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "El SWEBOK ilustra la función de probabilidad discreta con el lanzamiento de un dado (figura 17.23): los valores X = 1, 2, 3, 4, 5 y 6 tienen cada uno P(x) = 1/6.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-18 (fig. 17.23)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Figure 17.23. A Discrete Probability Function for Rolling a Die; P(x) 1/6 for X = 1..6",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "El SWEBOK afirma que una distribución de probabilidad discreta puede representarse como una variable aleatoria discreta.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A discrete probability distribution can be represented as a discrete random variable.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según el SWEBOK, la media μ de un modelo de distribución de probabilidad es la suma de los productos de cada evento por la probabilidad de su resultado: para los resultados posibles x1, x2, ..., xn de un espacio muestral S, si pk es la probabilidad del resultado xk, la media es μ = x1p1 + x2p2 + ... + xnpn.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "for the possible outcomes x1, x2, ..., xn in a sample space S if pk is the probability of outcome xk, the mean ... = x1p1 + x2p2 + ... + xnpn",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Para la distribución del dado (figura 17.23), el SWEBOK calcula la media como 1·(1/6) + 2·(1/6) + 3·(1/6) + 4·(1/6) + 5·(1/6) + 6·(1/6) = 21·(1/6) = 3,5.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "1 * (1/6) + 2 * (1/6) + ... + 6 * (1/6) = 21 * (1/6) = 3.5",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según el SWEBOK, la varianza σ² de un modelo de probabilidad discreto es σ² = (x1 − μ)²p1 + (x2 − μ)²p2 + ... + (xk − μ)²pk, y la desviación estándar σ es la raíz cuadrada de la varianza.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The variance of a discrete probability model is (x1 - mu)2p1 + ... The standard deviation is the square root of the variance.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "El SWEBOK presenta la media y la varianza como números que pretenden obtener el valor promedio de experimentos repetidos, y lo basa en lo que llama el principio más importante de la probabilidad: es probable que el valor promedio de experimentos repetidos esté cerca del valor esperado de un experimento.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "These numbers aim to derive the average value from repeated experiments. This is based on the most important principle in probability",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según el SWEBOK, es más probable que el valor promedio esté más cerca del valor esperado de cualquier experimento individual a medida que aumenta el número de experimentos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 9, p. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the average value is more likely to be closer to the expected value of any one experiment as the number of experiments increases.",
+    "problema": "El estatus Convención o estándar no encaja del todo: es un resultado general (ley de los grandes números) enunciado sin demostración, mas propio de Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un modelo probabilístico se parece a una ficha técnica de un dado: lista todas las caras posibles y cuánto pesa cada una dentro del total. La media sería el punto de equilibrio de esa lista, y los promedios de muchas tiradas tenderían a acercarse a él.",
+  "donde_falla": "Una tirada concreta casi nunca cae en el punto de equilibrio: la media de 3,5 del dado del SWEBOK ni siquiera es un resultado posible. Y según el SWEBOK el acercamiento del promedio al valor esperado es solo probable, no seguro."
+ },
+ "para_pensar": [
+  "Si un dado justo nunca puede dar 3,5, ¿en qué sentido es 3,5 el valor esperado de una tirada, y qué debería pasar con el promedio de muchas tiradas?"
+ ],
+ "mirada_critica": "Interpretación: el SWEBOK da definiciones breves y sin demostración, y parece usar «función de distribución (densidad) de probabilidad» para lo que otros textos llaman función de masa de probabilidad en el caso discreto; conviene no confundir el nombre con el de la densidad de las variables continuas. Además, el cálculo de la varianza del dado impreso en la p. 17-18 parece contener erratas aritméticas (aparece 0,5 donde (4 − 3,5)² daría 0,25, y 17,5/6 no es 2,90), por lo que esta ficha no afirma ese resultado numérico.",
+ "vacios": [
+  "Solo hay una fuente, el SWEBOK. No se encontró una segunda fuente de nivel A o B admisible: Gallier 2008 no trata probabilidad; el capítulo de probabilidad de Gallier y Quaintance (proba.pdf, UPenn) pertenece a un libro de World Scientific, editorial no admitida; el PDF de DasGupta alojado en Purdue (volumeone.pdf) solo contiene la portada y el índice; Lo, Niang y Okereke 2020 y Mahto 2024 (arXiv) son nivel D y no están publicados por una editorial admitida.",
+  "No se trataron la probabilidad condicional, la independencia, las distribuciones notables (binomial, Poisson) ni la ley de los grandes números en su forma matemática.",
+  "El ejemplo numérico de la varianza del dado del SWEBOK tiene erratas aparentes y no se recoge como afirmación."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 17, secc. 8 (conteo) y secc. 10"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada solo con el SWEBOK (cap. 17, secc. 9); no hubo segunda fuente admisible. 16 afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 16 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 16 respaldadas. a16 pasa a Consenso de manuales (resultado general que la guía da sin demostración). Queda en fuente-unica: no hay segunda fuente admisible."
+  }
+ ]
+}

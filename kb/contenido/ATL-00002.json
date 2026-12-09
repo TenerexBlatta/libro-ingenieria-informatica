@@ -1,0 +1,341 @@
+{
+ "id": "ATL:00002",
+ "estado": "verificado",
+ "actualizado": "2026-12-08",
+ "resumen": "SWEBOK estudia los requisitos desde dos ángulos: como expresión de las necesidades y restricciones de un producto o proyecto que ayuda a resolver un problema real, y como el conjunto de actividades para desarrollarlos y mantenerlos. El área abarca toda la vida útil del software: los requisitos no se escriben una vez al principio y se olvidan, sino que se refinan mientras el software existe, y sirven también para que quien mantiene el código sepa qué debía hacer.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Los requisitos se consideran desde dos perspectivas: la expresión de las necesidades y restricciones de un producto o proyecto, y las actividades necesarias para desarrollarlos y mantenerlos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 1, introducción, p. 1-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software requirements should be viewed from two perspectives. The first is as an expression of the needs and constraints on a software product or project",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Los proyectos reales suelen sufrir dos problemas principales de requisitos: la incompletitud (hay necesidades o detalles que no llegan a los ingenieros) y la ambigüedad (se comunican de forma que admiten varias interpretaciones y solo una es correcta).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 1, introducción, p. 1-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Real-world software projects tend to suffer from two primary requirements-related problems: 1. incompleteness ... 2. ambiguity",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Lo que suele llamarse bug se llama mejor defecto: una diferencia observable entre lo que el software debe hacer y lo que hace. La documentación de requisitos comunica esa intención a quienes mantienen el código y quizá no fueron sus autores originales.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 1, introducción, p. 1-1 y 1-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "What is generally referred to as a bug -- but is better called a defect -- is simply an observable difference between what the software is intended to do and what it does.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Los requisitos no son necesariamente una actividad aislada del inicio del ciclo de vida: son un proceso que empieza con el proyecto y suele refinarse durante toda la vida útil del software.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 1, introducción, p. 1-2"
+    },
+    {
+     "ref": "SRC:nuseibeh-2000-roadmap",
+     "loc": "secc. 1 (actividades intercaladas e iterativas) y secc. 3 (Context and Groundwork)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: not necessarily a discrete front-end activity ... but rather a process initiated at a project's beginning that often continues to be refined throughout the software's entire service life",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "El ciclo de vida decide cuándo se hace el trabajo de requisitos (en cascada, en una fase previa; en ágil, de forma incremental y justo a tiempo), pero qué se hace y cómo debería depender de la naturaleza del software que se construye.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 1, introducción, p. 1-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The whats and hows of software requirements work on a project should be determined by the nature of the software constructed, not by the life cycle",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "A grandes rasgos, la ingeniería de requisitos es el proceso de descubrir el propósito de un sistema de software: identificar a las partes interesadas y sus necesidades, y documentarlas de forma que se puedan analizar, comunicar e implementar.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:nuseibeh-2000-roadmap",
+     "loc": "secc. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Broadly speaking, software systems requirements engineering (RE) is the process of discovering that purpose, by identifying stakeholders and their needs, and documenting these",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Las partes interesadas son las personas u organizaciones que pueden ganar o perder con el éxito o el fracaso de un sistema; incluyen a los clientes que lo pagan, a quienes lo desarrollan y mantienen, y a los usuarios.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:nuseibeh-2000-roadmap",
+     "loc": "secc. 4.1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "stakeholders - individuals or organisations who stand to gain or lose from the success or failure of a system",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Los requisitos residen sobre todo en el espacio del problema: idealmente describen cómo debe verse afectado el entorno por el sistema. Dicho de otro modo, la ingeniería de requisitos define con precisión qué problema debe resolver el software, mientras que las demás actividades definen y refinan una solución.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cheng-2007-directions",
+     "loc": "secc. 2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "requirements engineering is about defining precisely the problem that the software is to solve ... whereas other SE activities are about defining and refining a proposed software solution.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Quien analiza requisitos parte de ideas mal definidas y a menudo contradictorias sobre lo que debe hacer el sistema, y tiene que llegar a una especificación técnica única y detallada. Además, las notaciones y los procesos de requisitos tienen que mantener un equilibrio delicado: descripciones intuitivas para partes interesadas que pueden no saber de informática, y documentos lo bastante precisos para quienes desarrollan.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cheng-2007-directions",
+     "loc": "secc. 2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Requirements analysts start with ill-defined, and often conflicting, ideas of what the proposed system is to do, and must progress towards a single, detailed, technical specification",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Los requisitos abarcan más que la funcionalidad deseada: los usuarios exigen cada vez más que los sistemas sean usables, fiables, seguros y económicos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cheng-2007-directions",
+     "loc": "secc. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "requirements encompass more than desired functionality. Users increasingly demand systems that are usable, reliable, secure, and economical.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "El grueso del esfuerzo de requisitos se concentra al principio del proyecto, motivado por la evidencia de que los errores de requisitos (requisitos malentendidos u omitidos) son más caros de corregir en fases posteriores del ciclo de vida.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:nuseibeh-2000-roadmap",
+     "loc": "secc. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the bulk of the effort of RE does occur early in the lifetime of a project, motivated by the evidence that requirements errors ... are more expensive to fix later",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Los sistemas de software con éxito siempre evolucionan, porque cambian su entorno y los requisitos de las partes interesadas; por eso gestionar el cambio es una actividad fundamental de la ingeniería de requisitos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:nuseibeh-2000-roadmap",
+     "loc": "secc. 8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Successful software systems always evolve as the environment in which these systems operate changes and stakeholder requirements change. Therefore managing change is a fundamental activity in RE",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "El nombre del campo se ha discutido. Nuseibeh y Easterbrook recogen que se ha dicho que \"ingeniería de requisitos\" es un nombre inapropiado, y lo defienden: recuerda que los requisitos anclan el desarrollo a un problema real y que las propias especificaciones deben someterse a ingeniería. El SWEBOK reconoce que el término se usa a menudo, pero, por coherencia, no lo emplea en su área de Requisitos y reserva allí \"ingeniería\" para la ingeniería de software.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 1, introducción, p. 1-2"
+    },
+    {
+     "ref": "SRC:nuseibeh-2000-roadmap",
+     "loc": "secc. 2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Nuseibeh: \"It has been argued that requirements engineering is a misnomer... the use of the term engineering in RE serves as a reminder\"; SWEBOK p. 1-2: \"For consistency, the term engineering will not be used in this KA other than for software engineering per se.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según Cheng y Atlee (2007), hasta entonces se había evaluado sorprendentemente poco si los resultados de la investigación en requisitos resolvían problemas industriales: la mayoría de los estudios empíricos eran pruebas de concepto o pilotos.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:cheng-2007-directions",
+     "loc": "secc. 5.10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "So far, there has been surprisingly little evaluation as to how well RE research results address industrial problems.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Los requisitos se parecen al encargo que una familia hace antes de construir su casa: tres dormitorios, acceso en silla de ruedas, un presupuesto máximo. No son los planos (eso es el diseño), sino la lista de lo que la casa tiene que conseguir. Una casa a la que le falta una rampa porque nadie la pidió sufre el problema de la incompletitud; una petición de \"una cocina grande\", que cada persona imagina distinta, sufre el de la ambigüedad.",
+  "donde_falla": "Una casa terminada apenas cambia, mientras que los requisitos del software siguen refinándose durante toda su vida útil. Además, el encargo de la casa se entrega antes de empezar a construir; en un ciclo ágil, los requisitos se van detallando a medida que se construye cada funcionalidad."
+ },
+ "para_pensar": [
+  "Si un programa hace exactamente lo que dice su código, pero no lo que el usuario necesitaba, ¿tiene un defecto según la definición de SWEBOK? ¿Dónde está el error?",
+  "¿Por qué la ambigüedad puede ser tan dañina como la incompletitud, si en el primer caso el requisito al menos está escrito?"
+ ],
+ "mirada_critica": "Las dos fuentes de nivel B son artículos de hoja de ruta, y Cheng y Atlee (2007) se presentan como una actualización de Nuseibeh y Easterbrook (2000); no son del todo independientes entre sí, y la independencia real la aporta el SWEBOK. El nombre del campo es discutido (a13): el área de Requisitos del SWEBOK evita \"ingeniería de requisitos\" (aunque la propia guía lo usa en Seguridad del software, cap. 13), mientras la literatura lo usa como término de referencia. Interpretación propia: la separación del SWEBOK entre qué y cómo (depende del software) y cuándo (depende del ciclo de vida) puede no sostenerse en equipos reales, donde el calendario suele condicionar también el contenido. Interpretación propia: si los estudios sobre técnicas de requisitos son sobre todo pruebas de concepto (a14), conviene leer con cautela cualquier promesa de que una técnica concreta \"funciona\".",
+ "vacios": [
+  "Las técnicas de elicitación (secc. 2), análisis (secc. 3) y especificación (secc. 4) del capítulo están pendientes; Nuseibeh y Easterbrook secc. 4 a 7 y Cheng y Atlee secc. 3 sirven de punto de partida.",
+  "La incompletitud y la ambigüedad (a2) solo las respalda el SWEBOK."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 1, secc. 1 (Fundamentos) y secc. 2 (Elicitación)"
+  },
+  {
+   "ref": "SRC:nuseibeh-2000-roadmap",
+   "loc": "completo: es corto y recorre las actividades del campo"
+  },
+  {
+   "ref": "SRC:cheng-2007-directions",
+   "loc": "secc. 2 (por qué es difícil) y secc. 3 (estado del arte)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 1 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 5 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a3: corregida según el veredicto \"parcial\" del verificador; pendiente de reverificación."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Añadidas dos fuentes de nivel B (Nuseibeh y Easterbrook 2000; Cheng y Atlee 2007): nuevas a6-a14 y segunda fuente en a4. Pendiente de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 14 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente: 11 respaldadas y 3 parciales. a8 deja de presentar como causa lo que la fuente presenta como reformulación; a9 recupera el \"pueden\" y el \"equilibrio delicado\"; a13 ya no presenta al SWEBOK como parte de la disputa. a11 se ajusta a la redacción de la fuente."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Segunda verificación: a8, a9 y a11 respaldadas; a13 parcial (generalizaba al SWEBOK entero lo que la guía dice solo del área de Requisitos, y debilitaba \"need to be engineered\"). Reescrita."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a13 verificada en la tercera ronda. Las 14 afirmaciones están respaldadas, con tres fuentes de nivel A o B (SWEBOK, Nuseibeh y Easterbrook, Cheng y Atlee): el nodo pasa a \"verificado\"."
+  }
+ ]
+}

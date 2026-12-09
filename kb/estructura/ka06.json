@@ -1,0 +1,538 @@
+{
+ "area": "ATL:00007",
+ "nodos": [
+  {
+   "id": "ATL:00007",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 6,
+   "titulo": {
+    "en": "Software Engineering Operations",
+    "es": "Operaciones de ingeniería de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6",
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00280",
+   "tipo": "tema",
+   "padre": "ATL:00007",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Engineering Operations Fundamentals",
+    "es": "Fundamentos de operaciones"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00281",
+   "tipo": "subtema",
+   "padre": "ATL:00280",
+   "orden": 1,
+   "titulo": {
+    "en": "Definition of Software Engineering Operations",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00282",
+   "tipo": "subtema",
+   "padre": "ATL:00280",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Engineering Operations Processes",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00283",
+   "tipo": "subtema",
+   "padre": "ATL:00280",
+   "orden": 3,
+   "titulo": {
+    "en": "Software Installation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00284",
+   "tipo": "subtema",
+   "padre": "ATL:00280",
+   "orden": 4,
+   "titulo": {
+    "en": "Scripting and Automating",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00285",
+   "tipo": "subtema",
+   "padre": "ATL:00280",
+   "orden": 5,
+   "titulo": {
+    "en": "Effective Testing and Troubleshooting",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 1.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00286",
+   "tipo": "subtema",
+   "padre": "ATL:00280",
+   "orden": 6,
+   "titulo": {
+    "en": "Performance, Reliability and Load Balancing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 1.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00287",
+   "tipo": "tema",
+   "padre": "ATL:00007",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Engineering Operations Planning",
+    "es": "Planificación de operaciones"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00288",
+   "tipo": "subtema",
+   "padre": "ATL:00287",
+   "orden": 1,
+   "titulo": {
+    "en": "Operations Plan and Supplier Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00289",
+   "tipo": "subtema",
+   "padre": "ATL:00288",
+   "orden": 2,
+   "titulo": {
+    "en": "Operations Plan",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 2.1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00290",
+   "tipo": "subtema",
+   "padre": "ATL:00288",
+   "orden": 3,
+   "titulo": {
+    "en": "Supplier Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 2.1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00291",
+   "tipo": "subtema",
+   "padre": "ATL:00287",
+   "orden": 4,
+   "titulo": {
+    "en": "Development and Operational Environments",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00292",
+   "tipo": "subtema",
+   "padre": "ATL:00287",
+   "orden": 5,
+   "titulo": {
+    "en": "Software Availability, Continuity, and Service Levels",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00293",
+   "tipo": "subtema",
+   "padre": "ATL:00287",
+   "orden": 6,
+   "titulo": {
+    "en": "Software Capacity Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00294",
+   "tipo": "subtema",
+   "padre": "ATL:00287",
+   "orden": 7,
+   "titulo": {
+    "en": "Software Backup, Disaster Recovery, and Failover",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 2.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00295",
+   "tipo": "subtema",
+   "padre": "ATL:00287",
+   "orden": 8,
+   "titulo": {
+    "en": "Software and Data Safety, Security, Integrity, Protection, and Controls",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 2.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00296",
+   "tipo": "tema",
+   "padre": "ATL:00007",
+   "orden": 3,
+   "titulo": {
+    "en": "Software Engineering Operations Delivery",
+    "es": "Entrega de operaciones"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00297",
+   "tipo": "subtema",
+   "padre": "ATL:00296",
+   "orden": 1,
+   "titulo": {
+    "en": "Operational Testing, Verification, and Acceptance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00298",
+   "tipo": "subtema",
+   "padre": "ATL:00296",
+   "orden": 2,
+   "titulo": {
+    "en": "Deployment/Release Engineering",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00299",
+   "tipo": "subtema",
+   "padre": "ATL:00296",
+   "orden": 3,
+   "titulo": {
+    "en": "Rollback and Data Migration",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00300",
+   "tipo": "subtema",
+   "padre": "ATL:00296",
+   "orden": 4,
+   "titulo": {
+    "en": "Problem Resolution",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00301",
+   "tipo": "tema",
+   "padre": "ATL:00007",
+   "orden": 4,
+   "titulo": {
+    "en": "Software Engineering Operations Control",
+    "es": "Control de operaciones"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00302",
+   "tipo": "subtema",
+   "padre": "ATL:00301",
+   "orden": 1,
+   "titulo": {
+    "en": "Incident Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00303",
+   "tipo": "subtema",
+   "padre": "ATL:00301",
+   "orden": 2,
+   "titulo": {
+    "en": "Change Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00304",
+   "tipo": "subtema",
+   "padre": "ATL:00301",
+   "orden": 3,
+   "titulo": {
+    "en": "Monitor, Measure, Track, and Review",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 4.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00305",
+   "tipo": "subtema",
+   "padre": "ATL:00301",
+   "orden": 4,
+   "titulo": {
+    "en": "Operations Support",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 4.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00306",
+   "tipo": "subtema",
+   "padre": "ATL:00301",
+   "orden": 5,
+   "titulo": {
+    "en": "Service Reporting",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 4.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00307",
+   "tipo": "tema",
+   "padre": "ATL:00007",
+   "orden": 5,
+   "titulo": {
+    "en": "Practical Considerations",
+    "es": "Consideraciones prácticas"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00308",
+   "tipo": "subtema",
+   "padre": "ATL:00307",
+   "orden": 1,
+   "titulo": {
+    "en": "Incident and Problem Prevention",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 5.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00309",
+   "tipo": "subtema",
+   "padre": "ATL:00307",
+   "orden": 2,
+   "titulo": {
+    "en": "Operational Risk Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 5.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00310",
+   "tipo": "subtema",
+   "padre": "ATL:00307",
+   "orden": 3,
+   "titulo": {
+    "en": "Automating Software Engineering Operations",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 5.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00311",
+   "tipo": "subtema",
+   "padre": "ATL:00307",
+   "orden": 4,
+   "titulo": {
+    "en": "Software Engineering Operations for Small Organizations",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 5.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00312",
+   "tipo": "tema",
+   "padre": "ATL:00007",
+   "orden": 6,
+   "titulo": {
+    "en": "Software Engineering Operations Tools",
+    "es": "Herramientas de operaciones"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00313",
+   "tipo": "subtema",
+   "padre": "ATL:00312",
+   "orden": 1,
+   "titulo": {
+    "en": "Containers and Virtualization",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 6.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00314",
+   "tipo": "subtema",
+   "padre": "ATL:00312",
+   "orden": 2,
+   "titulo": {
+    "en": "Deployment",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 6.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00315",
+   "tipo": "subtema",
+   "padre": "ATL:00312",
+   "orden": 3,
+   "titulo": {
+    "en": "Automated Test",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 6.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00316",
+   "tipo": "subtema",
+   "padre": "ATL:00312",
+   "orden": 4,
+   "titulo": {
+    "en": "Monitoring and Telemetry",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 6, secc. 6.4",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

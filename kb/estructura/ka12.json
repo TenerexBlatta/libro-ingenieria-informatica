@@ -1,0 +1,347 @@
+{
+ "area": "ATL:00013",
+ "nodos": [
+  {
+   "id": "ATL:00013",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 12,
+   "titulo": {
+    "en": "Software Quality",
+    "es": "Calidad del software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12",
+    "acm_ccs2012": null
+   },
+   "relaciones": [
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00002",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 12, introducción, p. 12-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00007",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 12, introducción, p. 12-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    }
+   ]
+  },
+  {
+   "id": "ATL:00453",
+   "tipo": "tema",
+   "padre": "ATL:00013",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Quality Fundamentals",
+    "es": "Fundamentos de la calidad"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00454",
+   "tipo": "subtema",
+   "padre": "ATL:00453",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Engineering Culture and Ethics",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00455",
+   "tipo": "subtema",
+   "padre": "ATL:00453",
+   "orden": 2,
+   "titulo": {
+    "en": "Value and Costs of Quality",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00456",
+   "tipo": "subtema",
+   "padre": "ATL:00453",
+   "orden": 3,
+   "titulo": {
+    "en": "Standards, Models, and Certifications",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00457",
+   "tipo": "subtema",
+   "padre": "ATL:00453",
+   "orden": 4,
+   "titulo": {
+    "en": "Software Dependability and Integrity Levels",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00458",
+   "tipo": "subtema",
+   "padre": "ATL:00457",
+   "orden": 5,
+   "titulo": {
+    "en": "Integrity Levels of Software",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 1.4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00459",
+   "tipo": "tema",
+   "padre": "ATL:00013",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Quality Management Process",
+    "es": "Proceso de gestión de la calidad"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00460",
+   "tipo": "subtema",
+   "padre": "ATL:00459",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Quality Improvement",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00461",
+   "tipo": "subtema",
+   "padre": "ATL:00459",
+   "orden": 2,
+   "titulo": {
+    "en": "Plan Quality Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00462",
+   "tipo": "subtema",
+   "padre": "ATL:00459",
+   "orden": 3,
+   "titulo": {
+    "en": "Evaluate Quality Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00463",
+   "tipo": "subtema",
+   "padre": "ATL:00459",
+   "orden": 4,
+   "titulo": {
+    "en": "Perform Corrective and Preventive Actions",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00464",
+   "tipo": "subtema",
+   "padre": "ATL:00463",
+   "orden": 5,
+   "titulo": {
+    "en": "Defect Characterization",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 2.4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00465",
+   "tipo": "tema",
+   "padre": "ATL:00013",
+   "orden": 3,
+   "titulo": {
+    "en": "Software Quality Assurance Process",
+    "es": "Proceso de aseguramiento de la calidad"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00466",
+   "tipo": "subtema",
+   "padre": "ATL:00465",
+   "orden": 1,
+   "titulo": {
+    "en": "Prepare for Quality Assurance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00467",
+   "tipo": "subtema",
+   "padre": "ATL:00465",
+   "orden": 2,
+   "titulo": {
+    "en": "Perform Process Assurance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00468",
+   "tipo": "subtema",
+   "padre": "ATL:00465",
+   "orden": 3,
+   "titulo": {
+    "en": "Perform Product Assurance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00469",
+   "tipo": "subtema",
+   "padre": "ATL:00465",
+   "orden": 4,
+   "titulo": {
+    "en": "V&V and Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00470",
+   "tipo": "subtema",
+   "padre": "ATL:00469",
+   "orden": 5,
+   "titulo": {
+    "en": "Dynamic Analysis Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 3.4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00471",
+   "tipo": "subtema",
+   "padre": "ATL:00469",
+   "orden": 6,
+   "titulo": {
+    "en": "Formal Analysis Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 3.4.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00472",
+   "tipo": "subtema",
+   "padre": "ATL:00469",
+   "orden": 7,
+   "titulo": {
+    "en": "Software Quality Control and Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 3.4.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00473",
+   "tipo": "subtema",
+   "padre": "ATL:00469",
+   "orden": 8,
+   "titulo": {
+    "en": "Technical Reviews and Audits",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 3.4.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00474",
+   "tipo": "tema",
+   "padre": "ATL:00013",
+   "orden": 4,
+   "titulo": {
+    "en": "Software Quality Tools",
+    "es": "Herramientas de calidad"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 12, secc. 4",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

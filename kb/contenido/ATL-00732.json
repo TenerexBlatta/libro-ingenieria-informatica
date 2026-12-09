@@ -1,0 +1,532 @@
+{
+ "id": "ATL:00732",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "La unidad introductoria de inteligencia artificial según CS2023 abarca el estudio de problemas difíciles para los métodos algorítmicos tradicionales, la noción de comportamiento inteligente y racionalidad, las características de los entornos y la naturaleza de los agentes que perciben y actúan, junto con el giro hacia representaciones aprendidas desde datos, la toma de decisiones bajo incertidumbre y la evaluación del impacto social y ético.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según CS2023, la inteligencia artificial estudia problemas que resultan difíciles o poco prácticos de resolver mediante enfoques algorítmicos tradicionales, a menudo parecidos a los que se considera que requieren inteligencia humana, y sus estrategias de solución suelen generalizarse a clases enteras de problemas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Preamble, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "AI studies problems that are difficult or impractical to solve with traditional algorithmic approaches.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En la caracterización de CS2023, la inteligencia artificial ha combinado tradicionalmente enfoques simbólicos y subsimbólicos que abordan la percepción, la resolución de problemas, la generación y la actuación, junto con las arquitecturas de agente único o multiagente que las soportan, y el aprendizaje automático puede utilizarse dentro de cada uno de esos aspectos o de extremo a extremo en todos ellos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Preamble, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Machine learning may be used within each of these aspects and can even be employed end-to-end across all of them.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "CS2023 establece que el estudio de la inteligencia artificial prepara al alumnado para determinar cuándo resulta apropiado un enfoque de IA ante un problema, identificar representaciones y mecanismos de razonamiento adecuados, implementarlos y evaluarlos tanto por su rendimiento como por su impacto social más amplio.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Preamble, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "prepares students to determine when an AI approach is appropriate for a given problem, identify appropriate representations and reasoning mechanisms",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "CS2023 incluye entre los resultados de aprendizaje de la unidad introductoria diferenciar entre inteligencia artificial, aprendizaje automático y aprendizaje profundo; además, en su revisión respecto a CS2013 da mayor énfasis a las redes neuronales y al aprendizaje de representaciones, aunque señala la importancia de conservar los enfoques simbólicos y basados en conocimiento dentro del currículo porque ofrecen capacidades únicas, se usan en la práctica, aseguran una formación amplia y porque enfoques neurosimbólicos más recientes integran representaciones aprendidas y simbólicas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Changes since CS2013, p. 4; AI-Introduction, p. 6 (resultado de aprendizaje 3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Differentiate the terms: AI, machine learning, and deep learning.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En CS2023 se señala que, en la última década, se ha producido un giro desde representaciones diseñadas manualmente hacia representaciones aprendidas automáticamente mediante optimización sobre grandes conjuntos de datos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Preamble, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "there has been a shift from engineered representations to representations learned automatically through optimization over large datasets.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "LeCun, Bengio y Hinton explican que las técnicas convencionales de aprendizaje automático requerían una ingeniería cuidadosa y considerable conocimiento del dominio para diseñar un extractor de características a partir de los datos en bruto, mientras que el aprendizaje de representaciones permite alimentar a una máquina con datos en bruto y descubrir automáticamente las representaciones necesarias para detectar o clasificar.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 436"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "allows a machine to be fed with raw data and to automatically discover the representations needed for detection or classification.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "LeCun, Bengio y Hinton definen el aprendizaje profundo como métodos de aprendizaje de representaciones con múltiples niveles de abstracción, obtenidos al componer módulos simples pero no lineales que transforman sucesivamente la representación desde los datos de entrada en bruto hacia niveles más abstractos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 436"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Deep-learning methods are representation-learning methods with multiple levels of representation, obtained by composing simple but non-linear modules",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En el planteamiento de Bishop sobre el reconocimiento de patrones, intentar resolver tareas como identificar dígitos manuscritos mediante reglas o heurísticas escritas a mano suele conducir a una proliferación de reglas y excepciones con malos resultados, mientras que el aprendizaje automático usa un conjunto de entrenamiento para ajustar los parámetros de un modelo adaptativo y lograr generalización ante ejemplos nuevos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, pp. 1-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "leads to a proliferation of rules and of exceptions to the rules and so on, and invariably gives poor results.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Bishop distingue tres tipos de problemas en reconocimiento de patrones: el aprendizaje supervisado, que entrena con entradas y vectores objetivo (clasificación para categorías discretas y regresión para variables continuas); el aprendizaje no supervisado, sin valores objetivo (como agrupamiento, estimación de densidad o visualización); y el aprendizaje por refuerzo, orientado a elegir acciones que maximicen una recompensa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "reinforcement learning ... is concerned with the problem of finding suitable actions to take in a given situation in order to maximize a reward.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Bajo la cuestión de qué es el comportamiento inteligente, el núcleo obligatorio (CS Core) de CS2023 abarca la prueba de Turing y sus fallos, las entradas y salidas multimodales, la simulación del comportamiento inteligente y el contraste entre razonamiento racional y no racional, y propone como resultados de aprendizaje describir la prueba de Turing y el experimento mental de la «Habitación China» y diferenciar entre razonamiento o comportamiento óptimo y uno similar al humano.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Introduction, p. 5 (CS Core 3) y p. 6 (resultados de aprendizaje 1-2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Describe the Turing test and the \"Chinese Room\" thought experiment.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según Chang et al., la prueba de Turing es una prueba ampliamente reconocida para evaluar la inteligencia discerniendo si las respuestas proceden de un humano o de una máquina, ha sido un objetivo histórico en la evolución de la inteligencia artificial y entre los investigadores suele creerse que una máquina capaz de superarla puede considerarse inteligente.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 1, p. 111:2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the Turing Test, a widely recognized test for assessing intelligence by discerning if responses are of human or machine origin",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "CS2023 introduce la definición de agentes con ejemplos (como agentes reactivos y deliberativos) y clasifica su naturaleza en el núcleo obligatorio según su grado de autonomía (autónomos, semiautónomos y de iniciativa mixta), su tipo de decisión (reflexivos, basados en objetivos y basados en utilidad), la toma de decisiones bajo incertidumbre e información incompleta, la percepción e interacción con el entorno, los agentes basados en aprendizaje y los agentes corpóreos con sensores, dinámica y efectores.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Introduction, pp. 5-6 (CS Core 2 y 5; KA Core 8)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Autonomous, semi-autonomous, mixed-initiative autonomy; Reflexive, goal-based, and utility-based",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En CS2023, las técnicas de IA se utilizan para diseñar y analizar agentes autónomos que perciben su entorno e interactúan racionalmente con él, y la unidad introductoria incluye la importancia de la percepción y de las interacciones con el entorno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Preamble, p. 3; AI-Introduction, p. 6 (CS Core 5d)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "design and analysis of autonomous agents that perceive their environment and interact rationally with it",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En el modelo estándar de aprendizaje por refuerzo descrito por Kaelbling, Littman y Moore, el agente está conectado a su entorno mediante la percepción y la acción: en cada paso recibe como entrada una indicación del estado actual del entorno y genera una acción como salida, la cual modifica el estado del entorno y comunica el valor de esa transición al agente mediante una señal de refuerzo escalar.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 1.1, p. 238"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "an agent is connected to its environment via perception and action",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En el aprendizaje por refuerzo, a diferencia del aprendizaje supervisado, el agente no recibe ejemplos de las salidas óptimas para cada situación, sino que debe descubrir qué acciones elegir mediante ensayo y error al interactuar con el entorno para maximizar la recompensa.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 1 y 1.1, pp. 237-239"
+    },
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "there is no presentation of input/output pairs. Instead, after choosing an action the agent is told the immediate reward",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Naveed et al. definen los agentes de IA como entidades autónomas capaces de planificar, tomar decisiones y ejecutar acciones para alcanzar objetivos complejos: mientras que los primeros agentes, como Clippy o Deep Blue, se basaban en reglas para tareas estrechas y tenían capacidades limitadas, los agentes impulsados por grandes modelos de lenguaje actúan como controladores cognitivos que planifican, razonan, incorporan memoria y adaptan el esquema según la retroalimentación del entorno; los autores señalan que existen sistemas en bucle abierto que generan planes asumiendo que se completarán con éxito, pero muchos métodos operan en bucle cerrado para reevaluar y actualizar el plan ante las respuestas del entorno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 3.5, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "AI agents are autonomous entities, capable of planning, decision-making, and performing actions to achieve complex goals.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "CS2023 caracteriza los problemas de inteligencia artificial según cinco dimensiones del entorno: total o parcialmente observables, de agente único o multiagente, deterministas o estocásticos, estáticos o dinámicos, y discretos o continuos, y en el núcleo del área (KA Core) incluye practicar su identificación en entornos de ejemplo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Introduction, pp. 5-6 (CS Core 4; KA Core 7)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Fully versus partially observable; Single versus multi-agent; Deterministic versus stochastic; Static versus dynamic; Discrete versus continuous",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Kaelbling, Littman y Moore señalan que en muchos entornos del mundo real el agente no tiene una percepción perfecta y completa del estado del entorno, sino que recibe observaciones que pueden ser ruidosas y proporcionar información incompleta, un problema denominado también percepción incompleta, aliasing perceptivo o estado oculto.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 7, p. 267"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "observations may be noisy and provide incomplete information ... also referred to as ... perceptual aliasing, or hidden state.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Kaelbling, Littman y Moore explican que la observabilidad parcial rompe la propiedad de Markov necesaria para métodos como Q-learning (que no tiene garantizada la convergencia y puede oscilar en entornos sencillos), y describen el modelo de proceso de decisión de Markov parcialmente observable (POMDP), donde un estimador de estado usa el modelo del mundo y la regla de Bayes para calcular un estado de creencia (una distribución de probabilidad sobre los estados del entorno) a partir de las acciones y observaciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 7, pp. 267-269"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Q-learning cannot be guaranteed to converge. ... possible to construct simple environments that cause Q-learning to oscillate",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En el marco de Bishop, la teoría de la probabilidad combinada con la teoría de la decisión permite tomar decisiones óptimas bajo incertidumbre: con probabilidades a posteriori conocidas, minimizar la tasa de errores equivale a asignar cada entrada a la clase más probable, y minimizar la pérdida esperada permite ponderar consecuencias asimétricas (concepto equivalente a maximizar una función de utilidad igual al negativo de la pérdida), además de admitir una opción de rechazo cuando ninguna probabilidad a posteriori supera un umbral.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.5, pp. 38-42"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "combined with probability theory, allows us to make optimal decisions in situations involving uncertainty",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "CS2023 señala que la IA está presente en aplicaciones cotidianas (correo electrónico, redes sociales, fotografía, mercados financieros, asistentes virtuales como Siri y Alexa y vehículos autónomos), en modelos generativos profundos (como ChatGPT, DALL-E y Midjourney) y en usos sensibles como la compraventa bursátil, la curación de noticias, la evaluación automatizada de candidatos laborales, la detección médica y la predicción de reincidencia en sentencias judiciales, por lo que incluye el crecimiento y el impacto económico, social, ético y de seguridad en la unidad introductoria.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Preamble, pp. 3-4; AI-Introduction, p. 5 (CS Core 1) y p. 6 (CS Core 6 y KA Core 9)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "stock trading, curating our news and social media feeds, automated evaluation of job applicants, detection of medical conditions",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Tanto CS2023 respecto a los avances recientes del aprendizaje automático como Naveed et al. respecto a los modelos de lenguaje señalan que su progreso se ha apoyado en la disponibilidad de grandes conjuntos de datos de entrenamiento y el aumento de la capacidad computacional.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Preamble, p. 3"
+    },
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 1, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "widespread availability of large datasets, increased computational power, and algorithmic improvements",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Naveed et al. describen los grandes modelos de lenguaje como herramientas de propósito general aplicadas en medicina, educación, ciencia, matemáticas, derecho, finanzas y robótica, pero advierten que requieren entrenamiento e inferencia lentos, abundante hardware y altos costos operativos, y que al igual que cualquier sistema de IA solo son tan buenos como los datos con los que se han entrenado.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 1, p. 2; secc. 6, pp. 32-33"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LLMs, similar to any AI system, are only as good as the data they have been trained on.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Tanto CS2023 respecto a los sistemas de IA en general como Chang et al. respecto a los grandes modelos de lenguaje coinciden en que la evaluación no debe limitarse al rendimiento en tareas, sino que debe comprender también los riesgos e impactos sociales.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Preamble, pp. 3-4"
+    },
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "p. 111:1; secc. 6.2, p. 111:31"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "not only task-level evaluation but also a deep understanding of the potential risks they pose from a societal perspective",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "En la síntesis de Chang et al. basada en evaluaciones y conjuntos de datos existentes, los grandes modelos de lenguaje logran resultados destacados en generación de texto fluida, comprensión del lenguaje, traducción automática y respuesta a preguntas, pero muestran limitaciones en razonamiento abstracto y contextos complejos, menor desempeño en lenguas de pocos recursos o escrituras no latinas, tendencia a reproducir sesgos sociales y toxicidad, déficits de credibilidad con hechos fabricados, dificultades con información en tiempo real y sensibilidad a indicaciones adversarias.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 6.1, pp. 111:30-111:31"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LLMs have limited abilities on abstract reasoning, and are prone to confusion or errors in complex contexts",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Además de los temas obligatorios, CS2023 incluye como contenidos optativos (Non-core) de esta unidad introductoria las cuestiones filosóficas y la historia de la inteligencia artificial.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Introduction, p. 6 (Non-core 10-11)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Non-core: 10. Philosophical issues 11. History of AI",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un agente inteligente se parece a un piloto automático o a un asistente que percibe lo que ocurre a su alrededor y decide qué acción ejecutar a continuación; si sus sensores no alcanzan a captar todo lo que pasa en la sala, tendrá que decidir con información incompleta.",
+  "donde_falla": "Un piloto automático convencional sigue reglas de control fijas; en inteligencia artificial, según CS2023 y Kaelbling, Littman y Moore, existen agentes que aprenden por ensayo y error o mantienen un estado de creencia probabilístico cuando el entorno es parcialmente observable, y además los problemas de IA abarcan enfoques simbólicos y subsimbólicos sobre entornos que pueden ser continuos, estocásticos, dinámicos o multiagente."
+ },
+ "para_pensar": [
+  "Si un sistema conversacional genera respuestas fluidas, pero comete errores ante indicaciones adversarias o información en tiempo real, ¿basta la prueba de Turing para evaluar si su comportamiento es inteligente, o qué otras características del problema y criterios de decisión habría que considerar?"
+ ],
+ "mirada_critica": "Interpretación: las fuentes aquí reunidas muestran un desplazamiento claro de foco en la inteligencia artificial. CS2023 destaca que, respecto a CS2013, reduce ligeramente los métodos simbólicos para dar más peso a las redes neuronales y a las representaciones aprendidas desde datos, algo que parece alinearse con el enfoque de LeCun, Bengio y Hinton y con la expansión de los grandes modelos de lenguaje descrita por Naveed et al. y Chang et al., aunque CS2023 insiste en conservar los enfoques simbólicos y basados en conocimiento. Además, al comparar cómo abordan estas fuentes la inteligencia y su evaluación, Chang et al. señalan que suele creerse entre investigadores que superar la prueba de Turing bastaría para considerar inteligente a una máquina, mientras que CS2023 pide estudiar explícitamente los fallos de esa prueba y distinguir entre razonamiento óptimo y comportamiento similar al humano. Quizá esta tensión entre fluidez conversacional y criterios formales de racionalidad ayude a explicar por qué las cuestiones filosóficas siguen abiertas en la unidad.",
+ "vacios": [
+  "Ninguna de las fuentes admitidas desarrolla en qué consiste el experimento mental de la Habitación China ni las críticas filosóficas específicas a la prueba de Turing (CS2023 solo los enuncia en su temario y resultados de aprendizaje).",
+  "Falta una segunda fuente independiente de nivel A o B que desarrolle la taxonomía completa de los cinco ejes de entornos (total/parcialmente observable, agente único/multiagente, determinista/estocástico, estático/dinámico, discreto/continuo), la distinción entre agentes reactivos, deliberativos, basados en objetivos y basados en utilidad, y la historia de la inteligencia artificial."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:cs2023-ia",
+   "loc": "AI-Search: Search, pp. 6-8; AI-Agents: Agents and Cognitive Systems, p. 17"
+  },
+  {
+   "ref": "SRC:kaelbling-1996-rl",
+   "loc": "secc. 2-3, pp. 243-251"
+  },
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 1, secc. 1.2, pp. 12-30"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada a partir de CS2023 (Preamble y AI-Introduction, pp. 3-6) como fuente normativa primaria, con respaldo parcial de Bishop 2006 (PRML), LeCun et al. 2015, Kaelbling et al. 1996, Naveed et al. 2025 y Chang et al. 2024. Las 24 afirmaciones quedan pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Corrección tras la autoverificación independiente (19 respaldadas, 5 parciales, 1 ajuste de localizador): se precisa a4 (relación causal sobre enfoques simbólicos y neurosimbólicos), se separan a5/a6 y a13/a14 en afirmaciones de fuente única para evitar mezclar marcos de CS2023 con los de LeCun et al. y Kaelbling et al., se añade el matiz de bucle abierto frente a muchos métodos en bucle cerrado en a16, se atribuye a18 únicamente a Kaelbling et al., y se corrige el localizador de a21 (CS Core 1 en p. 5). Quedan 26 afirmaciones pendientes de re-verificación."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 26 afirmaciones."
+  }
+ ]
+}

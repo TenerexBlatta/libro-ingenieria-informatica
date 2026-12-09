@@ -1,0 +1,108 @@
+{
+ "id": "ATL:00016",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "La economía de la ingeniería de software ayuda a decidir si conviene invertir recursos limitados en un esfuerzo técnico concreto. Parte de que la economía es la ciencia de la elección, no del dinero, y de que la ingeniería consiste en equilibrar lo técnicamente posible con lo económicamente aceptable. La ingeniería de software debe estar orientada al valor.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "La economía es la ciencia de la elección, no del dinero; la economía de la ingeniería es la rama aplicada de la microeconomía.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 15, introducción, p. 15-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Economics is the science of choice, not the science of money. Engineering economics is the applied microeconomics branch of economics",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "La pregunta fundamental es si a la organización le conviene invertir sus recursos limitados en este esfuerzo técnico o si la misma inversión rendiría más en otro lugar.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 15, introducción, p. 15-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Is it in the best interest of this enterprise to invest its limited resources in this technical endeavor, or would the same investment produce a higher return elsewhere?",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "La ingeniería consiste en encontrar el equilibrio entre lo técnicamente factible y lo económicamente aceptable.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 15, introducción, p. 15-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "engineering is 'finding the balance between what is technically feasible and what is economically acceptable'",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "La ingeniería de software debe basarse en el valor: un valor neutro, o peor, negativo, de la inversión en software no es sostenible.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 15, introducción, p. 15-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software engineering must be value-based. Neutral -- or worse, negative -- value from an organization's investment in software is not sustainable",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Decidir sobre software se parece a decidir si reparas tu coche viejo o compras uno nuevo: no basta con saber cuánto cuesta la reparación, hay que compararla con lo que obtendrías gastando ese dinero de otra manera.",
+  "donde_falla": "Un coche es un bien tangible con un precio de mercado claro. El software produce activos intangibles (conocimiento, código reutilizable) a los que la guía dedica una sección entera precisamente porque no encajan en ese tipo de cuentas."
+ },
+ "para_pensar": [
+  "Si \"la economía es la ciencia de la elección\", ¿qué estás eligiendo no hacer cuando dedicas una semana a refactorizar código?",
+  "¿Cómo justificarías ante alguien de negocio una inversión en pruebas automatizadas?"
+ ],
+ "mirada_critica": "Orientar la ingeniería al valor exige definir \"valor\" y \"para quién\". La guía advierte que \"la organización\" incluye al menos a quien emplea al ingeniero, pero la cuestión se complica cuando el software afecta a terceros, algo que conecta con la práctica profesional y la ética.",
+ "vacios": [
+  "Pendiente: estimación (secc. 8) y decisiones con y sin ánimo de lucro (secc. 3 y 4), con una segunda fuente."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 15, secc. 1 (Fundamentos) y secc. 8 (Estimación)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 15 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  }
+ ]
+}

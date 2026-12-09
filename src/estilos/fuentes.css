@@ -1,0 +1,17 @@
+/* Solo el subconjunto latino de cada fuente variable: cubre el español y pesa poco al incrustarse. */
+@font-face {
+  font-family: 'Fraunces'; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url('../../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2') format('woff2-variations');
+}
+@font-face {
+  font-family: 'Literata'; font-style: normal; font-weight: 200 900; font-display: swap;
+  src: url('../../node_modules/@fontsource-variable/literata/files/literata-latin-wght-normal.woff2') format('woff2-variations');
+}
+@font-face {
+  font-family: 'Literata'; font-style: italic; font-weight: 200 900; font-display: swap;
+  src: url('../../node_modules/@fontsource-variable/literata/files/literata-latin-wght-italic.woff2') format('woff2-variations');
+}
+@font-face {
+  font-family: 'Nunito Sans'; font-style: normal; font-weight: 200 1000; font-display: swap;
+  src: url('../../node_modules/@fontsource-variable/nunito-sans/files/nunito-sans-latin-wght-normal.woff2') format('woff2-variations');
+}

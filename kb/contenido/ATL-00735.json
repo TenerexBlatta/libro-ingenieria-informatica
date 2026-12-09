@@ -1,0 +1,780 @@
+{
+ "id": "ATL:00735",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "El aprendizaje automático estudia algoritmos que aprenden patrones y modelos a partir de datos para generalizar a ejemplos nuevos, abarcando tareas supervisadas, no supervisadas y por refuerzo. Esta ficha reúne sus principios fundamentales (sesgo inductivo, sobreajuste, compromiso sesgo-varianza y validación), sus métodos estadísticos y de conjunto clásicos, y las bases del aprendizaje por refuerzo clásico y profundo.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "El currículo CS2023 y Bishop distinguen tres estilos o tareas principales de aprendizaje automático: el aprendizaje supervisado (que abarca clasificación y regresión), el aprendizaje no supervisado (entre cuyas tareas figura el agrupamiento o clustering) y el aprendizaje por refuerzo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-ML, p. 9"
+    },
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bishop: supervised (classification, regression), unsupervised (clustering), reinforcement learning; CS2023 AI-ML 1a-1c and outcome 1 name three main styles.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En el aprendizaje supervisado los datos de entrenamiento incluyen entradas o predictores junto con su valor objetivo o respuesta asociada: cuando la salida deseada pertenece a un conjunto finito de categorías discretas (o cualitativas) el problema se denomina clasificación, y cuando consiste en variables continuas (o cuantitativas) se denomina regresión.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, p. 3"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 2, secc. 2.1.4-2.1.5, pp. 25, 27"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If the desired output consists of one or more continuous variables, then the task is called regression.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En el aprendizaje no supervisado se dispone de vectores de entrada u observaciones sin valores objetivo ni variable respuesta asociada; una de sus tareas centrales es el agrupamiento (clustering), cuyo fin es descubrir grupos de observaciones similares entre sí.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, p. 3"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 2, secc. 2.1.4, p. 25; cap. 12, p. 503"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "training data consists of a set of input vectors x without any corresponding target values ... discover groups of similar examples ... clustering",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "En el planteamiento de James et al., cuando solo m de las n observaciones disponen de medición de respuesta mientras las n − m restantes únicamente tienen predictores, el problema se denomina aprendizaje semisupervisado.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 2, secc. 2.1.4, p. 27"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "For the remaining n - m observations, we have predictor measurements but no response measurement ... semi-supervised learning problem.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según Domingos, la variedad de algoritmos de aprendizaje automático se compone de combinaciones de tres elementos: representación (el lenguaje formal o espacio de hipótesis que el algoritmo puede expresar), evaluación (la función objetivo o de puntuación que distingue modelos mejores y peores) y optimización (el método de búsqueda sobre el espacio de hipótesis).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "p. 79"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "it consists of combinations of just three components: Representation, Evaluation, Optimization.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "La meta fundamental del aprendizaje automático es la generalización: la capacidad de predecir o categorizar correctamente ejemplos nuevos que no formaron parte del conjunto de entrenamiento.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, p. 2"
+    },
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "p. 80"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The fundamental goal of machine learning is to generalize beyond the examples in the training set.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "De acuerdo con el teorema «no hay almuerzo gratis» (No Free Lunch), ningún algoritmo de aprendizaje domina ni resuelve por sí solo todos los problemas o conjuntos de datos posibles.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-ML, p. 9"
+    },
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "p. 81"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 2, secc. 2.2, p. 27"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "no one method dominates all others over all possible data sets; Domingos: no learner can beat random guessing over all possible functions.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según Domingos, los datos por sí solos nunca bastan para generalizar: todo algoritmo de aprendizaje debe incorporar conocimiento o supuestos previos (como suavidad o similitud entre ejemplos cercanos), de modo que la inducción combina conocimiento previo con datos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "p. 81"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Every learner must embody some knowledge or assumptions beyond the data it is given in order to generalize beyond it.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "El sobreajuste (overfitting) se produce cuando un modelo demasiado flexible se ajusta a particularidades o ruido del conjunto de entrenamiento que no se repiten en datos nuevos, logrando un error muy bajo en entrenamiento pero un error alto en prueba frente a un modelo menos flexible.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.1, pp. 8-9"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 2, secc. 2.2.1, p. 31"
+    },
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "pp. 81-82"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "When your learner outputs a classifier that is 100% accurate on the training data but only 50% accurate on test data ... it has overfit.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "El error cuadrático esperado de predicción se descompone en el sesgo al cuadrado (diferencia entre la predicción promedio del método y la función verdadera), la varianza (sensibilidad de la estimación al conjunto de entrenamiento concreto) y un término irreducible de ruido; existe un compromiso entre ambos términos, pues los modelos rígidos tienen sesgo alto y varianza baja, mientras que los muy flexibles reducen el sesgo pero aumentan la varianza.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 3, secc. 3.2, p. 149"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 2, secc. 2.2.2, pp. 32-34"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "expected loss = (bias)^2 + variance + noise; very flexible models having low bias and high variance, relatively rigid models having high bias and low variance",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "La maldición de la dimensionalidad describe que, al aumentar el número de dimensiones de entrada, el volumen o el número de celdas del espacio crece exponencialmente, un conjunto fijo de entrenamiento cubre una fracción ínfima del espacio y las intuiciones geométricas de baja dimensión dejan de cumplirse.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.4, pp. 35-36"
+    },
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "pp. 82-83"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "number of such cells grows exponentially with the dimensionality; a fixed-size training set covers a dwindling fraction of the input space.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "La regularización controla el sobreajuste añadiendo a la función de error una penalización controlada por un parámetro λ sobre la magnitud de los coeficientes: la penalización L2 (regresión ridge) suma los cuadrados de los coeficientes encogiéndolos hacia cero sin anularlos por completo, mientras que la penalización L1 (lasso) suma sus valores absolutos y puede anular exactamente algunos coeficientes, generando modelos dispersos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.1, p. 10; cap. 3, secc. 3.1.4, pp. 144-146"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 6, secc. 6.2, pp. 241-246"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "lasso: if lambda is sufficiently large, some of the coefficients wj are driven to zero, leading to a sparse model",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "El trabajo con datos reales requiere pasos previos de limpieza, preprocesamiento y diseño de características (feature engineering) antes de entrenar, ya que las decisiones sobre representación y preparación de los datos condicionan de manera directa el resultado del aprendizaje.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-ML, p. 9"
+    },
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "p. 84"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Domingos: gather data, integrate it, clean it and preprocess it ... trial and error can go into feature design; CS2023 5a-5d preprocessing.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según James et al., las variables cualitativas pueden incorporarse codificándolas como variables ficticias (dummy), y en métodos sensibles a distancias entre observaciones o a penalizaciones sobre coeficientes (como k-NN o la regresión ridge) conviene estandarizar los predictores para que la escala de las unidades no distorsione el ajuste.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 3, secc. 3.3.1, pp. 91-92; cap. 4, secc. 4.7, p. 185; cap. 6, secc. 6.2.1, p. 242"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "ISLP p.185 standardize the data so that all variables are on a common scale; dummy variables pp.91-92; ridge p.242.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Para evaluar la capacidad de generalización sin contaminar la medición, es necesario separar estrictamente los datos de entrenamiento de los datos reservados para ajuste o prueba, evitando ajustar hiperparámetros con el conjunto de prueba final.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-ML, p. 9"
+    },
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "p. 80"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Domingos: Contamination of your classifier by test data can occur ... if you use test data to tune parameters; CS2023 7a,7d.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "La validación cruzada de k (o S) pliegues divide aleatoriamente las observaciones en k grupos de tamaño aproximadamente igual, entrena el modelo k veces reteniendo cada vez un pliegue distinto para validación y promedia los errores obtenidos; cuando k coincide con el número total de observaciones, la técnica se conoce como validación dejando uno fuera (leave-one-out).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.3, p. 33"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 5, secc. 5.1.3, pp. 206-207"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "partitioning it into S groups ... S = N ... gives the leave-one-out technique; ISLP k-fold: randomly dividing the set of observations into k groups.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En clasificación binaria, la matriz de confusión desglosa aciertos y errores por clase (permitiendo medir sensibilidad y especificidad), mientras que la curva ROC traza la tasa de verdaderos positivos frente a la de falsos positivos al variar el umbral de probabilidad, y el área bajo la curva (AUC) resume el desempeño global sobre todos los umbrales (con 0,5 como desempeño equivalente al azar y valores cercanos a 1 como ideales).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 4, secc. 4.4.3, pp. 152-155"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The ROC curve is a popular graphic for simultaneously displaying the two types of errors for all possible thresholds.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "La regresión lineal modela la respuesta mediante una combinación lineal de los predictores (o de funciones base fijas) ajustando sus parámetros por mínimos cuadrados, es decir, minimizando la suma de los errores cuadráticos residuales entre las predicciones y las observaciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 3, secc. 3.1-3.1.1, pp. 138-142"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 3, secc. 3.1.1, pp. 71-72"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bishop 3.1.1 maximum likelihood and least squares; normal equations; ISLP 3.1.1 least squares.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "La regresión logística estima probabilidades posteriores de pertenencia a una clase aplicando la función sigmoide logística a una combinación lineal de las variables de entrada, y sus parámetros se estiman habitualmente mediante máxima verosimilitud.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 4, secc. 4.3.2, pp. 205-206"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 4, secc. 4.3.1-4.3.2, pp. 139-141"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "posterior probability of class C1 can be written as a logistic sigmoid acting on a linear function of the feature vector; maximum likelihood",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "El descenso de gradiente optimiza una función objetivo diferenciable actualizando iterativamente los parámetros en dirección opuesta al gradiente según una tasa de aprendizaje; en su variante estocástica (SGD), las actualizaciones se calculan a partir de ejemplos individuales o minilotes de observaciones en lugar de todo el conjunto de entrenamiento en cada paso.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 3, secc. 3.1.3, p. 144; cap. 5, secc. 5.2.4, p. 240"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.7, pp. 428-430"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "On-line gradient descent, also known as sequential gradient descent or stochastic gradient descent, makes an update ... based on one data point at a time",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "El clasificador de los k vecinos más cercanos (k-NN) es un método no paramétrico que identifica las k observaciones de entrenamiento más próximas a un punto nuevo y le asigna la clase mayoritaria entre ellas; valores pequeños de k producen fronteras muy flexibles y sensibles al ruido, mientras que valores grandes suavizan la frontera.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 2, secc. 2.5.2, pp. 125-126"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 2, secc. 2.2.3, pp. 37-39"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "assign the new point to the class having the largest number of representatives amongst this set; K controls the degree of smoothing.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Los clasificadores generativos modelan las distribuciones de las características condicionadas a cada clase y las probabilidades a priori de las clases para deducir las probabilidades posteriores mediante el teorema de Bayes; en particular, Naive Bayes supone que las variables predictoras son condicionalmente independientes dada la clase.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.5.4, p. 43; cap. 4, secc. 4.2.3, p. 202"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 4, secc. 4.4.4, pp. 158-159"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bayes theorem for class-conditional densities and priors (generative models); naive Bayes assumption in which the feature values are independent.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Los árboles de decisión particionan recursivamente el espacio de entrada en regiones rectangulares alineadas con los ejes mediante divisiones binarias voraces que minimizan la suma de cuadrados residuales en regresión o medidas de impureza (como el índice de Gini o la entropía cruzada) en clasificación; la poda controla su complejidad y su estructura en reglas facilita la interpretación humana, aunque son sensibles a cambios en los datos de entrenamiento.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 14, secc. 14.4, pp. 663-666"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 8, secc. 8.1, pp. 331-343"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bishop p.666: tree learned is very sensitive to the details of the data set; Gini and cross-entropy; pruning p.665. ISLP: trees can be very non-robust.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Las máquinas de vectores de soporte (SVM) buscan el hiperplano separador que maximiza el margen (la distancia mínima a los ejemplos de entrenamiento más cercanos, llamados vectores de soporte) y, mediante variables de holgura en una formulación de margen blando, permiten que algunas observaciones invadan el margen o queden mal clasificadas cuando las clases se solapan.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 7, secc. 7.1-7.1.1, pp. 326-332"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 9, secc. 9.1-9.2, pp. 367-376"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bishop 7.1 maximum margin, slack variables; ISLP 9.1-9.2 maximal margin, support vectors, soft margin.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Al expresar la SVM en su representación dual mediante una función kernel K(x, x') en lugar de productos internos directos en el espacio original, el algoritmo induce fronteras de decisión no lineales equivalentes a un hiperplano en un espacio de características transformado de mayor dimensión sin tener que calcular explícitamente sus coordenadas.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 6, secc. 6.1-6.2, pp. 293-295; cap. 7, secc. 7.1, pp. 330-331"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 9, secc. 9.3, pp. 379-381"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bishop 7.1 and 6.1-6.2 kernel k(x,x'); ISLP 9.3 support vector machine with kernels yields non-linear boundaries.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "El algoritmo k-means particiona un conjunto de datos en K grupos prefijados minimizando la suma de las distancias cuadráticas intra-grupo; alterna iterativamente entre asignar cada observación al centroide más cercano y recalcular cada centroide como la media de sus puntos, garantizando reducir el objetivo en cada iteración aunque puede converger a un óptimo local.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 9, secc. 9.1, pp. 424-425"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 12, secc. 12.4.1, pp. 521-525"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Because each phase reduces the value of the objective function J, convergence of the algorithm is assured. However, it may converge to a local rather than global minimum.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Según Bishop, los modelos de mezclas gaussianas representan la densidad de los datos como una combinación ponderada de componentes gaussianas asociadas a variables latentes de asignación y se ajustan mediante el algoritmo esperanza-maximización (EM): el paso E evalúa las probabilidades posteriores (responsabilidades) de cada componente y el paso M reestima medias, covarianzas y pesos para maximizar la verosimilitud; k-means equivale a un límite no probabilístico de EM sobre mezclas gaussianas.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 9, secc. 9.1-9.4, pp. 424, 430-439, 443-444, 450"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bishop 9.3.2: in the limit epsilon -> 0 ... hard assignment of data points to clusters, just as in the K-means algorithm.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Los métodos de conjunto (ensembles) combinan varios modelos base para superar la precisión de un modelo aislado: el bagging entrena modelos independientes sobre muestras bootstrap y promedia o vota sus salidas para reducir la varianza, mientras que el boosting entrena aprendices débiles secuencialmente concentrando cada nuevo modelo en los errores o ejemplos mal clasificados por los anteriores.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 14, secc. 14.2-14.3, pp. 656-657"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 8, secc. 8.2.1-8.2.3, pp. 343-348"
+    },
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "p. 85"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "bagging ... greatly reduces variance; In boosting ... each new classifier focuses on the examples the previous ones tended to get wrong.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Según James et al., los bosques aleatorios (random forests) mejoran el bagging de árboles de decisión restringiendo cada división a un subconjunto aleatorio de m < p predictores, lo que descorrelaciona los árboles y logra una mayor reducción de la varianza al promediarlos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 8, secc. 8.2.2, p. 347"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Random forests overcome this problem by forcing each split to consider only a subset of the predictors ... decorrelating the trees",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "El marco de aprendizaje probablemente aproximadamente correcto (PAC) de la teoría del aprendizaje computacional proporciona cotas probabilísticas sobre el tamaño de muestra necesario para garantizar un error de generalización menor que ε con probabilidad mayor que 1 − δ según la complejidad del espacio de hipótesis (como su cardinalidad o dimensión VC); no obstante, tanto Bishop como Domingos señalan que estas cotas suelen ser muy conservadoras u holgadas en la práctica.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 7, secc. 7.1.5, pp. 344-345"
+    },
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "pp. 83-84"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the PAC bounds are very conservative; Domingos: bounds obtained in this way are usually extremely loose.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "En el aprendizaje por refuerzo, un agente aprende una política mediante interacción de prueba y error con un entorno (observando estados, ejecutando acciones y recibiendo recompensas escalares) para maximizar el retorno esperado a largo plazo, enfrentando el dilema entre exploración y explotación y el problema de asignación de crédito temporal; suele formalizarse como un proceso de decisión de Markov (MDP, con un factor de descuento γ) y generalizarse a un MDP parcialmente observable (POMDP) cuando el agente no percibe el estado completo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 1, 2, 3.1, 3.2, 7, pp. 237-240, 243, 247-248, 251, 267"
+    },
+    {
+     "ref": "SRC:arulkumaran-2017-drl",
+     "loc": "secc. II, II.A-B, pp. 2-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Kaelbling p.239: \"agent's job is to find a policy ... that maximizes some long-run measure of reinforcement\"; Arulkumaran p.3: \"challenges... balancing exploration against exploitation\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "Cuando se conoce el modelo de transición y recompensa, la programación dinámica (como la iteración de política basada en ecuaciones de Bellman) permite obtener políticas óptimas; sin modelo previo, los métodos libres de modelo como TD(λ) y Q-learning aprenden valores de estado o de estado-acción directamente de la experiencia, mientras que los métodos basados en modelo aprenden la dinámica del entorno para simular y planificar con mayor eficiencia de muestras.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 3.2, 4, 5, pp. 248-257"
+    },
+    {
+     "ref": "SRC:arulkumaran-2017-drl",
+     "loc": "secc. III, III.A-D, VI.A, pp. 4-6, 10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Kaelbling secc. 3.2-5 DP, TD(lambda), Q-learning, model-based; Arulkumaran III.A-D model-free vs model-based.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a33",
+   "texto": "Según Arulkumaran et al., el aprendizaje por refuerzo profundo (DRL) combina redes neuronales profundas con el aprendizaje por refuerzo para escalar a espacios de estados de alta dimensión como imágenes crudas, ya sea aproximando funciones de valor (como DQN, estabilizado mediante repetición de experiencias y redes objetivo), optimizando políticas parametrizadas con gradientes de política (regla REINFORCE) o combinando ambos en métodos actor-crítico.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:arulkumaran-2017-drl",
+     "loc": "secc. I, III.C, IV.A, V.A, V.C, pp. 1, 4-9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Arulkumaran: REINFORCE rule; actor-critic methods combine value function and policy; DQN with high-dimensional raw observations.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a34",
+   "texto": "El diseño y uso de sistemas de aprendizaje automático en escenarios reales plantea retos éticos centrales en torno a los sesgos presentes en los datos o amplificados por los algoritmos, la equidad, la privacidad de los datos de entrenamiento y la explicabilidad necesaria para generar confianza.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-ML, pp. 9-10, 12"
+    },
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 7, pp. 34-35"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "CS2023 AI-ML 9b,16 (bias, privacy, fairness, explainability); Naveed: LLMs can inherit and amplify societal biases; Privacy; Interpretability.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Entrenar un modelo de aprendizaje automático se parece a preparar a un estudiante para un examen con ejercicios de práctica: si memoriza al pie de la letra las respuestas concretas de los apuntes (sobreajuste), sacará un diez al repetir los mismos ejercicios pero suspenderá ante preguntas nuevas; si en cambio usa solo una regla demasiado burda (sesgo alto), fallará tanto en los apuntes como en el examen. La validación cruzada equivale a hacer varios simulacros con preguntas apartadas antes de la prueba final.",
+  "donde_falla": "Un estudiante razona sobre conceptos y puede comprender relaciones causales, mientras que un algoritmo supervisado estándar optimiza una función objetivo matemática sobre características numéricas dentro de un espacio de hipótesis fijado y depende de supuestos estadísticos o sesgos inductivos para generalizar a ejemplos no vistos."
+ },
+ "para_pensar": [
+  "Si dispones de un conjunto de datos con millones de variables medidas pero solo unos pocos cientos de ejemplos etiquetados, ¿por qué podría fallar un clasificador muy flexible o basado en distancias como k-NN, y qué papel desempeñarían la regularización, la reducción de variables o un supuesto más restrictivo como Naive Bayes?"
+ ],
+ "mirada_critica": "Interpretación: el contraste entre fuentes revela dos tensiones complementarias en el aprendizaje automático. Por un lado, Bishop y James et al. fundamentan la disciplina en la teoría estadística, la descomposición sesgo-varianza y los modelos probabilísticos o de margen, mientras que Domingos insiste en que en la práctica el éxito suele depender más de la ingeniería de características, el volumen de datos y los conjuntos de modelos que de cotas asintóticas o PAC. Por otro lado, los métodos modernos tienden a unificar paradigmas clásicos (como el salto de tablas de Q-learning al aprendizaje por refuerzo profundo mediante redes neuronales), lo que amplía la escala de los problemas tratables a costa de menor interpretabilidad y mayores exigencias de auditoría de sesgos y privacidad.",
+ "vacios": [
+  "Dentro de los tópicos Non-core asignados a aprendizaje-automatico en esquema.md, no se desarrollaron en afirmaciones dedicadas los procesos gaussianos (18g), los mapas autoorganizados (24d), el análisis de grafos como PageRank (25), las mezclas de expertos (28d), el aprendizaje por demostración e inverso en RL (30f), las técnicas concretas de explicabilidad post hoc como LIME o valores de Shapley (31a) ni los sistemas de recomendación (32); se dejan como lectura o ampliación futura.",
+  "Los aspectos de propiedad intelectual, impacto ambiental y gobernanza de modelos generativos (tópicos 9, 16 y 35 de AI-ML) se profundizan en la sección dedicada etica-y-sociedad (AI-SEP)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 6, secc. 6.4 (procesos gaussianos, pp. 303-319) y cap. 14, secc. 14.5.3 (mezclas de expertos, pp. 672-674)"
+  },
+  {
+   "ref": "SRC:domingos-2012-ml",
+   "loc": "pp. 86-87 (representabilidad vs. aprendibilidad y correlación frente a causalidad)"
+  },
+  {
+   "ref": "SRC:kaelbling-1996-rl",
+   "loc": "secc. 6 y 8, pp. 259-267, 270-275 (generalización y aplicaciones clásicas en RL)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha inicial creada para aprendizaje-automatico (AI-ML parte 1 de CS2023) usando CS2023, Bishop (2006), James et al. (2023, ISLP), Domingos (2012), Kaelbling et al. (1996), Arulkumaran et al. (2017) y Naveed et al. (2025). 34 afirmaciones atómicas pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 34 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

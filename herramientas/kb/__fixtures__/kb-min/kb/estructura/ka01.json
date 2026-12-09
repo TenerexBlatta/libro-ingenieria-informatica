@@ -1,0 +1,4 @@
+{"area":"ATL:00002","nodos":[
+ {"id":"ATL:00002","tipo":"area","padre":"ATL:00001","titulo":{"en":"Area","es":"Área"},"mapeos":{"acm_ccs2012":"x"}},
+ {"id":"ATL:00003","tipo":"tema","padre":"ATL:00002","titulo":{"en":"Topic","es":"Tema"}}
+]}

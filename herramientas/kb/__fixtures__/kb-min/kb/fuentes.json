@@ -1,0 +1,4 @@
+[
+ {"id":"SRC:manual-a","nivel":"A","cita":"Autor A. Manual A. 2024.","titulo":"Manual A","etiqueta":"Manual A","anio":2024,"consultada":"2026-12-08","url":"https://example.org/a"},
+ {"id":"SRC:paper-b","nivel":"B","cita":"Autor B. Paper B. 2020.","titulo":"Paper B","etiqueta":"Paper B","anio":2020,"consultada":"2026-12-08","doi":"10.0/b"}
+]

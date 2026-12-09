@@ -1,0 +1,202 @@
+{
+ "area": "ATL:00731",
+ "nodos": [
+  {
+   "id": "ATL:00731",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 19,
+   "titulo": {
+    "en": "Artificial Intelligence (AI)",
+    "es": "Inteligencia artificial"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00732",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 1,
+   "titulo": {
+    "en": "AI-Introduction: Fundamental Issues",
+    "es": "Fundamentos y cuestiones básicas"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00733",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 2,
+   "titulo": {
+    "en": "AI-Search: Search",
+    "es": "Búsqueda"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00734",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 3,
+   "titulo": {
+    "en": "AI-KRR: Fundamental Knowledge Representation and Reasoning",
+    "es": "Representación del conocimiento y razonamiento"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00735",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 4,
+   "titulo": {
+    "en": "AI-ML: Machine Learning (parte 1)",
+    "es": "Aprendizaje automático"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00736",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 5,
+   "titulo": {
+    "en": "AI-ML: Machine Learning (parte 2)",
+    "es": "Redes neuronales y aprendizaje profundo"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00737",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 6,
+   "titulo": {
+    "en": "AI-SEP: Applications and Societal Impact",
+    "es": "Aplicaciones e impacto social"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00738",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 7,
+   "titulo": {
+    "en": "AI-LRR: Logical Representation and Reasoning",
+    "es": "Representación lógica y razonamiento"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00739",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 8,
+   "titulo": {
+    "en": "AI-Probability: Probabilistic Representation and Reasoning",
+    "es": "Representación y razonamiento probabilístico"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00740",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 9,
+   "titulo": {
+    "en": "AI-Planning: Planning",
+    "es": "Planificación"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00741",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 10,
+   "titulo": {
+    "en": "AI-Agents: Agents and Cognitive Systems",
+    "es": "Agentes y sistemas cognitivos"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00742",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 11,
+   "titulo": {
+    "en": "AI-NLP: Natural Language Processing",
+    "es": "Procesamiento del lenguaje natural"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00743",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 12,
+   "titulo": {
+    "en": "AI-Robotics: Robotics",
+    "es": "Robótica"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00744",
+   "tipo": "tema",
+   "padre": "ATL:00731",
+   "orden": 13,
+   "titulo": {
+    "en": "AI-Vision: Perception and Computer Vision",
+    "es": "Percepción y visión por computador"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,776 @@
+{
+ "id": "ATL:00678",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "Un grafo es un conjunto de vértices unidos por aristas, que pueden tener dirección o peso. Un árbol es un grafo no dirigido conexo y sin ciclos; con una raíz designada se convierte en una jerarquía de padres e hijos. Los árboles binarios, y entre ellos los de búsqueda, son la variante más usada en informática.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Los grafos tienen muchas aplicaciones en informática, ingeniería eléctrica y la ingeniería en general, y también en ciencias como la biología, la lingüística y la sociología. Las relaciones entre objetos suelen poder codificarse con grafos, y siempre que un sistema tiene una noción de estado y de función de transición entre estados, pueden aplicarse métodos de grafos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.1, p. 155"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "relations among objects can usually be encoded by graphs. Whenever a system has a notion of state and state transition function, graph methods may be applicable.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Un grafo está formado por un conjunto de vértices, también llamados nodos, y un conjunto de aristas, también llamadas arcos, que los conectan.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-8"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.2, p. 157 (def. 5.2.1) y secc. 5.4, p. 172 (def. 5.4.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"V is the set of vertices (nodes) and E is the set of edges. Edges are also called arcs or links.\" Gallier 5.2.1: \"V is a set of nodes or vertices, E is a set of arcs or edges\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En la presentación del SWEBOK, un grafo es G = (V, E), con V el conjunto de vértices y E el de aristas, y una función F lleva cada arista a un par ordenado o no ordenado de vértices.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In a graph G = (V, E), V is the set of vertices ... F is a function that maps the set of edges E to a set of ordered or unordered pairs",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "En la presentación de Gallier, un grafo dirigido es una cuádrupla G = (V, E, s, t), donde las funciones s y t dan el origen y el destino de cada arista; en un grafo no dirigido, una función st asigna a cada arista el conjunto de sus extremos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.2, p. 157 (def. 5.2.1) y secc. 5.4, p. 172 (def. 5.4.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A directed graph (or digraph) is a quadruple, G = (V, E, s, t) ... st : E -> V u [V]2 is a function that assigns a set of endpoints",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En un grafo dirigido, cada arista tiene un origen y un destino, de modo que el orden de sus extremos importa, y puede haber lazos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-8"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.2, p. 157"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"edges E that are ordered pairs of elements of V. A directed graph may contain loops.\" Gallier: \"Every arc has a single source ... and a single target\"; \"our definition allows loops\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Un lazo es una arista que une un vértice consigo mismo, y dos aristas son paralelas si unen los mismos vértices.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-8"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.4, p. 172 (def. 5.4.7)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"edges connecting a node to itself ... are called loops\"; \"connecting edges between the same pair of vertices ... are called parallel\". Gallier 5.4.7: parallel iff st(e) = st(e')",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En la terminología del SWEBOK, un grafo simple consta de vértices y de aristas que conectan pares no ordenados; sus aristas no tienen dirección, y por eso también se llama grafo no dirigido. En un multigrafo, más de una arista puede conectar los mismos dos vértices, y en un pseudografo se admiten lazos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The edges in simple graphs are undirected. Such graphs are also called undirected graphs. In a multigraph, more than one edge may connect the same two vertices.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Gallier llama simple a un grafo no dirigido sin lazos ni aristas paralelas. Advierte que algunos autores llaman multigrafo a un grafo sin lazos pero quizá con aristas paralelas, y pseudografo a uno con lazos y aristas paralelas, y que él prefiere usar «grafo» para el concepto más general.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.4, p. 172-173 (def. 5.4.7 y observación 3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A graph is simple iff it has no loops and no parallel edges. ... Some authors call a graph with no loops but possibly parallel edges a multigraph",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Gallier señala que, a diferencia de la mayoría de las ramas de las matemáticas, la terminología de la teoría de grafos parece no estar estandarizada todavía, y que una de las peores nociones en ese sentido es la de camino.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.1, p. 155"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "unlike most branches of mathematics, it appears that the terminology of graph theory is not standardized, yet ... one of the worse being the notion of a path",
+    "problema": "Texto fiel, pero es una observación atribuida a un autor (cómo Gallier presenta la terminología), no un resultado aceptado por los manuales; encaja mejor en Convención o estándar.",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En un grafo ponderado, cada arista tiene asociado un peso numérico.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-9"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.6, p. 179 (def. 5.6.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"each edge has a weight associated with it\". Gallier 5.6.1: \"together with a function, c : E -> R, called a weight function\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "El peso de una arista representa típicamente un valor numérico asociado a la relación entre sus dos vértices: si los vértices representan ciudades, los pesos podrían ser, por ejemplo, las distancias en kilómetros entre ellas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The weight of an edge typically represents the numeric value associated with the relationship ... the weights could be, for example, the distances in kilometers",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En un grafo no dirigido, si una arista e une los vértices u y v, se dice que u y v son adyacentes o vecinos, que la arista e es incidente con u y con v, y que u y v son los extremos de e.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "u, v are said to be adjacent, neighbors, or connected. Edge e is incident with vertices u and v. ... Vertices u and v are endpoints for edge e.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En un grafo no dirigido, el grado de un vértice v, deg(v), es su número de aristas incidentes, salvo que los lazos cuentan dos veces. Un vértice de grado 0 se llama aislado, y uno de grado 1, colgante.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The degree of v, deg(v), is its number of incident edges, except that any self-loops are counted twice. A vertex with degree 0 is called an isolated vertex.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En un grafo dirigido, el grado de salida de un vértice es el número de aristas que salen de él, el grado de entrada es el número de aristas que llegan a él, y su grado es la suma de ambos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-9"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.2, p. 160"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"Degree of v, deg(v) = deg-(v) + deg+(v), is the sum of v's in-degree and out-degree.\" Gallier: outdegree, indegree, \"dG(u) = d+G(u) + d-G(u), the degree of u\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según el SWEBOK, un lazo en un vértice suma 1 a su grado de entrada y 1 a su grado de salida.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A loop at a vertex contributes 1 to both the in-degree and the out-degree of this vertex.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En todo grafo finito, la suma de los grados de todos los vértices es igual al doble del número de aristas, y hay un número par de vértices de grado impar.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.2, p. 160 (corolarios 5.2.5 y 5.2.6) y secc. 5.4, p. 173"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the sum of the degrees of all the nodes is equal to twice the number of edges ... there is an even number of nodes with an odd degree. ... apply to undirected graphs.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En un grafo no dirigido, un camino de longitud n de u a v es una sucesión de n aristas adyacentes que va del vértice u al vértice v. Un camino es un circuito si u = v, y es simple si no contiene ninguna arista más de una vez.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a path of length n from u to v is a sequence of n adjacent edges from vertex u to vertex v. A path is a circuit if u = v.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Gallier llama cadena a una sucesión de vértices y aristas en la que cada arista une el vértice anterior con el siguiente, y ciclo a una cadena cerrada en la que ninguna arista aparece dos veces.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.4, p. 169 (def. 5.4.1) y p. 171 (def. 5.4.4)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a chain (or walk) from u to v is a sequence (u0, e1, u1, ..., en, un) ... {s(ei), t(ei)} = {ui-1, ui}. A cycle is a closed simple chain (i.e., no edge occurs twice)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "El ciclo de n vértices, Cₙ, para n ≥ 3, es el grafo simple con vértices v1, v2, …, vn y aristas {v1, v2}, {v2, v3}, …, {vn−1, vn} y {vn, v1}.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A cycle on n vertices Cn for any n >= 3 is a simple graph where V = {v1, v2, ..., vn} and E = {{v1, v2}, ..., {vn, v1}}",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Una lista de adyacencia es una tabla con una fila por vértice en la que se enumeran los vértices adyacentes a él; en un grafo dirigido, se enumeran los vértices de destino de las aristas que salen de cada vértice. El SWEBOK señala que hay que estudiar las distintas representaciones de un grafo, como la matriz de adyacencia, la matriz de incidencia y las listas de adyacencia.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.1, p. 17-9 y 17-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An adjacency list is a table with one row per vertex, listing its adjacent vertices. The adjacency list for a directed graph maintains a listing of the terminal nodes",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Gallier define la matriz de adyacencia para grafos finitos, dirigidos, sin lazos y sin aristas paralelas: si los vértices son v1, …, vm, es la matriz de m × m cuya entrada aij vale 1 si alguna arista une vi con vj, en cualquier sentido, y 0 si no; esa matriz es simétrica y su diagonal vale 0.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.8, p. 201 y 203-204 (def. 5.8.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In this section, we are assuming that our graphs are finite, directed, without loops and without parallel edges. [...] Note that the matrix A is symmetric and ai i = 0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Un árbol puede definirse como un grafo no dirigido conexo y sin ciclos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-10"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.5, p. 175 (def. 5.5.5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"a tree may be defined as a connected undirected graph with no simple circuits.\" Gallier 5.5.5: \"A tree is a graph that is connected and acyclic\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "En la presentación del SWEBOK, un árbol T(N, E) es una estructura de datos jerárquica de n = |N| nodos con un nodo raíz R designado, bajo el cual los n − 1 nodos restantes forman subárboles. El número de aristas de un árbol es siempre |N| − 1.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A tree T(N, E) is a hierarchical data structure of n = |N| nodes with a specially designated root node R ... The number of edges |E| ... always equal to |N| - 1.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Un grafo no dirigido es un árbol si y solo si hay un único camino simple entre dos cualesquiera de sus vértices.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An undirected graph is a tree if and only if there is a unique simple path between any two of its vertices.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Gallier demuestra que, para un grafo finito con m ≥ 2 vértices, son equivalentes: ser conexo y acíclico; ser conexo y mínimo con esa propiedad (si se borra cualquier arista, deja de ser conexo); ser conexo y tener m − 1 aristas; ser acíclico y máximo con esa propiedad (si se añade cualquier arista, deja de ser acíclico); ser acíclico y tener m − 1 aristas, y que dos vértices cualesquiera estén unidos por una única cadena.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.5, p. 175-176 (teorema 5.5.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Let G be a finite graph with m = |V| >= 2 nodes. The following properties characterize trees: (1) G is connected and acyclic. ... (6) Any two nodes of G are joined by a unique chain.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Según el SWEBOK, un árbol es estrictamente jerárquico, mientras que un grafo es plano: en un árbol, cada nodo hijo está asociado con un solo nodo padre, una restricción que no tiene sentido en un grafo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a tree is strictly hierarchical, whereas a graph is flat. ... Each child node in a tree is associated with only one parent node, whereas this restriction is meaningless for a graph",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "El padre de un nodo que no es la raíz es el único nodo del que sale una arista hacia él; la raíz no tiene padre. Un nodo que tiene hijos es un nodo interno, y el grado de un nodo en un árbol es su número de hijos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The parent of a non-root node v is the unique node u with a directed edge from u to v. ... A node that has children is called an internal node.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "El nivel de un nodo es su distancia a la raíz en número de saltos, y la raíz está en el nivel 0. La altura de un árbol es el máximo de los niveles de sus nodos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A node's distance from the root node in number of hops is called its level. The root node is at level 0. ... A tree's height is the maximum of the levels",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "En la terminología del SWEBOK, un nodo es una hoja si no tiene hijos, y el grado de una hoja es 0.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A node is called a leaf if it has no children, and the degree of a leaf node is 0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "En la terminología de Gallier, una hoja o extremo de un grafo es un vértice de grado 1, y todo árbol finito con al menos dos vértices tiene al menos dos hojas.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.5, p. 177 (prop. 5.5.9)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An endpoint or leaf in a graph is a node of degree 1. Proposition 5.5.9 Every finite tree with m >= 2 nodes has at least two endpoints.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Los ancestros de un nodo que no es la raíz son todos los nodos del camino que va de la raíz a él, y sus descendientes son todos los nodos que lo tienen como ancestro. Dos o más nodos con el mismo padre son hermanos: los hermanos están en el mismo nivel, pero dos nodos del mismo nivel no son necesariamente hermanos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-10 y 17-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The ancestors or predecessors of a non-root node X are all the nodes in the path from the root to node X. ... two nodes at the same level are not necessarily siblings.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "Gallier define una versión dirigida del árbol: un grafo dirigido con al menos dos vértices es una arborescencia con raíz a si hay un camino de a a cualquier vértice y, visto como grafo no dirigido, es un árbol.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 5.5, p. 178 (def. 5.5.10)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A digraph with at least two nodes is an arborescence with root a iff 1. The node a is a root of G 2. G is a tree (as an undirected graph).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a33",
+   "texto": "Un árbol es ordenado si importa la posición relativa de los hijos de cada nodo, y no ordenado si esa posición no tiene importancia y puede alterarse arbitrariamente.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A tree is called an ordered tree if the relative position of occurrences of children nodes is significant. ... has no significance and may be altered arbitrarily.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a34",
+   "texto": "En un árbol binario hay un nodo raíz y los demás nodos forman un par ordenado de subárboles bajo la raíz; ningún nodo interno puede tener más de dos hijos. Un árbol binario siempre es ordenado: si se intercambian los subárboles izquierdo y derecho de un nodo, se obtiene un árbol distinto.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In a binary tree, no internal node can have more than two children. ... a binary tree is always ordered. If the positions of the left and right subtrees ... are swapped, then a new tree is created.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a35",
+   "texto": "Según la referencia que sigue el SWEBOK, un árbol binario es lleno, o estrictamente binario, si todo nodo interno tiene exactamente dos hijos. Es completo si todos sus niveles están llenos salvo quizá el último, y en ese caso los nodos del último nivel ocupan las posiciones disponibles más a la izquierda. Un árbol binario de altura H está equilibrado si todas sus hojas están en los niveles H o H − 1.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "According to [1*], a binary tree is called a full binary tree if every internal node has exactly two children. ... balanced if all leaf nodes occur at levels H or H - 1.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a36",
+   "texto": "Un árbol binario de altura H tiene como mucho 2^H hojas.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "There are at most 2H leaves in a binary tree of height H. (exponente perdido en la extracción: 2^H)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a37",
+   "texto": "Un árbol binario de búsqueda es un árbol binario en el que cada nodo contiene un valor de clave distinto, y la clave de cada nodo es menor que todas las claves de su subárbol derecho y mayor que todas las de su subárbol izquierdo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "each node contains a distinct key value, and the key value of each node in the tree is less than every key value in its right subtree and greater than every key value in its left subtree",
+    "problema": null
+   }
+  },
+  {
+   "id": "a38",
+   "texto": "Un algoritmo de recorrido es un procedimiento para visitar sistemáticamente todos los nodos de un árbol binario, y los recorridos pueden definirse recursivamente. Si R es la raíz y TL y TR son los subárboles izquierdo y derecho, el recorrido en preorden visita R, luego TL en preorden y luego TR en preorden; el recorrido en postorden visita TL, luego TR y al final R, y el recorrido en inorden visita TL, luego R y luego TR.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-11 y 17-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A traversal algorithm is a procedure for systematically visiting every node of a binary tree. ... PreOrder(T) = R, PreOrder(TL), PreOrder(TR)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a39",
+   "texto": "En el ejemplo del SWEBOK, el recorrido en inorden de un árbol binario de búsqueda da sus claves en orden creciente: 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 4.2, p. 17-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In-order output: 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un grafo se parece a un mapa de metro: las estaciones son los vértices y los tramos entre estaciones, las aristas. Un árbol se parece a un organigrama: hay una persona arriba de todo y cada persona depende de un solo jefe.",
+  "donde_falla": "En un mapa de metro importan la geografía y las distancias dibujadas; un grafo, en cambio, está formado solo por vértices y aristas, con la dirección de cada arista si es dirigido y su peso si es ponderado. Y en un organigrama real puede haber dependencias dobles o informales que un árbol no admite: en un árbol, cada nodo salvo la raíz tiene un solo padre."
+ },
+ "para_pensar": [
+  "Si los vértices son personas y las aristas indican quién sigue a quién en una red social, ¿el grafo debería ser dirigido o no dirigido? ¿Y si las aristas indican amistad mutua?"
+ ],
+ "mirada_critica": "Interpretación: los términos de este tema cambian de un autor a otro. El SWEBOK llama simple al grafo cuyas aristas unen pares no ordenados, mientras que Gallier exige que no tenga lazos ni aristas paralelas; para los recorridos, Gallier usa cadena y ciclo donde otros textos usan camino y circuito, con definiciones que no coinciden del todo, y una hoja tiene grado 0 en el SWEBOK, que cuenta los hijos, y grado 1 en Gallier, que cuenta las aristas. Quizá convenga comprobar las definiciones de cada texto antes de comparar sus resultados.",
+ "vacios": [
+  "Los árboles binarios (lleno, completo, equilibrado), los árboles binarios de búsqueda y los recorridos solo tienen el SWEBOK como fuente; Gallier no los trata. La búsqueda paralela de Antigravity tiene el encargo de buscar una segunda fuente.",
+  "El camino y el circuito, el grado en grafos no dirigidos, la adyacencia y la lista de adyacencia solo tienen el SWEBOK; Gallier usa otra terminología (cadena, ciclo).",
+  "No se trataron la conexidad fuerte, los árboles recubridores mínimos, los ciclos eulerianos y hamiltonianos ni los grafos planos (Gallier, secc. 5.3 y 5.6 a 5.12)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:gallier-2008-discretas",
+   "loc": "secc. 5.3 (conexidad fuerte) y 5.6 (árboles recubridores de peso mínimo)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con el SWEBOK (cap. 17, secc. 4) y Gallier 2008 (cap. 5). Antigravity también propuso Ribeiro et al. 2021, que no se leyó ni se usó en esta ficha. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 39 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 37 respaldadas, 2 parciales. a21 se atribuye a Gallier con las restricciones de su secc. 5.8 (grafos finitos, dirigidos, sin lazos ni aristas paralelas) y a32 deja de llamar «árbol con raíz» a lo que Gallier presenta como versión dirigida del árbol. a9 pasa a «Convención o estándar» y se corrige el localizador de a10 (p. 179). Las dos modificadas vuelven a verificación."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 2 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Segunda verificación: a21 y a32, respaldadas; las 39 afirmaciones están respaldadas. El estado sigue en fuente-unica: grafo, grafo dirigido, lazo, arista paralela, grafo ponderado, grados y árbol tienen el SWEBOK y Gallier, pero el camino, los árboles binarios, los árboles binarios de búsqueda y los recorridos, que ocupan buena parte del tema, solo tienen el SWEBOK."
+  }
+ ]
+}

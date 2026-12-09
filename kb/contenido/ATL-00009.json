@@ -1,0 +1,108 @@
+{
+ "id": "ATL:00009",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "La gestión de la configuración aplica, durante todo el ciclo de vida, una disciplina para identificar y documentar las características de cada elemento de configuración, controlar sus cambios, registrar su estado y verificar que cumple lo especificado. Da soporte a la gestión del proyecto, al desarrollo, al mantenimiento y al aseguramiento de la calidad.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "La gestión de la configuración del software (SCM) es el proceso de aplicar la gestión de la configuración durante todo el ciclo de vida para asegurar la completitud y la corrección de los elementos de configuración (CI).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 8, introducción, p. 8-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the process of applying configuration management [CM] throughout the software life cycle to ensure the completeness and correctness of CIs",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "La gestión de la configuración identifica y documenta las características funcionales y físicas de un elemento de configuración, controla los cambios en ellas, registra e informa del estado de esos cambios y verifica el cumplimiento de los requisitos especificados.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 8, introducción, p. 8-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "identify and document the functional and physical characteristics of a configuration item, control changes... record and report... verify compliance with specified requirements",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "La SCM es un proceso del ciclo de vida que da soporte a la gestión del proyecto, al desarrollo y mantenimiento, al aseguramiento de la calidad y a los clientes y usuarios del producto final.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 8, introducción, p. 8-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SCM is a software life cycle process (SLCP) that supports project management, development and maintenance activities, quality assurance (QA) activities, and the customers and users",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "La gestión de la configuración se aplica igualmente al desarrollo iterativo e incremental.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 8, introducción, p. 8-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "CM applies equally to iterative and incremental software development methodology",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "La SCM se parece al archivo de planos de una obra grande: cada plano tiene un número y una versión, nadie lo modifica sin una orden de cambio aprobada, un registro dice qué versión está vigente y, de vez en cuando, alguien audita que lo construido coincide con lo archivado.",
+  "donde_falla": "Un archivo de planos guarda sobre todo documentos terminados. En software, los elementos de configuración (código, documentación, casos de prueba) cambian a diario, y la herramienta tiene que seguir esa evolución continua sin frenar al equipo."
+ },
+ "para_pensar": [
+  "Si dos personas modifican el mismo archivo a la vez sin ningún control de cambios, ¿cuál de las cuatro funciones de la definición falla primero?",
+  "¿Por qué crees que la guía relaciona tan estrechamente la SCM con el aseguramiento de la calidad?"
+ ],
+ "mirada_critica": "La definición procede de la gestión de configuración de hardware y la guía advierte que hay diferencias al implementarla en software. Vale la pena preguntarse qué significa una \"característica física\" en algo intangible como el código.",
+ "vacios": [
+  "Pendiente: identificación de la configuración, líneas base y control de versiones (secc. 2 y 3), contrastado con una segunda fuente."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 8, secc. 2 (Identificación de la configuración)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 8 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  }
+ ]
+}

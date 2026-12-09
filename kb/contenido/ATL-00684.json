@@ -1,0 +1,899 @@
+{
+ "id": "ATL:00684",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "La teoría de números estudia los números enteros y racionales. Reúne los tipos de números (naturales, enteros, racionales, reales y complejos), la divisibilidad con el resto y la congruencia módulo m, los primos y los compuestos, y el máximo común divisor con los enteros primos relativos. Gallier añade que todo natural a partir de 2 se factoriza de forma única en primos.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según el SWEBOK, la teoría de números es una de las ramas más antiguas de la matemática pura y una de las más grandes, y trata cuestiones sobre los números, que normalmente son los números naturales junto con el 0 y los fraccionarios o racionales.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7, pp. 17-14 y 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Number theory is one of the oldest branches of pure mathematics and one of the largest. It concerns questions about numbers, usually meaning whole numbers, and fractional or rational numbers.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En la presentación del SWEBOK, los números naturales empiezan en 1 y siguen con 2, 3, 4, 5 y así sucesivamente; el cero no está en ese grupo, y no hay números negativos ni fraccionarios entre ellos. El símbolo habitual del conjunto de los naturales es N.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.1, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "starts at 1 and continues with 2, 3, 4, 5 and so on. Zero is not in this group.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En la presentación del SWEBOK, el grupo que llama whole numbers está formado por todos los naturales más el número 0.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.1, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Whole Numbers: This group has all natural numbers plus the number 0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "El SWEBOK reconoce que no todo el mundo acepta esas definiciones de natural y whole, y que no hay acuerdo general sobre si incluir el 0 entre los naturales. Según el SWEBOK, muchos matemáticos consideran que en Europa la sucesión de los naturales empezó tradicionalmente en 1, y que en el siglo XIX los teóricos de conjuntos y otros matemáticos empezaron la convención de incluir el 0 en el conjunto de los naturales.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.1, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "There is no general agreement about whether to include 0 in the set of natural numbers.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En las notas de Gallier, el conjunto de los naturales es N = {0, 1, 2, …}. El autor señala que algunos autores excluyen el 0 de N y dice que no le gusta esa discriminación contra el cero.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.5, p. 35"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "(Some authors exclude 0 from N. We don't like this discrimination against zero.)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "El conjunto de los enteros se designa con Z e incluye los números negativos, el 0 y los positivos: …, −3, −2, −1, 0, 1, 2, 3, ….",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.1, p. 17-15"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.5, p. 35"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Z = {…, −3, −2, −1, 0, 1, 2, 3, …}",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según el SWEBOK, los números racionales son los que pueden expresarse como una razón de dos enteros, y el símbolo habitual del conjunto de los racionales es Q.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.1, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "These numbers can be expressed as a ratio of two integers. The common symbol for the set of all rational numbers is Q.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según el SWEBOK, los racionales pueden clasificarse en tres tipos según el comportamiento de sus decimales: (1) no hay decimales (por ejemplo, 15); (2) hay decimales y terminan (por ejemplo, 15.6); (3) hay decimales y se repiten con un patrón, como en 1.666… (que es 5/3).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.1, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "decimals do not exist (e.g., 15); or (2) decimals do exist, and they terminate (e.g., 15.6); (3) ... repeat with a pattern",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según el SWEBOK, los números irracionales no pueden expresarse como un entero dividido por un entero, y sus decimales nunca terminan ni se repiten con un patrón (por ejemplo, π o √2).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.1, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "cannot be expressed as an integer divided by an integer ... decimals that never terminate and never repeat with a pattern",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En la presentación del SWEBOK, los números reales comprenden todos los racionales y los irracionales, los números que usa el álgebra son reales, y el símbolo habitual del conjunto de los reales es R.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.1, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This group comprises all rational and irrational numbers. The numbers algebra uses are real numbers.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En la presentación del SWEBOK, los números imaginarios se basan en el número imaginario i, igual a la raíz cuadrada de −1, y cualquier múltiplo real de i es un número imaginario (por ejemplo, i, 5i, 3.2i, −2.6i).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.1, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Any real number multiple of i is an imaginary number (e.g., i, 5i, 3.2i, −2.6i).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En la presentación del SWEBOK, un número complejo es la combinación de un número real y uno imaginario con la forma a + bi, donde a es la parte real y b se llama parte imaginaria. El símbolo habitual del conjunto de los complejos es C; por ejemplo, 2 + 3i y 3 − 5i son números complejos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.1, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A complex number is a combination of a real number and an imaginary number in the form a + bi.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En la presentación del SWEBOK, dados dos enteros a y b con a ≠ 0, se dice que a divide a b, y que b es múltiplo de a, cuando existe un entero c tal que b = ac.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.2, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Let a, b ∈ Z with a ≠ 0 ... there is an integer c such that c times a equals b ... b is a multiple of a.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "El SWEBOK enuncia la definición de divisibilidad para enteros a y b con a ≠ 0.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.2, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Let a, b ∈ Z with a ≠ 0. The expression a|b says that a divides b",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según el ejemplo del SWEBOK, 3 divide a −12, pero 3 no divide a 7.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.2, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "For example, 3|−12 is true, but 3|7 is false.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En la presentación del SWEBOK, si a divide a b, se dice también que a es un factor o un divisor de b.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.2, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If a divides b, then we say that a is a factor of b or a is a divisor of b",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Al tratar los números naturales, Gallier dice que, para a y b naturales con b ≠ 0, b divide a a si y solo si a = bq para algún natural q; en ese caso, a es divisible por b y b es un factor de a.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.3, p. 129"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "for any two natural numbers, a, b ∈ N with b ≠ 0, we say that b divides a iff a = bq, for some q ∈ N",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En su sección sobre factorización prima y máximo común divisor, Gallier admite el 0 como divisor entre enteros, a diferencia de su definición anterior para naturales, y observa que el único entero divisible por 0 es el 0.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.4, p. 136"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Contrary to our previous definition, b = 0 is allowed as a divisor ... the only integer divisible by 0 is 0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Un entero es par si y solo si es divisible por 2.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.2, p. 17-15"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.5, p. 35"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "b is even if and only if 2 | b. (Gallier: An integer is even if it is divisible by 2)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En la presentación del SWEBOK, para enteros a y d con d > 0, a mod d es el resto r de la división con dividendo a y divisor d, es decir, el resto de dividir a entre d. Puede calcularse como a − d·⌊a/d⌋, donde ⌊a/d⌋ es la parte entera inferior (el suelo) del número real a/d.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.2, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We can compute (a mod d) by a − d* ⌊a/d⌋, where ⌊a/d⌋ represents the floor of the real number.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Gallier demuestra el lema de la división euclídea para los enteros: dados dos enteros a y b, con b ≠ 0, existen un único entero q (el cociente) y un único natural r (el resto o residuo) tales que a = bq + r con 0 ≤ r < |b|.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.3, p. 130 (teorema 4.3.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theorem 4.3.6 (Euclidean Division Lemma for Z) ... unique integer q ... unique natural number r ... a = bq + r with 0 ≤ r < |b|.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Dado un entero positivo m, se dice que a es congruente con b módulo m, y se escribe a ≡ b (mod m), si y solo si m divide a a − b.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.2, p. 17-15"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.5, p. 141 (ejemplo 4)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a ≡ b (mod m), if and only if m | a − b. (Gallier: m ≡ n (mod p) iff p | m − n)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Según el SWEBOK, a es congruente con b módulo m también si y solo si (a − b) mod m = 0.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.2, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Alternately, a is congruent to b modulo m if and only if (a − b) mod m = 0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Un número primo es mayor que 1, y sus únicos divisores positivos son 1 y él mismo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.3, pp. 17-15 y 17-16"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.3, p. 129"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The only positive factors of a prime p are 1 and p itself. (Gallier: p ≥ 2 and p is only divisible by itself and by 1)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "En la presentación del SWEBOK, un entero p > 1 es primo si y solo si no es el producto de dos enteros mayores que 1.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.3, p. 17-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An integer p > 1 is prime if and only if it is not the product of any two integers greater than 1",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "En el SWEBOK, 2, 13, 29 y 61 son ejemplos de números primos. Los enteros mayores que 1 que no son primos se llaman compuestos, y un número compuesto puede formarse multiplicando dos enteros mayores que 1.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.3, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The numbers 2, 13, 29, 61, etc., are prime numbers. Nonprime integers greater than 1 are called composite numbers.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Gallier da como ejemplos de primos 2, 3, 5, 7, 11, 13 y 17, y como ejemplo de número que no es primo el 9. Señala que cualquier primo salvo el 2 debe ser impar, pero que lo contrario es falso.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.3, p. 129"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Any prime number but 2 must be odd but the converse is false. For example, 2, 3, 5, 7, 11, 13, 17 are prime numbers, but 9 is not.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Según el SWEBOK, entre las aplicaciones de los números primos está el esquema de criptografía de clave pública, que implica el intercambio de claves públicas que contienen el producto p·q de dos primos grandes aleatorios p y q (una clave privada) que cada parte debe mantener en secreto.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.3, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "public-key cryptography scheme, which involves the exchange of public keys containing the product p*q of two random large primes p and q",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "En el método de Rivest, Shamir y Adleman, la clave pública incluye n, el producto de dos primos p y q muy grandes y «aleatorios». Según los autores, aunque n se hace público, los factores p y q quedan efectivamente ocultos para los demás por la enorme dificultad de factorizar n.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:rivest-1978-rsa",
+     "loc": "secc. V, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the factors p and q will be effectively hidden from everyone else due to the enormous difficulty of factoring n.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "En el método de Rivest, Shamir y Adleman, el entero d se elige grande y aleatorio, de modo que sea primo relativo con (p − 1)·(q − 1), es decir, que gcd(d, (p − 1)·(q − 1)) = 1, donde gcd significa máximo común divisor.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:rivest-1978-rsa",
+     "loc": "secc. V, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "pick the integer d to be a large, random integer which is relatively prime to (p − 1) · (q − 1)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Gallier demuestra que todo número natural n ≥ 2 puede escribirse como un producto de primos, n = p₁^m₁ ⋯ pₖ^mₖ, donde los pᵢ son primos distintos entre sí y mᵢ ≥ 1.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.3, pp. 129-130 (teorema 4.3.4)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Every natural number, n ≥ 2 can be factored as a product of primes ... pairwise distinct prime numbers and mi ≥ 1",
+    "problema": null
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "Gallier demuestra que, dado cualquier natural n ≥ 1, existe un primo p con p > n, y que en consecuencia hay infinitos primos.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.3, p. 130 (teorema 4.3.5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Given any natural number, n ≥ 1, there is a prime number, p, such that p > n. Consequently, there are infinitely many primes.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a33",
+   "texto": "Gallier demuestra la factorización prima única en N: para todo natural a ≥ 2 existe un único conjunto {(p₁, k₁), …, (pₘ, kₘ)}, donde los pᵢ son primos distintos y los kᵢ son enteros (no necesariamente distintos) con m ≥ 1 y kᵢ ≥ 1, tal que a = p₁^k₁ ⋯ pₘ^kₘ.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.4, p. 139 (teorema 4.4.8)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "For every nonzero natural number, a ≥ 2, there exists a unique set { (p1,k1), …, (pm,km) }",
+    "problema": null
+   }
+  },
+  {
+   "id": "a34",
+   "texto": "Según Gallier, el teorema de la factorización prima única se aplica también a cualquier entero a no nulo distinto de −1 y de +1, añadiendo un signo adecuado delante de la factorización prima.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.4, p. 140 (observación tras el teorema 4.4.8)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theorem 4.4.8 also applies to any nonzero integer a ∈ Z − {−1, +1}, by adding a suitable sign",
+    "problema": "Gallier lo enuncia como una observación sin demostración, por lo que \"Demostrado\" no encaja; encaja mejor Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a35",
+   "texto": "Gallier considera que el teorema de la factorización prima única es un resultado básico pero muy importante de la teoría de números, con muchas aplicaciones, y que revela la importancia de los primos como bloques constructores de todos los números.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.4, p. 140"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a basic but very important result of number theory and it has many applications. It also reveals the importance of the primes as the building blocks",
+    "problema": null
+   }
+  },
+  {
+   "id": "a36",
+   "texto": "Gallier demuestra la proposición de Euclides: si a, b, c son enteros, a divide a bc y a es primo relativo con b, entonces a divide a c.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.4, pp. 138-139 (proposición 4.4.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Proposition 4.4.6 (Euclid's proposition) ... If a divides bc and a is relatively prime to b, then a divides c.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a37",
+   "texto": "Gallier concluye que, si p es primo y divide a ab, con a y b enteros no nulos, entonces p divide a a o p divide a b.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.4, p. 139"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "if p is a prime number and if p divides ab, where a, b ∈ Z are nonzero, then either p divides a or p divides b",
+    "problema": null
+   }
+  },
+  {
+   "id": "a38",
+   "texto": "Según el SWEBOK, el máximo común divisor gcd(a, b) de dos enteros a y b es el mayor entero d que divide a la vez a a y a b.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.4, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The greatest common divisor gcd(a, b) of integers a, b is the greatest integer d that is a divisor both of a and of b",
+    "problema": null
+   }
+  },
+  {
+   "id": "a39",
+   "texto": "Según el SWEBOK, gcd(24, 36) = 12.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.4, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "For example, gcd (24, 36) = 12.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a40",
+   "texto": "Según el SWEBOK, dos enteros a y b se llaman primos relativos o coprimos si y solo si gcd(a, b) = 1. Por ejemplo, ni 35 ni 6 son primos, pero son coprimos porque gcd(35, 6) = 1.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.4, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "neither 35 nor 6 is prime, but they are coprime because gcd (35, 6) = 1.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a41",
+   "texto": "En el SWEBOK, un conjunto de enteros X = {i1, i2, …} es relativamente primo si todos los pares posibles ih, ik con h ≠ k tomados de X son primos relativos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 7.4, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A set of integers X = {i1, i2, …} is relatively prime if all possible pairs ih, ik, h ≠ k drawn from the set X are relatively prime.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a42",
+   "texto": "En la definición de Gallier, un entero d es un máximo común divisor de a y b si d divide a a y a b y, para cualquier entero h, si h divide a a y a b, entonces h divide a d. Gallier llama primos relativos a a y b si 1 es un máximo común divisor de a y b.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.4, p. 137 (def. 4.4.4)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "d divides a and b and, for any integer, h ∈ Z, if h divides a and b, then h divides d. We say that a and b are relatively prime if 1 is a gcd",
+    "problema": null
+   }
+  },
+  {
+   "id": "a43",
+   "texto": "Según Gallier, si (a, b) ≠ (0, 0), los máximos comunes divisores no son únicos, pero exactamente uno de d o −d es positivo, y a ese lo llama «el» máximo común divisor y lo escribe gcd(a, b). Con su definición, gcd(0, 0) = 0.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.4, pp. 137-138 (observación 1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "exactly one of d or −d is positive, so we will refer to this positive gcd as \"the\" gcd of a and b",
+    "problema": null
+   }
+  },
+  {
+   "id": "a44",
+   "texto": "Gallier explica que no usó «el mayor divisor común» como condición de su definición porque esa condición no se generaliza a otros anillos donde no hay un orden total, y añade como razón menor que, como todo entero divide a 0, gcd(0, 0) quedaría sin definir.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.4, p. 138 (observación 2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "such a condition does not generalize to other rings where a total order is not available. Another minor reason is ... as every integer divides 0, gcd(0, 0) would be undefined",
+    "problema": null
+   }
+  },
+  {
+   "id": "a45",
+   "texto": "Gallier demuestra que, para dos enteros cualesquiera a y b, existen un único natural d y enteros u y v tales que d divide a a y a b y ua + vb = d (identidad de Bézout); además, d = 0 si y solo si a = 0 y b = 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.4, p. 137 (corolario 4.4.3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "there is a unique natural number, d ∈ N, and some integers, u, v ∈ Z, so that d divides both a and b and ua + vb = d.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a46",
+   "texto": "Gallier demuestra que un natural d es el máximo común divisor de a y b si y solo si d divide a a y a b y existen enteros u y v con ua + vb = d. En particular, a y b son primos relativos si y solo si existen enteros u y v con ua + vb = 1.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.4, p. 138 (proposición 4.4.5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a natural number, d ∈ N, is the greatest common divisor of a and b iff d divides a and b and if there are some integers u, v ∈ Z, so that ua + vb = d",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Dividir un número entre otro se parece a repartir caramelos en bolsas del mismo tamaño: si el reparto es exacto y no sobra ninguno, el tamaño de la bolsa divide al total; si sobran caramelos, lo que sobra es el resto.",
+  "donde_falla": "En el reparto de caramelos solo hay cantidades positivas y bolsas que se pueden contar. El SWEBOK, en cambio, define la divisibilidad entre enteros, que incluyen los negativos (por ejemplo, 3 divide a −12), y Gallier admite el 0 como divisor, algo que no tiene sentido como tamaño de bolsa."
+ },
+ "para_pensar": [
+  "Según el SWEBOK, un primo es un entero p > 1 que no es el producto de dos enteros mayores que 1. ¿Cumple el 1 esa definición? ¿Y el 0 o un número negativo?"
+ ],
+ "mirada_critica": "Interpretación: el 0 parece un caso de frontera en varias definiciones de este tema. El SWEBOK reconoce que no hay acuerdo general sobre si el 0 es un número natural, mientras que Gallier lo incluye en N; el SWEBOK enuncia la divisibilidad para a ≠ 0, mientras que Gallier admite el 0 como divisor en su sección 4.4; y Gallier define el máximo común divisor sin exigir que sea el mayor, y entre sus razones da que, si se exigiera, gcd(0, 0) quedaría sin definir. Quizá convenga comprobar qué convención usa cada texto con el 0 antes de aplicar sus resultados.",
+ "vacios": [
+  "Los tipos de números (naturales, enteros no negativos, racionales, irracionales, reales, imaginarios y complejos) solo tienen el SWEBOK como fuente, salvo el conjunto de los enteros y la convención sobre el 0, que también recoge Gallier. Las notas de Gallier y el artículo de Rivest, Shamir y Adleman no los tratan. La búsqueda paralela de Antigravity propuso, para complementarlos, los apuntes de Gerbessiotis (preprint de arXiv, nivel D), que no se leyeron ni se usaron en esta ficha, y remitió a Marsden y Weinstein (Cálculo) para los reales y los complejos, que tampoco se leyeron.",
+  "El resto de la división (a mod d) solo tiene el SWEBOK como fuente; Gallier solo aporta el lema de la división euclídea. La definición de primo en la forma «no es producto de dos enteros mayores que 1», los compuestos, el conjunto de enteros relativamente primo y la aplicación a la criptografía de clave pública del SWEBOK solo tienen esa fuente.",
+  "Los resultados de Gallier sobre la existencia, la infinitud y la unicidad de la factorización prima, la proposición de Euclides y la identidad de Bézout tienen una sola fuente, porque el SWEBOK no los trata. Rivest, Shamir y Adleman, en una copia de autor, respaldan solo el uso del producto de dos primos grandes y del máximo común divisor en el método RSA.",
+  "No se trataron el algoritmo de Euclides ni el algoritmo extendido, el teorema de Euler y Fermat, la aritmética modular más allá de la definición de congruencia, ni la ecuación de congruencia ni los inversos modulares (Rivest, Shamir y Adleman, secc. VI y VII; Gallier no los trata en su secc. 4.4)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:rivest-1978-rsa",
+   "loc": "secc. VI y VII (matemática subyacente y algoritmos), pp. 7-10"
+  },
+  {
+   "ref": "SRC:gallier-2008-discretas",
+   "loc": "secc. 4.4, pp. 136-140"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con el SWEBOK (cap. 17, secc. 7), Gallier 2008 (secc. 1.5, 4.3, 4.4 y 4.5) y Rivest, Shamir y Adleman 1978 (copia de autor, secc. V). 46 afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 46 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 41 respaldadas, 5 parciales. a1 traduce «whole numbers» como naturales con el 0; a13 recupera a ≠ 0 y queda solo con el SWEBOK (Gallier admite a = 0); a38 queda solo con el SWEBOK, sin la restricción que ninguna fuente daba; a44 recupera «razón menor»; a34 pasa a Consenso de manuales. Las cuatro vuelven a verificación."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Queda en fuente-unica: los tipos de números y la aplicación a la criptografía solo tienen el SWEBOK (y Rivest et al. para RSA)."
+  }
+ ]
+}

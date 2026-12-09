@@ -1,0 +1,112 @@
+{
+ "id": "ATL:00004",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "\"Diseño\" designa a la vez una disciplina, sus procesos, su resultado y una etapa del ciclo de vida. Como actividad, el diseño analiza los requisitos para definir las características externas y la estructura interna del software, que sirven de base para construirlo. Su resultado se documenta en una descripción de diseño (SDD): componentes, su organización y las interfaces entre ellos y con el exterior.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "La palabra diseño se usa en cuatro sentidos relacionados: la disciplina, los procesos que se siguen dentro de ella, el resultado de aplicarla y la etapa del ciclo de vida en la que esos procesos producen ese resultado.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 3, introducción, p. 3-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Design is used... to refer to (1) the discipline... (2) the processes... (3) the result... (4) the stage in the life cycle",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Una descripción de diseño de software (SDD) documenta el resultado del diseño: el refinamiento en componentes, su organización y las interfaces entre ellos y con el exterior, con el detalle suficiente para poder construirlos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 3, introducción, p. 3-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SDD... encompasses the refinement of that software into components, the organization of those components, and the definition of interfaces... to a level of detail that enables their construction",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Como actividad del ciclo de vida, el diseño analiza los requisitos para definir las características externas y la estructura interna del software como base para su construcción.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 3, introducción, p. 3-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software design, viewed as a life cycle activity, is the application of software engineering discipline in which software requirements are analyzed to define... external characteristics and internal structure",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "El diseño se desarrolla en tres etapas: diseño arquitectónico, diseño de alto nivel (orientado al exterior) y diseño detallado (orientado al interior).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 3, introducción, p. 3-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software design takes place in three stages: architectural design... high-level or external-facing design... detailed or internal-facing design",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "El diseño se parece al guion técnico de una película: antes de rodar, define qué escenas hay (componentes), en qué orden se organizan y cómo se pasa de una a otra (interfaces), con el detalle suficiente para que el equipo pueda rodarlas. La propia guía usa una imagen parecida: describe la SDD como un plano o modelo del sistema.",
+  "donde_falla": "Un guion técnico se termina antes del rodaje. En software, según el área de Construcción, buena parte del diseño se hace durante la propia construcción, y la frontera entre diseñar y construir depende del ciclo de vida."
+ },
+ "para_pensar": [
+  "Dos programas con el mismo comportamiento externo pero distinta estructura interna, ¿tienen el mismo diseño? Usa las dos caras que menciona la definición: características externas y estructura interna.",
+  "¿Qué se pierde si un equipo salta directamente de los requisitos al código sin registrar ningún diseño?"
+ ],
+ "mirada_critica": "La división en tres etapas es una forma de ordenar el trabajo, no una secuencia obligatoria: el área de Construcción reconoce que mucho diseño ocurre mientras se programa. La pregunta crítica es qué parte del diseño conviene fijar antes y cuál puede emerger durante la construcción.",
+ "vacios": [
+  "Pendiente: principios de diseño (abstracción, acoplamiento, cohesión, encapsulamiento) de la secc. 1, contrastados con un manual de diseño de software."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 3, secc. 1 (Fundamentos del diseño)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 3 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a3: estatus cambiado a \"Convención o estándar\" (es la definición de la propia guía)."
+  }
+ ]
+}

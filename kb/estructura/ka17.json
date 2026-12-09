@@ -1,0 +1,482 @@
+{
+ "area": "ATL:00018",
+ "nodos": [
+  {
+   "id": "ATL:00018",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 17,
+   "titulo": {
+    "en": "Mathematical Foundations",
+    "es": "Fundamentos matemáticos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17",
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00666",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 1,
+   "titulo": {
+    "en": "Basic Logic",
+    "es": "Lógica básica"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00667",
+   "tipo": "subtema",
+   "padre": "ATL:00666",
+   "orden": 1,
+   "titulo": {
+    "en": "Propositional Logic",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00668",
+   "tipo": "subtema",
+   "padre": "ATL:00666",
+   "orden": 2,
+   "titulo": {
+    "en": "Predicate Logic",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00669",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 2,
+   "titulo": {
+    "en": "Proof Techniques",
+    "es": "Técnicas de demostración"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00670",
+   "tipo": "subtema",
+   "padre": "ATL:00669",
+   "orden": 1,
+   "titulo": {
+    "en": "Direct Proof",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00671",
+   "tipo": "subtema",
+   "padre": "ATL:00669",
+   "orden": 2,
+   "titulo": {
+    "en": "Proof by Contradiction",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00672",
+   "tipo": "subtema",
+   "padre": "ATL:00669",
+   "orden": 3,
+   "titulo": {
+    "en": "Proof by Induction",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00673",
+   "tipo": "subtema",
+   "padre": "ATL:00669",
+   "orden": 4,
+   "titulo": {
+    "en": "Proof by Example",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00674",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 3,
+   "titulo": {
+    "en": "Set, Relation, Function",
+    "es": "Conjuntos, relaciones y funciones"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00675",
+   "tipo": "subtema",
+   "padre": "ATL:00674",
+   "orden": 1,
+   "titulo": {
+    "en": "Set Operations",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00676",
+   "tipo": "subtema",
+   "padre": "ATL:00674",
+   "orden": 2,
+   "titulo": {
+    "en": "Properties of Sets",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00677",
+   "tipo": "subtema",
+   "padre": "ATL:00674",
+   "orden": 3,
+   "titulo": {
+    "en": "Relation and Function",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00678",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 4,
+   "titulo": {
+    "en": "Graph and Tree",
+    "es": "Grafos y árboles"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00679",
+   "tipo": "subtema",
+   "padre": "ATL:00678",
+   "orden": 1,
+   "titulo": {
+    "en": "Graph",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00680",
+   "tipo": "subtema",
+   "padre": "ATL:00678",
+   "orden": 2,
+   "titulo": {
+    "en": "Tree",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00681",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 5,
+   "titulo": {
+    "en": "Finite-State Machine",
+    "es": "Máquinas de estados finitos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00682",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 6,
+   "titulo": {
+    "en": "Grammar",
+    "es": "Gramáticas"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00683",
+   "tipo": "subtema",
+   "padre": "ATL:00682",
+   "orden": 1,
+   "titulo": {
+    "en": "Language Recognition",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 6.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00684",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 7,
+   "titulo": {
+    "en": "Number Theory",
+    "es": "Teoría de números"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00685",
+   "tipo": "subtema",
+   "padre": "ATL:00684",
+   "orden": 1,
+   "titulo": {
+    "en": "Types of Numbers",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 7.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00686",
+   "tipo": "subtema",
+   "padre": "ATL:00684",
+   "orden": 2,
+   "titulo": {
+    "en": "Divisibility",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 7.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00687",
+   "tipo": "subtema",
+   "padre": "ATL:00684",
+   "orden": 3,
+   "titulo": {
+    "en": "Prime Number",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 7.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00688",
+   "tipo": "subtema",
+   "padre": "ATL:00684",
+   "orden": 4,
+   "titulo": {
+    "en": "Greatest Common Divisor",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 7.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00689",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 8,
+   "titulo": {
+    "en": "Basics of Counting",
+    "es": "Fundamentos de conteo"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00690",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 9,
+   "titulo": {
+    "en": "Discrete Probability",
+    "es": "Probabilidad discreta"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00691",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 10,
+   "titulo": {
+    "en": "Numerical Precision, Accuracy, and Error",
+    "es": "Precisión numérica, exactitud y error"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 10",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00692",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 11,
+   "titulo": {
+    "en": "Algebraic Structures",
+    "es": "Estructuras algebraicas"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 11",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00693",
+   "tipo": "subtema",
+   "padre": "ATL:00692",
+   "orden": 1,
+   "titulo": {
+    "en": "Group",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 11.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00694",
+   "tipo": "subtema",
+   "padre": "ATL:00692",
+   "orden": 2,
+   "titulo": {
+    "en": "Ring",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 11.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00695",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 12,
+   "titulo": {
+    "en": "Engineering Calculus",
+    "es": "Cálculo para ingeniería"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 12",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00696",
+   "tipo": "tema",
+   "padre": "ATL:00018",
+   "orden": 13,
+   "titulo": {
+    "en": "New Advancements",
+    "es": "Avances recientes"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 13",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00697",
+   "tipo": "subtema",
+   "padre": "ATL:00696",
+   "orden": 1,
+   "titulo": {
+    "en": "Computational Neurosciences",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 13.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00698",
+   "tipo": "subtema",
+   "padre": "ATL:00696",
+   "orden": 2,
+   "titulo": {
+    "en": "Genomics",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 17, secc. 13.2",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

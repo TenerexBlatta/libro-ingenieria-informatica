@@ -1,0 +1,38 @@
+:root {
+  /* Paleta (spec §8.5) */
+  --papel: #f1ebe0;
+  --tinta: #2a231e;
+  --umber: #2a211b;
+  --bone: #e2d5bf;
+  --oxblood: #8e3b2f;
+  --brass: #c0924a;
+  --olive: #6f7552;
+  --brass-texto: #7f5c1d;
+  --olive-texto: #5a603f;
+  /* Tonos derivados, tomados de la maqueta aprobada */
+  --papel-hondo: #e8dfd0;
+  --papel-claro: #f7f1e6;
+  --regla: #d6c9b4;
+  --regla-fuerte: #c9bba4;
+  --tinta-2: #4a3f36;
+  --tinta-3: #6b5d50;
+  --tinta-4: #6f6153;
+
+  --f-titulo: 'Fraunces', Georgia, serif;
+  --f-texto: 'Literata', Georgia, serif;
+  --f-ui: 'Nunito Sans', 'Segoe UI', system-ui, sans-serif;
+  --f-mono: 'Cascadia Mono', Consolas, monospace;
+
+  --indice: 264px;
+  --margen: 224px;
+  --medida: 68ch;
+  --alto-barra: 48px;
+
+  /* Movimiento: curvas fuertes y tiempos del cambio de vista (los de contribuir.cl). */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --dur-salida: 160ms;
+  --dur-entrada: 340ms;
+  --retraso-entrada: 80ms;
+  --dur-plegar: 240ms;
+}

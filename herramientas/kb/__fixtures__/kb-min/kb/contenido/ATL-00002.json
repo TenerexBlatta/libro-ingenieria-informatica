@@ -1,0 +1,9 @@
+{
+ "id":"ATL:00002","estado":"verificado",
+ "resumen":"Resumen de prueba suficientemente largo para superar el mínimo de ochenta caracteres que exige el validador.",
+ "afirmaciones":[
+  {"id":"a1","texto":"Primera afirmación.","estatus":"Consenso de manuales","fuentes":[{"ref":"SRC:manual-a","loc":"cap. 1"}],"verificacion":{"veredicto":"respaldada"}},
+  {"id":"a2","texto":"Segunda afirmación.","estatus":"Evidencia empírica","fuentes":[{"ref":"SRC:paper-b","loc":"secc. 2"}],"verificacion":{"veredicto":"respaldada"}}
+ ],
+ "historial":[{"fecha":"2026-12-08","cambio":"Creado."}]
+}

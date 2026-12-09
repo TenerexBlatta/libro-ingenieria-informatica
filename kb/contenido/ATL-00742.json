@@ -1,0 +1,637 @@
+{
+ "id": "ATL:00742",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "El procesamiento del lenguaje natural abarca desde el análisis simbólico y estadístico clásico (gramáticas, análisis sintáctico, semántica, N-gramas, modelos ocultos de Markov, bolsa de palabras y recuperación de información) hasta los enfoques neuronales con embeddings distribuidos, redes recurrentes y LSTM, arquitectura Transformer y grandes modelos de lenguaje con sus métodos de ajuste, recuperación externa y evaluación.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "En el currículo CS2023, la unidad de procesamiento del lenguaje natural (AI-NLP) tiene carácter no troncal (Non-core) e incluye el contraste entre gramáticas deterministas y estocásticas y el estudio de algoritmos de análisis sintáctico como las gramáticas libres de contexto (CFG) con analizadores de tabla (por ejemplo, CYK) y las CFG probabilísticas con CYK ponderado.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "secc. AI-NLP, pp. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "1. Deterministic and stochastic grammars 2. Parsing algorithms a. CFGs and chart parsers (e.g., CYK) b. Probabilistic CFGs and weighted CYK",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En el apartado de representación del significado y semántica de AI-NLP, CS2023 enumera las representaciones del conocimiento basadas en lógica, los roles semánticos, las representaciones temporales y los modelos de creencias, deseos e intenciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "secc. AI-NLP, p. 18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "3. Representing meaning/Semantics a. Logic-based knowledge representations b. Semantic roles c. Temporal representations d. Beliefs, desires, and intentions",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Entre los temas de la unidad AI-NLP en CS2023 figuran, en apartados consecutivos del mismo nivel, los métodos basados en corpus, los N-gramas y modelos ocultos de Markov (HMM), las técnicas de suavizado y retroceso (smoothing and backoff), y ejemplos de uso como el etiquetado de categorías gramaticales (POS tagging) y la morfología.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "secc. AI-NLP, p. 18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "4. Corpus-based methods 5. N-grams and HMMs 6. Smoothing and backoff 7. Examples of use: POS tagging and morphology",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Para tareas aplicadas sobre texto, CS2023 incluye en AI-NLP la recuperación de información (mediante el modelo de espacio vectorial con TF e IDF y métricas de precisión y exhaustividad o recall), la extracción de información, la traducción automática y la clasificación o categorización de textos con el modelo de bolsa de palabras.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "secc. AI-NLP, p. 18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "8. Information retrieval a. Vector space model i. TF & IDF b. Precision and recall 9. Information extraction 10. Language translation 11. Text classification ... a. Bag of words model",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En el bloque de aprendizaje profundo para procesamiento del lenguaje natural de AI-NLP, CS2023 incorpora las redes neuronales recurrentes (RNN), los Transformers, los embeddings multimodales (por ejemplo, imágenes y texto) y los modelos generativos de lenguaje.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "secc. AI-NLP, p. 18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "12. Deep learning for NLP a. RNNs b. Transformers c. Multi-modal embeddings (e.g., images + text) d. Generative language models",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según LeCun, Bengio y Hinton, antes de los modelos neuronales de lenguaje el enfoque estadístico estándar se basaba en contar frecuencias de aparición de secuencias cortas de hasta N símbolos llamadas N-gramas; como el número de N-gramas posibles es del orden de V^N para un vocabulario de tamaño V, considerar contextos de más de unas pocas palabras exige corpus muy grandes y, al tratar cada palabra como unidad atómica, los N-gramas no pueden generalizar entre secuencias de palabras semánticamente relacionadas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 441"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "N-grams treat each word as an atomic unit, so they cannot generalize across semantically related sequences of words",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En el modelo de bolsa de palabras (bag-of-words) descrito por James et al., cada documento se representa mediante un vector binario de longitud M sobre un diccionario limitado a las M palabras más frecuentes (por ejemplo, 10.000), con 1 si la palabra aparece y 0 si no, lo que produce una matriz de características dispersa e ignora el contexto de las palabras.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.4, pp. 414-415"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "for each document we create a binary feature vector of length M, and score a 1 for every word present, and 0 otherwise.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según James et al., dos formas habituales de incorporar el contexto en la clasificación de documentos consisten en usar el modelo de bolsa de n-gramas (por ejemplo, una bolsa de 2-gramas registra la coocurrencia consecutiva de pares de palabras) o tratar el documento como una secuencia de palabras teniendo en cuenta las palabras precedentes y posteriores.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.4, pp. 415-416"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "There are at least two popular ways to take the context into account: The bag-of-n-grams model ... Treat the document as a sequence",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según Bishop, un modelo oculto de Markov (HMM) es un modelo de espacio de estados con variables latentes discretas z_n enlazadas por una matriz de probabilidades de transición A y variables observadas x_n regidas por probabilidades de emisión p(x_n | z_n, φ); este modelo se usa ampliamente en reconocimiento del habla y modelado del lenguaje natural.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 13, secc. 13.2, pp. 610-612"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If the latent variables are discrete, then we obtain the hidden Markov model ... The HMM is widely used in speech recognition ... natural language modelling",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según Bishop, el algoritmo de Viterbi aplica el algoritmo max-sum sobre el grafo del HMM para encontrar la secuencia más probable de estados ocultos (que en general no coincide con el conjunto de estados más probables por separado) con un coste computacional que crece linealmente con la longitud de la cadena en lugar de crecer de forma exponencial.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 13, secc. 13.2.5, pp. 629-630"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The Viterbi algorithm searches this space of paths efficiently to find the most probable path with a computational cost that grows only linearly with the length of the chain.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En lugar de representar cada palabra únicamente como un vector binario disperso (one-hot o one-of-N), las representaciones mediante embeddings o vectores de palabras asocian cada palabra con un vector denso de números reales obtenido a partir de grandes corpus, de modo que las palabras con significado o relación semántica cercana quedan próximas en ese espacio vectorial.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "pp. 440-441"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.5.1, pp. 418-419"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we will represent it instead by a set of m real numbers ... the positions of words in the embedding space preserve semantic meaning; e.g. synonyms should appear near each other.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según James et al., la matriz de embeddings E puede aprenderse conjuntamente durante la optimización de la red neuronal para la tarea específica o insertarse precalculada y congelada (weight freezing) mediante representaciones preentrenadas muy extendidas como word2vec y GloVe.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.5.1, p. 419"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we can have the neural network learn E as part of the optimization ... Otherwise we can insert a precomputed matrix E ... weight freezing. Two pretrained embeddings, word2vec and GloVe",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Las redes neuronales recurrentes (RNN) procesan una secuencia de entrada elemento por elemento manteniendo un vector de estado o activación oculta que recibe la entrada actual y la activación del paso anterior, reutilizando los mismos pesos compartidos en cada paso para acumular el historial de la secuencia.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "pp. 441-442"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.5, pp. 416-418"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the activations A accumulate a history of what has been seen before ... the same weights W, U and B are used as each element is processed",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En secuencias largas, las redes recurrentes simples tienen dificultad para conservar la influencia de elementos muy anteriores; las redes de memoria a corto y largo plazo (LSTM) incorporan unidades ocultas especializadas diseñadas para retener información procedente de pasos lejanos en el tiempo.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "pp. 441-442"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "difficult to learn to store information for very long; LSTM networks that use special hidden units... remember inputs for a long time",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según LeCun, Bengio y Hinton, en la traducción automática con RNN una red codificadora lee la oración de entrada palabra por palabra para producir en su estado oculto final una representación del significado de la frase, y una red decodificadora entrenada conjuntamente genera a partir de ella la secuencia de palabras traducidas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 441"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "after reading an English sentence one word at a time, an English encoder network can be trained so that the final state vector of its hidden units is a good representation of the thought",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En el aprendizaje de secuencia a secuencia (Seq2Seq) descrito por James et al. para traducción automática, tanto la secuencia de entrada como la secuencia de salida en otro idioma se representan con una estructura recurrente que comparte las unidades ocultas, las cuales se consideran portadoras del significado semántico de las oraciones.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.5.3, p. 425"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Both the input sequence and the target sequence are represented by a structure similar to Figure 10.12, and they share the hidden units. In this so-called Seq2Seq learning, the hidden units are thought to capture the semantic meaning",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En la arquitectura Transformer, el mecanismo de autoatención permite procesar datos secuenciales con paralelización y capturar dependencias de largo alcance en el texto.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:vaswani-2017-transformer",
+     "loc": "secc. 1-2 y 4, pp. 2, 6"
+    },
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 2.1, pp. 111:4-111:5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Transformers have revolutionized the field of NLP with their ability to handle sequential data efficiently, allowing for parallelization and capturing long-range dependencies in text.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En la atención escalada por producto punto (Scaled Dot-Product Attention) de Vaswani et al., la salida se calcula como Attention(Q, K, V) = softmax(Q K^T / √d_k) V; los autores sospechan que, para valores grandes de d_k, los productos punto crecen en magnitud y empujan la función softmax hacia regiones con gradientes extremadamente pequeños, efecto que contrarrestan escalando por 1/√d_k.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:vaswani-2017-transformer",
+     "loc": "secc. 3.2.1, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "La atención en los Transformers opera sobre representaciones de consulta (query), clave (key) y valor (value) para ponderar los valores según la compatibilidad entre consulta y clave, y se emplea tanto dentro de un mismo bloque (autoatención) como entre codificador y decodificador.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:vaswani-2017-transformer",
+     "loc": "secc. 3.2 y 3.2.3, pp. 3-5"
+    },
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 2.3, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Attention in transformers calculates query, key, and value mappings ... the attention score is obtained by multiplying the query and key, and later used to weight values.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Dado que el módulo de atención del Transformer no captura por sí solo la información posicional de la secuencia, se suman codificaciones o embeddings posicionales a los embeddings de los tokens de entrada para incorporar el orden o la posición de los tokens.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:vaswani-2017-transformer",
+     "loc": "secc. 3.5, p. 6"
+    },
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 2.2, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the attention module in the transformer does not capture positional information. As a result, positional encodings were introduced ... a positional embedding vector is added to the token embedding.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Según Naveed et al., la tokenización es un paso esencial de preprocesamiento en los grandes modelos de lenguaje que segmenta el texto en unidades indivisibles llamadas tokens (caracteres, subpalabras, símbolos o palabras), siendo WordPiece, byte pair encoding (BPE) y UnigramLM algunos de los esquemas más usados.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 2.1, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Tokenization is an essential pre-processing step in LLM training that parses the text into non-decomposing units called tokens.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "En el modelado de lenguaje autorregresivo empleado en muchos grandes modelos de lenguaje, el modelo se entrena para predecir los tokens siguientes (o el siguiente token) a partir de los tokens previos de la secuencia.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 2.10 y 2.12.1, pp. 5-6"
+    },
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 2.1, p. 111:5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Full Language Modeling: An autoregressive language modeling objective where the model is asked to predict future tokens given the previous tokens",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "El aprendizaje por refuerzo a partir de retroalimentación humana (RLHF) es una técnica para ajustar los grandes modelos de lenguaje utilizando señales de recompensa derivadas de respuestas o preferencias humanas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 2.12.2, p. 7"
+    },
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 2.1, p. 111:5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This technique involves fine-tuning the model using human-generated responses as rewards",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Mediante el aprendizaje en contexto (in-context learning) y la ingeniería de prompts, los grandes modelos de lenguaje pueden guiarse con textos o ejemplos incluidos en la entrada para generar respuestas adecuadas en distintas tareas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 2.12.3, p. 7"
+    },
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 2.1, p. 111:5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In-context Learning: ... multiple input-output demonstration pairs are shown to the model to generate the desired response.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Los grandes modelos de lenguaje pueden generar alucinaciones, entendidas como salidas que contienen información incorrecta o falsa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 3.4 y 7, pp. 18, 34"
+    },
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 3.1.5, p. 111:12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LLMs exhibit hallucinations... generate responses that, while sounding plausible, are incorrect",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Para paliar la memoria limitada, la información desactualizada y las respuestas inexactas de los LLMs, la generación aumentada por recuperación (RAG) combina un recuperador sobre almacenamiento externo (como BM25, vecinos más cercanos o modelos preentrenados) con el modelo de lenguaje para aportar contexto relevante durante la generación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 3.4.1, pp. 18-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LLMs may have limited memory and outdated information, leading to inaccurate responses. Retrieving relevant information from external up-to-date storage enables the LLMs to accurately answer",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Según LeCun, Bengio y Hinton, es posible generar pies de imagen en lenguaje natural combinando una red neuronal convolucional profunda (que convierte los píxeles de la imagen en un vector de actividad) como codificador con una red neuronal recurrente como decodificador que traduce esa representación en palabras.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "pp. 440, 442"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The encoder here is a deep ConvNet that converts the pixels into an activity vector in its last hidden layer. The decoder is an RNN",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Según Naveed et al., los modelos multimodales basados en LLMs (MLLMs) integran modalidades como imagen, vídeo o audio con modelos de lenguaje mediante estrategias de preentrenamiento (alineando codificadores visuales y modelos de lenguaje con mecanismos como atención cruzada o proyección lineal), ajuste fino por instrucciones multimodales o prompting.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 3.7, pp. 22-23"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "current MLLMs can be generally divided into three streams: pre-training, fine-tuning, and prompting.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "En las evaluaciones de comprensión semántica revisadas por Chang et al., modelos como GPT-3.5 y Bard no distinguen de forma fiable entre frases con sentido y frases sin sentido, y aunque GPT-4 muestra mejoras significativas, su desempeño sigue muy por debajo del humano.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 3.1.1, p. 111:9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "GPT-3.5 and Bard cannot distinguish between meaningful and nonsense phrases ... GPT-4 shows significant improvements, but its performance is still significantly lower than that of humans.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "Según la revisión de Chang et al., en las tareas multilingües diversos grandes modelos de lenguaje (incluidos BLOOM, Vicuna, Claude, ChatGPT y GPT-4) obtienen resultados deficientes en lenguas con pocos recursos y en lenguas de escritura no latina.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 3.1.4, p. 111:11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "these LLMs perform poorly when it came to non-Latin languages and languages with limited resources.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Representar palabras con una bolsa de palabras se parece a describir una novela solo por la lista alfabética de qué palabras aparecen en ella, mientras que usar embeddings y modelos secuenciales se parece a situar cada palabra en un mapa según su uso y leer la frase en orden atendiendo a cómo unas palabras aclaran a las otras.",
+  "donde_falla": "El mapa geográfico es fijo y tiene dos dimensiones; un embedding, según James et al., tiene decenas o centenares de dimensiones aprendidas sobre corpus o precalculadas, y la atención del Transformer no lee necesariamente palabra por palabra en secuencia como una RNN, sino que relaciona posiciones en paralelo mediante consultas, claves y valores y añade codificaciones posicionales para conservar el orden."
+ },
+ "para_pensar": [
+  "Si un modelo de lenguaje se entrena únicamente para predecir los tokens siguientes según su verosimilitud en un corpus, ¿por qué puede seguir generando información contraria a hechos reales o fallar al distinguir frases con sentido de frases sin sentido?"
+ ],
+ "mirada_critica": "Interpretación: la evolución descrita en estas fuentes muestra un desplazamiento claro desde unidades discretas tratadas como símbolos atómicos (como en las gramáticas formales, la bolsa de palabras o los N-gramas clásicos) hacia representaciones continuas aprendidas y arquitecturas paralelas basadas en atención. Sin embargo, ese salto de escala parece convivir con límites persistentes: los modelos de N-gramas fallan por explosión combinatoria en contextos largos y falta de generalización semántica, mientras que los grandes modelos de lenguaje siguen expuestos a alucinaciones, errores en comprensión semántica básica y peor desempeño en lenguas de pocos recursos o escritura no latina.",
+ "vacios": [
+  "La vertiente simbólica y lingüística clásica de AI-NLP en CS2023 (gramáticas deterministas y estocásticas, gramáticas libres de contexto [CFG], analizadores de tabla como CYK y CYK ponderado, morfología, etiquetado gramatical [POS], representación lógica del significado, roles semánticos, representaciones temporales y modelos de creencias, deseos e intenciones) aparece solo enunciada en SRC:cs2023-ia (pp. 17-18), sin segunda fuente admitida en el capítulo.",
+  "Las técnicas estadísticas de suavizado y retroceso (smoothing and backoff) para N-gramas, el modelo de espacio vectorial con TF e IDF, las métricas de precisión y exhaustividad (recall) en recuperación de información y la extracción de información carecen de desarrollo técnico en una segunda fuente admitida.",
+  "La pragmática lingüística no figura como apartado separado en AI-NLP de SRC:cs2023-ia (más allá de la mención a creencias, deseos e intenciones dentro de semántica) ni está tratada en las fuentes admitidas."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 13, secc. 13.2.2-13.2.4, pp. 618-629 (algoritmo forward-backward y factores de escala en HMM)"
+  },
+  {
+   "ref": "SRC:vaswani-2017-transformer",
+   "loc": "secc. 3.2.2 y 6, pp. 4-5, 8-10 (atención multicabeza, traducción WMT 2014 y análisis sintáctico de constituyentes)"
+  },
+  {
+   "ref": "SRC:naveed-2025-llms",
+   "loc": "secc. 2.11 y 3.6, pp. 6, 20-22 (leyes de escalado y métodos de eficiencia en LLMs)"
+  },
+  {
+   "ref": "SRC:chang-2024-llm-eval",
+   "loc": "secc. 3.1.2-3.1.3, pp. 111:9-111:11 (evaluación de razonamiento y generación en LLMs)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada en Fase 2 sobre AI-NLP (CS2023, pp. 17-18) con 28 afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Corregidas las 8 afirmaciones parciales de la autoverificación (a3, a11, a15-a16 por división de traducción RNN/Seq2Seq, a18 con el matiz de sospecha, a20 sin mencionar recurrencia en la frase de doble fuente, a22 ajustada al núcleo de predicción de tokens siguientes, a25 sin calificativo de plausibilidad y a27-a28 por división de multimodalidad en ConvNet+RNN y MLLMs) más el localizador de a17 en Chang (pp. 111:4-111:5); total 30 afirmaciones pendientes."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 30 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 2 afirmaciones."
+  }
+ ]
+}

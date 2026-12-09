@@ -1,0 +1,671 @@
+{
+ "id": "ATL:00674",
+ "estado": "verificado",
+ "actualizado": "2026-12-09",
+ "resumen": "Un conjunto es una colección de objetos; se compara, se combina y se recorta con operaciones como la unión, la intersección o la diferencia. Con pares ordenados se forma el producto cartesiano, y una relación es un subconjunto de él. Una función es una relación en la que cada elemento de partida se asocia con un solo elemento de llegada.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Un conjunto es una colección de objetos, llamados elementos. Se puede representar escribiendo sus elementos entre llaves, como S = {1, 2, 3}, y se escribe ∈ para indicar que un elemento pertenece al conjunto y ∉ para indicar que no pertenece.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3, p. 17-5"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.8, p. 52-53"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"A set is a collection of objects called elements. A set can be represented by listing its elements between braces (e.g., S = {1, 2, 3}).\" Gallier p. 53: \"a is not an element of A (does not belong to A)\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En notación por comprensión, {x | P(x)} es el conjunto de todos los x que cumplen la propiedad P(x).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3, p. 17-5"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.8, p. 52"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"{x | P(x)} is the set of all x such that P(x)\"; Gallier p. 52: \"the notation {x | P} stand for the set of all objects satisfying the property P\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Un conjunto con un número finito de elementos es finito, y uno que no lo tiene es infinito; el conjunto de los números naturales es infinito. La cardinalidad de un conjunto finito S, que se escribe |S|, es su número de elementos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3, p. 17-5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"any set that does not have a finite number of elements in it is an infinite set. For example, the set of all natural numbers is an infinite set.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Dos conjuntos son iguales si y solo si tienen los mismos elementos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3, p. 17-5"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.8, p. 53 (axioma de extensionalidad)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"Two sets are equal if and only if they have the same elements\"; Gallier p. 53: \"Two sets A and B are equal iff they have exactly the same elements\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "X es subconjunto de Y (X ⊆ Y) si todo elemento de X es también elemento de Y. X es subconjunto propio de Y si es subconjunto de Y pero no es igual a Y, es decir, si hay algún elemento de Y que no está en X.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3, p. 17-5"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.8, p. 54"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"X is a proper subset of Y ... if X is a subset of Y but not equal to Y -- i.e., there is some element in Y that is not in X.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Si X es subconjunto de Y, se dice que Y es un superconjunto de X.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3, p. 17-5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"Superset. If X is a subset of Y, then Y is called a superset of X.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "El conjunto vacío es el conjunto que no tiene elementos y se escribe ∅.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3, p. 17-5"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.8, p. 53"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"A set with no elements is called an empty set. An empty set, denoted by ∅\"; Gallier: \"There is a set having no members. This set is denoted ∅.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Por el axioma de extensionalidad, solo hay un conjunto vacío.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.8, p. 53"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"The answer is, by the extensionality axiom, there is only one empty set!\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "El conjunto potencia de X es el conjunto de todos sus subconjuntos. Si X = {a, b, c}, su conjunto potencia tiene 8 elementos, entre ellos ∅ y el propio X. Si X tiene n elementos, su conjunto potencia tiene 2ⁿ.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3, p. 17-6"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.8, p. 54-55"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"The set of all subsets of a set X is called the power set of X... If |X| = n, then |P(X)| = 2^n.\"; Gallier p. 55: \"a set containing 8 elements. Note that the empty set and A itself are always members\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Los diagramas de Venn representan los conjuntos como regiones cerradas del plano. En el ejemplo del SWEBOK, el rectángulo representa el conjunto universal y la región sombreada, un conjunto X.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3, p. 17-6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"Venn diagrams are graphic representations of sets as enclosed areas in the plane... the rectangle represents the universal set, and the shaded region represents a set X.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "La intersección de X e Y (X ∩ Y) es el conjunto de los elementos que están a la vez en X y en Y.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.1, p. 17-6"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.8, p. 55"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"The intersection of two sets, X and Y, denoted by X ∩ Y, is the set of common elements in both X and Y.\"; Gallier: \"the set of elements that belong both to A and B. This is called the intersection\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "Si la intersección de dos conjuntos es vacía, se dice que son disjuntos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.1, p. 17-6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"If X ∩ Y = ∅, then the two sets X and Y are said to be disjoint.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "La unión de X e Y (X ∪ Y) es el conjunto de los elementos que están en X, en Y o en ambos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.1, p. 17-6"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.8, p. 54"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"the set of all elements in X, in Y or in both\"; Gallier p. 54: \"if either x belongs to A or x belongs to B (or both)\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Para dos conjuntos finitos X e Y, el número de elementos de su unión cumple |X ∪ Y| = |X| + |Y| − |X ∩ Y|.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.1, p. 17-6"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.3, p. 106 (prop. 3.3.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Given any two finite sets, A, and B, we have |A ∪ B| = |A| + |B| - |A ∩ B|. / It may be noted that |X ∪ Y| = |X| + |Y| - |X ∩ Y|.",
+    "problema": "Contenido respaldado por ambas fuentes (SWEBOK p. 17-6 secc. 3.1, Union; Gallier p. 106, prop. 3.3.1, con prueba rigurosa por induccion en p. 107). El estatus asignado 'Consenso de manuales' no encaja: es un teorema demostrado, corresponde 'Demostrado'.",
+    "estatus_sugerido": "Demostrado"
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "La diferencia X − Y, o complemento relativo, es el conjunto de los elementos que están en X pero no en Y. El complemento de un conjunto está formado por los elementos que no le pertenecen dentro de un conjunto de referencia: el conjunto universal en el SWEBOK, un conjunto dado del que es subconjunto en Gallier.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.1, p. 17-6"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.8, p. 56"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"The set of elements in the universal set that do not belong to a given set X is called its complement set\"; Gallier p. 56: \"if A is any given set and B is any subset of A, the set A - B ... is called the complement of B\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En un par ordenado (p, q) importa el orden: (p, q) y (q, p) son distintos salvo que p = q, y (p, q) = (s, t) si y solo si p = s y q = t.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.1, p. 17-6"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 2.2, p. 64"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"Thus, (p, q) ≠ (q, p) unless p = q. In general, (p, q) = (s, t) if and only if p = s and q = t.\"; Gallier p. 64 states the same iff property and ⟨a,b⟩ ≠ ⟨b,a⟩ unless a = b.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "En un conjunto el orden de los elementos no importa, así que el conjunto {p, q} es igual a {q, p}.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.1, p. 17-6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"In a set, the order of the elements is irrelevant, so {p, q} = {q, p}.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "El producto cartesiano X × Y es el conjunto de todos los pares ordenados (p, q) con p en X y q en Y. Por ejemplo, {a, b} × {1, 2} = {(a, 1), (a, 2), (b, 1), (b, 2)}.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.1, p. 17-6"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 2.2, p. 64"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"their Cartesian product X × Y is the set of all ordered pairs (p, q) such that p ∈ X and q ∈ Y ... {a, b} × {1, 2} = {(a, 1), (a, 2), (b, 1), (b, 2)}\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Entre las propiedades importantes de los conjuntos, el SWEBOK enumera las leyes asociativas, conmutativas, distributivas, de identidad, de complemento, de idempotencia, de acotación, de absorción y de De Morgan.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.2, p. 17-6 y 17-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"Some of the important properties and laws of sets are:\" seguido de Associative, Commutative, Distributive, Identity, Complement, Idempotent, Bound, Absorption y De Morgan's Laws",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Según Gallier, como los conectivos lógicos «o», «y» y «no» cumplen las leyes de De Morgan en la lógica clásica, la unión, la intersección y el complemento de subconjuntos de un conjunto también las cumplen, junto con varias leyes asociativas, conmutativas y distributivas.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.8, p. 56"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"Because ∨, ∧ and ¬ satisfy the de Morgan laws (remember, we are dealing with classical logic), for any set X, the operations of union, intersection and complementation on subsets of X satisfy\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Una relación es una asociación entre dos conjuntos de información, como la que empareja a los habitantes de una ciudad con sus números de teléfono. El conjunto del que sale el primer elemento de cada par se llama dominio, y el otro, rango.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.3, p. 17-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"A relation is an association between two sets of information. ... The set from which the first element is drawn is called the domain set, and the other set is called the range set.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Una relación binaria entre dos conjuntos A y B es cualquier subconjunto de pares ordenados de A × B.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 2.2, p. 64 (def. 2.2.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"Given two sets, A and B, a (binary) relation, R, between A and B is any subset R ⊆ A × B of ordered pairs from A × B.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Codd usa el término relación en su sentido matemático aceptado: dados n conjuntos S1, …, Sn, no necesariamente distintos, una relación sobre ellos es un conjunto de n-tuplas cuyo primer elemento sale de S1, el segundo de S2, y así sucesivamente; dicho de forma más concisa, un subconjunto del producto cartesiano S1 × … × Sn. Las relaciones de grado 1 suelen llamarse unarias; las de grado 2, binarias; las de grado 3, ternarias, y las de grado n, n-arias.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:codd-1970-relacional",
+     "loc": "secc. 1.3 y nota 1, p. 379"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"The term relation is used here in its accepted mathematical sense... Relations of degree 1 are often called unary, degree 2 binary, degree 3 ternary, and degree n n-ary.\" Nota 1: \"More concisely, R is a subset of the Cartesian product\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Según el SWEBOK, una función es una relación bien comportada: cada elemento del dominio corresponde a un único elemento del rango. Por eso todas las funciones son relaciones, pero no todas las relaciones son funciones; la que asocia personas con sus números de teléfono no es una función si una persona puede tener más de uno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.3, p. 17-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"A function is a well-behaved relation. ... If a person may have more than one phone number, then this relation is not a function. ... while all functions are relations, not all relations are functions.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Gallier llama funcional a una relación entre A y B si a cada elemento de A le corresponde como mucho un elemento de B. Una función parcial puede no estar definida para todos los valores de entrada; si su dominio es todo A, es una función total.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 2.1 y 2.2, p. 61 y 66 (def. 2.2.2 y 2.2.3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Def. 2.2.2: \"functional if for every a ∈ A, there is at most one b ∈ B\"; def. 2.2.3: \"If dom(f) = A, we say that f is a total function\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Para Codd, una función es una relación binaria que es uno a uno o muchos a uno, pero no uno a muchos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:codd-1970-relacional",
+     "loc": "nota 8, p. 384"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"8 A function is a binary relation, which is one-one or many-one, but not one-many.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "La relación {(3, −9), (5, 8), (7, −6), (3, 9), (6, 3)} no es una función, porque al valor 3 le corresponden dos valores distintos, −9 y 9. La relación {(5, 8), (7, 8), (3, 8), (6, 8)} sí lo es, aunque todos los valores vayan a parar al mismo, 8.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.3, p. 17-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"Relation A is not a function, as there are two different range values, -9 and 9, for the same x-value, 3. ... This qualifies as a function even if all x-values are mapped to the same y-value.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "La prueba de la recta vertical sirve para saber si una relación es una función: si en su gráfica se puede trazar una recta vertical que la corte en más de un punto, la relación no es una función.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 3.3, p. 17-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"Given the graph of a relation, if one can draw a vertical line that crosses the graph in more than one place, then that relation is not a function.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "La paradoja de Russell muestra que no cualquier propiedad define un conjunto: el «conjunto de todos los conjuntos que no son miembros de sí mismos» lleva a una contradicción, porque si pertenece a sí mismo no pertenece, y si no pertenece, pertenece. La salida que encontró Zermelo fue restringir la propiedad y exigir que escoja elementos de un conjunto ya dado.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.8, p. 52-53"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"the way out, as found by Zermelo, is to place a restriction on the property P and to also make sure that P picks out elements from some already given set\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Hay funciones bien definidas matemáticamente que no son computables. Gallier pone el ejemplo de la función que vale 1 si una proposición de primer orden es demostrable (en lógica clásica) y 0 si no lo es: por el teorema de Church, ningún programa puede terminar para todas las entradas dando la respuesta en un número finito de pasos.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 2.1, p. 63"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"by Church's Theorem (see Section 1.7), we know that there is no computer program that will terminate for all input propositions and give an answer in a finite number of steps!\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Codd propone ver la totalidad de los datos de un banco de datos como una colección de relaciones que varían con el tiempo: a cada relación n-aria se le pueden insertar n-tuplas nuevas, borrar las existentes y modificar sus componentes.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:codd-1970-relacional",
+     "loc": "secc. 1.3, p. 379"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"The totality of data in a data bank may be viewed as a collection of time-varying relations. ... insertion of additional n-tuples, deletion of existing ones, and alteration of components\"",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un conjunto se parece a una bolsa de objetos distintos: importa qué hay dentro, no en qué orden se metió. Un par ordenado, en cambio, se parece a un formulario con dos campos, nombre y teléfono: cambiar el orden cambia el significado.",
+  "donde_falla": "En una bolsa real puede haber dos objetos idénticos, mientras que un conjunto solo registra si algo pertenece o no. Y la bolsa no sirve para pensar en conjuntos infinitos, como el de los números naturales."
+ },
+ "para_pensar": [
+  "Si una tabla asocia a cada estudiante con su número de matrícula, ¿es una relación? ¿Es una función? ¿Y si asocia a cada estudiante con las asignaturas que cursa?"
+ ],
+ "mirada_critica": "Interpretación: el SWEBOK y Gallier no definen la función igual. Para el SWEBOK, cada elemento del dominio corresponde a exactamente un elemento; Gallier exige solo «como mucho uno» y separa funciones parciales y totales. Quizá esa distinción sea útil al programar, cada vez que una operación no tenga sentido para algunas de sus entradas, igual que una función parcial puede no estar definida para todos sus valores de entrada.",
+ "vacios": [
+  "La cardinalidad, el superconjunto, los diagramas de Venn y la prueba de la recta vertical solo tienen el SWEBOK como fuente (Gallier define la cardinalidad por biyección con [n], con otro planteamiento).",
+  "No se trataron la composición, la inversa ni las funciones inyectivas, sobreyectivas y biyectivas (Gallier, secc. 2.4 a 2.7), que el SWEBOK no incluye en esta sección."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:gallier-2008-discretas",
+   "loc": "secc. 2.4 a 2.7 (composición, inversas, inyecciones, sobreyecciones y biyecciones)"
+  },
+  {
+   "ref": "SRC:codd-1970-relacional",
+   "loc": "secc. 2.1 (operaciones sobre relaciones)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con el SWEBOK (cap. 17, secc. 3), Gallier 2008 (secc. 1.8, 2.1 y 2.2) y Codd 1970. Las dos últimas fuentes las propuso la búsqueda paralela de Antigravity y se comprobaron en esta sesión. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 28 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 23 respaldadas, 5 parciales. Se separan las frases que solo respalda una de las dos fuentes (a7 y a29, a10 y a30, a14 y a31), a9 limita el rectángulo al ejemplo del SWEBOK y a20 recupera «suelen llamarse». a8 y a12 pasan a «Consenso de manuales» porque las fuentes no los demuestran, y a27 recupera «en lógica clásica». Localizador de a19 corregido (p. 64). Las modificadas y las nuevas vuelven a verificación."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 11 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Segunda verificación: las 11 corregidas, respaldadas. Las 31 afirmaciones están respaldadas. Estado verificado: las definiciones centrales (conjunto, igualdad, subconjunto, conjunto vacío, conjunto potencia, operaciones, par ordenado, producto cartesiano, relación y función) tienen al menos dos fuentes independientes de nivel A (SWEBOK, Gallier y, para relación y función, Codd). Siguen con una sola fuente la cardinalidad, el superconjunto, la fórmula de la unión, los diagramas de Venn y la prueba de la recta vertical."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "a12 (fórmula de la unión) añade Gallier, secc. 3.3, p. 106 (prop. 3.3.1), como segunda fuente; vuelve a verificación. Pulcini y Varzi 2026, propuesto por Antigravity para la semántica de la lógica, no se usa: no define la tautología y es de nivel C."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "a12 respaldada por SWEBOK y Gallier (prop. 3.3.1); el verificador cambia su estatus a Demostrado, porque Gallier lo demuestra. Se añade «finitos», que piden ambas fuentes."
+  }
+ ]
+}

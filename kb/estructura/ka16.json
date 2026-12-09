@@ -1,0 +1,944 @@
+{
+ "area": "ATL:00017",
+ "nodos": [
+  {
+   "id": "ATL:00017",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 16,
+   "titulo": {
+    "en": "Computing Foundations",
+    "es": "Fundamentos de computación"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16",
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00600",
+   "tipo": "tema",
+   "padre": "ATL:00017",
+   "orden": 1,
+   "titulo": {
+    "en": "Basic Concepts of a System or Solution",
+    "es": "Conceptos básicos de un sistema o solución"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00601",
+   "tipo": "tema",
+   "padre": "ATL:00017",
+   "orden": 2,
+   "titulo": {
+    "en": "Computer Architecture and Organization",
+    "es": "Arquitectura y organización de computadores"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00602",
+   "tipo": "subtema",
+   "padre": "ATL:00601",
+   "orden": 1,
+   "titulo": {
+    "en": "Computer Architecture",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00603",
+   "tipo": "subtema",
+   "padre": "ATL:00601",
+   "orden": 2,
+   "titulo": {
+    "en": "Types of Computer Architectures",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00604",
+   "tipo": "subtema",
+   "padre": "ATL:00603",
+   "orden": 3,
+   "titulo": {
+    "en": "Von Neumann Architecture",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2.2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00605",
+   "tipo": "subtema",
+   "padre": "ATL:00603",
+   "orden": 4,
+   "titulo": {
+    "en": "Harvard Architecture",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2.2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00606",
+   "tipo": "subtema",
+   "padre": "ATL:00603",
+   "orden": 5,
+   "titulo": {
+    "en": "Instruction Set Architecture",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2.2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00607",
+   "tipo": "subtema",
+   "padre": "ATL:00603",
+   "orden": 6,
+   "titulo": {
+    "en": "Flynn's Architecture or Taxonomy",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2.2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00608",
+   "tipo": "subtema",
+   "padre": "ATL:00603",
+   "orden": 7,
+   "titulo": {
+    "en": "System Architecture",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2.2.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00609",
+   "tipo": "subtema",
+   "padre": "ATL:00601",
+   "orden": 8,
+   "titulo": {
+    "en": "Microarchitecture or Computer Organization",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00610",
+   "tipo": "subtema",
+   "padre": "ATL:00609",
+   "orden": 9,
+   "titulo": {
+    "en": "Arithmetic Logic Unit",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2.3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00611",
+   "tipo": "subtema",
+   "padre": "ATL:00609",
+   "orden": 10,
+   "titulo": {
+    "en": "Memory Unit",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2.3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00612",
+   "tipo": "subtema",
+   "padre": "ATL:00609",
+   "orden": 11,
+   "titulo": {
+    "en": "Input/Output Devices",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2.3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00613",
+   "tipo": "subtema",
+   "padre": "ATL:00609",
+   "orden": 12,
+   "titulo": {
+    "en": "Control Unit",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 2.3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00614",
+   "tipo": "tema",
+   "padre": "ATL:00017",
+   "orden": 3,
+   "titulo": {
+    "en": "Data Structures and Algorithms",
+    "es": "Estructuras de datos y algoritmos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00615",
+   "tipo": "subtema",
+   "padre": "ATL:00614",
+   "orden": 1,
+   "titulo": {
+    "en": "Types of Data Structures",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00616",
+   "tipo": "subtema",
+   "padre": "ATL:00614",
+   "orden": 2,
+   "titulo": {
+    "en": "Operations on Data Structures",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00617",
+   "tipo": "subtema",
+   "padre": "ATL:00614",
+   "orden": 3,
+   "titulo": {
+    "en": "Algorithms and Attributes of Algorithms",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00618",
+   "tipo": "subtema",
+   "padre": "ATL:00614",
+   "orden": 4,
+   "titulo": {
+    "en": "Algorithm Complexity",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00619",
+   "tipo": "subtema",
+   "padre": "ATL:00614",
+   "orden": 5,
+   "titulo": {
+    "en": "Measurement of Complexity",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 3.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00620",
+   "tipo": "subtema",
+   "padre": "ATL:00614",
+   "orden": 6,
+   "titulo": {
+    "en": "Designing Algorithms",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 3.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00621",
+   "tipo": "subtema",
+   "padre": "ATL:00614",
+   "orden": 7,
+   "titulo": {
+    "en": "Sorting Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 3.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00622",
+   "tipo": "subtema",
+   "padre": "ATL:00614",
+   "orden": 8,
+   "titulo": {
+    "en": "Searching Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 3.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00623",
+   "tipo": "subtema",
+   "padre": "ATL:00614",
+   "orden": 9,
+   "titulo": {
+    "en": "Hashing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 3.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00624",
+   "tipo": "tema",
+   "padre": "ATL:00017",
+   "orden": 4,
+   "titulo": {
+    "en": "Programming Fundamentals and Languages",
+    "es": "Fundamentos y lenguajes de programación"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00625",
+   "tipo": "subtema",
+   "padre": "ATL:00624",
+   "orden": 1,
+   "titulo": {
+    "en": "Programming Language Types",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00626",
+   "tipo": "subtema",
+   "padre": "ATL:00624",
+   "orden": 2,
+   "titulo": {
+    "en": "Programming Syntax, Semantics, Type Systems",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00627",
+   "tipo": "subtema",
+   "padre": "ATL:00624",
+   "orden": 3,
+   "titulo": {
+    "en": "Subprograms and Coroutines",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 4.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00628",
+   "tipo": "subtema",
+   "padre": "ATL:00624",
+   "orden": 4,
+   "titulo": {
+    "en": "Object-Oriented Programming",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 4.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00629",
+   "tipo": "subtema",
+   "padre": "ATL:00624",
+   "orden": 5,
+   "titulo": {
+    "en": "Distributed Programming and Parallel Programming",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 4.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00630",
+   "tipo": "subtema",
+   "padre": "ATL:00624",
+   "orden": 6,
+   "titulo": {
+    "en": "Debugging",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 4.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00631",
+   "tipo": "subtema",
+   "padre": "ATL:00624",
+   "orden": 7,
+   "titulo": {
+    "en": "Standards and Guidelines",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 4.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00632",
+   "tipo": "tema",
+   "padre": "ATL:00017",
+   "orden": 5,
+   "titulo": {
+    "en": "Operating Systems",
+    "es": "Sistemas operativos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00633",
+   "tipo": "subtema",
+   "padre": "ATL:00632",
+   "orden": 1,
+   "titulo": {
+    "en": "Processor Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 5.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00634",
+   "tipo": "subtema",
+   "padre": "ATL:00632",
+   "orden": 2,
+   "titulo": {
+    "en": "Memory Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 5.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00635",
+   "tipo": "subtema",
+   "padre": "ATL:00632",
+   "orden": 3,
+   "titulo": {
+    "en": "Device Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 5.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00636",
+   "tipo": "subtema",
+   "padre": "ATL:00632",
+   "orden": 4,
+   "titulo": {
+    "en": "Information Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 5.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00637",
+   "tipo": "subtema",
+   "padre": "ATL:00632",
+   "orden": 5,
+   "titulo": {
+    "en": "Network Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 5.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00638",
+   "tipo": "tema",
+   "padre": "ATL:00017",
+   "orden": 6,
+   "titulo": {
+    "en": "Database Management",
+    "es": "Gestión de bases de datos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00639",
+   "tipo": "subtema",
+   "padre": "ATL:00638",
+   "orden": 1,
+   "titulo": {
+    "en": "Schema",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 6.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00640",
+   "tipo": "subtema",
+   "padre": "ATL:00638",
+   "orden": 2,
+   "titulo": {
+    "en": "Data Models and Storage Models",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 6.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00641",
+   "tipo": "subtema",
+   "padre": "ATL:00638",
+   "orden": 3,
+   "titulo": {
+    "en": "Database Management Systems",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 6.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00642",
+   "tipo": "subtema",
+   "padre": "ATL:00638",
+   "orden": 4,
+   "titulo": {
+    "en": "Relational Database Management Systems and Normalization",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 6.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00643",
+   "tipo": "subtema",
+   "padre": "ATL:00638",
+   "orden": 5,
+   "titulo": {
+    "en": "Structured Query Language",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 6.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00644",
+   "tipo": "subtema",
+   "padre": "ATL:00638",
+   "orden": 6,
+   "titulo": {
+    "en": "Data Mining and Data Warehousing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 6.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00645",
+   "tipo": "subtema",
+   "padre": "ATL:00638",
+   "orden": 7,
+   "titulo": {
+    "en": "Database Backup and Recovery",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 6.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00646",
+   "tipo": "tema",
+   "padre": "ATL:00017",
+   "orden": 7,
+   "titulo": {
+    "en": "Computer Networks and Communications",
+    "es": "Redes de computadores y comunicaciones"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00647",
+   "tipo": "subtema",
+   "padre": "ATL:00646",
+   "orden": 1,
+   "titulo": {
+    "en": "Types of Computer Networks",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 7.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00648",
+   "tipo": "subtema",
+   "padre": "ATL:00646",
+   "orden": 2,
+   "titulo": {
+    "en": "Layered Architectures of Networks",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 7.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00649",
+   "tipo": "subtema",
+   "padre": "ATL:00646",
+   "orden": 3,
+   "titulo": {
+    "en": "Open Systems Interconnection Model",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 7.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00650",
+   "tipo": "subtema",
+   "padre": "ATL:00646",
+   "orden": 4,
+   "titulo": {
+    "en": "Encapsulation and Decapsulation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 7.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00651",
+   "tipo": "subtema",
+   "padre": "ATL:00646",
+   "orden": 5,
+   "titulo": {
+    "en": "Application Layer Protocols",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 7.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00652",
+   "tipo": "subtema",
+   "padre": "ATL:00646",
+   "orden": 6,
+   "titulo": {
+    "en": "Design Techniques for Reliable and Efficient Network",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 7.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00653",
+   "tipo": "subtema",
+   "padre": "ATL:00646",
+   "orden": 7,
+   "titulo": {
+    "en": "Internet Protocol Suite",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 7.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00654",
+   "tipo": "subtema",
+   "padre": "ATL:00646",
+   "orden": 8,
+   "titulo": {
+    "en": "Wireless and Mobile Networks",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 7.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00655",
+   "tipo": "subtema",
+   "padre": "ATL:00646",
+   "orden": 9,
+   "titulo": {
+    "en": "Security and Vulnerabilities",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 7.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00656",
+   "tipo": "tema",
+   "padre": "ATL:00017",
+   "orden": 8,
+   "titulo": {
+    "en": "User and Developer Human Factors",
+    "es": "Factores humanos de usuarios y desarrolladores"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00657",
+   "tipo": "subtema",
+   "padre": "ATL:00656",
+   "orden": 1,
+   "titulo": {
+    "en": "User Human Factors",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 8.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00658",
+   "tipo": "subtema",
+   "padre": "ATL:00656",
+   "orden": 2,
+   "titulo": {
+    "en": "Developer Human Factors",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 8.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00659",
+   "tipo": "tema",
+   "padre": "ATL:00017",
+   "orden": 9,
+   "titulo": {
+    "en": "Artificial Intelligence and Machine Learning",
+    "es": "Inteligencia artificial y aprendizaje automático"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00660",
+   "tipo": "subtema",
+   "padre": "ATL:00659",
+   "orden": 1,
+   "titulo": {
+    "en": "Reasoning",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 9.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00661",
+   "tipo": "subtema",
+   "padre": "ATL:00659",
+   "orden": 2,
+   "titulo": {
+    "en": "Learning",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 9.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00662",
+   "tipo": "subtema",
+   "padre": "ATL:00659",
+   "orden": 3,
+   "titulo": {
+    "en": "Models",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 9.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00663",
+   "tipo": "subtema",
+   "padre": "ATL:00659",
+   "orden": 4,
+   "titulo": {
+    "en": "Perception and Problem-Solving",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 9.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00664",
+   "tipo": "subtema",
+   "padre": "ATL:00659",
+   "orden": 5,
+   "titulo": {
+    "en": "Natural Language Processing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 9.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00665",
+   "tipo": "subtema",
+   "padre": "ATL:00659",
+   "orden": 6,
+   "titulo": {
+    "en": "AI and Software Engineering",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 16, secc. 9.6",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

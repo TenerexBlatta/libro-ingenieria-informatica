@@ -1,0 +1,90 @@
+{
+ "id": "ATL:00012",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "Los modelos y los métodos dan estructura a la ingeniería de software para hacerla sistemática y repetible. Un modelo aporta un enfoque para resolver problemas, una notación y procedimientos para construirlo y analizarlo; un método aporta una forma sistemática de especificar, diseñar, construir, probar y verificar. El área se centra en los que abarcan varias fases del ciclo de vida.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Los modelos y métodos imponen estructura a la ingeniería de software para hacerla sistemática, repetible y, en última instancia, más orientada al éxito.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 11, introducción, p. 11-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "impose structure on software engineering to make it systematic, repeatable and ultimately more success-oriented",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Los modelos aportan un enfoque de resolución de problemas, una notación y procedimientos para construirlos y analizarlos; los métodos aportan un enfoque para especificar, diseñar, construir, probar y verificar sistemáticamente el software y sus productos de trabajo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 11, introducción, p. 11-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Models provide an approach to problem-solving, a notation and procedures for model construction and analysis. Methods provide an approach to the systematic specification, design, construction, testing and verification",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "El área se centra en los modelos y métodos que abarcan varias fases del ciclo de vida, porque otras áreas cubren los métodos específicos de una sola fase.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 11, introducción, p. 11-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "focuses on models and methods that encompass multiple software life cycle phases... since other KAs cover methods specific to single life cycle phases",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un modelo se parece a un mapa y un método a un procedimiento de navegación: el mapa representa el terreno con una notación que hay que saber leer, y el procedimiento te dice qué pasos seguir para llegar.",
+  "donde_falla": "Un mapa describe un territorio que ya existe. En software, muchos modelos se usan para especificar y diseñar algo que todavía no existe: el mapa se dibuja antes que el territorio."
+ },
+ "para_pensar": [
+  "¿Qué ventaja tiene construir un modelo que se puede analizar, frente a ir directamente al código?",
+  "¿Qué diferencia hay entre conocer una notación (por ejemplo, un tipo de diagrama) y conocer un método?"
+ ],
+ "mirada_critica": "La idea de que los modelos y métodos hacen el trabajo \"más orientado al éxito\" es una aspiración razonable, pero la introducción no aporta evidencia sobre cuánto mejoran los resultados. Es una afirmación que convendría contrastar con estudios empíricos.",
+ "vacios": [
+  "Pendiente: tipos de modelos (de información, de comportamiento, de estructura) y métodos formales y ágiles (secc. 2 y 4), con una segunda fuente."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 11, secc. 1 (Modelado)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 11 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 3 afirmaciones."
+  }
+ ]
+}

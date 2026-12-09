@@ -1,0 +1,391 @@
+{
+ "id": "ATL:00743",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "La unidad AI-Robotics de CS2023 abarca de forma complementaria (Non-core) arquitecturas de control, sensores y efectores, marcos de coordenadas y espacio de configuración, localización, navegación, cinemática, manipulación, coordinación multi-robot, interacción humano-robot y cuestiones éticas. Las fuentes de apoyo aportan ejemplos verificables de planificación simbólica en el SRI, aprendizaje por refuerzo clásico en robots físicos y aprendizaje por refuerzo profundo desde visión.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "En el currículo CS2023, la unidad AI-Robotics (Robótica) tiene carácter complementario (Non-core) y remite de forma cruzada a la unidad SPD-Robot sobre plataformas robóticas; además, indica que, debido al costo del hardware robótico, todos los resultados de aprendizaje ilustrativos pueden realizarse en simulación o con plataformas robóticas educativas de bajo costo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Robotics, Non-core y nota de Illustrative Learning Outcomes, pp. 18-19 (y p. 23 para SPD/Robot Platforms)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Non-core: ... (See also: SPD-Robot) / Note: Due to the expense of robot hardware, all of these could be done in simulation or with low-cost educational robotic platforms.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Dentro del panorama general de problemas y avances en robótica, CS2023 incluye los sistemas robóticos de última generación (junto con sus sensores y una visión general del procesamiento sensorial), las arquitecturas de control robótico (como el control deliberativo frente al reactivo y los vehículos de Braitenberg), el modelado del mundo y los modelos del mundo, y la incertidumbre inherente tanto en la percepción sensorial como en el control.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Robotics, Non-core 1a-1d, pp. 18-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "State-of-the-art robot systems...; Robot control architectures, e.g., deliberative vs reactive control and Braitenberg vehicles; World modeling and world models; Inherent uncertainty in sensing and in control",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En sus resultados de aprendizaje ilustrativos, CS2023 propone listar las capacidades y limitaciones de los sistemas robóticos actuales (incluidos sus sensores y el procesamiento sensorial que los informa), programar un robot para tareas simples mediante arquitecturas de control deliberativas, reactivas o híbridas, y caracterizar las incertidumbres de sensores y actuadores comunes, articulando estrategias para mitigarlas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Robotics, Illustrative Learning Outcomes 1, 3 y 5, p. 19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Program a robot to accomplish simple tasks using deliberative, reactive, and/or hybrid control architectures",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "En el apartado de sensores y efectores, CS2023 enumera sensores como LIDAR, sonar, visión, profundidad, cámaras estereoscópicas, cámaras de eventos, micrófonos y háptica, así como efectores como ruedas, brazos y pinzas (grippers), y plantea en sus resultados de aprendizaje integrar sensores, actuadores y software en un robot diseñado para una tarea específica.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Robotics, Non-core 2a-2b e Illustrative Learning Outcome 2, p. 19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Sensors: e.g., LIDAR, sonar, vision, depth, stereoscopic, event cameras, microphones, haptics; Effectors: e.g., wheels, arms, grippers",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Para representar el espacio y situar al robot en su entorno, el temario de CS2023 incluye los marcos de coordenadas, la traslación y rotación en 2D y 3D, el espacio de configuración y los mapas del entorno, la interpretación de datos sensoriales inciertos, la localización y el mapeo, y la navegación y el control.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Robotics, Non-core 3-7, p. 19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "3. Coordinate frames, translation, and rotation (2D and 3D) 4. Configuration space and environmental maps 5. Interpreting uncertain sensor data 6. Localization and mapping 7. Navigation and control",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "En relación con el entorno y la navegación, CS2023 establece como resultados de aprendizaje implementar algoritmos fundamentales de planificación de movimiento en el espacio de configuración de un robot, listar las diferencias entre las representaciones del entorno externo (con sus fortalezas y limitaciones) y comparar al menos tres estrategias de navegación en entornos conocidos o desconocidos (incluyendo sus fortalezas y limitaciones).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Robotics, Illustrative Learning Outcomes 4, 6 y 7, pp. 19-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "7. Compare and contrast at least three strategies for robot navigation within known and/or unknown environments",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Para el movimiento físico y la manipulación, CS2023 enumera entre los tópicos de la unidad la cinemática directa e inversa, la planificación de trayectorias de movimiento y optimización de trayectorias, la manipulación y el agarre (grasping), el control de articulaciones y la dinámica, y el control basado en visión.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Robotics, Non-core 8-12, p. 19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "8. Forward and inverse kinematics 9. Motion path planning and trajectory optimization 10. Manipulation and grasping 11. Joint control and dynamics 12. Vision-based control",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En el ámbito multi-robot, CS2023 contempla la coordinación y colaboración entre múltiples robots y propone como resultado de aprendizaje describir al menos un enfoque para coordinar las acciones y la percepción de varios robots con el fin de cumplir una única tarea.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Robotics, Non-core 13 e Illustrative Learning Outcome 8, pp. 19-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "13. Multiple-robot coordination and collaboration; 8. Describe at least one approach for coordinating the actions and sensing of several robots",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "La unidad AI-Robotics incluye la interacción humano-robot (con referencia cruzada a HCI-User y HCI-Accessibility) desglosada en espacios de trabajo compartidos, trabajo en equipo humano-robot e interacción física, robots de asistencia social, predicción de movimiento, tareas o metas, colaboración y comunicación (explícita frente a implícita, verbal o simbólica frente a no verbal o visual) y confianza; además, pide contrastar un enfoque de coordinación multi-robot con uno de colaboración humano-robot atribuyendo sus diferencias a las diferencias entre los contextos del problema.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Robotics, Non-core 14a-14f e Illustrative Learning Outcome 9, pp. 19-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "14. Human-robot interaction (See also: HCI-User, HCI-Accessibility) a. Shared workspaces ... f. Trust; 9. Compare and contrast a multi-robot coordination and a human-robot collaboration approach",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Por último, CS2023 abarca las aplicaciones y las cuestiones sociales, económicas y éticas de la robótica: implicaciones sociales, económicas y sobre el derecho al trabajo, implicaciones éticas y de privacidad, responsabilidad (liability) en robótica autónoma, armas autónomas y ética, y supervisión y control humanos, e incluye entre los resultados ilustrativos de aprendizaje (Illustrative Learning Outcomes) de la unidad analizar estos aspectos en una aplicación robótica del mundo real.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Robotics, Non-core 15a-15e e Illustrative Learning Outcome 10, pp. 19-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "15. Applications and Societal, Economic, and Ethical Issues ... e. Human oversight and control; 10. Analyze the societal, economic, and ethical issues of a real-world robotics application.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Fikes y Nilsson diseñaron STRIPS en el Stanford Research Institute (SRI) en LISP sobre una computadora PDP-10, en conjunción con la investigación robótica del SRI, para abordar problemas de un robot al reorganizar objetos y navegar mediante un modelo del mundo en cálculo de predicados de primer orden y operadores que corresponden a rutinas de acción.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 1, pp. 189-190"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "implemented in LISP on a PDP-10 and is being used in conjunction with robot research at SRI",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En los ejemplos de Fikes y Nilsson, el modelo inicial describe cuatro habitaciones conectadas a un corredor con tres cajas y un interruptor de luz en la habitación 1, y STRIPS resuelve tres tareas (encender el interruptor subiéndose a una caja, juntar las tres cajas y desplazarse a una ubicación en otra habitación) mediante operadores como goto1, goto2, pushto, gothrudoor, climbonbox, climboffbox y turnonlight; los autores aclaran que la primera tarea es una versión robótica del problema del mono y los plátanos, aunque el robot del SRI de entonces era incapaz de subir a cajas y accionar interruptores.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 4, pp. 203-206 (tabla 1 y nota al pie 6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a corridor with four rooms and doorways ... Turn on the lightswitch / Push three boxes together / Go to a location in another room; footnote 6: robot version of the 'Monkey and Bananas' problem",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Entre las aplicaciones reales de aprendizaje por refuerzo en robótica recogidas por Kaelbling, Littman y Moore, Schaal y Atkeson (1994) construyeron un robot de dos brazos que aprende a hacer malabares con un palo de diablo (devil-stick), una tarea de control no lineal con un espacio de estados de seis dimensiones y menos de 200 milisegundos por decisión de control: tras unos 40 intentos iniciales, el robot aprende a mantener los malabares durante cientos de golpes aprendiendo un modelo del mundo mediante regresión localmente ponderada y mejorando la política con diseño de regulador lineal cuadrático.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 8.2, p. 272"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "constructed a two-armed robot ... devil-stick ... six-dimensional state space and less than 200 msecs per control decision. After about 40 initial attempts the robot learns to keep juggling for hundreds of hits",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En otro ejemplo reseñado por Kaelbling, Littman y Moore, Mahadevan y Connell (1991a) aplicaron Q-learning con técnicas de agrupamiento (clustering) y una descomposición preprogramada de la tarea en subtareas de menor nivel a un robot móvil que empuja cajas grandes durante periodos prolongados, un problema difícil por la gran incertidumbre en los resultados de las acciones, logrando un desempeño competitivo frente a una solución programada por humanos.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 8.2, p. 273"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Q-learning was used in conjunction with some novel clustering techniques ... The robot learned to perform competitively with the performance of a human-programmed solution.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Para mostrar el aprendizaje en sistemas multi-robot, Kaelbling, Littman y Moore citan el experimento de Mataric (1994), en el que cuatro robots móviles con decenas de grados de libertad recolectan discos pequeños en un recinto y los transportan a una zona de destino mediante Q-learning mejorado con estimadores de progreso preprogramados, control descentralizado (cada robot aprende su política de forma independiente sin comunicación explícita con los demás) y cuantización del espacio de estados a partir de características booleanas de los sensores, alcanzando un rendimiento casi tan bueno como un controlador manual sencillo.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 8.2, p. 273"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Four mobile robots ... collecting small disks ... control was decentralized ... almost as good as a simple hand-crafted controller for the job",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "A partir de los casos prácticos estudiados, Kaelbling, Littman y Moore destacan que en todos los casos reales resultó necesario complementar el algoritmo fundamental de aprendizaje por refuerzo con conocimiento preprogramado adicional; aunque esto exige más esfuerzo humano y reduce la autonomía del sistema, un enfoque sin conocimiento previo no habría logrado un rendimiento útil dentro de la vida finita de los robots.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 8.2, p. 274"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "in all cases, to make a real system work it proved necessary to supplement the fundamental algorithm with extra pre-programmed knowledge",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Kaelbling, Littman y Moore señalan además que los experimentos robóticos con aprendizaje por refuerzo presentan regímenes computacionales muy distintos: el robot malabarista requería decisiones de baja latencia entre golpes con pausas de 30 segundos o más entre ensayos, el robot empujador de cajas debía operar de forma autónoma durante horas con un ciclo de control uniforme, y los cuatro robots recolectores de discos tenían una vida útil de menos de 20 minutos por limitaciones de batería.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 8.2, pp. 274-275"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "30 seconds and more between each trial; operate autonomously for hours ... uniform length control cycle; short life of less than 20 minutes (due to battery constraints)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En aplicaciones recientes de aprendizaje por refuerzo profundo (DRL), Arulkumaran y sus coautores señalan que los algoritmos de DRL se aplican a la robótica para aprender políticas de control directamente a partir de entradas de cámara en el mundo real, sucediendo a controladores que antes se diseñaban a mano o se aprendían sobre características de baja dimensión del estado del robot.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:arulkumaran-2017-drl",
+     "loc": "resumen y secc. I, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "control policies for robots can now be learned directly from camera inputs in the real world, succeeding controllers that used to be hand-engineered or learned from low-dimensional features",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Arulkumaran y sus coautores citan como ejemplos de DRL aplicado a problemas físicos la navegación robótica en interiores y la recolección y colocación (picking and stowing) de objetos, orientados a crear sistemas capaces de aprender a adaptarse en el mundo real.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:arulkumaran-2017-drl",
+     "loc": "secc. I, pp. 1-2 (y fig. 1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "From managing power consumption to picking and stowing objects, DRL stands to increase the amount of physical tasks; Fig. 1 ... indoor navigation",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un robot autónomo se parece a un conductor que circula con niebla por una ciudad nueva: mira sus sensores para hacerse una idea aproximada de dónde está, decide un camino evitando obstáculos y corrige el volante paso a paso según lo que percibe.",
+  "donde_falla": "Un conductor humano interpreta el entorno con experiencia general previa; en los sistemas robóticos que recoge CS2023 existe incertidumbre inherente tanto en la percepción sensorial como en el control de los actuadores, y las aplicaciones reales de aprendizaje por refuerzo revisadas por Kaelbling, Littman y Moore tuvieron que suplementarse con conocimiento preprogramado adicional para funcionar dentro de la vida finita del robot."
+ },
+ "para_pensar": [
+  "Si un robot móvil con batería limitada necesita aprender a navegar o empujar objetos en un entorno real con sensores ruidosos, ¿qué ventajas y limitaciones tendría partir desde cero frente a incorporar conocimiento preprogramado o entrenar políticas directamente desde entradas de cámara?"
+ ],
+ "mirada_critica": "Interpretación: el currículo CS2023 sitúa AI-Robotics como unidad Non-core, pero le asigna una amplitud notable que abarca desde fundamentos geométricos y cinemáticos hasta coordinación multi-robot, interacción humano-robot y responsabilidad autónoma. Al contrastar esa lista curricular con los ejemplos históricos y recientes de planificación y aprendizaje en robótica del corpus (desde STRIPS en el SRI en 1971 hasta el aprendizaje por refuerzo clásico de los años noventa y el aprendizaje por refuerzo profundo desde imágenes), parece percibirse un desplazamiento desde modelos simbólicos del mundo hacia políticas de control aprendidas sobre percepciones de alta dimensión, aunque en los sistemas reales estudiados por Kaelbling, Littman y Moore la autonomía pura sin conocimiento previo siguió siendo insuficiente.",
+ "vacios": [
+  "La ficha queda en estado fuente-unica: las definiciones y la estructura temática proceden únicamente de SRC:cs2023-ia (unidad Non-core AI-Robotics, pp. 18-20), dado que CS2023 solo enumera los tópicos y resultados de aprendizaje sin desarrollar definiciones técnicas internas.",
+  "No existe una segunda fuente dedicada de nivel A o B sobre robótica en el corpus admitido para respaldar definiciones centrales de sensores y efectores, marcos de coordenadas 2D/3D, espacio de configuración, localización y mapeo (SLAM), cinemática directa e inversa, planificación de trayectorias, dinámica o interacción humano-robot.",
+  "Las fuentes complementarias SRC:fikes-1971-strips, SRC:kaelbling-1996-rl y SRC:arulkumaran-2017-drl solo aportan ejemplos puntuales de planificación simbólica, aprendizaje por refuerzo clásico y aprendizaje por refuerzo profundo aplicados a tareas robóticas, insuficientes para elevar la ficha a verificado."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:cs2023-ia",
+   "loc": "Course Packaging Suggestions: Robotics, p. 23"
+  },
+  {
+   "ref": "SRC:arulkumaran-2017-drl",
+   "loc": "secc. I-V, pp. 1-10"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada en estado fuente-unica con SRC:cs2023-ia (AI-Robotics, pp. 18-20) como eje normativo y ejemplos puntuales verificables en SRC:fikes-1971-strips, SRC:kaelbling-1996-rl y SRC:arulkumaran-2017-drl. Las 19 afirmaciones quedan pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 19 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

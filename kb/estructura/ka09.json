@@ -1,0 +1,509 @@
+{
+ "area": "ATL:00010",
+ "nodos": [
+  {
+   "id": "ATL:00010",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 9,
+   "titulo": {
+    "en": "Software Engineering Management",
+    "es": "Gestión de la ingeniería de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9",
+    "acm_ccs2012": null
+   },
+   "relaciones": [
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00002",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 9, introducción, p. 9-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00009",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 9, introducción, p. 9-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00011",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 9, introducción, p. 9-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00013",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 9, introducción, p. 9-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00016",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 9, introducción, p. 9-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00019",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 9, introducción, p. 9-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    }
+   ]
+  },
+  {
+   "id": "ATL:00383",
+   "tipo": "tema",
+   "padre": "ATL:00010",
+   "orden": 1,
+   "titulo": {
+    "en": "Initiation and Scope Definition",
+    "es": "Iniciación y definición del alcance"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00384",
+   "tipo": "subtema",
+   "padre": "ATL:00383",
+   "orden": 1,
+   "titulo": {
+    "en": "Determination and Negotiation of Requirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00385",
+   "tipo": "subtema",
+   "padre": "ATL:00383",
+   "orden": 2,
+   "titulo": {
+    "en": "Feasibility Analysis",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00386",
+   "tipo": "subtema",
+   "padre": "ATL:00383",
+   "orden": 3,
+   "titulo": {
+    "en": "Process for the Review and Revision of Requirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00387",
+   "tipo": "tema",
+   "padre": "ATL:00010",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Project Planning",
+    "es": "Planificación del proyecto"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00388",
+   "tipo": "subtema",
+   "padre": "ATL:00387",
+   "orden": 1,
+   "titulo": {
+    "en": "Process Planning",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00389",
+   "tipo": "subtema",
+   "padre": "ATL:00387",
+   "orden": 2,
+   "titulo": {
+    "en": "Determine Deliverables",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00390",
+   "tipo": "subtema",
+   "padre": "ATL:00387",
+   "orden": 3,
+   "titulo": {
+    "en": "Effort, Schedule, and Cost Estimation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00391",
+   "tipo": "subtema",
+   "padre": "ATL:00387",
+   "orden": 4,
+   "titulo": {
+    "en": "Resource Allocation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00392",
+   "tipo": "subtema",
+   "padre": "ATL:00387",
+   "orden": 5,
+   "titulo": {
+    "en": "Risk Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 2.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00393",
+   "tipo": "subtema",
+   "padre": "ATL:00387",
+   "orden": 6,
+   "titulo": {
+    "en": "Quality Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 2.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00394",
+   "tipo": "subtema",
+   "padre": "ATL:00387",
+   "orden": 7,
+   "titulo": {
+    "en": "Plan Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 2.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00395",
+   "tipo": "tema",
+   "padre": "ATL:00010",
+   "orden": 3,
+   "titulo": {
+    "en": "Software Project Execution",
+    "es": "Ejecución del proyecto"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00396",
+   "tipo": "subtema",
+   "padre": "ATL:00395",
+   "orden": 1,
+   "titulo": {
+    "en": "Implementation of Plans",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00397",
+   "tipo": "subtema",
+   "padre": "ATL:00395",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Acquisition and Supplier Contract Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00398",
+   "tipo": "subtema",
+   "padre": "ATL:00395",
+   "orden": 3,
+   "titulo": {
+    "en": "Implementation of Measurement Process",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00399",
+   "tipo": "subtema",
+   "padre": "ATL:00395",
+   "orden": 4,
+   "titulo": {
+    "en": "Monitor Process",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00400",
+   "tipo": "subtema",
+   "padre": "ATL:00395",
+   "orden": 5,
+   "titulo": {
+    "en": "Control Process",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 3.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00401",
+   "tipo": "subtema",
+   "padre": "ATL:00395",
+   "orden": 6,
+   "titulo": {
+    "en": "Reporting",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 3.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00402",
+   "tipo": "tema",
+   "padre": "ATL:00010",
+   "orden": 4,
+   "titulo": {
+    "en": "Software Review and Evaluation",
+    "es": "Revisión y evaluación"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00403",
+   "tipo": "subtema",
+   "padre": "ATL:00402",
+   "orden": 1,
+   "titulo": {
+    "en": "Determining Satisfaction of Requirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00404",
+   "tipo": "subtema",
+   "padre": "ATL:00402",
+   "orden": 2,
+   "titulo": {
+    "en": "Reviewing and Evaluating Performance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00405",
+   "tipo": "tema",
+   "padre": "ATL:00010",
+   "orden": 5,
+   "titulo": {
+    "en": "Closure",
+    "es": "Cierre"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00406",
+   "tipo": "subtema",
+   "padre": "ATL:00405",
+   "orden": 1,
+   "titulo": {
+    "en": "Determining Closure",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 5.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00407",
+   "tipo": "subtema",
+   "padre": "ATL:00405",
+   "orden": 2,
+   "titulo": {
+    "en": "Closure Activities",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 5.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00408",
+   "tipo": "tema",
+   "padre": "ATL:00010",
+   "orden": 6,
+   "titulo": {
+    "en": "Software Engineering Measurement",
+    "es": "Medición en ingeniería de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00409",
+   "tipo": "subtema",
+   "padre": "ATL:00408",
+   "orden": 1,
+   "titulo": {
+    "en": "Establish and Sustain Measurement Commitment",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 6.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00410",
+   "tipo": "subtema",
+   "padre": "ATL:00408",
+   "orden": 2,
+   "titulo": {
+    "en": "Plan the Measurement Process",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 6.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00411",
+   "tipo": "subtema",
+   "padre": "ATL:00408",
+   "orden": 3,
+   "titulo": {
+    "en": "Perform the Measurement Process",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 6.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00412",
+   "tipo": "subtema",
+   "padre": "ATL:00408",
+   "orden": 4,
+   "titulo": {
+    "en": "Evaluate Measurement",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 6.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00413",
+   "tipo": "tema",
+   "padre": "ATL:00010",
+   "orden": 7,
+   "titulo": {
+    "en": "Software Engineering Management Tools",
+    "es": "Herramientas de gestión"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 9, secc. 7",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

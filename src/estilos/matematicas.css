@@ -1,0 +1,52 @@
+/* Tipografía matemática (KaTeX): armonizada con Literata y el papel del libro. */
+.katex {
+  font-size: 1.04em;
+  color: inherit;
+  font-style: normal;
+  text-rendering: auto;
+}
+
+.katex-display {
+  margin: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25em 0;
+}
+
+.formula-bloque {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45em;
+  margin: 1.25em 0;
+  padding: 0.45em 0.5em;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--regla-fuerte) transparent;
+}
+
+.formula-bloque > .katex-display {
+  flex: 0 1 auto;
+  max-width: 100%;
+}
+
+.formula-bloque .formula-nota {
+  flex: none;
+  align-self: flex-start;
+  margin-top: 0.35em;
+}
+
+span.formula-bloque {
+  display: block;
+  text-align: center;
+}
+
+/* Evita doble cursiva dentro de bloques de interpretación en cursiva. */
+.didactico .katex {
+  font-style: normal;
+}
+
+.didactico .formula-bloque {
+  margin: 0.9em 0;
+}

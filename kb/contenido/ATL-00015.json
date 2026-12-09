@@ -1,0 +1,116 @@
+{
+ "id": "ATL:00015",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "La práctica profesional trata de los conocimientos, habilidades y actitudes necesarios para ejercer la ingeniería de software de forma profesional, responsable y ética. Como el software afecta a la vida personal y social, su calidad puede afectar al bienestar de las personas. El área cubre tres temas: profesionalismo, dinámica de grupos y psicología, y comunicación.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "El área se ocupa de los conocimientos, habilidades y actitudes que los ingenieros de software deben tener para ejercer de manera profesional, responsable y ética.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 14, introducción, p. 14-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "knowledge, skills, and attitudes software engineers must possess to practice software engineering in a professional, responsible and ethical manner",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Por el uso extendido del software en la vida social y personal, su calidad puede afectar profundamente al bienestar personal y a la armonía social.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 14, introducción, p. 14-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Because of the widespread applications of software products in social and personal life, software product quality can profoundly affect personal well-being and societal harmony",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "La práctica profesional se aplica especialmente a profesiones con un cuerpo de conocimiento aceptado, un código ético y de conducta profesional con sanciones por incumplirlo, procesos de acreditación, certificación, cualificación y licencia, y sociedades profesionales que los administran.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 14, introducción, p. 14-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "especially applicable to professions with a generally accepted body of knowledge; code of ethics and professional conduct with penalties for violations",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "El ingeniero de software mantiene su práctica profesional siguiendo las prácticas, estándares y guías de sociedades profesionales como ACM e IEEE.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 14, introducción, p. 14-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "following generally accepted practices, standards, and guidelines set forth by the applicable professional society, such as the... (ACM), ... (IEEE)",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "La práctica profesional se parece a la de la medicina: además de saber, se espera que el profesional actúe con ética, trabaje en equipo y explique con claridad lo que hace a personas que no son expertas.",
+  "donde_falla": "En medicina, la regulación y la colegiación están muy asentadas en casi todas partes. La guía describe los rasgos de una profesión en general, pero no detalla en qué países la ingeniería de software exige licencia o colegiación."
+ },
+ "para_pensar": [
+  "Si un fallo de tu software perjudica a alguien, ¿qué diferencia hay entre responder como \"programador\" y como \"profesional\"?",
+  "¿Por qué crees que la comunicación y la psicología de grupos forman parte de un cuerpo de conocimiento de ingeniería?"
+ ],
+ "mirada_critica": "La lista de rasgos de una profesión (código ético con sanciones, licencia) describe un ideal que en software no siempre se cumple. Conviene preguntarse qué partes de ese ideal existen de verdad en el lugar donde vas a trabajar.",
+ "vacios": [
+  "Pendiente: códigos éticos (ACM/IEEE-CS), aspectos legales y propiedad intelectual (secc. 1). La regulación por país no está cubierta."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 14, secc. 1 (Profesionalismo)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 14 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a3: corregida según el veredicto \"parcial\" del verificador; pendiente de reverificación."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

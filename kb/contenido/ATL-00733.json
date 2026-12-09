@@ -1,0 +1,495 @@
+{
+ "id": "ATL:00733",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "La unidad AI-Search de CS2023 abarca la representación de problemas en espacios de estados, la búsqueda no informada y heurística en grafos, la búsqueda local y estocástica, la satisfacción de restricciones y la búsqueda adversaria en juegos. Fikes y Nilsson (1971) ilustran el espacio de problemas y el análisis medios-fines en STRIPS, y Browne et al. (2012) desarrollan minimax, expectimax, MCTS y UCT.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según CS2023, la representación en espacio de estados de un problema consiste en especificar estados, metas y operadores, factorizar los estados en representaciones (espacios de hipótesis) y resolver problemas mediante búsqueda en grafos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Search, CS Core 1a-1c, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Specifying states, goals, and operators; Factoring states into representations (hypothesis spaces); Problem solving by graph search",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En el currículo CS2023, la resolución de problemas por búsqueda en grafos incluye ejemplos como considerar los grafos como un espacio y los recorridos de árboles como exploración de ese espacio, así como la construcción dinámica del grafo cuando no viene dado de antemano.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Search, CS Core 1c, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Graphs as a space, and tree traversals as exploration of that space; Dynamic construction of the graph (not given upfront)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En el sistema STRIPS de Fikes y Nilsson, el espacio de problemas se define mediante tres entidades: un modelo inicial del mundo (un conjunto de fórmulas bien formadas que describen el estado actual del mundo), un conjunto de operadores (con la descripción de sus efectos mediante listas de fórmulas que deben añadirse o borrarse y esquemas de fórmulas para sus precondiciones) y una condición meta expresada como fórmula bien formada; el problema se resuelve cuando se produce un modelo que satisface la fórmula meta.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 2.1, p. 192"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The problem space for STRIPS is defined by three entities: initial world model ... set of operators ... goal condition stated as a wff.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Fikes y Nilsson señalan que un sistema sencillo que aplicara en anchura todos los operadores aplicables al modelo inicial del mundo y a sus descendientes generaría un árbol de modelos del mundo indeseablemente grande cuando el número de operadores aplicables puede ser bastante grande, lo cual sería poco práctico.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 2.2, p. 192"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "such a simple system would generate an undesirably large tree of world models and would thus be impractical.",
+    "problema": "Estatus dudoso: es la justificación de diseño de los propios autores, no una afirmación de consenso de manuales.",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En lugar de esa expansión exhaustiva, STRIPS adopta la estrategia de análisis medios-fines de GPS: un demostrador de teoremas intenta probar la meta desde el modelo actual y, si falla, la demostración incompleta se toma como la «diferencia»; entonces se buscan operadores relevantes cuyos efectos permitan continuar la demostración y sus precondiciones instanciadas pasan a ser nuevas submetas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 2.2, p. 193"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the uncompleted proof is taken to be the \"difference\" ... instantiated precondition wff schemata ... are then taken to be new subgoals.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según Fikes y Nilsson, la estrategia de búsqueda flexible de STRIPS combina muchas de las ventajas tanto de la búsqueda hacia adelante (desde el modelo inicial hacia la meta) como de la búsqueda hacia atrás (desde la meta hacia el modelo inicial), ya que al detectar un operador relevante no se sabe de antemano en qué lugar del plan completo aparecerá.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 2.2, p. 195"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This flexible search strategy embodied in STRIPS combines many of the advantages of both forward search ... and backward search",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Para decidir en qué nodo con sucesores incompletos trabajar a continuación, STRIPS utiliza un mecanismo heurístico con una función de evaluación que considera factores como el número de metas restantes en la lista de metas, el número y los tipos de predicados en las fórmulas de esas metas restantes y la complejidad de la diferencia asociada al nodo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 2.2, p. 196"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "evaluation function that takes into account such factors as the number of remaining goals on the goal list",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En la búsqueda no informada en grafos para resolver problemas, el núcleo básico (CS Core) de CS2023 incluye la búsqueda en anchura, la búsqueda en profundidad (con profundización iterativa) y la búsqueda de costo uniforme.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Search, CS Core 2, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Breadth-first search; Depth-first search with iterative deepening; Uniform cost search",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "En la búsqueda heurística en grafos, el núcleo básico de CS2023 abarca la construcción y admisibilidad de heurísticas, la ascensión de colinas (hill-climbing), los mínimos locales y el paisaje de búsqueda (soluciones locales frente a globales), la búsqueda voraz primero el mejor (greedy best-first) y la búsqueda A*.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Search, CS Core 3, pp. 6-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Heuristic construction and admissibility; Hill-climbing; Local minima and the search landscape; Greedy best-first search; A* search",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En los resultados de aprendizaje ilustrativos de CS2023, evaluar si una heurística para un problema dado es admisible se vincula con determinar si puede garantizar una solución óptima.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Search, resultado de aprendizaje 4, p. 7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Evaluate whether a heuristic for a given problem is admissible/can guarantee an optimal solution.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En cuanto a eficiencia y técnicas del núcleo de área (KA Core), CS2023 contempla las complejidades espacial y temporal de los algoritmos de búsqueda en grafos, la búsqueda bidireccional, la búsqueda en haz (beam search), la implementación de A* y la satisfacción de restricciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Search, CS Core 4 y KA Core 5-6, 8-9, p. 7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bidirectional search; Beam search; Implementation of A* search; Constraint satisfaction",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En los temas complementarios (Non-core) de AI-Search, CS2023 incluye la estructura del espacio de búsqueda (construcción de árboles, espacios dinámicos, explosión combinatoria y topología con crestas, puntos de silla y mínimos locales), la búsqueda local, la búsqueda tabú, variantes de A* (IDA*, SMA*, RBFS) y la búsqueda estocástica (recocido simulado, algoritmos genéticos y búsqueda en árbol de Monte Carlo).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Search, Non-core 10-13 y 17, p. 7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Local search; Tabu search; Variations on A* (IDA*, SMA*, RBFS); Stochastic search: Simulated annealing; Genetic algorithms; Monte-Carlo tree search",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En los resultados de aprendizaje de CS2023 se propone diseñar un programa de recocido simulado (simulated annealing schedule) para evitar mínimos locales, así como contrastar los algoritmos genéticos con las técnicas de búsqueda clásicas y con otros métodos de optimización (como el descenso de gradiente) para decidir cuándo resultan más apropiados para aprender un modelo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Search, resultados de aprendizaje 7 y 10, p. 8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Design and implement a simulated annealing schedule to avoid local minima in a problem.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Para la satisfacción de restricciones, CS2023 propone en sus resultados de aprendizaje modelar acertijos lógicos o de tipo Sudoku como problemas de satisfacción de restricciones, resolverlos mediante búsqueda con retroceso (backtrack search) y determinar cuánto puede reducir el espacio de búsqueda la consistencia de arcos (arc consistency).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Search, resultado de aprendizaje 12, p. 8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Model a logic or Sudoku puzzle as a constraint satisfaction problem, solve it with backtrack search, and determine how much arc consistency can reduce the search space.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Fuera del ámbito de los juegos, Browne et al. recogen aplicaciones de MCTS y UCT a la optimización combinatoria, incluyendo la guía de nodos en programación entera mixta, variantes del problema del viajante (con búsqueda Monte Carlo anidada) y el problema estocástico del camino más corto.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 7.8.1, pp. 37-38"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "UCT is applied to guide Mixed Integer Programming (MIP) ... Canadian Traveller Problem ... stochastic shortest path (SSP) problem",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En satisfacción de restricciones, Browne et al. señalan que en problemas cuantificados de satisfacción de restricciones (QCSP) a gran escala UCT simple no superaba a la selección aleatoria, pero al añadir propagación de restricciones superó a algoritmos de búsqueda alfa-beta de referencia; en satisfacibilidad booleana en forma normal conjuntiva (UCTSAT), en cambio, el método rinde mal si el dominio carece de estructura subyacente aprovechable entre iteraciones.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 7.8.2, p. 38"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Plain UCT did not solve their problems more efficiently than random selections ... do not perform well if the domain being modelled has no underlying structure",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Para la búsqueda adversaria y los entornos con azar, CS2023 incluye la búsqueda minimax, la poda alfa-beta (con corte por profundidad o ply cutoff), el efecto horizonte, los libros de aperturas y soluciones de finales, qué significa «resolver» un juego (como las damas), la implementación de minimax y de búsqueda en haz, y la búsqueda expectimax (para resolver MDP) con nodos de azar.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Search, KA Core 7 y Non-core 14-16, p. 7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Minimax search; Alpha-beta pruning; Ply cutoff; The horizon effect; Opening playbooks/endgame solutions; Expectimax search (MDP-solving) and chance nodes",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según Browne et al., los juegos se clasifican por cinco propiedades: suma cero, información (total o parcialmente observable), determinismo (presencia de azar), carácter secuencial o simultáneo y acciones discretas o en tiempo real; los juegos de dos jugadores que son de suma cero, información perfecta, deterministas, discretos y secuenciales (como el Go, el ajedrez o el tres en raya) se denominan juegos combinatorios.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.2.1, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Games with two players that are zero-sum, perfect information, deterministic, discrete and sequential are described as combinatorial games.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Browne et al. explican que los juegos reales suelen tener una estructura de recompensa diferida hasta los estados terminales y se modelan como árboles de decisión donde minimax busca minimizar la recompensa máxima del oponente en cada estado; como enfoque tradicional de búsqueda para juegos combinatorios de dos jugadores, suele detenerse de forma prematura usando una función de valor para estimar el resultado y suele podarse el árbol con la heurística alfa-beta.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.2.2, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Minimax ... is the traditional search approach for two-player combinatorial games. The search is typically stopped prematurely",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Según Browne et al., el algoritmo maxn es el análogo de minimax para juegos que no son de suma cero o tienen más de dos jugadores, mientras que expectimax generaliza minimax a juegos estocásticos con transiciones probabilísticas, calculando el valor de un nodo de azar como la suma de sus hijos ponderada por sus probabilidades, lo que dificulta las estrategias de poda.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.2.2, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Expectimax generalises minimax to stochastic games ... The value of a chance node is the sum of its children weighted by their probabilities",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "En la descripción general de Browne et al., la búsqueda en árbol de Monte Carlo (MCTS) construye de manera iterativa un árbol de búsqueda hasta alcanzar un presupuesto computacional (de tiempo, memoria o iteraciones), aplicando en cada iteración cuatro pasos agrupados en dos políticas: selección y expansión mediante la política del árbol (tree policy), simulación hasta un estado terminal mediante la política por defecto (default policy) y retropropagación (backpropagation) del resultado para actualizar las estadísticas de los nodos seleccionados.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 3.1, pp. 5-6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "iteratively building a search tree until some predefined computational budget ... Tree Policy ... Default Policy",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "En la variante UCT (Upper Confidence Bounds for Trees), la elección de un nodo hijo dentro del árbol se modela como un problema de bandido multibrazo usando UCB1: se selecciona el hijo j que maximiza X̄_j + 2 C_p √(2 ln n / n_j) (donde n son las visitas del padre, n_j las del hijo y C_p > 0 es una constante, con valor infinito si n_j = 0), equilibrando así la explotación de recompensas medias altas y la exploración de ramas menos visitadas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 3.3.1, pp. 7-8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A child node j is selected to maximise: UCT = Xj + 2Cp sqrt(2 ln n / nj) ... nj = 0 yields a UCT value of infinity",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Kocsis y Szepesvári demostraron que la cota sobre el arrepentimiento de UCB1 se mantiene con distribuciones de recompensa no estacionarias y que la probabilidad de fallo en la raíz del árbol converge a cero a tasa polinomial cuando el número de simulaciones tiende a infinito; esto implica que, con tiempo y memoria suficientes, UCT permite que MCTS converja al árbol minimax y resulte óptimo.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 3.3.2, p. 9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "failure probability at the root of the tree ... converges to zero at a polynomial rate ... UCT allows MCTS to converge to the minimax tree and is thus optimal.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Browne et al. destacan tres características de MCTS: es aheurístico (puede aplicarse sin conocimiento específico del dominio ni heurísticas para evaluar nodos hoja, aunque admite conocimiento del dominio para sesgar simulaciones), es anytime (retropropaga cada partida inmediatamente para poder devolver una acción en cualquier momento, mejorando a menudo con más iteraciones) y genera un árbol asimétrico sesgado hacia las regiones más prometedoras sin anular la probabilidad de explorar las demás.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 3.4, pp. 9-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "MCTS backpropagates the outcome of each game immediately ... leading to an asymmetric tree over time",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Al comparar MCTS y minimax, Browne et al. señalan que si el árbol de juego tiene tamaño no trivial y no existe una heurística fiable (como ocurre en el Go), minimax es inadecuado pero MCTS es aplicable; por el contrario, Browne et al. recogen el argumento de Ramanujan et al. de que UCT rinde mal en dominios con muchos estados trampa (estados que conducen a la derrota en pocas jugadas), mientras que minimax con profundización iterativa funciona relativamente bien en esos dominios, añadiendo que los estados trampa son frecuentes en el ajedrez pero relativamente raros en el Go.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 3.4.1, p. 9; secc. 3.5, p. 10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Ramanujan et al. argue that UCT performs poorly in domains with many trap states ... Trap states are common in Chess but relatively uncommon in Go",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Buscar una solución en un espacio de estados se parece a orientarse en un laberinto desconocido: en cada cruce hay que decidir qué pasillo explorar, cuándo volver atrás si una vía no sirve y cuándo fiarse de una pista aproximada sobre dónde queda la salida.",
+  "donde_falla": "Un laberinto físico tiene un plano fijo y pequeño; en la búsqueda descrita en CS2023, el grafo puede construirse dinámicamente sin venir dado de antemano y sufrir explosión combinatoria, y en los juegos reales las decisiones deben contemplar además a un adversario o transiciones probabilísticas."
+ },
+ "para_pensar": [
+  "Si quisieras diseñar un agente para un juego de tablero nuevo del que nadie conoce una heurística fiable, ¿por qué tendría sentido considerar MCTS antes que minimax con límite de profundidad? ¿Y qué ocurriría si ese juego tuviera muchos estados trampa que llevan a la derrota en pocas jugadas?"
+ ],
+ "mirada_critica": "Interpretación: CS2023 ofrece un mapa curricular completo de las técnicas de búsqueda en inteligencia artificial, pero al ser una especificación de temas y resultados de aprendizaje no desarrolla las definiciones ni los teoremas de cada algoritmo. Fikes y Nilsson (1971) y Browne et al. (2012) cubren con detalle técnico el polo simbólico (espacios de problemas y análisis medios-fines en STRIPS) y el polo de juegos y muestreo (minimax, poda alfa-beta, expectimax, MCTS/UCT y aplicaciones en optimización y restricciones), pero dejan sin segunda fuente el núcleo clásico de búsqueda en grafos (anchura, profundidad, costo uniforme, A* y variantes, búsqueda local, recocido simulado y algoritmos genéticos). Además, el contraste en Browne et al. sugiere que ninguna estrategia de búsqueda domina en todos los problemas: la elección depende de si existe una heurística fiable y de la estructura del árbol, como la presencia de estados trampa.",
+ "vacios": [
+  "La búsqueda no informada clásica (en anchura, en profundidad con profundización iterativa, de costo uniforme y bidireccional), la búsqueda en haz, la ascensión de colinas, la búsqueda voraz primero el mejor, A* y su admisibilidad, las variantes IDA*, SMA* y RBFS, la búsqueda local/tabú, el recocido simulado, los algoritmos genéticos, el efecto horizonte, los libros de aperturas/finales y la consistencia de arcos solo cuentan con SRC:cs2023-ia como fuente entre las admitidas.",
+  "El artículo seminal sobre A* (Hart, Nilsson y Raphael 1968, IEEE TSSC 4(2), 100-107) fue descartado durante la auditoría de fuentes porque la copia pública en Stanford AI Lab carece de capa de texto extraíble (escaneo puro sin OCR)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:browne-2012-mcts",
+   "loc": "secc. 4-6, pp. 10-26 (variaciones de MCTS y mejoras en políticas del árbol y simulación)"
+  },
+  {
+   "ref": "SRC:fikes-1971-strips",
+   "loc": "secc. 3-4, pp. 196-206 (demostración por resolución con parámetros y ejemplos de ejecución)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada para la unidad AI-Search de CS2023 (pp. 6-8), apoyada en Fikes y Nilsson 1971 (secc. 2.1-2.2, pp. 192-196) y Browne et al. 2012 (secc. 2.2, 3 y 7.8.1-7.8.2, pp. 4-10 y 37-38). Las 25 afirmaciones quedan pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 25 afirmaciones."
+  }
+ ]
+}

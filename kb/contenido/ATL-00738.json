@@ -1,0 +1,369 @@
+{
+ "id": "ATL:00738",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "Esta sección cubre la unidad no obligatoria AI-LRR de CS2023 sobre representación lógica y razonamiento simbólico, desde la lógica proposicional y de predicados, la forma clausal, la resolución y el encadenamiento hacia adelante y hacia atrás hasta ontologías, lógicas descriptivas, web semántica, razonamiento no monótono, cálculo de situaciones y eventos, programación lógica y sistemas expertos, ilustrada con la representación en cálculo de predicados y demostración por resolución de STRIPS.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "En el currículo CS2023, la unidad de representación lógica y razonamiento (AI-LRR: Logical Representation and Reasoning) tiene carácter no obligatorio (Non-core).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, pp. 14-15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "AI-LRR: Logical Representation and Reasoning Non-core:",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "El currículo CS2023 abre AI-LRR con un repaso de la lógica proposicional y la lógica de predicados (con remisión a MSF-Discrete) y fija como resultado de aprendizaje traducir una oración del lenguaje natural (por ejemplo, en inglés) a un enunciado de lógica de predicados.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, tópico 1 y resultado de aprendizaje 1, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Review of propositional and predicate logic (See also: MSF-Discrete); Translate a natural language (e.g., English) sentence into a predicate logic statement.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En AI-LRR, CS2023 incluye la resolución y la demostración de teoremas (limitando el tópico expresamente a la lógica proposicional), junto con el encadenamiento hacia adelante (forward chaining) y el encadenamiento hacia atrás (backward chaining).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, tópicos 2 y 2a, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Resolution and theorem proving (propositional logic only); a. Forward chaining, backward chaining",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Como resultados de aprendizaje sobre inferencia lógica en AI-LRR, CS2023 pide convertir un enunciado lógico a forma clausal y aplicar la resolución a un conjunto de enunciados lógicos para responder una consulta.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, resultados de aprendizaje 2 y 3, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Convert a logic statement into clausal form. Apply resolution to a set of logic statements to answer a query.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Como ejemplo de aplicación de la lógica de primer orden y la resolución a la resolución de problemas, el sistema STRIPS representa cada modelo del mundo mediante un conjunto de fórmulas bien formadas (wffs) del cálculo de predicados de primer orden y emplea un demostrador de teoremas por resolución para responder preguntas sobre modelos concretos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "resumen y secc. 1, pp. 189-190"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "STRIPS represents a world model as an arbitrary collection of first-order predicate calculus formulas... employs a resolution theorem prover to answer questions",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Fikes y Nilsson señalan que un sistema previo de Green que dependía exclusivamente de métodos formales de demostración de teoremas para buscar secuencias de operadores sufrió desventajas graves ligadas al «problema del marco» (frame problem); por ello, STRIPS separa por completo la demostración de teoremas, usada solo dentro de un modelo del mundo para comprobar si los operadores son aplicables y si se satisfacen las metas, de la búsqueda en el espacio de modelos mediante una estrategia de análisis medios-fines.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 1, p. 190"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Green [4] implemented a problem-solving system that depended exclusively on formal theorem-proving methods... separating entirely the processes of theorem proving from those of searching",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En STRIPS, la codificación de un modelo del mundo combina fórmulas atómicas como ATR(a) o AT(B, b) con reglas generales cuantificadas que expresan, por ejemplo, que un objeto en un lugar no está en un lugar distinto, y una meta en lenguaje natural como llevar las cajas B y C a la ubicación a se expresa como AT(B, a) ∧ AT(C, a).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 2.1, pp. 191-192"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "ATR(a), AT(B, b), AT(C, c)... the task \"Get Boxes B and C to Location a\"... AT(B, a) ^ AT(C, a).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En el espacio de problemas de STRIPS, cada operador se describe por sus efectos (una lista de fórmulas bien formadas que deben añadirse al modelo y otra de fórmulas que dejan de ser verdaderas y deben eliminarse) y por sus condiciones de aplicabilidad o precondiciones expresadas como esquemas de fórmulas; para determinar si una instancia de operador es aplicable a un modelo del mundo, se debe demostrar que una instancia de su esquema de precondición se sigue lógicamente del modelo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 2.1, pp. 191-192"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a list of wffs that must be added to the model and a list of wffs that are no longer true and therefore must be deleted",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "En AI-LRR, CS2023 incluye como tópico las cuestiones de representación del conocimiento (Knowledge representation issues: lógicas descriptivas e ingeniería de ontologías) y, como tópicos separados de la unidad, la web semántica (Semantic web) y las redes semánticas (Semantic networks).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, tópicos 3, 4 y 11, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "3. Knowledge representation issues a. Description logics b. Ontology engineering 4. Semantic web ... 11. Semantic networks",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Entre los resultados ilustrativos de aprendizaje (Illustrative Learning Outcomes) de la unidad Non-core AI-LRR, CS2023 incluye comparar y contrastar los modelos más comunes utilizados para la representación estructurada del conocimiento, destacando sus fortalezas y debilidades.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, resultado de aprendizaje 4, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Compare and contrast the most common models used for structured knowledge representation, highlighting their strengths and weaknesses.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "El currículo CS2023 incluye en AI-LRR el razonamiento no monótono (citando como ejemplos las lógicas no clásicas y el razonamiento por defecto) y la argumentación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, tópicos 5 y 6, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "5. Non-monotonic reasoning (e.g., non-classical logics, default reasoning) 6. Argumentation",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Respecto a la inferencia no monótona, CS2023 establece como resultados de aprendizaje de AI-LRR explicar la distinción entre inferencia monótona y no monótona, e identificar los componentes del razonamiento no monótono y su utilidad como mecanismo de representación para sistemas de creencias.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, resultados de aprendizaje 5 y 13, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Identify the components of non-monotonic reasoning and its usefulness as a representational mechanism for belief systems.; Explain the distinction between monotonic and non-monotonic inference.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En AI-LRR, CS2023 recoge el razonamiento sobre la acción y el cambio (citando como ejemplos el cálculo de situaciones y el cálculo de eventos) e incluye como resultado ilustrativo de aprendizaje aplicar el cálculo de situaciones y el cálculo de eventos a problemas de acción y cambio.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, tópico 7 y resultado de aprendizaje 8, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "7. Reasoning about action and change (e.g., situation and event calculus); Apply situation and event calculus to problems of action and change.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "El currículo CS2023 contempla también en AI-LRR el razonamiento temporal y espacial, y pide explicar la distinción entre razonamiento temporal y espacial y cómo se interrelacionan.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, tópico 8 y resultado de aprendizaje 9, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Explain the distinction between temporal and spatial reasoning, and how they interrelate.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En AI-LRR, CS2023 incluye como tópico la programación lógica (Logic programming), citando específicamente Prolog y la programación por conjuntos de respuestas (Answer Set Programming).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, tópicos 9 y 9a, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "9. Logic programming a. Prolog, Answer Set Programming",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "CS2023 abarca además en AI-LRR los sistemas expertos basados en reglas (Rule-based Expert Systems) y el razonamiento basado en modelos y basado en casos (Model-based and Case-based reasoning), y establece como resultado de aprendizaje explicar la diferencia entre las técnicas de razonamiento basado en reglas, basado en casos y basado en modelos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, tópicos 10 y 12, resultado de aprendizaje 10, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "10. Rule-based Expert Systems ... 12. Model-based and Case-based reasoning; Explain the difference between rule-based, case-based, and model-based reasoning techniques.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Entre los resultados de aprendizaje de AI-LRR, CS2023 incluye comparar y contrastar las técnicas básicas para representar la incertidumbre y comparar y contrastar las técnicas básicas para la representación cualitativa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, resultados de aprendizaje 6 y 7, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Compare and contrast the basic techniques for representing uncertainty. Compare and contrast the basic techniques for qualitative representation.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Por último, los resultados de aprendizaje de AI-LRR en CS2023 piden definir el concepto de sistema de planificación y en qué difiere de las técnicas de búsqueda clásica, así como describir las diferencias entre planificación como búsqueda, planificación basada en operadores y planificación proposicional con ejemplos de dominios donde cada una resulta más aplicable.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-LRR, resultados de aprendizaje 11 y 12, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Define the concept of a planning system and how it differs from classical search techniques; Describe the differences between planning as search, operator-based planning, and propositional planning",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un sistema lógico como STRIPS se parece a un archivo de fichas de inventario junto con un manual de reglas de oficina: las fichas describen qué cajas hay y dónde está cada una, el manual recuerda que una caja no puede estar en dos sitios a la vez, y antes de mover una caja compruebas en las fichas si se cumplen las condiciones previas; después actualizas el archivo añadiendo la ficha nueva y retirando la que dejó de valer.",
+  "donde_falla": "Un archivo de oficina contiene solo datos concretos y lo revisa una persona; en STRIPS, en cambio, el modelo del mundo es un conjunto de fórmulas bien formadas del cálculo de predicados de primer orden, se comprueba mediante un demostrador de teoremas por resolución qué se sigue lógicamente del modelo y cada operador actualiza el modelo mediante listas de fórmulas que se añaden y que se eliminan."
+ },
+ "para_pensar": [
+  "En el ejemplo de STRIPS, ¿qué diferencia habría entre intentar resolver toda una secuencia de acciones únicamente demostrando teoremas y usar el demostrador de teoremas solo dentro de cada modelo del mundo mientras otro mecanismo busca entre modelos?"
+ ],
+ "mirada_critica": "Interpretación: llama la atención que CS2023 sitúe AI-LRR como unidad Non-core y restrinja expresamente el tópico de resolución y demostración de teoremas a la lógica proposicional, aun cuando el primer resultado de aprendizaje de la propia unidad pide traducir enunciados a lógica de predicados; en contraste, el ejemplo clásico de STRIPS en Fikes y Nilsson (1971) muestra que la demostración por resolución se aplicó sobre fórmulas del cálculo de predicados de primer orden para consultar modelos del mundo. Asimismo, que los resultados de aprendizaje de AI-LRR incluyan comparar técnicas de incertidumbre y nociones de sistemas de planificación sugiere una frontera abierta con las unidades adyacentes de razonamiento probabilístico y planificación.",
+ "vacios": [
+  "La unidad queda en estado fuente-unica porque entre las fuentes admitidas del proyecto solo SRC:cs2023-ia cubre el conjunto de AI-LRR y no hay una segunda fuente de nivel A o B dedicada a lógicas descriptivas, ingeniería de ontologías, web semántica, redes semánticas, razonamiento no monótono, argumentación, cálculo de situaciones y eventos, razonamiento temporal y espacial, programación lógica (Prolog y Answer Set Programming), sistemas expertos basados en reglas ni razonamiento basado en modelos o en casos.",
+  "SRC:fikes-1971-strips aporta únicamente un ejemplo puntual de representación mediante cálculo de predicados de primer orden y demostración por resolución aplicado a planificación en modelos del mundo, lo que no basta como segunda fuente general para la lógica simbólica ni para la representación estructurada.",
+  "En los tópicos especializados de AI-LRR, CS2023 enumera términos y resultados de aprendizaje sin desarrollar definiciones formales ni algoritmos, por lo que su desarrollo conceptual requiere incorporar manuales o artículos dedicados de nivel A o B en una iteración posterior."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:fikes-1971-strips",
+   "loc": "secc. 3.1-3.3, pp. 196-200 (demostración de teoremas con parámetros, listas de adición y borrado y cálculo de diferencias)"
+  },
+  {
+   "ref": "SRC:cs2023-ia",
+   "loc": "AI-Planning, p. 16 (unidad específica de planificación automática)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada para la sección razonamiento-logico (AI-LRR) con CS2023 (pp. 14-15) y el apoyo puntual de Fikes y Nilsson 1971 (STRIPS, Sec. 1-2.1, pp. 189-192). 18 afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 18 afirmaciones."
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "id": "ATL:00666",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "La lógica básica estudia enunciados que son verdaderos o falsos y cómo combinarlos con operadores como la negación, la conjunción o la implicación. La lógica de predicados añade predicados y cuantificadores para hablar de colecciones enteras de objetos. Es la base de los lenguajes de consulta de bases de datos y de la especificación formal.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Una proposición es un enunciado que es verdadero o falso, pero no ambas cosas. Por ejemplo, «2 + 3 = 5» es una proposición, pero «a + 3 = b» no lo es, porque que sea verdadero depende de los valores de las variables a y b.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.1, p. 17-1 y 17-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A proposition is a statement that is either true or false, but not both. ... a + 3 = b is not a proposition ... Whether it is true depends on the values of the variables a and b.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "La ley del tercero excluido dice que toda proposición p es verdadera o falsa. La ley de contradicción dice que ninguna proposición p es a la vez verdadera y falsa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.1, p. 17-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The Law of Excluded Middle: For every proposition p, either p is true, or p is false. The Law of Contradiction: ... it is not the case that p is both true and false.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "La lógica proposicional es el área de la lógica que trata de las proposiciones. Una tabla de verdad muestra las relaciones entre los valores de verdad de las proposiciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.1, p. 17-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Propositional logic is the area of logic that deals with propositions. A truth table displays the relationships between the truth values of propositions.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Una variable booleana es una variable cuyo valor es verdadero o falso. Las operaciones con bits de un computador corresponden a operaciones lógicas sobre variables booleanas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.1, p. 17-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A Boolean variable is a variable whose value is either true or false. Computer bit operations correspond to logical operations of Boolean variables.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Con operadores lógicos como la negación (no), la conjunción (y), la disyunción (o) y la implicación se forman proposiciones compuestas a partir de otras más simples.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.1, p. 17-2"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.2, p. 12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"The basic logical operators are negation (not...), conjunction (and...), disjunction (or...), exclusion... Compound propositions may be formed using various logical operators.\" Gallier: \"built up from simpler statements using logical connectives\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Entre los operadores lógicos básicos, el SWEBOK incluye también la exclusión.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.1, p. 17-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"The basic logical operators are negation (not, ¬p), conjunction (and...), disjunction (or...), exclusion (...), and implication (...).\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Una proposición compuesta que siempre es verdadera es una tautología; una que siempre es falsa es una contradicción, y una que no es ni lo uno ni lo otro es una contingencia.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.1, p. 17-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A compound proposition that is always true is a tautology. ... always false is a contradiction. ... neither a tautology nor a contradiction is a contingency.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Las proposiciones compuestas que siempre tienen el mismo valor de verdad se llaman lógicamente equivalentes. Entre las equivalencias comunes están las leyes de identidad, de dominación, de idempotencia, de la doble negación, las conmutativas, las asociativas, las distributivas y las de De Morgan.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.1, p. 17-2 y 17-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Compound propositions that always have the same truth value are called logically equivalent ... Some common logical equivalences are the following:",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En la lógica clásica, las leyes de De Morgan establecen que ¬(p ∧ q) equivale a ¬p ∨ ¬q, y que ¬(p ∨ q) equivale a ¬p ∧ ¬q.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.1, p. 17-3"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.5, p. 34 (prop. 1.5.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Gallier: \"Proposition 1.5.1 The following equivalences (de Morgan laws) are provable in classical logic: ¬(P ∧ Q) ≡ ¬P ∨ ¬Q, ¬(P ∨ Q) ≡ ¬P ∧ ¬Q.\" SWEBOK: \"De Morgan's laws: ¬(p ∧ q) ≡ ¬p ∨ ¬q ...\" (símbolos perdidos en la extracción)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Un predicado es una plantilla de frase verbal que describe una propiedad de objetos, o una relación entre objetos, representados por variables. Si R es el nombre del predicado «es rojo», R(x) se lee «x es rojo».",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.2, p. 17-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A predicate is a verb phrase template that describes a property of objects or a relationship among objects represented by the variables.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Los cuantificadores permiten hacer afirmaciones sobre colecciones enteras de objetos sin tener que nombrar cada uno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.2, p. 17-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"Quantifiers allow statements about entire collections of objects so that enumerating each object by name is not necessary.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "El cuantificador universal (∀x) afirma que un enunciado vale para todos los valores de x, y el existencial (∃x), que vale para al menos uno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.2, p. 17-3"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.6, p. 38"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"The universal quantifier ∀x asserts that a sentence is true for all values of variable x\"; \"existential quantifier ∃x ... true for at least one value\". Gallier: \"∀xP is that P holds for all possible objects x ... ∃xP is that P holds for some object x\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "La cuantificación universal usa la implicación: «∀x Tigre(x) → Mamífero(x)» significa que todos los tigres son mamíferos. La existencial usa de forma natural la conjunción: «∃x Tigre(x) ∧ Comehombres(x)» significa que existe al menos un tigre que come personas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.2, p. 17-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Thus, while universal quantification uses implication, existential quantification naturally uses conjunction.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Una variable a la que se aplica un cuantificador queda ligada a él, y una variable que no está ligada a ningún cuantificador es libre.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.2, p. 17-3"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.6, p. 38"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"bound to the closest enclosing quantifier\"; \"A variable is a free variable if it is not bound to a quantifier.\" Gallier: \"once the quantifier ∀ ... is applied to the variable x ... x is a bound variable\"; \"Variables that are not bound are called free.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Una variable introducida por un cuantificador queda ligada al cuantificador más cercano que la encierra.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.2, p. 17-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"A variable x introduced into a logical expression by a quantifier is bound to the closest enclosing quantifier.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "La lógica proposicional se queda corta para representar muchas afirmaciones de las matemáticas, la informática y la ingeniería de software. «a es mayor que 1» no es una proposición, porque no se puede saber si es verdadera sin conocer el valor de a. Tampoco puede captar que «No todos los hombres son fumadores» y «Algunos hombres no fuman» son equivalentes, porque trata cada proposición por separado.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.2, p. 17-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Propositional logic falls short in representing many assertions used in mathematics, computer science and, therefore, software engineering.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "La lógica de predicados, también llamada lógica de primer orden o cálculo de predicados, aborda esas limitaciones: en cierto sentido, extiende la lógica proposicional a fórmulas con términos y predicados.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 1.2, p. 17-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Predicate logic addresses these issues. In a sense, predicate logic (also known as first-order logic or predicate calculus) extends propositional logic to formulas involving terms and predicates.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según Halpern y sus coautores, en los treinta años anteriores la lógica había impregnado la informática mucho más de lo que impregnó las matemáticas en cien años, y sus conceptos y métodos ocupan un lugar central en la informática, hasta el punto de que se la ha llamado «el cálculo de la informática».",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:halpern-2001-logica",
+     "loc": "secc. 1 (Introduction and Overview)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "logic has permeated through computer science during the past thirty years much more than it has through mathematics during the past one hundred years.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "La lógica de primer orden está en el núcleo de los sistemas de bases de datos modernos, y los lenguajes de consulta estándar como SQL y QBE son variantes sintácticas de ella.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:halpern-2001-logica",
+     "loc": "secc. 3 (Logic as a Database Query Language)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "first-order logic (FO) lies at the core of modern database systems, and the standard query languages such as ... (SQL) and ... (QBE) are syntactic variants of FO.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "La verificación formal es un proceso que usa técnicas matemáticas para garantizar que un diseño es correcto respecto de un comportamiento especificado. Su primer paso es escribir una especificación formal del comportamiento deseado, y uno de los lenguajes de especificación más usados para diseños es la lógica temporal.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:halpern-2001-logica",
+     "loc": "secc. 6 (Automated Verification of Semiconductor Designs)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Formal verification is a process in which mathematical techniques are used to guarantee the correctness of a design with respect to some specified behavior.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En la lógica temporal lineal (LTL), las fórmulas se construyen a partir de proposiciones atómicas con los conectivos booleanos habituales y con conectivos temporales como «siguiente», «eventualmente», «siempre» y «hasta».",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:halpern-2001-logica",
+     "loc": "secc. 6 (Automated Verification of Semiconductor Designs)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In the linear temporal logic LTL, formulas are constructed from a set ... of atomic propositions using the usual Boolean connectives as well as the unary temporal connective",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Que algo sea decidible significa, informalmente, que existe una regla mecánica para determinar si un enunciado matemático dado es verdadero o falso. Church y Turing demostraron que el conjunto de todas las oraciones válidas de la lógica de primer orden es indecidible.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:halpern-2001-logica",
+     "loc": "secc. 1 (Introduction and Overview)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "decidability means that there is a mechanical rule to determine whether a given mathematical statement is \"true\" or \"false\". ... the set of all valid first-order sentences was shown to be undecidable [Chu36, Tur37]",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una proposición se parece a un interruptor: está encendido (verdadero) o apagado (falso), nunca a medias ni en los dos estados a la vez.",
+  "donde_falla": "La analogía no alcanza a los predicados. «x es rojo» no está ni encendido ni apagado mientras no se sepa quién es x, y ese tipo de enunciado es justo el que la lógica proposicional no puede expresar."
+ },
+ "para_pensar": [
+  "¿Por qué «a + 3 = b» no es una proposición y «2 + 3 = 5» sí? ¿Qué tendrías que añadir a la primera para que lo fuera?",
+  "Si la cuantificación universal usa la implicación, ¿qué afirmaría «∀x Tigre(x) ∧ Mamífero(x)», con conjunción en lugar de implicación?"
+ ],
+ "mirada_critica": "Interpretación: el ejemplo del SWEBOK sobre variables ligadas, ∃x (Gato(x) ∧ ∀x Negro(x)), muestra lo fácil que es escribir una fórmula que no dice lo que se pretendía; es el mismo error que ocultar una variable en un bloque interior de un programa. La lógica que presenta la guía es la clásica bivalente (tercero excluido); hay lógicas que la relajan, pero ni el SWEBOK ni Halpern et al. las tratan en las secciones citadas. La segunda fuente es una versión de los autores, anterior a la maquetación de la revista.",
+ "vacios": [
+  "Las definiciones (proposición, operadores, equivalencias, predicados y cuantificadores) solo tienen una fuente, el SWEBOK. Falta una segunda de nivel A o B: la guía remite al manual de Rosen (Discrete Mathematics and Its Applications, 8.ª ed., cap. 1), que no está en abierto en los dominios admitidos, y los manuales de lógica de Springer pidieron inicio de sesión.",
+  "No se tradujeron ni comprobaron los símbolos de los operadores: la extracción de texto del PDF del SWEBOK los pierde, y por eso la ficha nombra la «exclusión» sin su símbolo.",
+  "Proposición, tabla de verdad, tautología, contradicción, contingencia, equivalencia lógica y predicado solo tienen el SWEBOK como fuente; Gallier 2008 no trata la semántica de valores de verdad. Falta una segunda fuente A o B para subir el nodo a verificado."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 17, secc. 2 (Técnicas de demostración)"
+  },
+  {
+   "ref": "SRC:halpern-2001-logica",
+   "loc": "secc. 3 (Logic as a Database Query Language)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con el SWEBOK (cap. 17, secc. 1) y Halpern et al. 2001 (secc. 1, 3 y 6). Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 18 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 16 respaldadas, 2 parciales. Se reescriben a11 (la comparación con los lenguajes por bloques se atribuye al SWEBOK sin corregir su redacción) y a13 (se recupera «en cierto sentido» y «aborda»). a18 se ajusta a «enunciado matemático», como dice la fuente. Las tres vuelven a verificación."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 3 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Segunda verificación: a13 y a18 respaldadas; a11 sigue parcial. Se quita de a11 la comparación con los lenguajes estructurados en bloques, cuya redacción en la guía es confusa, y vuelve a verificación."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Tercera verificación: a11 respaldada. Las 18 afirmaciones están respaldadas. Estado fuente-unica: las definiciones centrales solo tienen el SWEBOK como fuente; Halpern et al. respalda las aplicaciones (bases de datos, verificación formal, indecidibilidad)."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Se reescribe «dónde falla» de la analogía: la versión anterior afirmaba que el valor de verdad de una proposición no cambia con el tiempo, cosa que ninguna afirmación respalda (verificación de prosa)."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Segunda fuente para las definiciones: Gallier 2008 (versión de autor, nivel A). a5, a9 y a11 se reducen al núcleo que respaldan el SWEBOK y Gallier, y los detalles que solo da el SWEBOK pasan a a19, a21 y a22; a20 (leyes de De Morgan) es nueva, con las dos fuentes. Pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 7 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente de a5, a9, a11 y a19 a a22: todas respaldadas. El estado sigue en fuente-unica: los operadores, las leyes de De Morgan, los cuantificadores y las variables libres y ligadas ya tienen dos fuentes, pero la proposición, la tabla de verdad, la tautología, la equivalencia lógica y el predicado solo tienen el SWEBOK (Gallier deja fuera casi toda la semántica)."
+  }
+ ]
+}

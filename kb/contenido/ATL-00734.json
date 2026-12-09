@@ -1,0 +1,555 @@
+{
+ "id": "ATL:00734",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "Esta sección abarca los modos fundamentales de representar el conocimiento en inteligencia artificial (simbólico y lógico, subsimbólico aprendido y modelos gráficos) y los principios del razonamiento bajo incertidumbre: teoría de la probabilidad, regla del producto y de la suma, teorema de Bayes e inferencia bayesiana, independencia e independencia condicional (como Naive Bayes y redes bayesianas), modelos de Markov y toma de decisiones basada en utilidad y pérdida esperada.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "En el currículo CS2023, la unidad de representación fundamental del conocimiento y razonamiento (AI-KRR) distingue tres tipos principales de representación: las representaciones simbólicas y lógicas (incluida su creación a partir de un enunciado en lenguaje natural), las representaciones subsimbólicas aprendidas y los modelos gráficos, como Naive Bayes y las redes bayesianas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-KRR, p. 8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Types of representations: Symbolic, logical; Learned subsymbolic representations; Graphical models (e.g., naive Bayes, Bayesian network)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En el paradigma inspirado en la lógica descrito por LeCun, Bengio y Hinton, la única propiedad de una instancia de símbolo es ser idéntica o no idéntica a otras instancias, sin una estructura interna relevante para su uso, y para razonar con símbolos estos deben ligarse a variables en reglas de inferencia elegidas con cuidado.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "secc. Distributed representations and language processing, p. 441"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "an instance of a symbol is something for which the only property is that it is either identical or non-identical to other symbol instances",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Como ejemplo de representación simbólica, el sistema STRIPS describe un modelo del mundo mediante un conjunto de fórmulas bien formadas del cálculo de predicados de primer orden (incluidos hechos concretos y reglas generales) y expresa igualmente las metas como fórmulas bien formadas, como el enunciado de tarea «Get Boxes B and C to Location a» representado por AT(B, a) ∧ AT(C, a).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 2.1, pp. 191-192"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Goal statements are also represented by wffs. ... \"Get Boxes B and C to Location a\" ... AT(B, a) A AT(C, a).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "El aprendizaje de representaciones comprende métodos que permiten alimentar una máquina con datos en bruto y descubrir automáticamente las representaciones necesarias para detectar o clasificar patrones, evitando la ingeniería manual de extractores de características que exige un conocimiento considerable del dominio.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 436"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Representation learning is a set of methods that allows a machine to be fed with raw data and to automatically discover the representations needed",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Frente a los símbolos atómicos, las redes neuronales emplean grandes vectores de actividad, matrices de pesos y no linealidades escalares, y aprenden representaciones distribuidas (como vectores de palabras compuestos por características reales no mutuamente excluyentes) donde palabras semánticamente relacionadas quedan próximas en el espacio vectorial.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "secc. Distributed representations and language processing, p. 441"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Such representations are called distributed representations because their elements (the features) are not mutually exclusive",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "La teoría de la probabilidad proporciona un marco coherente para cuantificar y manipular la incertidumbre sobre variables aleatorias: por definición, toda probabilidad toma valores en [0, 1] y las probabilidades de un conjunto de eventos mutuamente excluyentes y exhaustivos suman 1 (en variables continuas, la densidad de probabilidad p(x) cumple p(x) ≥ 0 y su integral sobre todo el espacio vale 1).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.2 y 1.2.1, pp. 12-13, 18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "by definition, probabilities must lie in the interval [0, 1] ... mutually exclusive ... must sum to one",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según la presentación de Bishop, todo el aparato probabilístico se apoya en dos reglas fundamentales: la regla de la suma, p(X) = ∑_Y p(X, Y) (o integral en variables continuas), que obtiene la probabilidad marginal al eliminar otras variables, y la regla del producto, p(X, Y) = p(Y | X)p(X), que relaciona la probabilidad conjunta con la condicional.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.2 y 1.2.1, pp. 14-15, 19 (ec. 1.10-1.11 y 1.31-1.32)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "sum rule p(X)=sum_Y p(X,Y) (1.10); product rule p(X,Y)=p(Y|X)p(X). (1.11)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Dos variables aleatorias X e Y son independientes cuando su distribución conjunta se factoriza en el producto de sus marginales, p(X, Y) = p(X)p(Y); por la regla del producto, esto equivale a que la distribución condicional de Y dado X no dependa de X, es decir, p(Y | X) = p(Y).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.2, p. 17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "if the joint distribution of two variables factorizes into the product of the marginals ... X and Y are said to be independent.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "De la regla del producto y de la simetría p(X, Y) = p(Y, X) se obtiene el teorema de Bayes, p(Y | X) = p(X | Y)p(Y) / p(X), donde el denominador p(X) = ∑_Y p(X | Y)p(Y) actúa como constante de normalización para que las probabilidades condicionales sobre todos los valores de Y sumen 1.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.2, p. 15 (ec. 1.12 y 1.13)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "From the product rule, together with the symmetry property p(X,Y)=p(Y,X), we immediately obtain ... Bayes' theorem",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En la interpretación bayesiana, las probabilidades cuantifican grados de creencia o incertidumbre incluso para eventos no repetibles: dada una distribución a priori p(w) antes de observar los datos D y una función de verosimilitud p(D | w), el teorema de Bayes actualiza la incertidumbre a la distribución a posteriori p(w | D), proporcional a verosimilitud por a priori.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.2.3, pp. 21-22 (ec. 1.43 y 1.44)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We capture our assumptions about w, before observing the data, in the form of a prior probability distribution p(w).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Mientras el enfoque frecuentista estima parámetros fijos (por ejemplo, maximizando la verosimilitud), el enfoque bayesiano expresa la incertidumbre mediante una distribución sobre los parámetros; no obstante, existe controversia sobre la subjetividad de la distribución a priori, y Bishop advierte que una mala elección a priori puede dar resultados deficientes con alta confianza y que la inferencia bayesiana completa requiere marginar sobre todo el espacio de parámetros.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.2.3, pp. 22-23"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bayesian methods based on poor choices of prior can give poor results with high confidence.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En clasificación probabilística con K ≥ 2 clases, conocidas las probabilidades a priori de cada clase y las densidades condicionales de la entrada dada cada clase, el teorema de Bayes permite invertir el condicionamiento y calcular la probabilidad a posteriori de cada clase dividiendo el producto de su probabilidad a priori y su densidad condicional entre la suma de esos productos sobre las K clases.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.5.4, p. 43 (ec. 1.82 y 1.83)"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 4, secc. 4.4, pp. 146-147 (ec. 4.15)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "p(Ck|x)=p(x|Ck)p(Ck)/p(x) (1.82) ... p(x)=sum_k p(x|Ck)p(Ck). (1.83)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Cuando se conocen las probabilidades condicionales reales de las clases dada la entrada, la regla de decisión que minimiza la tasa de error de clasificación asigna cada observación a la clase con mayor probabilidad a posteriori.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.5.1, pp. 39-40 (ec. 1.78 y 1.79)"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 2, secc. 2.2.3, p. 35 (ec. 2.10); cap. 4, secc. 4.4, p. 147"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "each x should be assigned to the class having the largest posterior probability p(Ck|x).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Una variable aleatoria a es condicionalmente independiente de b dado c (notado a ⊥⊥ b | c) si p(a | b, c) = p(a | c) para todo valor posible de c, lo que equivale a que la distribución conjunta condicionada se factorice como p(a, b | c) = p(a | c)p(b | c).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.2, pp. 372-373 (ec. 8.20-8.22)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We say that a is conditionally independent of b given c. ... p(a, b|c)=p(a|c)p(b|c).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Una red bayesiana es un modelo gráfico dirigido representado por un grafo acíclico dirigido (DAG) cuyos nodos corresponden a variables aleatorias y cuyas flechas expresan relaciones probabilísticas, de modo que la distribución conjunta se factoriza como el producto de las distribuciones condicionales de cada nodo dados sus nodos padres: p(x) = ∏_k p(x_k | pa_k).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, intro y secc. 8.1, pp. 360-362 (ec. 8.5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The joint distribution defined by a graph is given by the product, over all of the nodes of the graph, of a conditional distribution for each node",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Para M variables discretas de K estados cada una, una distribución conjunta general requiere K^M − 1 parámetros (crecimiento exponencial en M), mientras que suprimir enlaces en un grafo dirigido reduce el número de parámetros (hasta M(K − 1) si todas son independientes, o crecimiento lineal en una cadena) a cambio de restringir la familia de distribuciones representables.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.1.3, pp. 367-368 (fig. 8.9 y 8.10)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "it is easily seen that the total number of parameters ... over M variables is K^M - 1 and therefore grows exponentially",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "El criterio de d-separación permite leer independencias condicionales directamente en un grafo dirigido examinando todas las rutas entre conjuntos de nodos A y B dado C: los nodos cola-cola y cabeza-cola bloquean una ruta cuando están en C, mientras que un nodo cabeza-cabeza la bloquea solo cuando ni él ni ninguno de sus descendientes pertenecen a C, produciendo al observarse el fenómeno de explicación alternativa (explaining away) entre causas independientes.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.2.1 y 8.2.2, pp. 374-379"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A path is blocked if ... head-to-tail or tail-to-tail at the node, and the node is in the set C, or ... head-to-head ... neither the node, nor any of its descendants, is in the set C",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "El clasificador Naive Bayes asume que, condicionadas a la clase, todas las variables de entrada (o predictores) son independientes entre sí, por lo que la densidad condicional dentro de cada clase se factoriza como el producto de las distribuciones unidimensionales de cada variable.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 4, secc. 4.2.3, p. 202 (ec. 4.81); cap. 8, secc. 8.2.2, p. 380"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 4, secc. 4.4.4, pp. 158-159 (ec. 4.29 y 4.30)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The key assumption of the naive Bayes model is that, conditioned on the class z, the distributions of the input variables x1,...,xD are independent.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Según Bishop, el supuesto de independencia condicional de Naive Bayes es útil cuando la dimensionalidad del espacio de entrada es alta y cuando hay variables discretas y continuas; incluso si el supuesto no se cumple con exactitud, el modelo puede dar buen rendimiento de clasificación porque las fronteras de decisión pueden ser insensibles a ciertos detalles de las densidades condicionales.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.2.2, p. 381"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "even if this assumption is not precisely satisfied, the model may still give good classification performance in practice because the decision boundaries can be insensitive",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Según James et al., en la mayoría de los entornos no se espera que los predictores sean realmente independientes dentro de cada clase, pero el supuesto de Naive Bayes introduce algo de sesgo para reducir la varianza y suele dar resultados bastante decentes, especialmente cuando el tamaño muestral n no es suficientemente grande frente al número de predictores p para estimar la distribución conjunta.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 4, secc. 4.4.4, pp. 158-159"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the naive Bayes assumption introduces some bias, but reduces variance, leading to a classifier that works quite well in practice",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Cuando las variables cuantitativas dentro de cada clase se modelan mediante distribuciones gaussianas bajo el supuesto Naive Bayes, la independencia condicional implica que la matriz de covarianza específica de cada clase es diagonal.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.2.2, p. 381"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 4, secc. 4.4.4, p. 159"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the naive Bayes assumption then implies that the covariance matrix for each Gaussian is diagonal",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Según la propiedad de Markov en un modelo de primer orden, el estado u observación siguiente depende únicamente del estado u observación inmediatamente actual y es condicionalmente independiente de los estados u observaciones anteriores dado el presente.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 13, secc. 13.1, pp. 607-608 (ec. 13.2 y 13.3)"
+    },
+    {
+     "ref": "SRC:arulkumaran-2017-drl",
+     "loc": "secc. II-A, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the future is conditionally independent of the past given the present state",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "En una cadena de Markov de orden M sobre variables discretas, extender la dependencia a las M observaciones previas hace que el número de parámetros en tablas condicionales crezca exponencialmente con M; para evitar esta limitación sin quedar restringido a un orden fijo, los modelos de espacio de estados introducen variables latentes z_n que forman una cadena de Markov (z_{n+1} ⊥⊥ z_{n−1} | z_n) y generan cada observación x_n, dando lugar a modelos ocultos de Markov (HMM) si las variables latentes son discretas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 13, secc. 13.1, pp. 608-610 (ec. 13.4-13.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "it is the latent variables that form a Markov chain ... zn+1 independent of zn-1 given zn ... hidden Markov model, or HMM",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Según Bishop, al combinar la teoría de la probabilidad con la teoría de la decisión es posible tomar decisiones óptimas en situaciones con incertidumbre, ya sea minimizando una función de pérdida o, de forma equivalente, maximizando una función de utilidad definida como el negativo de la pérdida.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.5 y 1.5.2, pp. 38, 41"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Note that some authors consider instead a utility function ... equivalent concepts if we take the utility to be simply the negative of the loss",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Según Browne et al., la teoría de la decisión combina la teoría de la probabilidad con la teoría de la utilidad para ofrecer un marco formal y completo para las decisiones tomadas bajo incertidumbre.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.1, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Decision theory combines probability theory with utility theory to provide a formal and complete framework for decisions made under uncertainty",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Cuando distintos errores de decisión tienen consecuencias desiguales, se introduce una matriz de pérdida L_{kj} que mide la pérdida de asignar la clase C_j cuando la clase real es C_k (concepto equivalente al negativo de una función de utilidad que se busca maximizar), y la regla óptima asigna cada entrada x a la clase j que minimiza la pérdida esperada ∑_k L_{kj} p(C_k | x).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.5.2, pp. 41-42 (ec. 1.80 y 1.81)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the decision rule that minimizes the expected loss ... assigns each new x to the class j for which sum_k Lkj p(Ck|x) is a minimum.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "En regiones de incertidumbre donde la mayor probabilidad a posteriori p(C_k | x) no supera un umbral θ, la teoría de la decisión admite una opción de rechazo para evitar decisiones automáticas en casos ambiguos (por ejemplo, dejando la decisión a un experto humano).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.5.3, p. 42"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "rejecting those inputs x for which the largest of the posterior probabilities p(Ck|x) is less than or equal to θ.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una red bayesiana se parece a un mapa de causas y pistas en un taller mecánico: la batería y el depósito de combustible son piezas separadas, pero si el indicador eléctrico marca vacío, la pista conecta ambas causas; si al revisar la batería descubres que está descargada, la explicación alternativa reduce tu sospecha de que el depósito esté vacío.",
+  "donde_falla": "En un taller real hay detalles físicos continuos e imprevistos fuera del diagrama; en una red bayesiana, en cambio, las relaciones de dependencia quedan fijadas por un grafo acíclico dirigido y por las probabilidades condicionales asignadas a cada nodo dados sus padres."
+ },
+ "para_pensar": [
+  "En un sistema de diagnóstico médico o de detección de fraude, ¿por qué cambiar la matriz de pérdidas (o el umbral de la opción de rechazo) modifica la decisión óptima aunque las probabilidades a posteriori no hayan cambiado?"
+ ],
+ "mirada_critica": "Interpretación: el contraste entre representaciones simbólicas y subsimbólicas aprendidas en AI-KRR parece responder a qué tipo de problema domina en cada dominio. En planificación lógica como STRIPS, los hechos se expresan como fórmulas explícitas sobre objetos discretos; en percepción o lenguaje natural a gran escala, el paradigma subsimbólico evita diseñar extractores manuales aprendiendo representaciones distribuidas desde datos en bruto. Mientras tanto, los modelos gráficos probabilísticos ofrecen un puente explícito entre estructura e incertidumbre al hacer legibles las independencias condicionales sobre un grafo.",
+ "vacios": [
+  "La codificación formal de enunciados en lenguaje natural a representaciones simbólicas solo cuenta con un ejemplo ilustrativo de planificación en SRC:fikes-1971-strips (además de la especificación curricular de SRC:cs2023-ia), sin un manual general de lógica e ingeniería del conocimiento entre las fuentes admitidas.",
+  "Los axiomas básicos de probabilidad, las reglas de suma y producto, el criterio de d-separación, los modelos de espacio de estados y la opción de rechazo descansan principalmente en una sola fuente de nivel A (SRC:bishop-2006-prml), ya que Pearl (1986) quedó marcada como dudosa por timeout en el servidor de UCLA.",
+  "Los desarrollos avanzados de lógica de predicados, ontologías y web semántica pertenecen a la unidad separada AI-LRR (sección razonamiento-logico), y los algoritmos generales de inferencia exacta y aproximada en grafos pertenecen a AI-Probability (sección razonamiento-probabilistico)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 8, secc. 8.3-8.4, pp. 383-418 (campos aleatorios de Markov e inferencia en modelos gráficos)"
+  },
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 13, secc. 13.2, pp. 610-634 (modelos ocultos de Markov y algoritmo de Viterbi)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada para la sección representacion-del-conocimiento (AI-KRR) con CS2023 (pp. 8-9), Bishop 2006 (PRML), James et al. 2023 (ISLP), LeCun et al. 2015, Fikes y Nilsson 1971 (STRIPS), Arulkumaran et al. 2017 y Browne et al. 2012 (MCTS). 25 afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Correcciones tras autoverificación independiente (21 respaldadas, 4 parciales, 0 no respaldadas): ajustadas a3 (STRIPS sin traducción automática desde lenguaje natural) y a13 (eliminada la etiqueta clasificador de Bayes en la afirmación conjunta); divididas a19 y a23 en afirmaciones de fuente única atribuidas (a19-a20 y a24-a25); ajustado el estatus de a21 (antes a20) a Consenso de manuales. Total 27 afirmaciones pendientes de re-verificación."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 27 afirmaciones."
+  }
+ ]
+}

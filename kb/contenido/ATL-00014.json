@@ -1,0 +1,108 @@
+{
+ "id": "ATL:00014",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "La seguridad se ha vuelto una preocupación central por el posible mal uso y la creciente actividad maliciosa. Además de la corrección y la fiabilidad, quien desarrolla debe atender la seguridad, tanto al construir como al mantener el software. Las vulnerabilidades son errores que un atacante puede explotar, y también llegan a través de componentes de terceros.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Además de la corrección y la fiabilidad, quienes desarrollan software deben atender su seguridad, debido al posible mal uso y a la creciente actividad maliciosa contra los sistemas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 13, introducción, p. 13-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "because of potential misuse and increasing malicious activity... In addition to the usual correctness and reliability concerns, software developers must pay attention to the security",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "El desarrollo seguro incorpora la seguridad siguiendo reglas y prácticas establecidas o recomendadas; el mantenimiento seguro evita introducir problemas al mantener y permite gestionar las vulnerabilidades durante el ciclo de vida.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 13, introducción, p. 13-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "builds security by following a set of established and/or recommended rules and practices... ensuring that no security problems are introduced during software maintenance",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Una vulnerabilidad es un error que un atacante puede explotar.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 13, introducción, p. 13-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "identified vulnerabilities, which are errors that attackers can exploit",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Las vulnerabilidades no solo se introducen durante el desarrollo: también llegan a través de componentes de terceros, como bibliotecas, productos comerciales (COTS) o el sistema operativo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 13, introducción, p. 13-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Security vulnerabilities are not only introduced at the development, but also by third party components such as libraries, COTS, or OS",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "La seguridad del software se parece a la de un edificio: no basta con que las puertas abran y cierren bien (corrección); hay que pensar en quién podría intentar entrar sin permiso y cómo.",
+  "donde_falla": "Las cerraduras de un edificio se compran hechas y se confía en el fabricante. En software también se usan componentes de terceros, pero sus vulnerabilidades pasan a ser las tuyas: no basta con confiar, hay que gestionarlas durante todo el ciclo de vida."
+ },
+ "para_pensar": [
+  "¿En qué se diferencia un error que hace fallar un programa de un error que un atacante puede explotar? ¿Todo defecto es una vulnerabilidad?",
+  "Si tu aplicación usa veinte bibliotecas externas, ¿de quién es la responsabilidad de su seguridad?"
+ ],
+ "mirada_critica": "Es un área nueva en la versión 4 de la guía. La definición de vulnerabilidad como \"error explotable\" es útil, pero deja abierta una pregunta: un sistema puede ser vulnerable por un diseño correcto pero ingenuo, sin que haya un \"error\" en el sentido habitual.",
+ "vacios": [
+  "Pendiente: requisitos de seguridad, modelado de amenazas y pruebas de seguridad (secc. 3 y 4), contrastado con un manual de seguridad del software."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 13, secc. 1 (Fundamentos de la seguridad del software)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 13 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  }
+ ]
+}

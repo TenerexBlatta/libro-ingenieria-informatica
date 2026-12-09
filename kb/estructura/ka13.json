@@ -1,0 +1,370 @@
+{
+ "area": "ATL:00014",
+ "nodos": [
+  {
+   "id": "ATL:00014",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 13,
+   "titulo": {
+    "en": "Software Security",
+    "es": "Seguridad del software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13",
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00475",
+   "tipo": "tema",
+   "padre": "ATL:00014",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Security Fundamentals",
+    "es": "Fundamentos de la seguridad del software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00476",
+   "tipo": "subtema",
+   "padre": "ATL:00475",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Security",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00477",
+   "tipo": "subtema",
+   "padre": "ATL:00475",
+   "orden": 2,
+   "titulo": {
+    "en": "Information Security",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00478",
+   "tipo": "subtema",
+   "padre": "ATL:00475",
+   "orden": 3,
+   "titulo": {
+    "en": "Cybersecurity",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00479",
+   "tipo": "tema",
+   "padre": "ATL:00014",
+   "orden": 2,
+   "titulo": {
+    "en": "Security Management and Organization",
+    "es": "Gestión y organización de la seguridad"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00480",
+   "tipo": "subtema",
+   "padre": "ATL:00479",
+   "orden": 1,
+   "titulo": {
+    "en": "Capability Maturity Model",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00481",
+   "tipo": "subtema",
+   "padre": "ATL:00479",
+   "orden": 2,
+   "titulo": {
+    "en": "Information Security Management System",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00482",
+   "tipo": "subtema",
+   "padre": "ATL:00479",
+   "orden": 3,
+   "titulo": {
+    "en": "Agile Practice for Software Security",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00483",
+   "tipo": "tema",
+   "padre": "ATL:00014",
+   "orden": 3,
+   "titulo": {
+    "en": "Software Security Engineering and Processes",
+    "es": "Ingeniería y procesos de seguridad"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00484",
+   "tipo": "subtema",
+   "padre": "ATL:00483",
+   "orden": 1,
+   "titulo": {
+    "en": "Security Engineering and Secure Development Life Cycle (SDLC)",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00485",
+   "tipo": "subtema",
+   "padre": "ATL:00483",
+   "orden": 2,
+   "titulo": {
+    "en": "Common Criteria for Information Technology Security Evaluation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00486",
+   "tipo": "tema",
+   "padre": "ATL:00014",
+   "orden": 4,
+   "titulo": {
+    "en": "Security Engineering for Software Systems",
+    "es": "Ingeniería de seguridad para sistemas de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00487",
+   "tipo": "subtema",
+   "padre": "ATL:00486",
+   "orden": 1,
+   "titulo": {
+    "en": "Security Requirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00488",
+   "tipo": "subtema",
+   "padre": "ATL:00486",
+   "orden": 2,
+   "titulo": {
+    "en": "Security Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00489",
+   "tipo": "subtema",
+   "padre": "ATL:00486",
+   "orden": 3,
+   "titulo": {
+    "en": "Security Patterns",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 4.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00490",
+   "tipo": "subtema",
+   "padre": "ATL:00486",
+   "orden": 4,
+   "titulo": {
+    "en": "Construction for Security",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 4.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00491",
+   "tipo": "subtema",
+   "padre": "ATL:00486",
+   "orden": 5,
+   "titulo": {
+    "en": "Security Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 4.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00492",
+   "tipo": "subtema",
+   "padre": "ATL:00486",
+   "orden": 6,
+   "titulo": {
+    "en": "Vulnerability Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 4.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00493",
+   "tipo": "tema",
+   "padre": "ATL:00014",
+   "orden": 5,
+   "titulo": {
+    "en": "Software Security Tools",
+    "es": "Herramientas de seguridad"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00494",
+   "tipo": "subtema",
+   "padre": "ATL:00493",
+   "orden": 1,
+   "titulo": {
+    "en": "Security Vulnerability Checking Tools",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 5.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00495",
+   "tipo": "subtema",
+   "padre": "ATL:00493",
+   "orden": 2,
+   "titulo": {
+    "en": "Penetration Testing Tools",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 5.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00496",
+   "tipo": "tema",
+   "padre": "ATL:00014",
+   "orden": 6,
+   "titulo": {
+    "en": "Domain-Specific Software Security",
+    "es": "Seguridad específica de dominio"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00497",
+   "tipo": "subtema",
+   "padre": "ATL:00496",
+   "orden": 1,
+   "titulo": {
+    "en": "Security for Container and Cloud",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 6.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00498",
+   "tipo": "subtema",
+   "padre": "ATL:00496",
+   "orden": 2,
+   "titulo": {
+    "en": "Security for IoT Software",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 6.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00499",
+   "tipo": "subtema",
+   "padre": "ATL:00496",
+   "orden": 3,
+   "titulo": {
+    "en": "Security for Machine Learning-Based Application",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 13, secc. 6.3",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

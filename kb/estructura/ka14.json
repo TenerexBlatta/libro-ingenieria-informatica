@@ -1,0 +1,496 @@
+{
+ "area": "ATL:00015",
+ "nodos": [
+  {
+   "id": "ATL:00015",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 14,
+   "titulo": {
+    "en": "Software Engineering Professional Practice",
+    "es": "Práctica profesional"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14",
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00500",
+   "tipo": "tema",
+   "padre": "ATL:00015",
+   "orden": 1,
+   "titulo": {
+    "en": "Professionalism",
+    "es": "Profesionalismo"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00501",
+   "tipo": "subtema",
+   "padre": "ATL:00500",
+   "orden": 1,
+   "titulo": {
+    "en": "Accreditation, Certification and Qualification, and Licensing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00502",
+   "tipo": "subtema",
+   "padre": "ATL:00501",
+   "orden": 2,
+   "titulo": {
+    "en": "Accreditation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00503",
+   "tipo": "subtema",
+   "padre": "ATL:00501",
+   "orden": 3,
+   "titulo": {
+    "en": "Certification and Qualification",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00504",
+   "tipo": "subtema",
+   "padre": "ATL:00501",
+   "orden": 4,
+   "titulo": {
+    "en": "Licensing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00505",
+   "tipo": "subtema",
+   "padre": "ATL:00500",
+   "orden": 5,
+   "titulo": {
+    "en": "CodesofEthicsandProfessionalConduct",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00506",
+   "tipo": "subtema",
+   "padre": "ATL:00500",
+   "orden": 6,
+   "titulo": {
+    "en": "NatureandRoleofProfessionalSocieties",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00507",
+   "tipo": "subtema",
+   "padre": "ATL:00500",
+   "orden": 7,
+   "titulo": {
+    "en": "Nature and Role of Software Engineering Standards",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00508",
+   "tipo": "subtema",
+   "padre": "ATL:00500",
+   "orden": 8,
+   "titulo": {
+    "en": "EconomicImpactofSoftware",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00509",
+   "tipo": "subtema",
+   "padre": "ATL:00500",
+   "orden": 9,
+   "titulo": {
+    "en": "EmploymentContracts",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00510",
+   "tipo": "subtema",
+   "padre": "ATL:00500",
+   "orden": 10,
+   "titulo": {
+    "en": "Legal Issues",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00511",
+   "tipo": "subtema",
+   "padre": "ATL:00510",
+   "orden": 11,
+   "titulo": {
+    "en": "Standards",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.7.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00512",
+   "tipo": "subtema",
+   "padre": "ATL:00510",
+   "orden": 12,
+   "titulo": {
+    "en": "Trademarks",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.7.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00513",
+   "tipo": "subtema",
+   "padre": "ATL:00510",
+   "orden": 13,
+   "titulo": {
+    "en": "Patents",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.7.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00514",
+   "tipo": "subtema",
+   "padre": "ATL:00510",
+   "orden": 14,
+   "titulo": {
+    "en": "Copyrights",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.7.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00515",
+   "tipo": "subtema",
+   "padre": "ATL:00510",
+   "orden": 15,
+   "titulo": {
+    "en": "TradeSecrets",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.7.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00516",
+   "tipo": "subtema",
+   "padre": "ATL:00510",
+   "orden": 16,
+   "titulo": {
+    "en": "ProfessionalLiability",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.7.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00517",
+   "tipo": "subtema",
+   "padre": "ATL:00510",
+   "orden": 17,
+   "titulo": {
+    "en": "LegalRequirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.7.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00518",
+   "tipo": "subtema",
+   "padre": "ATL:00510",
+   "orden": 18,
+   "titulo": {
+    "en": "TradeCompliance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.7.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00519",
+   "tipo": "subtema",
+   "padre": "ATL:00510",
+   "orden": 19,
+   "titulo": {
+    "en": "Cybercrime",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.7.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00520",
+   "tipo": "subtema",
+   "padre": "ATL:00500",
+   "orden": 20,
+   "titulo": {
+    "en": "Documentation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00521",
+   "tipo": "subtema",
+   "padre": "ATL:00500",
+   "orden": 21,
+   "titulo": {
+    "en": "Trade-OffAnalysis",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 1.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00522",
+   "tipo": "tema",
+   "padre": "ATL:00015",
+   "orden": 2,
+   "titulo": {
+    "en": "Group Dynamics and Psychology",
+    "es": "Dinámica de grupos y psicología"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00523",
+   "tipo": "subtema",
+   "padre": "ATL:00522",
+   "orden": 1,
+   "titulo": {
+    "en": "DynamicsofWorkinginTeams/Groups",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00524",
+   "tipo": "subtema",
+   "padre": "ATL:00522",
+   "orden": 2,
+   "titulo": {
+    "en": "IndividualCognition",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00525",
+   "tipo": "subtema",
+   "padre": "ATL:00522",
+   "orden": 3,
+   "titulo": {
+    "en": "DealingwithProblemComplexity",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00526",
+   "tipo": "subtema",
+   "padre": "ATL:00522",
+   "orden": 4,
+   "titulo": {
+    "en": "InteractingwithStakeholders",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00527",
+   "tipo": "subtema",
+   "padre": "ATL:00522",
+   "orden": 5,
+   "titulo": {
+    "en": "DealingwithUncertaintyandAmbiguity",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 2.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00528",
+   "tipo": "subtema",
+   "padre": "ATL:00522",
+   "orden": 6,
+   "titulo": {
+    "en": "DealingwithEquity, Diversity, and Inclusivity",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 2.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00529",
+   "tipo": "tema",
+   "padre": "ATL:00015",
+   "orden": 3,
+   "titulo": {
+    "en": "Communication Skills",
+    "es": "Habilidades de comunicación"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00530",
+   "tipo": "subtema",
+   "padre": "ATL:00529",
+   "orden": 1,
+   "titulo": {
+    "en": "Reading,Understanding, andSummarizing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00531",
+   "tipo": "subtema",
+   "padre": "ATL:00529",
+   "orden": 2,
+   "titulo": {
+    "en": "Writing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00532",
+   "tipo": "subtema",
+   "padre": "ATL:00529",
+   "orden": 3,
+   "titulo": {
+    "en": "TeamandGroupCommunication",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00533",
+   "tipo": "subtema",
+   "padre": "ATL:00529",
+   "orden": 4,
+   "titulo": {
+    "en": "PresentationSkills",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 14, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

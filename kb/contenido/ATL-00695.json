@@ -1,0 +1,522 @@
+{
+ "id": "ATL:00695",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "El cálculo para ingeniería reúne, según el SWEBOK, los límites, la continuidad, la derivación, la integración, las funciones trascendentes y el cálculo vectorial. La sección del SWEBOK es muy breve; Marsden y Weinstein (1985) respaldan con más detalle la continuidad, el límite, la derivada y la integral, y su definición de límite difiere de la del SWEBOK.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según el SWEBOK, el cálculo es una rama de las matemáticas que trata del estudio de la transición continua, las derivadas y las integrales de funciones, con métodos basados originalmente en la suma de diferencias infinitesimales.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Calculus is a branch of mathematics that deals with study of continuous transition, derivatives and integrals of functions using methods originally based on the summation of infinitesimal differences.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según el SWEBOK, el cálculo para ingeniería se centra en aprender geometría analítica y vectores para aplicaciones de ingeniería.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Engineering Calculus focuses on learning analytical geometry and vectors for engineering applications.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "El SWEBOK enumera como contenido del cálculo para ingeniería los límites, la continuidad, la diferenciación, la integración, las funciones trascendentes y el cálculo vectorial.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Limits, Continuity, Differentiation, Integration, Transcendental functions, Vector calculus (lista tras Engineering Calculus includes the following)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según el SWEBOK, el cálculo vectorial trata de la diferenciación y la integración de campos vectoriales en el espacio euclídeo tridimensional.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Vector calculus deals with the differentiation and integration of vector fields in the three-dimensional Euclidean space.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "El SWEBOK recomienda que los ingenieros de software aprendan cálculo para ingeniería con casos de estudio.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software engineers are encouraged to learn Engineering Calculus with case studies.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según el SWEBOK, los conceptos del cálculo para ingeniería hacen falta para analizar y extrapolar datos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "These concepts are required for analyzing and extrapolating data.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según el SWEBOK, los límites son los bloques con los que se construye el cálculo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Limits are the building blocks of calculus.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En la presentación del SWEBOK, para una función f(x), el límite de la función en un punto a es el valor que la función alcanza en ese punto.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "For a function f(x), the limit of the function at a point a is the value the function achieves at that point.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Una función es continua en un intervalo si es continua en cada punto del intervalo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    },
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "secc. 3.1, p. 139"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: continuous on the interval [a, b] if it is continuous at each point in the interval. Marsden: continuous on a given interval if it is continuous at every point on that interval.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Junto a la definición de continuidad en un intervalo [a, b], el SWEBOK muestra la expresión lim_{x→a} f(x) = f(a).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A function is said to be Continuous on the interval [a, b]... lim f(x) = f(a) (simbolo de flecha perdido, legible por contexto)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según el SWEBOK, los dos elementos principales del cálculo son el cálculo diferencial y el cálculo integral.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The two major elements of calculus are differential calculus and integral calculus.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según el SWEBOK, el cálculo diferencial analiza la tasa de cambio de una magnitud en relación con la tasa de cambio de otra; geométricamente, es la pendiente de la recta tangente a la gráfica de la función.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "analyzes the rate of change of one quantity in relation to the rate of change of another. Geometrically, it is the slope of the line tangent",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según el SWEBOK, la tasa de cambio de y con respecto a x se expresa como dy/dx.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The rate of change of y with respect to x is expressed as dy/dx.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según el SWEBOK, el cálculo integral analiza conceptos como el área o el volumen encerrados por una función.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Integral calculus analyzes such concepts as the area or volume enclosed by a function.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según el SWEBOK, una función trascendente, a diferencia de una función algebraica, es una función analítica que no satisface una ecuación polinómica.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 12, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A transcendental function, in contrast to an algebraic function, is an analytic function that does not satisfy a polynomial equation.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según Marsden y Weinstein, si f(x) está definida para todo x cercano a x₀ (no necesariamente en x₀ mismo) y f(x) se aproxima a un número l cuando x se acerca a x₀, se dice que l es el límite de f(x) cuando x tiende a x₀, y se escribe lim_{x→x₀} f(x) = l.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "secc. 1.2, pp. 58-59"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Assume that f(x) is defined for all x near x0, but not necessarily at x = x0 itself... we say that l is the limit of f(x) as x approaches x0",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Marsden y Weinstein reconocen que esta definición de límite es demasiado vaga para quien quiera una definición sin fisuras, y remiten a la secc. 11.1 de su libro para verla.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "secc. 1.2, p. 59"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "one can still legitimately complain that the definition of limit... is too vague. Readers who wish to see an air-tight definition should now read... Section 11.1",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según Marsden y Weinstein, el límite de f(x) cuando x tiende a x₀ depende de los valores de f(x) para x cercano a x₀, pero no del valor para x igual a x₀: aunque f(x₀) esté definida, se puede cambiar arbitrariamente sin afectar al límite.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "secc. 1.2, p. 59"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "depends upon the values of f(x) for x near x0, but not for x equal to x0. Indeed, even if f(x0) is defined, it can be changed arbitrarily",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Marsden y Weinstein definen que una función f(x) es continua en x = x₀ si lim_{x→x₀} f(x) = f(x₀).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "secc. 1.2, p. 63"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A function f(x) is said to be continuous at x = x0 if lim f(x) = f(x0).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Marsden y Weinstein definen que f es derivable en x₀ cuando existe el límite del cociente incremental Δy/Δx cuando Δx tiende a 0, y llaman a ese límite la derivada de f en x₀, f′(x₀).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "secc. 1.3, p. 70"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we should look at the limit of Δy/Δx as Δx → 0... f is differentiable at x0 when the following limit exists... f'(x0) is then called the derivative",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Según Marsden y Weinstein, f′(x₀) es la pendiente de la recta tangente a la gráfica de f en x₀ y, si f(x) representa la distancia en función del tiempo, f′(x₀) es la velocidad instantánea en el instante x₀.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "secc. 1.3, p. 70"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "f'(x0) is the slope of the tangent line; moreover if f(x) represents distance as a function of time, f'(x0) is the instantaneous velocity at time x0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Según Marsden y Weinstein, dy/dx se lee «la derivada de y con respecto a x» y es solo una notación, sinónimo de f′(x), que no representa una división.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "secc. 1.3, p. 73"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "dy/dx is read 'the derivative of y with respect to x'... This is just a notation and does not represent division... as a synonym for f'(x)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Marsden y Weinstein presentan el cálculo diferencial como el que describe y analiza el cambio, e introducen la derivación como la operación para medir la tasa de cambio.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, p. 49"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Differential calculus describes and analyzes change... To measure the rate of change... we introduce... the operation of differentiation.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Según Marsden y Weinstein, la integración en cálculo es una operación sobre funciones que da una suma continua de todos los valores de una función en un intervalo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 4, p. 201"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Integration in calculus is an operation on functions, giving a 'continuous sum' of all the values of a function on an interval.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Marsden y Weinstein definen el área bajo la gráfica de una función f en un intervalo [a, b], suponiendo f(x) ≥ 0 en [a, b], como el área de la región del plano encerrada por la gráfica y = f(x), el eje x y las rectas verticales x = a y x = b.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "secc. 4.2, p. 208"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The area under the graph of a function f on an interval [a,b] is defined to be the area of the region in the plane enclosed by the graph y = f(x), the x axis, and the vertical lines",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Según Marsden y Weinstein, el teorema fundamental del cálculo tiene dos versiones: integrar la derivada de F da el cambio de F, es decir, ∫ₐᵇ F′(x) dx = F(b) − F(a); y derivar la integral de f con respecto al límite superior da f.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "secc. 4.5, p. 237"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Integrating the derivative of F gives the change in F... Differentiating the integral of f with respect to the upper limit gives f.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Derivar e integrar se parecen a mirar una carretera de dos maneras: fijarse en cuánto sube en un punto concreto, o ir sumando lo que sube a lo largo de todo el tramo.",
+  "donde_falla": "La carretera es un objeto físico; Marsden y Weinstein definen la derivada mediante un límite y la integración como una operación sobre funciones, y la imagen no recoge esas definiciones."
+ },
+ "para_pensar": [
+  "El SWEBOK dice que el límite de f en un punto es el valor que la función alcanza en ese punto, y Marsden y Weinstein dicen que el límite no depende del valor en x₀. ¿Qué función bastaría para decidir cuál de las dos frases describe mejor un límite?"
+ ],
+ "mirada_critica": "Interpretación: una lectura posible es que la definición de límite del SWEBOK sea una simplificación poco precisa. Según Marsden y Weinstein, el límite depende de los valores de la función cerca de x₀ y no del valor en x₀, y definen la continuidad exigiendo que el límite coincida con f(x₀); el propio SWEBOK muestra esa expresión lim f(x) = f(a) junto a la continuidad, lo que parece poco natural si el límite fuera ya el valor en a. Quizá el SWEBOK la use como idea intuitiva para un lector sin formación previa, pero las fuentes leídas no lo dicen.",
+ "vacios": [
+  "La sección 12 del SWEBOK ocupa menos de una página y no lista referencia propia; las funciones trascendentes, el cálculo vectorial, los casos de estudio y el uso para analizar y extrapolar datos solo tienen el SWEBOK como fuente.",
+  "Calculus III de Marsden y Weinstein, que trata el cálculo vectorial, no tiene capa de texto en la copia de CaltechAUTHORS y no se pudo usar.",
+  "La capa de texto de Calculus I es un OCR con erratas y pierde varias fórmulas (por ejemplo la definición formal de derivada); las afirmaciones se apoyan en el texto en prosa que las acompaña.",
+  "No se trató la definición ε-δ de límite (Calculus II, secc. 11.1), la regla de la cadena ni la integral definida de Riemann."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:marsden-1985-calculo",
+   "loc": "Calculus I, secc. 4.3 (la definición de integral)"
+  },
+  {
+   "ref": "SRC:marsden-1985-calculo",
+   "loc": "Calculus II, secc. 11.1 (la definición rigurosa de límite, a la que remite la secc. 1.2)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con el SWEBOK (cap. 17, secc. 12) y Marsden y Weinstein 1985, Calculus I, copia de CaltechAUTHORS. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 26 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 26 respaldadas. Queda en fuente-unica: funciones trascendentes y cálculo vectorial solo tienen el SWEBOK. La copia de Marsden y Weinstein (versión publicada alojada por Caltech con permiso de Springer) se admite por analogía con la excepción de versiones de autor, pendiente de confirmación del usuario."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "El usuario confirma la admisión de Marsden y Weinstein (versión publicada alojada por Caltech con permiso de Springer)."
+  }
+ ]
+}

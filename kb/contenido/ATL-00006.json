@@ -1,0 +1,383 @@
+{
+ "id": "ATL:00006",
+ "estado": "verificado",
+ "actualizado": "2026-12-08",
+ "resumen": "Probar es validar dinámicamente que un sistema bajo prueba produce los comportamientos esperados sobre un conjunto finito de casos de prueba, elegidos con criterio de entre un dominio de ejecución normalmente infinito. Cada palabra de esa definición señala un problema: qué se prueba, qué es un caso de prueba, por qué hay que ejecutarlo, por qué solo se prueba una parte y cómo se decide si el resultado es el esperado.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Las pruebas de software consisten en la validación dinámica de que un sistema bajo prueba (SUT) produce los comportamientos esperados sobre un conjunto finito de casos de prueba, seleccionados adecuadamente del dominio de ejecución, normalmente infinito.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 5, introducción, p. 5-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software testing consists of the dynamic validation that a system under test (SUT) provides expected behaviors on a finite set of test cases suitably selected from the usually infinite execution domain.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Un caso de prueba especifica todo lo necesario para ejecutarlo: valores de entrada, condiciones de ejecución y temporización, procedimiento y resultados esperados. Las entradas por sí solas no siempre bastan, porque el SUT puede reaccionar distinto a la misma entrada según su estado o su entorno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 5, introducción, p. 5-1 y 5-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A test case is the specification of all the entities that are essential for the execution, such as input values, execution and timing conditions, testing procedure",
+    "problema": "Veredicto respaldado; solo el estatus: es la definición de caso de prueba del glosario introductorio de SWEBOK, por lo que encaja mejor como Convención o estándar.",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Incluso en un sistema sencillo, ejecutar todos los casos posibles (prueba exhaustiva) podría llevar meses o años; por eso, en la práctica se prueba un subconjunto elegido según distintos criterios.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 5, introducción, p. 5-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Even in a simple SUT, executing all the possible test cases (i.e., exhaustive testing) could require months or years.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Distintos criterios de selección de casos de prueba pueden dar grados de efectividad muy diferentes.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 5, introducción, p. 5-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "software engineers must be aware that different selection criteria might yield vastly different degrees of effectiveness.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Contrastar lo observado con las necesidades del usuario se llama validación; contrastarlo con una especificación, verificación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 5, introducción, p. 5-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the observed behavior may be checked against user needs (commonly referred to as testing for validation), against a specification (testing for verification)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Las técnicas estáticas complementan las pruebas dinámicas; SWEBOK las trata en el área de Calidad.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 5, introducción, p. 5-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Static techniques complement dynamic testing, and they are covered in the Software Quality KA.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "El SWEBOK y Zhu, Hall y May recogen el aforismo de Dijkstra: las pruebas pueden mostrar la presencia de defectos, pero nunca su ausencia. El SWEBOK lo explica porque probarlo todo no es factible en software realista.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 5, secc. 1.2.8, p. 5-5"
+    },
+    {
+     "ref": "SRC:zhu-1997-adequacy",
+     "loc": "secc. 1 (introducción)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"the Dijkstra aphorism that 'program testing can be used to show the presence of bugs, but never to show their absence' [...] complete testing is not feasible in realistic software.\" Zhu et al., secc. 1: \"In 1972, Dijkstra claimed that 'program testing can be used to show the presence of bugs, but never their absence'\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según Böhme, un verificador formal que termina sin contraejemplo garantiza la ausencia de vulnerabilidades para todas las entradas, aunque solo respecto de la especificación dada, que puede ser incompleta. En cambio, que un fuzzer no exponga ninguna vulnerabilidad no significa que no exista.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bohme-2018-stads",
+     "loc": "secc. 1.1, apartado \"No formal guarantees\"; nota 11 y secc. 9.2.1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If a verifier terminates without a counter-example, it formally guarantees the absence of vulnerabilities for all inputs. [...] failing to expose a vulnerability does not mean that none exists.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Una prueba solo tiene sentido si se puede decidir si su resultado observado es correcto. El oráculo es el agente, humano o mecánico, que lo decide según los resultados esperados y emite un veredicto de \"pasa\" o \"falla\".",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 5, secc. 1.2.7, p. 5-4 y 5-5"
+    },
+    {
+     "ref": "SRC:bertolino-2007-fose",
+     "loc": "apartado \"Challenge: Test oracles\""
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a test is meaningful only if it is possible to decide its observed outcome. An oracle can be any human or mechanical agent that decides whether the SUT behaved correctly",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Decidir si el comportamiento observado ante una entrada es correcto se conoce como el problema del oráculo. Weyuker conjeturó que, en general, no existe un mecanismo capaz de decidirlo con exactitud.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:bohme-2018-stads",
+     "loc": "secc. 9.2.2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Weyuker [126] conjectures that, in general, there exists no mechanism that can accurately decide whether or not the program behavior for an input is correct",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Varios estudios empíricos recientes han encontrado que las métricas de cobertura de código (de sentencias, de ramas o MC/DC) son malos indicadores de la efectividad de una batería de pruebas cuando las pruebas se generan automáticamente.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:bohme-2018-stads",
+     "loc": "secc. 8.1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "many recent empirical studies found that such coverage metrics are in fact poor indicators of test suite effectiveness in the context of automated software test generation",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En la práctica, un conjunto de pruebas tiene que ser finito, porque la prueba debe completarse en un periodo de tiempo limitado. Un programa con bucles puede tener infinitos caminos distintos, y por eso exigir cubrirlos todos resulta demasiado fuerte para ser útil en la mayoría de los programas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:zhu-1997-adequacy",
+     "loc": "secc. 2.1.1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"it is too strong to be practically useful for most programs, because there can be an infinite number of different paths in a program with loops. [...] Therefore, a test set must be finite.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Un caso de prueba es una entrada con la que se ejecuta el programa bajo prueba, y un conjunto de pruebas es un conjunto de casos. Exigir que cada sentencia del programa se ejecute al menos una vez es un criterio de adecuación (cobertura de sentencias); el porcentaje de sentencias ejecutadas sirve como medida de adecuación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:zhu-1997-adequacy",
+     "loc": "secc. 1.1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A test case is an input on which the program under test is executed during testing. A test set is a set of test cases",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Seleccionar un conjunto finito de pruebas supone tomarlo como muestra representativa de muchas ejecuciones posibles. Los supuestos que justifican esa elección (hipótesis de prueba) suelen quedar implícitos, salvo en algunos enfoques formales, y Bertolino defiende que convendría hacerlos explícitos.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:bertolino-2007-fose",
+     "loc": "apartado \"Challenge: Explicit test hypotheses\""
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "With the exception of few formal test approaches, test hypotheses are usually left implicit, while it would be of utmost importance to make them explicit.",
+    "problema": "Veredicto respaldado; solo el estatus: Bertolino lo plantea como un reto de investigación abierto en su hoja de ruta, no como algo generalmente aceptado en manuales.",
+    "estatus_sugerido": "Disputado o abierto"
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según Bertolino (2007), las pruebas son un método de validación muy extendido en la industria, pero todavía en gran medida improvisado, caro y de efectividad impredecible.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:bertolino-2007-fose",
+     "loc": "resumen"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Testing, the subject of this paper, is a widespread validation approach in industry, but it is still largely ad hoc, expensive, and unpredictably effective.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Ya en 2000 se señaló que hacía falta más evidencia analítica, estadística o empírica sobre la efectividad de los criterios de selección para revelar fallos y sobre qué clases de fallos detecta cada uno; en 2007, Bertolino consideraba que ese reto seguía abierto.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:bertolino-2007-fose",
+     "loc": "apartado \"Challenge: Test effectiveness\""
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Fose2000 already signalled that additional research was needed to provide analytical, statistical, or empirical evidence of the effectiveness of the test-selection criteria [...] These challenges are still alive.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Probar software se parece al trabajo de quien inspecciona un puente antes de abrirlo: no puede hacer pasar todos los camiones posibles, así que elige cargas representativas y casos extremos y comprueba que el puente responde como se espera.",
+  "donde_falla": "El inspector cuenta con las leyes físicas del material para generalizar a partir de pocas cargas. En software, el mismo caso puede dar resultados distintos según el estado interno y el entorno del sistema, así que generalizar desde unas pocas pruebas es mucho más arriesgado y la selección de casos se vuelve un problema central."
+ },
+ "para_pensar": [
+  "Si toda tu batería de pruebas pasa, ¿qué has demostrado exactamente y qué no? Relaciónalo con la palabra \"finito\" de la definición.",
+  "Piensa en una calculadora. ¿Qué información, además de los números que tecleas, haría falta para especificar un caso de prueba completo?"
+ ],
+ "mirada_critica": "La definición dice \"seleccionados adecuadamente\", pero la guía admite que elegir el criterio es un problema complejo y que distintos criterios rinden de forma muy distinta. No existe un método universal; lo que hay son técnicas que se combinan. Una fuente independiente lleva la crítica más lejos: si las métricas de cobertura predicen mal la efectividad, alcanzar un porcentaje alto de cobertura no debería leerse como una medida de confianza. Interpretación: el límite de Dijkstra no hace inútiles las pruebas; cambia la pregunta de \"¿es correcto?\" a \"¿cuánto riesgo queda?\". STADS propone responderla con estadística, estimando el riesgo residual de que exista un fallo no descubierto, pero es una propuesta de investigación, no una práctica establecida en los manuales.",
+ "vacios": [
+  "Pendiente: niveles de prueba (secc. 2) y técnicas de caja negra y caja blanca (secc. 3).",
+  "La definición de pruebas (a1) es la convención de la guía y solo la respalda el SWEBOK; las otras fuentes apoyan sus piezas (muestra finita, oráculo), no su redacción."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 5, secc. 1 (Fundamentos) y secc. 3 (Técnicas)"
+  },
+  {
+   "ref": "SRC:zhu-1997-adequacy",
+   "loc": "secc. 1 (introducción y noción de adecuación); secc. 5 para comparar criterios"
+  },
+  {
+   "ref": "SRC:bertolino-2007-fose",
+   "loc": "completo: logros, retos y \"sueños\" de la investigación en pruebas"
+  },
+  {
+   "ref": "SRC:bohme-2018-stads",
+   "loc": "secc. 1 y 2.1, sobre el riesgo residual"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 5 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 6 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Añadidas a7-a10 (presencia y ausencia de defectos, oráculo, problema del oráculo, cobertura como indicador) con una segunda fuente independiente (Böhme 2018, ACM TOSEM). Mirada crítica y vacíos ampliados."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 10 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a9: retirada la cita al SWEBOK tras el veredicto \"parcial\"; queda respaldada solo por Böhme 2018."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Añadidas dos fuentes de nivel B (Zhu, Hall y May 1997; Bertolino 2007): nuevas a11-a15, y segundas fuentes en a7 y a8. Pendiente de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 15 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente: 13 respaldadas y 2 parciales. a7 se atribuye a Dijkstra y pierde la cita de Böhme, que pasa a a16; a11 recupera los matices de Zhu (\"puede\", \"la mayoría\"); a2 pasa a Convención o estándar y a13 a Disputado o abierto, como sugirió el verificador."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 3 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a16 reescrita con la salvedad de la especificación y verificada. Las 16 afirmaciones están respaldadas, con tres fuentes de nivel A o B (SWEBOK, Zhu, Hall y May, Bertolino): el nodo pasa a \"verificado\"."
+  }
+ ]
+}

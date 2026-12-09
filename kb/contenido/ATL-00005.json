@@ -1,0 +1,130 @@
+{
+ "id": "ATL:00005",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "La construcción es la creación detallada del software: codificar, verificar, hacer pruebas unitarias y de integración, y depurar. Está conectada con todas las áreas, pero sobre todo con el diseño, cuyo resultado utiliza, y con las pruebas, a las que alimenta. Es además la actividad que produce más elementos que hay que gestionar en un proyecto.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "La construcción de software es la creación y el mantenimiento detallados del software mediante codificación, verificación, pruebas unitarias, pruebas de integración y depuración.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 4, introducción, p. 4-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software construction refers to the detailed creation and maintenance of software through coding, verification, unit testing, integration testing and debugging",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Aunque está vinculada a todas las áreas, su vínculo más fuerte es con el diseño y las pruebas: utiliza el resultado del diseño y proporciona la entrada de las pruebas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 4, introducción, p. 4-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "most strongly linked to the Software Design and Software Testing KAs... The process uses the design output and provides an input to testing",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Las fronteras entre diseño, construcción y pruebas varían según el ciclo de vida del proyecto, y buena parte del diseño se realiza durante la construcción.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 4, introducción, p. 4-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Boundaries among design, construction and testing (if any) vary depending on the software life cycle processes... much design work is performed during construction",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "La construcción suele producir el mayor número de elementos de configuración de un proyecto (archivos fuente, documentación, casos de prueba), lo que la une estrechamente a la gestión de la configuración.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 4, introducción, p. 4-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "software construction typically produces the highest number of configuration items that need to be managed in a software project (e.g., source files, documentation, test cases)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Como requiere conocer algoritmos y prácticas de codificación, la construcción está muy relacionada con los Fundamentos de computación.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 4, introducción, p. 4-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "since software construction requires knowledge of algorithms and coding practices, this KA is closely related to the Computing Foundations KA",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Construir software se parece a escribir un libro técnico: redactas (codificar), relees cada párrafo (verificar), compruebas que cada capítulo se sostiene por sí solo (prueba unitaria), luego que los capítulos encajan entre sí (prueba de integración) y corriges las incoherencias que encuentras (depurar).",
+  "donde_falla": "Un lector humano tolera ambigüedades y rellena huecos. Según el área de Fundamentos matemáticos, solo se puede escribir código para algo que sigue una lógica bien entendida y sin ambigüedad: el computador no interpreta, ejecuta."
+ },
+ "para_pensar": [
+  "Si buena parte del diseño ocurre durante la construcción, ¿qué riesgo corre un proyecto que asigna diseñar y programar a personas que no se comunican?",
+  "¿Por qué crees que la construcción genera más elementos de configuración que cualquier otra actividad?"
+ ],
+ "mirada_critica": "La lista de vínculos (configuración, calidad, gestión, fundamentos) muestra que la construcción no es \"solo programar\". Aun así, la guía reconoce que las fronteras con diseño y pruebas dependen del ciclo de vida: esta área describe un conjunto de actividades, no un puesto de trabajo.",
+ "vacios": [
+  "Pendiente: minimizar la complejidad, anticipar el cambio y construir para verificar (secc. 1), contrastado con un manual de construcción de software."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 4, secc. 1 (Fundamentos de la construcción)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 4 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 5 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a4: localizador corregido a p. 4-2."
+  }
+ ]
+}

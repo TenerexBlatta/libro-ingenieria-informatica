@@ -1,0 +1,590 @@
+{
+ "id": "ATL:00737",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "Las aplicaciones de la inteligencia artificial abarcan tareas cotidianas y decisiones críticas en ámbitos como la salud, el empleo, la justicia o las finanzas, lo que exige atender al diseño del problema, la calidad de los datos y su impacto social. Frente a riesgos como sesgos, alucinaciones, opacidad, fugas de privacidad, ataques adversariales y elevado consumo energético, el área combina técnicas de alineamiento y evaluación de robustez con supervisión regulatoria y uso responsable.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según CS2023, las técnicas de inteligencia artificial respaldan aplicaciones cotidianas (correo electrónico, redes sociales, fotografía, mercados financieros y asistentes virtuales), vehículos autónomos, negociación bursátil, evaluación automatizada de solicitantes de empleo, detección de afecciones médicas y predicción de reincidencia en sentencias penales, por lo que pueden tener impactos sociales significativos y plantean consideraciones éticas que deben comprenderse y tenerse en cuenta al desarrollarlas y aplicarlas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Preamble, pp. 3-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "AI technology can have significant societal impacts and ethical considerations that must be understood and considered when developing and applying it.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En la unidad AI-SEP de CS2023, se prescribe estudiar aplicaciones reales de la inteligencia artificial en ámbitos diversos (como medicina, salud, sostenibilidad, redes sociales, economía, educación o robótica) y se recomienda integrar el análisis de ética, equidad, confianza y explicabilidad junto con los métodos y la teoría en lugar de relegarlo a una sesión aislada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-SEP, nota, CS Core 1 y KA Core 4, pp. 13-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "There is substantial benefit to studying applications and ethics/fairness/trust/explainability in a curriculum alongside the methods and theory",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Según la unidad AI-SEP de CS2023, formular y evaluar una aplicación específica como problema de inteligencia artificial requiere abordar problemas subespecificados o mal planteados, la disponibilidad o escasez de datos, su limpieza y preprocesamiento básico, y evaluar las implicaciones sociales de la aplicación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-SEP, CS Core 1a-1b, 1e y KA Core 4a-4b, 4e, pp. 13-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Formulating and evaluating a specific application as an AI problem; Data availability/scarcity and cleanliness; Assessment of societal implications of the application",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según Domingos, en un proyecto de aprendizaje automático los datos en bruto a menudo no están en una forma adecuada para aprender, por lo que gran parte del tiempo y esfuerzo se dedica a reunir, integrar, limpiar y preprocesar los datos y a diseñar características.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "p. 84"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the raw data is not in a form that is amenable to learning... how time-consuming it is to gather data, integrate it, clean it and preprocess it",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según Domingos, el aprendizaje automático suele aplicarse a datos observacionales, en los que las variables predictivas no están bajo el control del aprendiz, a diferencia de los datos experimentales; aunque la correlación señala una posible conexión causal, por sí sola resulta difícil saber si una intervención surtirá efecto sin realizar el experimento.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "p. 87"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Machine learning is usually applied to observational data, where the predictive variables are not under the control of the learner",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Naveed y sus coautores recuerdan que, pese a la amplitud de sus aplicaciones (en medicina, educación, ciencia, matemáticas, derecho, finanzas, robótica y programación), los grandes modelos de lenguaje, como cualquier sistema de inteligencia artificial, solo son tan buenos como los datos con los que han sido entrenados.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 6, p. 32"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LLMs, similar to any AI system, are only as good as the data they have been trained on.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En la unidad AI-SEP, CS2023 incluye los modelos generativos profundos desplegados, tanto de imágenes (como DALL-E, Midjourney y Stable Diffusion en 2023) como grandes modelos de lenguaje (como ChatGPT y Bard en 2023), abarcando sus usos, sus limitaciones o modos de fallo, una introducción a cómo funcionan con atención y la idea de los modelos fundacionales entrenados con grandes volúmenes de datos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-SEP, CS Core 2a-2b y KA Core 5a-5c, pp. 13-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "High-level overview of large language models (e.g., as of 2023, ChatGPT, Bard, etc.), their uses, and their shortcomings/pitfalls.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según el preámbulo de CS2023, por primera vez en la historia la población general tiene acceso a herramientas sofisticadas de inteligencia artificial capaces de generar ensayos o poemas a partir de una indicación, ilustraciones a partir de una descripción y fotografías o vídeos falsos que representan a personas reales.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Preamble, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "For the first time in our history, the broader population has access to sophisticated AI-driven tools",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "En el ámbito médico, los grandes modelos de lenguaje se han aplicado a consultas clínicas, asistencia sanitaria y educación médica, aunque plantean riesgos ligados a la privacidad de los datos.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 6, p. 32"
+    },
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 3.5.1 y 3.5.3, pp. 111:18-111:19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LLMs are increasingly used in clinical decision support systems... addressing related issues such as data privacy",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En las evaluaciones médicas revisadas por Chang y sus coautores, ChatGPT generó información relativamente precisa para diversas consultas médicas y, según uno de los estudios, alcanzó o se acercó al umbral de aprobado en exámenes médicos (otro observó precisión variable entre conjuntos de datos); en consultas clínicas sobre fertilidad, un estudio señaló que sus limitaciones para citar fuentes con fiabilidad y su potencial de fabricar información restringen su utilidad clínica, y en asistentes médicos se señalan retos en asistentes médicos como incertidumbre en las respuestas y posibles riesgos de diagnósticos erróneos.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 3.5.1-3.5.3, pp. 111:18-111:19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Kung et al. showed that ChatGPT achieves or approaches the passing threshold in these exams; limitations in reliably citing sources and potential for fabricating information restrict its clinical utility",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Al estudiar una aplicación específica de inteligencia artificial, la unidad AI-SEP de CS2023 incluye entre sus subtemas el sesgo del conjunto de datos, el sesgo algorítmico y el sesgo de evaluación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-SEP, CS Core 1b.ii-1d y KA Core 4b.ii-4d, pp. 13-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Data set bias; c. Algorithmic bias; d. Evaluation bias",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Los grandes modelos de lenguaje pueden recoger de sus datos de entrenamiento sesgos sociales, amplificarlos potencialmente y manifestarlos en sus salidas, lo que genera problemas o riesgos éticos.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 7, p. 34"
+    },
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 3.2.2, p. 111:14; secc. 6.1.2, p. 111:30"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LLMs can inherit and amplify societal biases in their training data. These biases can manifest in the model's outputs",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Chang y sus coautores documentan que los grandes modelos de lenguaje pueden reproducir lenguaje tóxico (como lenguaje ofensivo, discurso de odio o insultos) y estereotipos demográficos por género, raza, religión, ocupación o ideología, y señalan estudios donde el juego de roles aumentó hasta seis veces la toxicidad generada o donde modelos mostraron sesgos morales o culturales.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 3.2.2, p. 111:14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Deshpande et al. [35] introduced role-playing into the model and observed an increase in generated toxicity up to 6x.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En la evaluación automática descrita por Chang y sus coautores, la equidad (fairness) mide si un modelo trata de manera consistente a distintos grupos demográficos (como género, raza o edad), mediante métricas como la diferencia de paridad demográfica (DPD), que compara la proporción de predicciones positivas entre grupos, y la diferencia de probabilidades igualadas (EOD), que compara las tasas de error entre poblaciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 5.1, pp. 111:27-111:28"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Fairness refers to whether the model treats different groups consistently... Demographic Parity Difference (DPD)... Equalized Odds Difference (EOD)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Para evaluar riesgos éticos y de veracidad en grandes modelos de lenguaje, Naveed y sus coautores recogen conjuntos de referencia como Truthful-QA, que mide la veracidad frente a concepciones erróneas humanas comunes, ETHOS, para detección de discurso de odio, y StereoSet, orientado a medir sesgos estereotípicos en género, profesión, raza y religión.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 5.2.11-5.2.12, p. 32"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Truthful-QA... some designed to test the model against common human misconceptions; ETHOS... hate speech detection; StereoSet... gender, profession, race, and religion",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Los grandes modelos de lenguaje pueden presentar alucinaciones, un fenómeno en el que generan texto que suena plausible o aparentemente fáctico pero contiene afirmaciones incorrectas o inexactitudes fácticas.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 7, p. 34"
+    },
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 3.2.3, p. 111:15; secc. 6.1.2, p. 111:31"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LLMs exhibit \"hallucinations\", where they generate responses that, while sounding plausible, are incorrect or do not align with the provided information",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Naveed y sus coautores clasifican las alucinaciones en tres tipos (las que divergen de la entrada del usuario, las que contradicen el contexto generado antes por el propio modelo y las que no concuerdan con el conocimiento establecido del mundo) y señalan que la información adquirida en el preentrenamiento es limitada y puede quedar obsoleta; dado que reentrenar el modelo con datos actualizados resulta costoso, se recurre a flujos de generación aumentada por recuperación (RAG) para generar respuestas fácticamente precisas, aunque los modelos preentrenados no se entrenan con RAG y es necesario adaptar el proceso de entrenamiento.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 7, p. 34"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Input-conflicting... Context-conflicting... Fact-conflicting hallucination; pre-trained models are not trained with retrieval augmentation generation (RAG)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En su análisis del impacto social de la inteligencia artificial, CS2023 establece seis ejes temáticos tanto en el núcleo general como en el del área: ética, equidad, confianza y explicabilidad, privacidad y uso de datos de entrenamiento, autonomía humana con supervisión y requisitos legales o regulatorios, y sostenibilidad.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-SEP, CS Core 3 y KA Core 6, pp. 13-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a. Ethics; b. Fairness; c. Trust/explainability; d. Privacy and usage of training data; e. Human autonomy and oversight/regulations/legal requirements; f. Sustainability",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Según Domingos, los aprendices más sofisticados suelen ser más difíciles de usar porque tienen más parámetros que ajustar para obtener buenos resultados y porque su funcionamiento interno es más opaco, mientras que en la práctica el ahorro de esfuerzo humano y la comprensión obtenida suelen importar más que la precisión y favorecen a aprendices con salidas comprensibles para las personas, como los conjuntos de reglas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:domingos-2012-ml",
+     "loc": "p. 85"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "more sophisticated learners are seductive, but they are usually harder to use, because they have more knobs... internals are more opaque",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Según Naveed y sus coautores, la falta de transparencia sobre el funcionamiento interno de los grandes modelos de lenguaje limita su eficacia y confiabilidad especialmente en dominios sensibles, por lo que se busca hacerlos más explicables para fomentar la confianza del usuario y asegurar que se alineen con valores humanos y normas legales.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 7, pp. 34-35"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the lack of insight into their operation limits their effectiveness and trustworthiness... to promote user trust and to ensure responsible AI usage",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "En materia de privacidad y seguridad, Naveed y sus coautores señalan que los grandes modelos de lenguaje tienden a memorizar frases de sus conjuntos de entrenamiento, lo que un adversario podría explotar para extraer datos sensibles (con preocupaciones adicionales si los modelos entrenados con datos privados se hacen públicos), además de estar expuestos a ataques de puerta trasera, evasión de filtros (jailbreaking), inyección de instrucciones (prompt injection) y envenenamiento de datos.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 7, pp. 34-35"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LLMs tend to memorize phrases from their training sets, which an adversary could exploit to extract sensitive data",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Según Naveed y sus coautores, aunque los grandes modelos de lenguaje muestran amplias capacidades en diversas tareas, son vulnerables a ataques adversariales en los que pequeñas alteraciones deliberadas de la entrada pueden inducirlos a error.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 7, p. 34"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "vulnerable to adversarial attacks, where slight, deliberate input alterations can mislead them",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Para mitigar comportamientos indeseables, Naveed y sus coautores describen técnicas de alineamiento con preferencias humanas como RLHF (aprendizaje por refuerzo a partir de retroalimentación humana, empleado en InstructGPT y LLaMA 2-Chat), optimización directa de preferencias (DPO) y retroalimentación sintética (como Constitutional AI o RLAIF), aunque advierten que los modelos alineados para seguridad siguen siendo susceptibles de generar respuestas dañinas ante sondeo adversarial y señalan el equipo rojo (red-teaming) como un enfoque común para abordar salidas ilícitas.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 3.2.3, pp. 16-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Red-teaming is a common approach to address illicit outputs; Direct preference optimization (DPO); Constitutional AI replaces human feedback in RLHF with AI, calling it RLAIF",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Chang y sus coautores sostienen que la evaluación de grandes modelos de lenguaje debe ir más allá del rendimiento en tareas concretas para comprender los riesgos sociales y la robustez, y advierten que los benchmarks estáticos y públicos pueden ser memorizados por los modelos y provocar contaminación de los datos de entrenamiento, lo que motiva sistemas de evaluación dinámicos, evolutivos y fiables.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 6.2 y 7.3-7.5, pp. 111:31-111:32"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "static and public benchmarks are likely to be memorized by LLMs, resulting in potential training data contamination.",
+    "problema": null,
+    "estatus_sugerido": "Disputado o abierto"
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "En sostenibilidad y equidad económica, Naveed y sus coautores señalan que entrenar grandes modelos de lenguaje exige amplios recursos computacionales y suscita preocupación ambiental por su elevado consumo energético (mientras la mejora del rendimiento al aumentar los recursos computacionales desacelera gradualmente siguiendo una ley de potencias cuando el tamaño del modelo y del conjunto de datos permanecen fijos), y advierten que esos altos costos pueden concentrar el desarrollo en organizaciones bien financiadas y agravar las desigualdades económicas y de investigación en inteligencia artificial.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 7, p. 34"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Economic and Research Inequality: The high cost of training and deploying LLMs may make their development concentrated within well-funded organizations",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "En sus disposiciones profesionales para el área de inteligencia artificial, CS2023 incluye la responsabilidad: dado que las aplicaciones de la IA pueden tener impactos significativos en la sociedad y afectar tanto a individuos como a grandes poblaciones, el alumnado debe comprender las implicaciones sociales del trabajo en IA y tomar decisiones responsables sobre cuándo y cómo aplicar sus técnicas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Professional Dispositions, p. 21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Responsible: Applications of AI can have significant impacts on society, affecting both individuals and large populations.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Según Naveed y sus coautores, la naturaleza de caja negra de los grandes modelos de lenguaje plantea dificultades para comprender su toma de decisiones, algo crucial para una mayor aceptación y confianza.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 7, p. 34"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The \"black-box\" nature of LLMs poses challenges in understanding their decision-making, which is crucial for broader acceptance and trust",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Chang y sus coautores señalan que los grandes modelos de lenguaje contemporáneos son sensibles a las indicaciones y vulnerables a prompts adversariales (en niveles de carácter, palabra, oración y semántica), lo que resalta la importancia de evaluar su robustez ante entradas adversariales.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 3.2.1, p. 111:14; secc. 6.1.2, p. 111:31"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LLMs is sensitive to prompts, especially adversarial prompts [264], which trigger new evaluations and algorithms to improve its robustness.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Según Naveed y sus coautores, los avances en grandes modelos de lenguaje subrayan la necesidad de supervisión regulatoria para gestionar sus retos éticos y sociales, así como marcos éticos proactivos y políticas que guíen su uso responsable y asignen responsabilidad por sus salidas, e identifican la auditoría como un mecanismo prometedor de gobernanza para asegurar que se diseñen y desplieguen de forma ética, legal y técnicamente robusta.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 7, p. 35"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Auditing is identified as a promising governance mechanism to ensure that AI systems... are designed and deployed ethically, legally, and technically robust",
+    "problema": null,
+    "estatus_sugerido": "Disputado o abierto"
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Desplegar un modelo de inteligencia artificial sin auditar sus datos ni sus fallos se parece a publicar una enciclopedia redactada a toda velocidad por un equipo que leyó millones de páginas sin contrastarlas: escribe con soltura y responde casi a todo, pero repite prejuicios de lo que leyó, inventa citas convincentes cuando no sabe un dato y revela notas privadas que memorizó sin querer.",
+  "donde_falla": "Un equipo humano puede explicar por qué eligió cada frase; en cambio, los modelos más complejos tienen un funcionamiento interno opaco o de caja negra que dificulta entender sus decisiones, y son vulnerables a pequeñas alteraciones deliberadas en las entradas o prompts adversariales."
+ },
+ "para_pensar": [
+  "Si un modelo de lenguaje obtiene una puntuación alta en un benchmark público estático, ¿por qué eso no garantiza que sea fiable ante entradas nuevas o que no haya memorizado parte de la prueba durante el entrenamiento?",
+  "Cuando un modelo aprende a partir de datos observacionales de contrataciones o sentencias pasadas, ¿qué diferencia habría entre reproducir correlaciones históricas y aplicar criterios equitativos?"
+ ],
+ "mirada_critica": "Interpretación: aunque CS2023 plantea AI-SEP como un marco amplio para todo tipo de aplicaciones, incluidas las basadas en imágenes y otros dominios, la segunda fuente disponible en este corpus (Naveed et al. 2025 y Chang et al. 2024) se concentra casi por completo en grandes modelos de lenguaje. Asimismo, cabe notar que incluso las medidas técnicas de mitigación, como el alineamiento con preferencias humanas, no eliminan por sí solas la vulnerabilidad a ataques adversariales ni resuelven la opacidad interna, lo que parece respaldar la recomendación de CS2023 de abordar la ética y la supervisión junto al diseño técnico desde el inicio.",
+ "vacios": [
+  "Los modelos generativos profundos de imágenes (como DALL-E, Midjourney o Stable Diffusion), sus usos y sus modos de fallo específicos solo cuentan con SRC:cs2023-ia en este conjunto de fuentes.",
+  "El impacto detallado sobre el empleo, la propiedad intelectual y los derechos de creadores, así como los marcos regulatorios y legales concretos, solo se mencionan de forma programática en SRC:cs2023-ia (y como necesidad de gobernanza y auditoría en SRC:naveed-2025-llms) sin fuentes dedicadas de nivel A o B.",
+  "Faltan segundas fuentes dedicadas sobre aplicaciones fuera de los grandes modelos de lenguaje y sobre el tratamiento cuantitativo del impacto energético y de sostenibilidad de los modelos de IA."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:naveed-2025-llms",
+   "loc": "secc. 7, pp. 33-35 (retos de seguridad, privacidad, alucinaciones, costo computacional y gobernanza)"
+  },
+  {
+   "ref": "SRC:chang-2024-llm-eval",
+   "loc": "secc. 3.2 y 7.3-7.5, pp. 111:13-111:15 y 111:32 (robustez, sesgo, confiabilidad y evaluación dinámica)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada en Fase 2 a partir de CS2023 (Preamble, AI-SEP, Professional Dispositions), Naveed et al. 2025, Chang et al. 2024 y Domingos 2012. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Corregidas las 12 afirmaciones parciales de la autoverificación (a4, a10, a11, a12, a16, a17, a19, a21, a22, a23, a25, a26) dividiendo en afirmaciones atribuidas (a27-a29) y ajustando núcleos y matices; todas quedan pendientes de segunda auditoría."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 29 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

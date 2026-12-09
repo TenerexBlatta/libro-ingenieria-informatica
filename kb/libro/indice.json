@@ -1,0 +1,433 @@
+{
+ "naturaleza": "Propuesta editorial: el orden sigue los semestres de una malla de Ingeniería Informática; «antes» y «lleva a» no son prerrequisitos declarados por ninguna fuente.",
+ "partes": [
+  {
+   "clave": "matematicas",
+   "numero": "I",
+   "titulo": "Matemáticas",
+   "capitulos": [
+    {
+     "clave": "fundamentos-matematicos",
+     "numero": 1,
+     "titulo": "Fundamentos matemáticos",
+     "cubre": [
+      "ATL:00018"
+     ],
+     "antes": [],
+     "llevaA": [
+      "algebra-lineal",
+      "calculo",
+      "algoritmos"
+     ]
+    },
+    {
+     "clave": "algebra-lineal",
+     "numero": 2,
+     "titulo": "Álgebra lineal",
+     "cubre": [],
+     "antes": [
+      "fundamentos-matematicos"
+     ],
+     "llevaA": [
+      "optimizacion"
+     ]
+    },
+    {
+     "clave": "calculo",
+     "numero": 3,
+     "titulo": "Cálculo diferencial e integral",
+     "cubre": [],
+     "antes": [
+      "fundamentos-matematicos"
+     ],
+     "llevaA": [
+      "probabilidad-y-estadistica",
+      "optimizacion"
+     ]
+    },
+    {
+     "clave": "probabilidad-y-estadistica",
+     "numero": 4,
+     "titulo": "Probabilidad y estadística computacional",
+     "cubre": [],
+     "antes": [
+      "calculo"
+     ],
+     "llevaA": [
+      "inteligencia-artificial"
+     ]
+    },
+    {
+     "clave": "optimizacion",
+     "numero": 5,
+     "titulo": "Optimización",
+     "cubre": [],
+     "antes": [
+      "algebra-lineal",
+      "calculo"
+     ],
+     "llevaA": [
+      "inteligencia-artificial"
+     ]
+    }
+   ]
+  },
+  {
+   "clave": "programacion",
+   "numero": "II",
+   "titulo": "Programación y algoritmos",
+   "capitulos": [
+    {
+     "clave": "fundamentos-de-programacion",
+     "numero": 6,
+     "titulo": "Fundamentos de programación",
+     "cubre": [],
+     "antes": [],
+     "llevaA": [
+      "algoritmos",
+      "hardware"
+     ]
+    },
+    {
+     "clave": "algoritmos",
+     "numero": 7,
+     "titulo": "Algoritmos",
+     "cubre": [],
+     "antes": [
+      "fundamentos-de-programacion",
+      "fundamentos-matematicos"
+     ],
+     "llevaA": [
+      "estructuras-de-datos",
+      "inteligencia-artificial"
+     ]
+    },
+    {
+     "clave": "estructuras-de-datos",
+     "numero": 8,
+     "titulo": "Estructuras de datos",
+     "cubre": [],
+     "antes": [
+      "algoritmos"
+     ],
+     "llevaA": [
+      "programacion-avanzada",
+      "sistemas-operativos",
+      "bases-de-datos"
+     ]
+    },
+    {
+     "clave": "programacion-avanzada",
+     "numero": 9,
+     "titulo": "Programación avanzada",
+     "cubre": [],
+     "antes": [
+      "estructuras-de-datos"
+     ],
+     "llevaA": [
+      "panorama",
+      "construccion"
+     ]
+    }
+   ]
+  },
+  {
+   "clave": "maquina",
+   "numero": "III",
+   "titulo": "La máquina y los datos",
+   "capitulos": [
+    {
+     "clave": "hardware",
+     "numero": 10,
+     "titulo": "Hardware y arquitectura de computadores",
+     "cubre": [],
+     "antes": [
+      "fundamentos-de-programacion"
+     ],
+     "llevaA": [
+      "sistemas-operativos"
+     ]
+    },
+    {
+     "clave": "sistemas-operativos",
+     "numero": 11,
+     "titulo": "Sistemas operativos",
+     "cubre": [],
+     "antes": [
+      "hardware",
+      "estructuras-de-datos"
+     ],
+     "llevaA": [
+      "redes",
+      "ciberseguridad"
+     ]
+    },
+    {
+     "clave": "redes",
+     "numero": 12,
+     "titulo": "Redes de computadores",
+     "cubre": [],
+     "antes": [
+      "sistemas-operativos"
+     ],
+     "llevaA": [
+      "web-y-movil",
+      "ciberseguridad"
+     ]
+    },
+    {
+     "clave": "bases-de-datos",
+     "numero": 13,
+     "titulo": "Bases de datos",
+     "cubre": [],
+     "antes": [
+      "estructuras-de-datos"
+     ],
+     "llevaA": [
+      "web-y-movil"
+     ]
+    }
+   ]
+  },
+  {
+   "clave": "ia",
+   "numero": "IV",
+   "titulo": "Inteligencia artificial",
+   "capitulos": [
+    {
+     "clave": "inteligencia-artificial",
+     "numero": 14,
+     "titulo": "Inteligencia artificial",
+     "cubre": [
+      "ATL:00731"
+     ],
+     "antes": [
+      "probabilidad-y-estadistica",
+      "optimizacion",
+      "algoritmos"
+     ],
+     "llevaA": [
+      "tecnologias-emergentes"
+     ]
+    }
+   ]
+  },
+  {
+   "clave": "ingenieria-de-software",
+   "numero": "V",
+   "titulo": "Ingeniería de software",
+   "capitulos": [
+    {
+     "clave": "panorama",
+     "numero": 15,
+     "titulo": "Panorama de la ingeniería de software",
+     "cubre": [],
+     "antes": [
+      "programacion-avanzada"
+     ],
+     "llevaA": [
+      "requisitos",
+      "proceso-y-gestion",
+      "etica-y-legislacion"
+     ]
+    },
+    {
+     "clave": "requisitos",
+     "numero": 16,
+     "titulo": "Requisitos",
+     "cubre": [
+      "ATL:00002"
+     ],
+     "antes": [
+      "panorama"
+     ],
+     "llevaA": [
+      "modelamiento-y-diseno",
+      "pruebas",
+      "experiencia-de-usuario"
+     ]
+    },
+    {
+     "clave": "modelamiento-y-diseno",
+     "numero": 17,
+     "titulo": "Modelamiento y diseño",
+     "cubre": [
+      "ATL:00004",
+      "ATL:00012"
+     ],
+     "antes": [
+      "requisitos"
+     ],
+     "llevaA": [
+      "arquitectura",
+      "construccion"
+     ]
+    },
+    {
+     "clave": "arquitectura",
+     "numero": 18,
+     "titulo": "Arquitectura",
+     "cubre": [
+      "ATL:00003"
+     ],
+     "antes": [
+      "modelamiento-y-diseno"
+     ],
+     "llevaA": [
+      "web-y-movil"
+     ]
+    },
+    {
+     "clave": "construccion",
+     "numero": 19,
+     "titulo": "Construcción",
+     "cubre": [
+      "ATL:00005"
+     ],
+     "antes": [
+      "modelamiento-y-diseno",
+      "programacion-avanzada"
+     ],
+     "llevaA": [
+      "pruebas",
+      "configuracion-y-operaciones"
+     ]
+    },
+    {
+     "clave": "pruebas",
+     "numero": 20,
+     "titulo": "Pruebas",
+     "cubre": [
+      "ATL:00006"
+     ],
+     "antes": [
+      "construccion",
+      "requisitos"
+     ],
+     "llevaA": [
+      "calidad"
+     ]
+    },
+    {
+     "clave": "calidad",
+     "numero": 21,
+     "titulo": "Calidad",
+     "cubre": [
+      "ATL:00013"
+     ],
+     "antes": [
+      "pruebas"
+     ],
+     "llevaA": [
+      "mantenimiento"
+     ]
+    },
+    {
+     "clave": "mantenimiento",
+     "numero": 22,
+     "titulo": "Mantenimiento y evolución",
+     "cubre": [
+      "ATL:00008"
+     ],
+     "antes": [
+      "calidad"
+     ],
+     "llevaA": []
+    },
+    {
+     "clave": "configuracion-y-operaciones",
+     "numero": 23,
+     "titulo": "Configuración y operaciones",
+     "cubre": [
+      "ATL:00009",
+      "ATL:00007"
+     ],
+     "antes": [
+      "construccion"
+     ],
+     "llevaA": []
+    },
+    {
+     "clave": "proceso-y-gestion",
+     "numero": 24,
+     "titulo": "Proceso y gestión de proyectos",
+     "cubre": [
+      "ATL:00011",
+      "ATL:00010"
+     ],
+     "antes": [
+      "panorama"
+     ],
+     "llevaA": []
+    },
+    {
+     "clave": "web-y-movil",
+     "numero": 25,
+     "titulo": "Desarrollo web y móvil",
+     "cubre": [],
+     "antes": [
+      "redes",
+      "bases-de-datos",
+      "arquitectura"
+     ],
+     "llevaA": []
+    },
+    {
+     "clave": "experiencia-de-usuario",
+     "numero": 26,
+     "titulo": "Experiencia de usuario",
+     "cubre": [],
+     "antes": [
+      "requisitos"
+     ],
+     "llevaA": []
+    },
+    {
+     "clave": "ciberseguridad",
+     "numero": 27,
+     "titulo": "Ciberseguridad",
+     "cubre": [
+      "ATL:00014"
+     ],
+     "antes": [
+      "redes",
+      "sistemas-operativos"
+     ],
+     "llevaA": [
+      "tecnologias-emergentes"
+     ]
+    }
+   ]
+  },
+  {
+   "clave": "profesion",
+   "numero": "VI",
+   "titulo": "La profesión",
+   "capitulos": [
+    {
+     "clave": "etica-y-legislacion",
+     "numero": 28,
+     "titulo": "Ética y legislación",
+     "cubre": [
+      "ATL:00015"
+     ],
+     "antes": [
+      "panorama"
+     ],
+     "llevaA": []
+    },
+    {
+     "clave": "tecnologias-emergentes",
+     "numero": 29,
+     "titulo": "Tecnologías emergentes",
+     "cubre": [],
+     "antes": [
+      "inteligencia-artificial",
+      "ciberseguridad"
+     ],
+     "llevaA": []
+    }
+   ]
+  }
+ ]
+}

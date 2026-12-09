@@ -1,0 +1,10 @@
+node_modules/
+dist/
+nul
+.claude/
+.agents/
+.superpowers/
+# Archivos de trabajo locales (rutas de esta máquina y extractos de fuentes)
+verificacion/
+docs/antigravity/
+src/generado/

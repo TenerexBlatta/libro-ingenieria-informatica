@@ -1,0 +1,6 @@
+{
+ "prefijo": "ATL",
+ "siguiente": 745,
+ "retirados": [],
+ "nota": "Los IDs no se reutilizan nunca. Para un nodo nuevo usa \"siguiente\" y súmale uno. Si un nodo se elimina, su ID va a \"retirados\"."
+}

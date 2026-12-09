@@ -1,0 +1,456 @@
+{
+ "id": "ATL:00741",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "Un agente de IA es una entidad autónoma que percibe su entorno, toma decisiones y ejecuta acciones para alcanzar objetivos. La unidad AI-Agents de CS2023 abarca arquitecturas (reactivas, por capas y cognitivas), formalismos de racionalidad (teoría de la decisión, MDP y bandidos), agentes de software y aprendizaje, sistemas cognitivos (ACT-R, SOAR, ICARUS, FORR), sistemas multiagente e interacción humano-agente; las fuentes técnicas complementarias cubren aprendizaje por refuerzo (MDP, POMDP, bandidos y MARL) y agentes basados en LLM con memoria y herramientas.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según Naveed et al., los agentes de IA son entidades autónomas capaces de planificar, tomar decisiones y ejecutar acciones para alcanzar objetivos complejos; frente a los primeros agentes basados en reglas, diseñados para tareas estrechas y con capacidades limitadas (como Clippy o Deep Blue), los agentes impulsados por grandes modelos de lenguaje (LLM) aprovechan la capacidad de estos para responder a escenarios dinámicos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 3.5, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "AI agents are autonomous entities, capable of planning, decision-making, and performing actions to achieve complex goals. In the early days, AI agents were rule-based",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Mientras que la unidad introductoria de CS2023 menciona definiciones de agentes con ejemplos como reactivos y deliberativos, la unidad especializada AI-Agents abarca arquitecturas de agentes (como reactivas, por capas y cognitivas), teoría de agentes (incluidos formalismos matemáticos) y racionalidad junto con teoría de juegos (agentes basados en teoría de la decisión, procesos de decisión de Markov y algoritmos de bandidos), pidiendo caracterizar y contrastar las arquitecturas estándar.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Introduction, p. 5 (CS Core 2); AI-Agents, p. 17 (Non-core 1-3 y resultado de aprendizaje 1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "2. Definitions of agents with examples (e.g., reactive, deliberative) / 1. Characterize and contrast the standard agent architectures.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En el ámbito de los agentes de software, asistentes personales y acceso a la información, CS2023 incluye en AI-Agents los agentes colaborativos, los agentes de recopilación de información y los agentes creíbles (personajes sintéticos y modelado de emociones en agentes), así como los agentes que aprenden, cuyos paradigmas principales forman parte de los resultados de aprendizaje.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Agents, p. 17 (Non-core 4-5 y resultado de aprendizaje 3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "c. Believable agents (synthetic characters, modeling emotions in agents) 5. Learning agents / 3. Describe the primary paradigms used by learning agents.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "La unidad AI-Agents de CS2023 dedica un apartado específico a los sistemas cognitivos que cubre arquitecturas cognitivas (como ACT-R, SOAR, ICARUS y FORR), sus capacidades (percepción, toma de decisiones, predicción y mantenimiento del conocimiento), la representación, organización, utilización, adquisición y refinamiento del conocimiento, y sus aplicaciones y evaluación, proponiendo construir un agente inteligente con una arquitectura consolidada como ACT-R o SOAR para resolver un problema concreto.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Agents, p. 17 (Non-core 6 y resultado de aprendizaje 5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a. Cognitive architectures (e.g., ACT-R, SOAR, ICARUS, FORR) ... 5. Construct an intelligent agent using a well-established cognitive architecture (ACT-R, SOAR)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Para los sistemas multiagente, CS2023 incluye en AI-Agents agentes colaboradores, equipos de agentes, agentes competitivos (como subastas y votación), sistemas de enjambre y modelos inspirados en la biología, y aprendizaje multiagente, con el resultado de aprendizaje de demostrar mediante ejemplos apropiados cómo los sistemas multiagente dan soporte a la interacción entre agentes.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Agents, p. 17 (Non-core 7 y resultado de aprendizaje 4)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "7. Multi-agent systems a. Collaborating agents b. Agent teams c. Competitive agents (e.g., auctions, voting) d. Swarm systems ... e. Multi-agent learning",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "CS2023 concluye AI-Agents con la interacción humano-agente (metodologías de comunicación verbal y no verbal, cuestiones prácticas y aplicaciones como agentes de comercio y gestión de cadenas de suministro), las cuestiones éticas de las interacciones de la IA con humanos y la regulación y los requisitos legales aplicables; entre sus resultados de aprendizaje propone discutir las implicaciones éticas de aplicaciones como agentes de software, asistentes personales y agentes creíbles.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Agents, p. 17 (Non-core 8 y resultado de aprendizaje 2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "8. Human-agent interaction... Trading agents, supply chain management; Ethical issues; Regulation and legal requirements",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En el aprendizaje por refuerzo, un agente aprende su comportamiento mediante interacciones de prueba y error con su entorno: en cada paso recibe información sobre el estado del entorno, elige una acción que produce una transición a otro estado y obtiene una señal escalar de recompensa (o refuerzo) como retroalimentación, con el fin de aprender una política que maximice una medida de recompensa a largo plazo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 1 y 1.1, pp. 237-239"
+    },
+    {
+     "ref": "SRC:arulkumaran-2017-drl",
+     "loc": "secc. II, pp. 2-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The agent's behavior, B, should choose actions that tend to increase the long-run sum of values of the reinforcement signal.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según Kaelbling, Littman y Moore, el aprendizaje por refuerzo se distingue del aprendizaje supervisado porque no se presentan pares entrada-salida ni se indica qué acción habría sido la mejor a largo plazo, de modo que el agente debe reunir experiencia activamente; además, el rendimiento en línea concurrente con el aprendizaje suele ser importante, a diferencia de enfoques como el marco PAC donde se separa un periodo de aprendizaje sin coste de errores y otro posterior de evaluación.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 1.1 y 1.3, pp. 239, 242"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "there is no presentation of input/output pairs ... on-line performance is important: the evaluation of the system is often concurrent with learning.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según Browne et al., la teoría de la decisión combina la teoría de la probabilidad con la teoría de la utilidad para proporcionar un marco formal para las decisiones bajo incertidumbre, mientras que la teoría de juegos extiende la teoría de la decisión a situaciones en las que interactúan múltiples agentes mediante un conjunto de reglas establecidas para uno o más jugadores que producen resultados determinados.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.1 y 2.2, pp. 3-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Game theory extends decision theory to situations in which multiple agents interact.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En el marco de teoría de juegos resumido por Browne et al., la estrategia (política) de cada jugador determina la probabilidad de seleccionar una acción en cada estado, y las estrategias combinadas forman un equilibrio de Nash si ningún jugador puede beneficiarse cambiando unilateralmente de estrategia; dicho equilibrio siempre existe, pero calcularlo para juegos reales es por lo general intratable.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.2, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The combination of players' strategies forms a Nash equilibrium if no player can benefit by unilaterally switching strategies. Such an equilibrium always exists, but computing it for real games is generally intractable.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Un proceso de decisión de Markov (MDP) formaliza la toma de decisiones de un agente mediante un conjunto de estados S, un conjunto de acciones A, una función o modelo de transición que especifica probabilísticamente el siguiente estado en función del estado actual y la acción elegida, y una función de recompensa, con el objetivo de encontrar una política que maximice la recompensa esperada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 3.1 y 3.2, pp. 247-248"
+    },
+    {
+     "ref": "SRC:arulkumaran-2017-drl",
+     "loc": "secc. II.A, p. 3"
+    },
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.1.1, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "MDP ... S: A set of states ... A: A set of actions ... T ... R ... The aim is to find the policy pi that yields the highest expected reward.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según la propiedad de Markov en un MDP, las transiciones al siguiente estado dependen únicamente del estado actual (y de la acción en curso), con independencia de los estados o acciones anteriores.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 3.1, p. 248"
+    },
+    {
+     "ref": "SRC:arulkumaran-2017-drl",
+     "loc": "secc. II.A, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the Markov property: only the current state affects the next state ... the future is conditionally independent of the past given the present state.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Kaelbling, Littman y Moore distinguen tres modelos de optimalidad para especificar cómo tiene en cuenta el agente el futuro: el modelo de horizonte finito (que optimiza la recompensa esperada durante los próximos h pasos), el modelo descontado de horizonte infinito (que descuenta geométricamente las recompensas futuras con un factor γ ∈ [0, 1)) y el modelo de recompensa media a largo plazo; la elección del modelo y sus parámetros puede alterar qué política resulta óptima.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 1.2, pp. 240-241"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "There are three models that have been the subject of the majority of work: finite-horizon, infinite-horizon discounted, average-reward ... the choice of optimality model and parameters matters so much",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Cuando el estado del entorno no es completamente observable, los procesos de decisión de Markov parcialmente observables (POMDP) extienden o generalizan el marco MDP haciendo que el agente reciba observaciones; los algoritmos para POMDP suelen mantener una creencia sobre el estado actual calculada a partir de la creencia previa, la última acción ejecutada y la observación actual.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 7 y 7.3, pp. 267, 269"
+    },
+    {
+     "ref": "SRC:arulkumaran-2017-drl",
+     "loc": "secc. II.A, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "POMDP algorithms typically maintain a belief over the current state given the previous belief state, the action taken and the current observation.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "El problema del bandido de k brazos (multi-armed bandit) consiste en elegir repetidamente entre k acciones cuyas probabilidades o distribuciones subyacentes de recompensa son desconocidas, lo que ilustra el compromiso fundamental entre la explotación (elegir la acción que actualmente se cree óptima) y la exploración (probar otras acciones menos conocidas que podrían resultar mejores a largo plazo).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 2, p. 243"
+    },
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.4, p. 5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This leads to the exploitation-exploration dilemma: one needs to balance the exploitation of the action currently believed to be optimal with the exploration of other actions",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según Browne et al., una política en problemas de bandidos busca minimizar el arrepentimiento (regret), es decir, la pérdida esperada por no elegir siempre el mejor brazo; la política UCB1 selecciona el brazo j que maximiza X̄_j + √(2 ln n / n_j) (donde X̄_j es su recompensa media, n_j sus jugadas y n el total de jugadas) y logra un crecimiento esperado del arrepentimiento logarítmico uniforme en n sin conocer previamente las distribuciones de recompensa (siempre que tengan soporte en [0, 1]).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.4.1-2.4.2, p. 5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "UCB1, which has an expected logarithmic growth of regret uniformly over n ... without any prior knowledge regarding the reward distributions (which have to have their support in [0, 1]).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En los algoritmos de aprendizaje por refuerzo, Arulkumaran et al. distinguen dos enfoques principales (métodos basados en funciones de valor y métodos de búsqueda directa de políticas) junto con un enfoque híbrido actor-crítico que emplea ambos; entre los métodos basados en funciones de valor que usan la ecuación de Bellman con bootstrapping, SARSA actualiza su estimación con transiciones generadas por la política de comportamiento (on-policy), mientras que Q-learning actualiza usando el máximo sobre las acciones del siguiente estado (off-policy).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:arulkumaran-2017-drl",
+     "loc": "secc. III y III.A, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "There are two main approaches to solving RL problems: methods based on value functions and methods based on policy search. There is also a hybrid, actor-critic approach",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según Arulkumaran et al., mientras que el aprendizaje por refuerzo suele suponer un único agente en un entorno estacionario, el aprendizaje por refuerzo multiagente (MARL) considera múltiples agentes aprendiendo simultáneamente, lo que a menudo introduce no estacionariedad porque los demás agentes modifican su comportamiento conforme aprenden; en aprendizaje por refuerzo profundo multiagente se han propuesto canales de comunicación diferenciables (secuenciales, bidireccionales o todos con todos) para cooperar, además de modelar agentes cooperativos o competitivos y estudiar la toma de decisiones secuenciales en teoría de juegos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:arulkumaran-2017-drl",
+     "loc": "secc. VI.E, p. 11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Usually, RL considers a single learning agent in a stationary environment. In contrast, multi-agent RL (MARL) considers multiple agents learning through RL",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En los agentes autónomos dirigidos por LLM analizados por Naveed et al., el modelo de lenguaje actúa como controlador cognitivo que genera planes, razona sobre tareas, incorpora memoria y adapta su esquema en bucle cerrado según la retroalimentación del entorno; para ello emplean estrategias de prompting como cadena de pensamiento (chain-of-thought), árbol de pensamientos (tree-of-thoughts) o autoconsistencia (self-consistency), modelos del mundo como RAP o agentes retrospectivos como Retroformer, y memoria externa episódica o de corto y largo plazo (como en Reflexion y Retroformer).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 3.5, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LLMs are the cognitive controllers of the autonomous agents. They generate plans, reason about tasks, incorporate memory to complete tasks, and adapt the outline depending on the feedback",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Naveed et al. señalan además que los LLM participan en sistemas multiagente asignando a cada modelo un rol único para simular expertos de dominio que colaboran en tareas complejas, y en agentes físicos (manipulación y navegación), donde carecen de conocimiento físico del mundo real y requieren anclaje (grounding) mediante funciones de posibilidad aprendidas con aprendizaje por refuerzo (como en SayCan) o entradas directas de sensores en modelos multimodales (como en PaLM-E).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 3.5, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In multi-agent systems, each LLM is assigned a unique role ... PaLM-E enables the LLM to solve grounded tasks by training multi-modal LLM feeding inputs directly from the sensors.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Según Chang et al., dotar a los LLM de herramientas externas amplía notablemente sus capacidades en aplicaciones de agentes: trabajos como MRKL subrayan la importancia de saber cuándo y cómo usar herramientas simbólicas externas fiables, Toolformer entrena al modelo para decidir el uso óptimo de APIs e integrar los resultados en la predicción de tokens, TALM combina herramientas y texto mediante autojuego iterativo (self-play), ToolLLM equipa a LLM de código abierto con uso de herramientas, KOSMOS-1 sigue instrucciones con aprendizaje en contexto y HuggingGPT conecta distintos modelos de IA para resolver tareas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:chang-2024-llm-eval",
+     "loc": "secc. 3.6, p. 111:19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Equipping LLMs with external tools can greatly expand the capabilities of the model.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un agente inteligente se parece a un termostato conectado a una agenda: en cada momento percibe lo que ocurre en su entorno, decide qué acción tomar según un criterio de utilidad o una meta y observa si la respuesta del mundo se acerca o se aleja de lo esperado.",
+  "donde_falla": "Un termostato sigue una regla fija muy simple y no aprende; en la literatura recogida aquí, un agente que aprende por refuerzo descubre su política mediante interacciones de prueba y error con recompensa escalar, los algoritmos para entornos parcialmente observables suelen mantener un estado de creencia actualizado con la acción y la observación, los entornos multiagente introducen a menudo no estacionariedad cuando otros agentes cambian su conducta al aprender y los agentes dirigidos por LLM integran planificación, memoria externa y herramientas."
+ },
+ "para_pensar": [
+  "Si un agente de aprendizaje por refuerzo en un entorno parcialmente observable ignora que sus observaciones son incompletas y aplica sin más un método que supone la propiedad de Markov, ¿qué diferencia formal aparece respecto de un MDP y cómo cambian el estado y la decisión en un POMDP?"
+ ],
+ "mirada_critica": "Interpretación: mientras CS2023 presenta la unidad AI-Agents como un mapa amplio que reúne arquitecturas reactivas, por capas y cognitivas (ACT-R, SOAR, ICARUS, FORR), agentes de software y creíbles, sistemas multiagente y relación humano-agente, las fuentes técnicas complementarias disponibles profundizan sobre todo en tres ejes: la toma de decisiones secuenciales bajo incertidumbre (teoría de la decisión, teoría de juegos, MDP, POMDP y bandidos), el aprendizaje por refuerzo individual y multiagente (MARL) y los agentes autónomos dirigidos por LLM con memoria y herramientas externas. Quizá esa diferencia refleje tanto el giro reciente hacia agentes basados en aprendizaje y grandes modelos de lenguaje como una limitación de nuestra selección actual de fuentes, que no incluye un manual general sobre arquitecturas cognitivas simbólicas ni sobre subastas, votación o sistemas de enjambre.",
+ "vacios": [
+  "La ficha permanece en estado fuente-unica porque las fuentes técnicas complementarias sobre agentes y RL disponibles en esta fase son de nivel B (Kaelbling et al. 1996, Browne et al. 2012, Arulkumaran et al. 2017, Naveed et al. 2025, Chang et al. 2024) y no cubren todas las subáreas propias de AI-Agents.",
+  "Solo aparecen en CS2023 (sin segunda fuente): las arquitecturas cognitivas específicas (ACT-R, SOAR, ICARUS, FORR), sus capacidades cognitivas, organización/refinamiento del conocimiento y evaluación.",
+  "Solo aparecen en CS2023 (sin segunda fuente): los mecanismos competitivos en sistemas multiagente (subastas y votación), los sistemas de enjambre y modelos inspirados en la biología, y los agentes creíbles (personajes sintéticos y modelado de emociones).",
+  "Solo aparecen en CS2023 (sin segunda fuente): los agentes de recopilación de información, la comunicación no verbal en interacción humano-agente, los agentes de comercio/cadenas de suministro y los requisitos legales y regulatorios."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:kaelbling-1996-rl",
+   "loc": "secc. 4-6, pp. 251-266 (TD, Q-learning, Dyna y generalización)"
+  },
+  {
+   "ref": "SRC:arulkumaran-2017-drl",
+   "loc": "secc. IV-VI, pp. 4-12 (aprendizaje por refuerzo profundo, HRL y RL inverso)"
+  },
+  {
+   "ref": "SRC:browne-2012-mcts",
+   "loc": "secc. 3-4, pp. 5-12 (búsqueda en árbol de Monte Carlo y UCT)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con CS2023 (AI-Agents, p. 17; AI-Introduction, p. 5) y cinco fuentes de nivel B (Kaelbling et al. 1996, Browne et al. 2012, Arulkumaran et al. 2017, Naveed et al. 2025, Chang et al. 2024). Las 21 afirmaciones quedan pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 21 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

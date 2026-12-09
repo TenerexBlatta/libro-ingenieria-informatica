@@ -1,0 +1,730 @@
+{
+ "id": "ATL:00691",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "Un computador solo puede almacenar una cantidad finita de números, así que casi todo cálculo con reales es aproximado. El SWEBOK describe cómo repartir los números disponibles (punto fijo, con redondeo o truncamiento) y define exactitud, precisión, error absoluto, error relativo y dígitos significativos; Goldberg añade la medida en ulps, el épsilon de la máquina y los dígitos contaminados en el punto flotante.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "El objetivo principal del análisis numérico, según el SWEBOK, es desarrollar algoritmos eficientes para calcular valores numéricos precisos de funciones, así como para hallar soluciones de ecuaciones algebraicas y diferenciales, problemas de optimización, etc.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The main goal of numerical analysis is to develop efficient algorithms for computing precise numerical values of functions",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Los computadores digitales solo pueden almacenar números finitos: no pueden representar ningún número infinitamente grande, sea entero, racional, real o complejo. Según el SWEBOK, las matemáticas de la aproximación son críticas para trabajar con los números del rango finito que un computador puede manejar.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Digital computers can store finite numbers only. A digital computer cannot represent any infinitely large number",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Cada número en un computador tiene asignada una ubicación (por ejemplo, una dirección o un registro) y consta de cierta cantidad de dígitos binarios, o bits. Una ubicación de k bits puede almacenar N = 2ᵏ números distintos: una de 32 bits, N = 2³² ≈ 4,3 × 10⁹, y una de 64 bits, N = 2⁶⁴ ≈ 1,84 × 10¹⁹.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A k-bit location can store any of N = 2k different numbers. A 32-bit location can store any of N = 232 ≈ 4.3 × 10^9",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Una opción es distribuir los números de manera uniforme, lo que lleva a la aritmética de punto fijo. Según el SWEBOK, en este sistema el primer bit representa el signo y los bits restantes representan la magnitud, y el punto decimal (más propiamente, el punto binario, la transición entre valores enteros y fraccionarios) puede estar en cualquier lugar.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "One choice is to distribute the numbers evenly, leading to fixed-point arithmetic. In this system, the first bit represents the sign",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En el punto fijo del SWEBOK, los números enteros se representan colocando el punto binario inmediatamente a la derecha del bit menos significativo; colocarlo a la izquierda del bit menos significativo permite representar valores no enteros.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Integer numbers are represented by placing the binary point immediately to the right of the least significant bit",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Otra opción, según el SWEBOK, es espaciar los números muy juntos, por ejemplo con un hueco uniforme de 2⁻ⁿ, y así distribuir los N números de forma uniforme sobre un intervalo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Another choice is to space the numbers closely together, say with a uniform gap of 2-n",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Los números reales que quedan entre los huecos se representan por redondeo (el representante exacto más cercano) o por truncamiento, llamado chopping en el SWEBOK (el representante exacto inmediatamente inferior, o superior si el número es negativo).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "represented by either rounding (meaning the closest exact representative) or chopping (meaning the exact representative immediately below",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Los números fuera del rango deben representarse con el mayor número representable (o el mayor negativo). Según el SWEBOK, esto se convierte en un símbolo de desbordamiento (overflow), que ocurre cuando un cálculo produce un valor fuera del rango.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Numbers outside the range must be represented by the largest (or largest negative) number that can be represented. This becomes a symbol for overflow",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según el SWEBOK, cuando la velocidad de procesamiento es un cuello de botella importante, las representaciones de punto fijo pueden ser una alternativa atractiva y más rápida a la aritmética de punto flotante, a la que califica de más engorrosa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "fixed-point representations can be an attractive and faster alternative to the more cumbersome floating-point arithmetic most commonly used in practice",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "El punto flotante es la aritmética o representación más usada en la práctica.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    },
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 1.1, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: floating-point arithmetic most commonly used in practice. Goldberg: by far the most widely used is the floating-point representation",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según el SWEBOK, la exactitud (accuracy) es la cercanía con la que un valor medido o calculado concuerda con el valor verdadero.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Accuracy is the closeness with which a measured or computed value agrees with the true value.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según el SWEBOK, la precisión (precision) es la cercanía con la que concuerdan dos o más valores medidos o calculados de la misma cosa; dicho de otro modo, la cercanía con la que un número representa un valor exacto.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "precision is the closeness with which two or more measured or computed values for the same thing agree",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Sea x un número real y x* una aproximación. En el SWEBOK, el error absoluto de la aproximación se define como |x* − x| y el error relativo como el cociente del error absoluto entre el tamaño de x, |x* − x| / |x|, lo que supone x ≠ 0; en otro caso el error relativo no está definido.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "relative error is defined as the ratio of the absolute error to the size of x ... which assumes x ≠ 0; otherwise, relative error is not defined",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Una medida del error de una aproximación es el error relativo, que se obtiene dividiendo la diferencia entre la aproximación y el número real entre el propio número real.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    },
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 1.2, p. 8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Goldberg: relative error, which is the difference between the two numbers divided by the real number",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Ejemplos del SWEBOK: 1.000.000 es una aproximación de 1.000.001 con un error absoluto de 1 y un error relativo de 10⁻⁶, mientras que 10 es una aproximación de 11 con un error absoluto de 1 y un error relativo de 0,1.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "1,000,000 is an approximation of 1,000,001 with an absolute error of 1 and a relative error of 10-6, whereas 10 is an approximation of 11",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según el SWEBOK, el error relativo suele ser más intuitivo y es el determinante preferido del tamaño del error.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Typically, relative error is more intuitive and the preferred determiner of the size of the error.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Según el SWEBOK, la convención actual es que los errores son siempre ≥ 0 y valen 0 si y solo si la aproximación es exacta.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The present convention is that errors are always ≥ 0 and are = 0 if and only if the approximation is exact.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según el SWEBOK, una aproximación x* tiene k dígitos decimales significativos si su error relativo es < 5 × 10⁻ᵏ⁻¹; esto significa que los primeros k dígitos de x* a partir de su primer dígito distinto de cero coinciden con los de x.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An approximation x* has k significant decimal digits if its relative error is < 5 × 10-k-1",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Según el SWEBOK, los dígitos significativos son los dígitos de un número que se sabe que son correctos; en una medición se incluye un dígito incierto.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Significant digits are the digits of a number that are known to be correct. In a measurement, one uncertain digit is included.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Ejemplo del SWEBOK: la medición de una longitud con una regla, 15,5 mm con un error máximo permitido de ±0,5 mm, tiene dos dígitos significativos, mientras que la misma longitud medida con un calibre y anotada como 15,47 mm con un error máximo permitido de ±0,01 mm tiene tres.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 10, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a ruler of 15.5 mm with ±0.5 mm maximum allowable error has two significant digits ... caliper ... 15.47 mm with ±0.01 mm ... three",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Según Goldberg, comprimir infinitos números reales en un número finito de bits exige una representación aproximada: dado cualquier número fijo de bits, la mayoría de los cálculos con números reales producen cantidades que no pueden representarse exactamente con esa cantidad de bits, de modo que el resultado de un cálculo de punto flotante a menudo debe redondearse para caber de nuevo en su representación finita. El error de redondeo resultante es, según Goldberg, la característica propia del cálculo en punto flotante.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 1, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Squeezing infinitely many real numbers into a finite number of bits requires an approximate representation.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "En la terminología de Goldberg, las representaciones de punto flotante tienen una base β (que siempre se supone par) y una precisión p, y un número se representa en general como ± d.dd…d × βᵉ, donde d.dd…d, de p dígitos, se llama significando (significand). Por ejemplo, con β = 10 y p = 3, el número 0,1 se representa como 1,00 × 10⁻¹.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 1.1, pp. 6-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Floating-point representations have a base β (which is always assumed to be even) and a precision p. If β = 10 and p = 3, the number 0.1 is represented as 1.00 x 10-1",
+    "problema": "Locator impreciso: la mitad de la afirmación (forma general y significando) está en la p. 7, no en la p. 6; el contenido es fiel."
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Según Goldberg, hay dos motivos por los que un número real puede no ser representable exactamente como número de punto flotante. El más común, ilustrado por el decimal 0,1, es que tenga representación decimal finita pero una representación binaria infinita y periódica, de modo que con β = 2 queda estrictamente entre dos números de punto flotante y ninguno lo representa exactamente. El menos común es que esté fuera de rango, es decir, que su valor absoluto sea mayor que β × β^emax o menor que 1,0 × β^emin.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 1.1, p. 6-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "There are two reasons why a real number might not be exactly representable ... The most common situation is illustrated by the decimal number 0.1",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Goldberg mide el error de un resultado en ulps (unidades en el último lugar, units in the last place): con β = 10 y p = 3, si el resultado de un cálculo es 3,12 × 10⁻² y la respuesta calculada con precisión infinita es 0,0314, el error es de 2 ulps. Si el resultado es el número de punto flotante más cercano al correcto, aun así puede tener un error de hasta 1/2 ulp.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 1.2, p. 8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "if the result of a floating-point computation is 3.12 x 10-2 and the answer ... is .0314, it is clear that this is in error by 2 units in the last place",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Según Goldberg, cuando un número real se redondea al número de punto flotante más cercano, el error relativo está siempre acotado por ε = (β/2)β⁻ᵖ, a la que llama épsilon de la máquina (machine epsilon).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 1.2, p. 8 (ec. 2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "when a real number is rounded to the closest floating-point number, the relative error is always bounded by ε, which is referred to as machine epsilon",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Ejemplo de Goldberg (β = 10, p = 3): el real x = 12,35 se aproxima por 1,24 × 10¹, con un error de 0,5 ulps y un error relativo de 0,8 ε; para 8x, cuyo valor exacto es 98,8 y cuyo valor calculado es 9,92 × 10¹, el error pasa a 4,0 ulps pero el error relativo sigue siendo 0,8 ε. En general, un error relativo fijo expresado en ulps puede oscilar en un factor de hasta β.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 1.2, p. 8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The error is now 4.0 ulps, but the relative error is still 0.8 ε ... a fixed relative error expressed in ulps can wobble by a factor of up to β",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Según Goldberg, la forma más natural de medir el error de redondeo es en ulps, pero al analizar el error de redondeo causado por distintas fórmulas el error relativo es una medida mejor.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 1.2, p. 8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The most natural way to measure rounding error is in ulps ... When analyzing the rounding error caused by various formulas, however, relative error is a better measure.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Según Goldberg, cuando solo interesa el orden de magnitud del error de redondeo, las ulps y ε pueden usarse indistintamente: si un número de punto flotante tiene un error de n ulps, o si el error relativo de un cálculo es nε, el número de dígitos contaminados es del orden de log_β n.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 1.2, p. 9 (ec. 3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "When only the order of magnitude of rounding error is of interest, ulps and ε may be used interchangeably ... in error by n ulps, ... contaminated digits is log_β n.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Teorema 1 de Goldberg: con un formato de parámetros β y p, calculando las diferencias con p dígitos, el error relativo del resultado puede ser tan grande como β − 1.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 1.3, p. 9 (teorema 1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Using a floating-point format with parameters β and p and computing differences using p digits, the relative error of the result can be as large as β - 1.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "En el estándar IEEE, según Goldberg, por defecto redondear significa redondear hacia el más cercano, y el estándar exige además que se ofrezcan otros tres modos de redondeo: hacia 0, hacia +∞ y hacia −∞.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 2.3.2, p. 27"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "By default, rounding means round toward nearest. The standard requires that three other rounding modes be provided; namely, round toward 0, round toward +∞, and round toward -∞.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Según Goldberg, los infinitos del estándar IEEE permiten continuar un cálculo cuando ocurre un desbordamiento (overflow), y esto es mucho más seguro que devolver simplemente el mayor número representable.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:goldberg-1991-floating-point",
+     "loc": "secc. 2.2.2, p. 21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "infinities provide a way to continue when an overflow occurs. This is much safer than simply returning to the largest representable number.",
+    "problema": "Estatus: Goldberg lo presenta como juicio razonado con ejemplo numérico, no como asunto debatido o abierto; la fuente no marca controversia (la nota 11 solo dice que el redondeo por defecto puede cambiarse).",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "En un preprint de Hopkins et al. (manuscrito en arXiv), un número de punto fijo se define con tres partes: el bit más significativo es un bit de signo, una parte entera de i bits y una parte fraccionaria de p bits, con una longitud de palabra w = i + p + 1.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hopkins-2020-fixed-point-rounding",
+     "loc": "secc. 2(b), p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the most significant bit is a sign bit 's', an integer part with i bits and a fractional part with p bits. The word length w = i + p + 1.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a33",
+   "texto": "En el preprint de Hopkins et al., el épsilon de la máquina de un formato de punto fijo es 2⁻ᵖ, el menor valor positivo representable, que representa el hueco entre dos valores vecinos cualesquiera del rango representable.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hopkins-2020-fixed-point-rounding",
+     "loc": "secc. 2(b), p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "machine epsilon = 2-p ... gives the smallest positive representable value ... represents a gap or a step between any two neighbouring values",
+    "problema": null
+   }
+  },
+  {
+   "id": "a34",
+   "texto": "Según el preprint de Hopkins et al., el hueco del punto fijo es absoluto en todo el rango y no relativo al exponente como en el punto flotante, lo que obliga a considerar solo el error absoluto al medir la exactitud de las funciones implementadas en punto fijo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hopkins-2020-fixed-point-rounding",
+     "loc": "secc. 2(b), p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "this gap is absolute across the representable range of values and is not relative to the exponent as in floating-point ... consider only absolute error",
+    "problema": null
+   }
+  },
+  {
+   "id": "a35",
+   "texto": "En el preprint de Hopkins et al., cuando un número de punto fijo lleva signo hay que usar el complemento a dos al interpretar los números.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hopkins-2020-fixed-point-rounding",
+     "loc": "secc. 2(b), p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "s means there is a sign bit and then we have to use 2's complement in interpreting the numbers",
+    "problema": null
+   }
+  },
+  {
+   "id": "a36",
+   "texto": "Según el preprint de Hopkins et al., truncar o desplazar a la derecha un número binario en complemento a dos da como resultado un redondeo hacia abajo, mientras que en el punto flotante, que no usa complemento a dos, truncar bits da un redondeo hacia cero.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hopkins-2020-fixed-point-rounding",
+     "loc": "secc. 2(c), p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "this results in round-down in 2's complement, while in floating-point arithmetic, which does not use 2's complement, bit truncation results in round towards zero.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a37",
+   "texto": "Según el preprint de Hopkins et al., los tipos de punto flotante tienen una exactitud relativa al exponente: el hueco entre dos números vecinos es el épsilon de la máquina correspondiente multiplicado por 2 elevado al exponente sesgado.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hopkins-2020-fixed-point-rounding",
+     "loc": "secc. 2(d), p. 7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the corresponding machine epsilon multiplied by the 2 to the power of the biased exponent.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Piensa en una regla con marcas fijas: lo que cae entre dos marcas hay que anotarlo en la marca más cercana o en la de abajo, y por eso toda medida con la regla es una aproximación.",
+  "donde_falla": "Una regla solo dice cuánto mide algo y no explica el desbordamiento, que según el SWEBOK ocurre cuando un cálculo produce un valor fuera del rango."
+ },
+ "para_pensar": [
+  "Si 1.000.000 aproxima a 1.000.001 y 10 aproxima a 11, los dos con error absoluto 1, ¿por qué crees que el SWEBOK prefiere por lo general el error relativo para juzgar el tamaño del error?"
+ ],
+ "mirada_critica": "Interpretación: las fuentes usan la palabra precisión de dos maneras. Para el SWEBOK es la cercanía con la que concuerdan valores de la misma cosa, y para Goldberg es un parámetro p del formato, el número de dígitos del significando; parece prudente fijarse en qué sentido usa cada texto la palabra. También parecen distintos los contextos del desbordamiento: el SWEBOK dice que los números fuera de rango se representan con el mayor representable, y Goldberg juzga más seguros los infinitos del estándar IEEE. Sobre la representación de los negativos en punto fijo, el SWEBOK habla de signo y magnitud y el preprint de Hopkins et al. de complemento a dos, así que quizá no describen el mismo formato. Por último, el SWEBOK da 0,1 como error relativo de aproximar 11 por 10, mientras que 1/11 es aproximadamente 0,09, de modo que ese valor parece una cifra redondeada.",
+ "vacios": [
+  "La segunda fuente solo existe para dos ideas centrales (el punto flotante es lo más usado; el error relativo divide por el número real). La exactitud, la precisión, el error absoluto, el punto fijo, el redondeo frente al truncamiento (chopping) y los dígitos significativos solo tienen el SWEBOK como fuente de nivel A o B; Hopkins et al. (preprint de nivel D) solo respalda detalles del punto fijo.",
+  "Cheney y Kincaid (2020), la referencia [2*] del SWEBOK para esta sección, y Higham (2002) no están en abierto en los dominios admitidos; el estándar IEEE 754 está restringido.",
+  "No se usó el intervalo de enteros que el SWEBOK da para el punto fijo, ni los límites del intervalo de la distribución uniforme, porque el texto extraído pierde símbolos y el rango escrito parece inusual.",
+  "No se trataron el dígito de guarda, la cancelación catastrófica, los formatos IEEE 754 ni el subdesbordamiento (underflow) de Goldberg, ni el redondeo estocástico de Hopkins et al.",
+  "La capa de texto de Goldberg tiene erratas de reconocimiento óptico en símbolos matemáticos (por ejemplo, signos menos de los exponentes perdidos); las cifras citadas se comprobaron con las operaciones del propio texto."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:goldberg-1991-floating-point",
+   "loc": "secc. 1.3 a 1.5 (dígitos de guarda, cancelación y operaciones exactamente redondeadas)"
+  },
+  {
+   "ref": "SRC:goldberg-1991-floating-point",
+   "loc": "secc. 2.1 y 2.2 (formatos y cantidades especiales del estándar IEEE)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con el SWEBOK (cap. 17, secc. 10), Goldberg 1991 (copia de la página de J.-M. Muller en ENS Lyon) y el preprint de Hopkins et al. 2020 (nivel D, complemento). Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 37 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 36 respaldadas, 1 parcial. a28 recupera la condición de Goldberg (solo cuando interesa el orden de magnitud) y vuelve a verificación; a31 pasa a Convención o estándar (es el juicio razonado del autor, no un debate abierto); a22 corrige el localizador a pp. 6-7."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Queda en fuente-unica: exactitud, precisión y la representación de enteros solo tienen el SWEBOK; Goldberg respalda el punto flotante."
+  }
+ ]
+}

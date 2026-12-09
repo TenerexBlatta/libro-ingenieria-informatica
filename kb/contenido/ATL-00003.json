@@ -1,0 +1,398 @@
+{
+ "id": "ATL:00003",
+ "estado": "verificado",
+ "actualizado": "2026-12-08",
+ "resumen": "La versión 4 del SWEBOK separa la arquitectura del diseño y le dedica un área propia, por el interés y el crecimiento de la disciplina desde los años noventa. El capítulo la aborda desde cuatro perspectivas: los conceptos; la representación y los productos de trabajo; el contexto, el proceso y los métodos; y el análisis y la evaluación. El diseño arquitectónico, primera etapa del diseño, forma parte de este trabajo.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "SWEBOK v4 crea un área de arquitectura separada del área de diseño debido al interés y el crecimiento significativos de la disciplina desde los años noventa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 2, introducción, p. 2-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "this edition creates a software architecture knowledge area (KA), separate from the Software Design KA, because of the significant interest and growth of the discipline since the 1990s.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "El capítulo trata la arquitectura desde cuatro perspectivas: conceptos; representación y productos de trabajo; contexto, proceso y métodos; y análisis y evaluación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 2, introducción, p. 2-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This chapter considers software architecture from several perspectives: concepts; representation and work products; context, process and methods; and analysis and evaluation.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "El diseño arquitectónico es la primera de las tres etapas del diseño de software y forma parte del trabajo de arquitectura.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 3, introducción, p. 3-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software design takes place in three stages: architectural design of the software system ... Architectural design is a part of architecting, discussed in the Software Architecture KA.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Entre las formas de describir una arquitectura, SWEBOK incluye las vistas y los puntos de vista, los patrones, estilos y arquitecturas de referencia, los lenguajes y marcos de descripción, y la arquitectura entendida como conjunto de decisiones significativas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 2, tema 2, secc. 2.1 a 2.4, p. 2-5 a 2-7, y fig. 2.1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "2.1 Architecture Views and Viewpoints; 2.2 Architecture Patterns, Styles and Reference Architectures; 2.3 Architecture Description Languages and Architecture Frameworks; 2.4 Architecture as Significant Decisions",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "La palabra \"arquitectura\" tiene varios sentidos en ingeniería de software: una disciplina (el arte y la ciencia de construir sistemas intensivos en software), los procesos con los que se lleva a cabo esa disciplina, y el resultado de aplicarlos, que se expresa en descripciones de arquitectura.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 2, secc. 1.1, p. 2-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"architecture\" often refers to a discipline: the art and science of constructing things ... Architectures as outcomes are expressed in architecture descriptions.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Una definición de 1990 entendía la arquitectura como la estructura organizativa de un sistema o componente. El SWEBOK la considera insuficiente porque no permite distinguir el diseño detallado de un módulo de su Makefile. Añade que el énfasis en la estructura solía limitarse a la del código, en lugar de abarcar todas las estructuras del sistema.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 2, secc. 1.1, p. 2-1 y 2-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "this definition does not allow us to distinguish the detailed design of a module from its Makefile ... emphasis on the structure was often limited to the code's structure",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Una definición actual describe la arquitectura de un sistema como los conceptos o propiedades fundamentales de un sistema en su entorno, plasmados en sus elementos, sus relaciones y los principios de su diseño y evolución. Sus dos ideas clave son que trata de lo fundamental (no todo elemento o interfaz lo es) y que mira al sistema en su entorno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 2, secc. 1.1, p. 2-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "(1) Architecture is about what is fundamental to a software system; not every element, interconnection, or interface is considered fundamental. (2) Architecture considers a system in its environment.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Garlan señala que hay numerosas definiciones de arquitectura de software, pero que en el núcleo de todas está la idea de que describe la estructura general del sistema. Esa estructura pone de manifiesto las decisiones de diseño de más alto nivel, por ejemplo cómo se compone el sistema de partes que interactúan, cuáles son las principales vías de interacción y qué propiedades clave tienen las partes.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:garlan-2000-roadmap",
+     "loc": "secc. 2 (The Roles of Software Architecture)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "While there are numerous definitions of software architecture, at the core of all of them is the notion that the architecture of a system describes its gross structure.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Las partes interesadas de un sistema tienen intereses distintos, llamados preocupaciones (concerns) por la separación de preocupaciones de Dijkstra. Lo que es fundamental en un sistema, y por tanto sus estructuras, varía según esas preocupaciones: al cliente le importa cuándo estará listo y cuánto costará, y a los usuarios, qué hace y cómo se usa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 2, secc. 1.2, p. 2-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "These varying interests are termed concerns, following Dijkstra's separation of concerns ... What is fundamental about a system varies according to stakeholders' concerns and roles.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Las preocupaciones no son estáticas: evolucionan durante la vida del sistema y a medida que cambian las tecnologías, las políticas y otras influencias. Por ejemplo, la conciencia sobre el cambio climático ha aumentado el interés por la eficiencia energética y la sostenibilidad.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 2, secc. 1.2, p. 2-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Concerns are not static; concerns evolve over the life cycle of a system and as technologies, policies and other influences evolve.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Un uso principal de la arquitectura es dar a quienes trabajan con el sistema una comprensión compartida que guíe su diseño y construcción. También sirve como concepción preliminar para analizar y evaluar alternativas, y para entender un sistema existente antes de mantenerlo o modificarlo (ingeniería inversa).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 2, secc. 1.3, p. 2-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A principal use of a software system's architecture is to give those working with it a shared understanding of the system to guide its design and construction.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Garlan identifica al menos seis aspectos en los que la arquitectura puede desempeñar un papel importante en el desarrollo: comprensión, reutilización, construcción, evolución, análisis y gestión. En el de la evolución, por ejemplo, hacer explícitos los \"muros de carga\" de un sistema ayuda a entender las consecuencias de un cambio y a estimar mejor su coste.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:garlan-2000-roadmap",
+     "loc": "secc. 2 (The Roles of Software Architecture)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "By making explicit the \"load-bearing walls\" of a system, system maintainers can better understand the ramifications of changes, and thereby more accurately estimate costs of modifications.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Un estilo arquitectónico suele especificar un vocabulario de diseño, restricciones sobre cómo usarlo y supuestos semánticos. Por ejemplo, en el estilo de tuberías y filtros los componentes transforman datos y se comunican por flujos que conservan el orden. Cada estilo es adecuado para ciertos propósitos y no para otros.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:garlan-2000-roadmap",
+     "loc": "secc. 4.3 (Codification and Dissemination)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An architectural style typically specifies a design vocabulary, constraints on how that vocabulary is used, and semantic assumptions about that vocabulary.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Perry y Wolf proponen modelar una arquitectura de software como elementos, forma y justificación (rationale), y distinguen tres clases de elementos: de procesamiento, de datos y de conexión. Las llamadas a procedimiento, los datos compartidos y los mensajes son ejemplos de elementos de conexión, el \"pegamento\" de la arquitectura.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:perry-1992-foundations",
+     "loc": "secc. 3.1 (The Model), p. 44"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software Architecture = {Elements, Form, Rationale} ... procedure calls, shared data, and messages are different examples of connecting elements that serve to \"glue\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según Perry y Wolf, la arquitectura se ocupa de elegir los elementos, sus interacciones y las restricciones que dan un marco para satisfacer los requisitos y sirven de base al diseño; el diseño se ocupa de la modularización, las interfaces detalladas, los algoritmos y los tipos de datos. Ellos mismos advierten que es una simplificación de un continuo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:perry-1992-foundations",
+     "loc": "secc. 2.2 (The Context of Architecture), p. 43"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "There is a continuum of possible choices of models, abstractions, transformations, and representations. We simplify this continuum into four discrete parts",
+    "problema": "Contenido fiel, pero es una caracterización que los autores proponen (\"we posit a characterization\"), no algo presentado como aceptado en general; encaja mejor como definición (Convención o estándar), igual que a14.",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Perry y Wolf señalan que la evolución de un sistema suele ir acompañada de una fragilidad creciente, y la atribuyen en parte a dos problemas: la erosión arquitectónica, causada por violaciones de la arquitectura, y la deriva arquitectónica, causada por la falta de atención a ella, que la vuelve menos clara y más fácil de violar.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:perry-1992-foundations",
+     "loc": "secc. 2.3 (Motivation for Architectural Specifications), p. 43"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "One frequently accompanying property of evolution is an increasing brittleness of the system ... This is due in part to two architectural problems: architectural erosion and architectural drift.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Los diagramas informales de cajas y líneas tienen problemas: su significado puede no ser claro, no se pueden analizar formalmente y las restricciones de diseño no se hacen cumplir cuando el sistema evoluciona. Para resolverlo se propusieron los lenguajes de descripción de arquitectura (ADL).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:garlan-2000-roadmap",
+     "loc": "secc. 4.1 (Architecture Description Languages and Tools)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The meaning of the design may not be clear. Informal diagrams cannot be formally analyzed ... Architectural constraints assumed in the initial design are not enforced as a system evolves.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En 2000, Garlan consideraba que la arquitectura de software estaba mucho más asentada que una década antes, pero que aún no era una disciplina enseñada y practicada de forma universal en la industria.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:garlan-2000-roadmap",
+     "loc": "secc. 5 (Tomorrow)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Although software architecture is on a much more solid footing than a decade ago, it is not yet established as a discipline that is taught and practiced universally",
+    "problema": "Contenido fiel, pero es una valoración del autor, fechada y sin puntos de vista enfrentados; no es una controversia ni un problema abierto en el sentido de la etiqueta. Discutible: si se quiere subrayar la inmadurez del campo, Disputado o abierto también se podría defender.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "La arquitectura de un sistema se parece al plan urbanístico de un barrio: decide dónde van las zonas, las calles principales y las redes que lo conectan todo, antes de diseñar cada edificio. Las \"vistas\" equivalen a los distintos planos del mismo barrio: el de tráfico, el de agua, el eléctrico. Cada uno responde a las preocupaciones de un público distinto.",
+  "donde_falla": "Un plan urbanístico describe algo físico que se ve. La arquitectura de software también puede entenderse como un conjunto de decisiones significativas, algo que no tiene equivalente visible en un plano. Además, SWEBOK dedica una sección entera (3.1.1) a la relación entre arquitectura y diseño, señal de que la frontera no es tan nítida como la que hay entre barrio y edificio."
+ },
+ "para_pensar": [
+  "Si la arquitectura puede entenderse como \"un conjunto de decisiones significativas\", ¿qué haría que una decisión fuese significativa y otra no?",
+  "¿Por qué crees que un mismo sistema necesita varias vistas en lugar de un único diagrama?"
+ ],
+ "mirada_critica": "La separación entre arquitectura y diseño es una decisión editorial de esta versión de la guía, justificada por el crecimiento del campo; en la versión 3 ambas iban juntas. Al leer libros anteriores a 2024 es habitual encontrar la arquitectura tratada dentro del diseño. No hay una definición única de arquitectura: el SWEBOK repasa cómo ha cambiado (a6, a7) y Garlan reconoce que hay muchas (a8). La frontera entre arquitectura y diseño es, según los propios Perry y Wolf, una simplificación de un continuo (a15). Las dos fuentes nuevas son de 1992 y 2000: sirven para los fundamentos, pero no cubren prácticas posteriores como los microservicios.",
+ "vacios": [
+  "Pendiente: descripción de arquitecturas (vistas y puntos de vista, secc. 2), proceso y métodos (secc. 3) y evaluación (secc. 4), con fuentes más recientes que las de 1992 y 2000."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 2, secc. 1 (Fundamentos)"
+  },
+  {
+   "ref": "SRC:perry-1992-foundations",
+   "loc": "secc. 2 y 3: la intuición desde otras arquitecturas y el modelo"
+  },
+  {
+   "ref": "SRC:garlan-2000-roadmap",
+   "loc": "secc. 2 y 4: papeles de la arquitectura, ADL y estilos"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 2 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Añadidas dos fuentes (Perry y Wolf 1992, nivel A; Garlan 2000, nivel B) y pasajes del SWEBOK secc. 1.1 a 1.3: nuevas a5-a18. Pendiente de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 18 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente: 14 respaldadas y 4 parciales. a6 recupera el \"solía\"; a8 queda atribuida solo a Garlan y presenta sus tres elementos como ejemplos; a12 recupera el \"al menos\"; a16 recupera el \"suele\" y corrige el localizador (secc. 2.3). a15 pasa a Convención o estándar y se precisa el localizador de a4. a18 conserva \"Disputado o abierto\", como las demás valoraciones de autor del atlas."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Segunda verificación: a6, a8 y a16 respaldadas; a12 parcial (\"puede desempeñar\" y el ejemplo pertenece a la evolución). Reescrita."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a12 verificada en la tercera ronda. Las 18 afirmaciones están respaldadas, con tres fuentes de nivel A o B (SWEBOK, Perry y Wolf, Garlan): el nodo pasa a \"verificado\"."
+  }
+ ]
+}

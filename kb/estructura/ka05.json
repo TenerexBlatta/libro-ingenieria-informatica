@@ -1,0 +1,1523 @@
+{
+ "area": "ATL:00006",
+ "nodos": [
+  {
+   "id": "ATL:00006",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 5,
+   "titulo": {
+    "en": "Software Testing",
+    "es": "Pruebas de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5",
+    "acm_ccs2012": null
+   },
+   "relaciones": [
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00002",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 5, introducción, p. 5-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00013",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 5, introducción, p. 5-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    }
+   ]
+  },
+  {
+   "id": "ATL:00174",
+   "tipo": "tema",
+   "padre": "ATL:00006",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Testing Fundamentals",
+    "es": "Fundamentos de las pruebas"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00175",
+   "tipo": "subtema",
+   "padre": "ATL:00174",
+   "orden": 1,
+   "titulo": {
+    "en": "Faults vs. Failures",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00176",
+   "tipo": "subtema",
+   "padre": "ATL:00174",
+   "orden": 2,
+   "titulo": {
+    "en": "Key Issues",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00177",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 3,
+   "titulo": {
+    "en": "Test Case Creation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00178",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 4,
+   "titulo": {
+    "en": "Test Selection and Adequacy Criteria",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00179",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 5,
+   "titulo": {
+    "en": "Prioritization/Minimization",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00180",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 6,
+   "titulo": {
+    "en": "Purpose of Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00181",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 7,
+   "titulo": {
+    "en": "Assessment and Certification",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00182",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 8,
+   "titulo": {
+    "en": "Testing for Quality Assurance/Improvement",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00183",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 9,
+   "titulo": {
+    "en": "The Oracle Problem",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00184",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 10,
+   "titulo": {
+    "en": "Theoretical and Practical Limitations",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00185",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 11,
+   "titulo": {
+    "en": "The Problem of Infeasible Paths",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00186",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 12,
+   "titulo": {
+    "en": "Testability",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.10",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00187",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 13,
+   "titulo": {
+    "en": "Test Effectiveness",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.13",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00188",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 14,
+   "titulo": {
+    "en": "Controllability, Replication, and Generalization",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.14",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00189",
+   "tipo": "subtema",
+   "padre": "ATL:00176",
+   "orden": 15,
+   "titulo": {
+    "en": "Off-Line vs. Online Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.2.15",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00190",
+   "tipo": "subtema",
+   "padre": "ATL:00174",
+   "orden": 16,
+   "titulo": {
+    "en": "Relationship of Testing to Other Activities",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00191",
+   "tipo": "tema",
+   "padre": "ATL:00006",
+   "orden": 2,
+   "titulo": {
+    "en": "Test Levels",
+    "es": "Niveles de prueba"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00192",
+   "tipo": "subtema",
+   "padre": "ATL:00191",
+   "orden": 1,
+   "titulo": {
+    "en": "The Target of the Test",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00193",
+   "tipo": "subtema",
+   "padre": "ATL:00192",
+   "orden": 2,
+   "titulo": {
+    "en": "Unit Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00194",
+   "tipo": "subtema",
+   "padre": "ATL:00192",
+   "orden": 3,
+   "titulo": {
+    "en": "Integration Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00195",
+   "tipo": "subtema",
+   "padre": "ATL:00192",
+   "orden": 4,
+   "titulo": {
+    "en": "System Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00196",
+   "tipo": "subtema",
+   "padre": "ATL:00192",
+   "orden": 5,
+   "titulo": {
+    "en": "Acceptance Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00197",
+   "tipo": "subtema",
+   "padre": "ATL:00191",
+   "orden": 6,
+   "titulo": {
+    "en": "Objectives of Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00198",
+   "tipo": "subtema",
+   "padre": "ATL:00197",
+   "orden": 7,
+   "titulo": {
+    "en": "Conformance Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00199",
+   "tipo": "subtema",
+   "padre": "ATL:00197",
+   "orden": 8,
+   "titulo": {
+    "en": "Compliance Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00200",
+   "tipo": "subtema",
+   "padre": "ATL:00197",
+   "orden": 9,
+   "titulo": {
+    "en": "Installation Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00201",
+   "tipo": "subtema",
+   "padre": "ATL:00197",
+   "orden": 10,
+   "titulo": {
+    "en": "Alpha and Beta Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00202",
+   "tipo": "subtema",
+   "padre": "ATL:00197",
+   "orden": 11,
+   "titulo": {
+    "en": "Regression Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00203",
+   "tipo": "subtema",
+   "padre": "ATL:00197",
+   "orden": 12,
+   "titulo": {
+    "en": "Prioritization Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00204",
+   "tipo": "subtema",
+   "padre": "ATL:00197",
+   "orden": 13,
+   "titulo": {
+    "en": "Non-functional Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00205",
+   "tipo": "subtema",
+   "padre": "ATL:00197",
+   "orden": 14,
+   "titulo": {
+    "en": "Security Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00206",
+   "tipo": "subtema",
+   "padre": "ATL:00197",
+   "orden": 15,
+   "titulo": {
+    "en": "Privacy Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00207",
+   "tipo": "subtema",
+   "padre": "ATL:00197",
+   "orden": 16,
+   "titulo": {
+    "en": "Interface and Application Program Interface (API) Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2.10",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00208",
+   "tipo": "subtema",
+   "padre": "ATL:00197",
+   "orden": 17,
+   "titulo": {
+    "en": "Configuration Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2.11",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00209",
+   "tipo": "subtema",
+   "padre": "ATL:00197",
+   "orden": 18,
+   "titulo": {
+    "en": "Usability and Human-Computer Interaction Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 2.2.12",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00210",
+   "tipo": "tema",
+   "padre": "ATL:00006",
+   "orden": 3,
+   "titulo": {
+    "en": "Test Techniques",
+    "es": "Técnicas de prueba"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00211",
+   "tipo": "subtema",
+   "padre": "ATL:00210",
+   "orden": 1,
+   "titulo": {
+    "en": "Specification-Based Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00212",
+   "tipo": "subtema",
+   "padre": "ATL:00211",
+   "orden": 2,
+   "titulo": {
+    "en": "Equivalence Partitioning",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00213",
+   "tipo": "subtema",
+   "padre": "ATL:00211",
+   "orden": 3,
+   "titulo": {
+    "en": "Boundary-Value Analysis",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00214",
+   "tipo": "subtema",
+   "padre": "ATL:00211",
+   "orden": 4,
+   "titulo": {
+    "en": "Syntax Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00215",
+   "tipo": "subtema",
+   "padre": "ATL:00211",
+   "orden": 5,
+   "titulo": {
+    "en": "Combinatorial Test Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00216",
+   "tipo": "subtema",
+   "padre": "ATL:00211",
+   "orden": 6,
+   "titulo": {
+    "en": "Decision Table",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.1.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00217",
+   "tipo": "subtema",
+   "padre": "ATL:00211",
+   "orden": 7,
+   "titulo": {
+    "en": "Cause-Effect Graphing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.1.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00218",
+   "tipo": "subtema",
+   "padre": "ATL:00211",
+   "orden": 8,
+   "titulo": {
+    "en": "State Transition Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.1.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00219",
+   "tipo": "subtema",
+   "padre": "ATL:00211",
+   "orden": 9,
+   "titulo": {
+    "en": "Scenario-Based Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.1.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00220",
+   "tipo": "subtema",
+   "padre": "ATL:00211",
+   "orden": 10,
+   "titulo": {
+    "en": "Random Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.1.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00221",
+   "tipo": "subtema",
+   "padre": "ATL:00211",
+   "orden": 11,
+   "titulo": {
+    "en": "Evidence-Based",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.1.10",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00222",
+   "tipo": "subtema",
+   "padre": "ATL:00211",
+   "orden": 12,
+   "titulo": {
+    "en": "Forcing Exception",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.1.11",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00223",
+   "tipo": "subtema",
+   "padre": "ATL:00210",
+   "orden": 13,
+   "titulo": {
+    "en": "Structure-Based Test Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00224",
+   "tipo": "subtema",
+   "padre": "ATL:00223",
+   "orden": 14,
+   "titulo": {
+    "en": "Control Flow Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00225",
+   "tipo": "subtema",
+   "padre": "ATL:00223",
+   "orden": 15,
+   "titulo": {
+    "en": "Data Flow Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00226",
+   "tipo": "subtema",
+   "padre": "ATL:00223",
+   "orden": 16,
+   "titulo": {
+    "en": "Reference Models for Structure-Based Test Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00227",
+   "tipo": "subtema",
+   "padre": "ATL:00210",
+   "orden": 17,
+   "titulo": {
+    "en": "Experience-Based Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00228",
+   "tipo": "subtema",
+   "padre": "ATL:00227",
+   "orden": 18,
+   "titulo": {
+    "en": "Error Guessing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00229",
+   "tipo": "subtema",
+   "padre": "ATL:00227",
+   "orden": 19,
+   "titulo": {
+    "en": "Exploratory Testing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00230",
+   "tipo": "subtema",
+   "padre": "ATL:00227",
+   "orden": 20,
+   "titulo": {
+    "en": "Further Experience-Based Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00231",
+   "tipo": "subtema",
+   "padre": "ATL:00210",
+   "orden": 21,
+   "titulo": {
+    "en": "Fault-Based and Mutation Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00232",
+   "tipo": "subtema",
+   "padre": "ATL:00210",
+   "orden": 22,
+   "titulo": {
+    "en": "Usage-Based Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00233",
+   "tipo": "subtema",
+   "padre": "ATL:00232",
+   "orden": 23,
+   "titulo": {
+    "en": "Operational Profile",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.5.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00234",
+   "tipo": "subtema",
+   "padre": "ATL:00232",
+   "orden": 24,
+   "titulo": {
+    "en": "User Observation Heuristics",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.5.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00235",
+   "tipo": "subtema",
+   "padre": "ATL:00210",
+   "orden": 25,
+   "titulo": {
+    "en": "Techniques Based on the Nature of the Application",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00236",
+   "tipo": "subtema",
+   "padre": "ATL:00210",
+   "orden": 26,
+   "titulo": {
+    "en": "Selecting and Combining Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00237",
+   "tipo": "subtema",
+   "padre": "ATL:00236",
+   "orden": 27,
+   "titulo": {
+    "en": "Combining Functional and Structural",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.7.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00238",
+   "tipo": "subtema",
+   "padre": "ATL:00236",
+   "orden": 28,
+   "titulo": {
+    "en": "Deterministic vs. Random",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.7.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00239",
+   "tipo": "subtema",
+   "padre": "ATL:00210",
+   "orden": 29,
+   "titulo": {
+    "en": "Techniques Based on Derived Knowledge",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 3.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00240",
+   "tipo": "tema",
+   "padre": "ATL:00006",
+   "orden": 4,
+   "titulo": {
+    "en": "Test-Related Measures",
+    "es": "Medidas relacionadas con las pruebas"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00241",
+   "tipo": "subtema",
+   "padre": "ATL:00240",
+   "orden": 1,
+   "titulo": {
+    "en": "Evaluation of the SUT",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00242",
+   "tipo": "subtema",
+   "padre": "ATL:00241",
+   "orden": 2,
+   "titulo": {
+    "en": "SUT Measurements that Aid in Planning and Designing Tests",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 4.1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00243",
+   "tipo": "subtema",
+   "padre": "ATL:00241",
+   "orden": 3,
+   "titulo": {
+    "en": "Fault Types, Classification and Statistics",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 4.1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00244",
+   "tipo": "subtema",
+   "padre": "ATL:00241",
+   "orden": 4,
+   "titulo": {
+    "en": "Fault Density",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 4.1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00245",
+   "tipo": "subtema",
+   "padre": "ATL:00241",
+   "orden": 5,
+   "titulo": {
+    "en": "Life Test, Reliability Evaluation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 4.1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00246",
+   "tipo": "subtema",
+   "padre": "ATL:00241",
+   "orden": 6,
+   "titulo": {
+    "en": "Reliability Growth Models",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 4.1.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00247",
+   "tipo": "subtema",
+   "padre": "ATL:00240",
+   "orden": 7,
+   "titulo": {
+    "en": "Evaluation of the Tests Performed",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00248",
+   "tipo": "subtema",
+   "padre": "ATL:00247",
+   "orden": 8,
+   "titulo": {
+    "en": "Fault Injection",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 4.2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00249",
+   "tipo": "subtema",
+   "padre": "ATL:00247",
+   "orden": 9,
+   "titulo": {
+    "en": "Mutation Score",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 4.2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00250",
+   "tipo": "subtema",
+   "padre": "ATL:00247",
+   "orden": 10,
+   "titulo": {
+    "en": "Comparison and Relative Effectiveness of Different Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 4.2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00251",
+   "tipo": "tema",
+   "padre": "ATL:00006",
+   "orden": 5,
+   "titulo": {
+    "en": "Test Process",
+    "es": "Proceso de pruebas"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00252",
+   "tipo": "subtema",
+   "padre": "ATL:00251",
+   "orden": 1,
+   "titulo": {
+    "en": "Practical Considerations",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00253",
+   "tipo": "subtema",
+   "padre": "ATL:00252",
+   "orden": 2,
+   "titulo": {
+    "en": "Attitudes/Egoless Programming",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00254",
+   "tipo": "subtema",
+   "padre": "ATL:00252",
+   "orden": 3,
+   "titulo": {
+    "en": "Test Guides and Organizational Process",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00255",
+   "tipo": "subtema",
+   "padre": "ATL:00252",
+   "orden": 4,
+   "titulo": {
+    "en": "Test Management and Dynamic Test Processes",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00256",
+   "tipo": "subtema",
+   "padre": "ATL:00252",
+   "orden": 5,
+   "titulo": {
+    "en": "Test Documentation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00257",
+   "tipo": "subtema",
+   "padre": "ATL:00252",
+   "orden": 6,
+   "titulo": {
+    "en": "Test Team",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.1.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00258",
+   "tipo": "subtema",
+   "padre": "ATL:00252",
+   "orden": 7,
+   "titulo": {
+    "en": "Test Process Measures",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.1.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00259",
+   "tipo": "subtema",
+   "padre": "ATL:00252",
+   "orden": 8,
+   "titulo": {
+    "en": "Test Monitoring and Control",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.1.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00260",
+   "tipo": "subtema",
+   "padre": "ATL:00252",
+   "orden": 9,
+   "titulo": {
+    "en": "Test Completion",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.1.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00261",
+   "tipo": "subtema",
+   "padre": "ATL:00252",
+   "orden": 10,
+   "titulo": {
+    "en": "Test Reusability",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.1.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00262",
+   "tipo": "subtema",
+   "padre": "ATL:00251",
+   "orden": 11,
+   "titulo": {
+    "en": "Test Sub-Processes and Activities",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00263",
+   "tipo": "subtema",
+   "padre": "ATL:00262",
+   "orden": 12,
+   "titulo": {
+    "en": "Test Planning Process",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00264",
+   "tipo": "subtema",
+   "padre": "ATL:00262",
+   "orden": 13,
+   "titulo": {
+    "en": "Test Design and Implementation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00265",
+   "tipo": "subtema",
+   "padre": "ATL:00262",
+   "orden": 14,
+   "titulo": {
+    "en": "Test Environment Set-up and Maintenance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00266",
+   "tipo": "subtema",
+   "padre": "ATL:00262",
+   "orden": 15,
+   "titulo": {
+    "en": "Controlled Experiments and Test Execution",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00267",
+   "tipo": "subtema",
+   "padre": "ATL:00262",
+   "orden": 16,
+   "titulo": {
+    "en": "Test Incident Reporting",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.2.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00268",
+   "tipo": "subtema",
+   "padre": "ATL:00251",
+   "orden": 17,
+   "titulo": {
+    "en": "Staffing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 5.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00269",
+   "tipo": "tema",
+   "padre": "ATL:00006",
+   "orden": 6,
+   "titulo": {
+    "en": "Software Testing in the Development Processes and the Application Domains",
+    "es": "Las pruebas en los procesos de desarrollo y los dominios de aplicación"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00270",
+   "tipo": "subtema",
+   "padre": "ATL:00269",
+   "orden": 1,
+   "titulo": {
+    "en": "Testing Inside Software Development Processes",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 6.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00271",
+   "tipo": "subtema",
+   "padre": "ATL:00270",
+   "orden": 2,
+   "titulo": {
+    "en": "Testing in Traditional Processes",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 6.1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00272",
+   "tipo": "subtema",
+   "padre": "ATL:00270",
+   "orden": 3,
+   "titulo": {
+    "en": "Testing in Line with Shift-Left Movement",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 6.1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00273",
+   "tipo": "subtema",
+   "padre": "ATL:00269",
+   "orden": 4,
+   "titulo": {
+    "en": "Testing in the Application Domains",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 6.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00274",
+   "tipo": "tema",
+   "padre": "ATL:00006",
+   "orden": 7,
+   "titulo": {
+    "en": "Testing of and Testing Through Emerging Technologies",
+    "es": "Pruebas de y mediante tecnologías emergentes"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00275",
+   "tipo": "subtema",
+   "padre": "ATL:00274",
+   "orden": 1,
+   "titulo": {
+    "en": "Testing of Emerging Technologies",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 7.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00276",
+   "tipo": "subtema",
+   "padre": "ATL:00274",
+   "orden": 2,
+   "titulo": {
+    "en": "Testing Through Emerging Technologies",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 7.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00277",
+   "tipo": "tema",
+   "padre": "ATL:00006",
+   "orden": 8,
+   "titulo": {
+    "en": "Software Testing Tools",
+    "es": "Herramientas de pruebas"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00278",
+   "tipo": "subtema",
+   "padre": "ATL:00277",
+   "orden": 1,
+   "titulo": {
+    "en": "Testing Tool Support and Selection",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 8.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00279",
+   "tipo": "subtema",
+   "padre": "ATL:00277",
+   "orden": 2,
+   "titulo": {
+    "en": "Categories of Tools",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 5, secc. 8.2",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,569 @@
+{
+ "id": "ATL:00669",
+ "estado": "verificado",
+ "actualizado": "2026-12-09",
+ "resumen": "Una demostración establece con rigor la verdad de un enunciado a partir de axiomas, hipótesis y teoremas previos. Las técnicas básicas son la demostración directa, por contradicción, por contraposición, por inducción y, solo para enunciados de existencia, por ejemplo. Cómo se llega a creer una demostración, y si eso vale para los programas, es una discusión abierta.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Una demostración es un argumento que establece con rigor la verdad de un enunciado. Las propias demostraciones pueden representarse formalmente como estructuras discretas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2, p. 17-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A proof is an argument that rigorously establishes the truth of a statement. Proofs can themselves be represented formally as discrete structures.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En una demostración se usan axiomas y postulados, que son en esencia los supuestos de partida sobre las estructuras matemáticas, además de las hipótesis del teorema que se quiere demostrar y de teoremas demostrados antes.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2, p. 17-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Statements used in a proof include axioms and postulates that are essentially the underlying assumptions about mathematical structures, the hypotheses of the theorem to be proved and previously proved theorems.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Un teorema es un enunciado que se puede demostrar verdadero. Un lema es un teorema sencillo que se usa para demostrar otros teoremas. Un corolario es una proposición que se establece directamente a partir de un teorema ya demostrado.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2, p. 17-3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A theorem is a statement that can be shown to be true. A lemma is a simple theorem used in proving other theorems.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Una conjetura es un enunciado cuyo valor de verdad se desconoce. Cuando se encuentra su demostración, la conjetura pasa a ser un teorema; muchas veces, en cambio, se demuestra que es falsa y, por tanto, no es un teorema.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2, p. 17-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A conjecture is a statement whose truth value is unknown. When a conjecture's proof is found, that conjecture becomes a theorem. Many times, conjectures are shown to be false",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "La demostración directa establece que la implicación p → q es verdadera mostrando que q tiene que ser verdadera cuando p lo es. También se la llama demostración por deducción.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2.1, p. 17-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Direct proof is a technique to establish that the implication p -> q is true by showing that q must be true when p is true.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Para demostrar una proposición p por contradicción, se supone ¬p, es decir, que p es falsa, y se deriva de ello una contradicción.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2.2, p. 17-4"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.3, p. 27"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Gallier: \"one may assume the negation, ¬P, of P (intuitively, assume that P is false) and then derive a contradiction\". SWEBOK: \"based on the truth of the implication ¬p → q, where q is a contradiction\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Una proposición p queda demostrada por contradicción cuando se prueba que la implicación ¬p → q es verdadera, siendo q una contradicción. Por ejemplo, para mostrar que la suma de 2x + 1 y 2y − 1 es par, se supone que es impar; eso equivale a decir que 2(x + y), que es múltiplo de 2, es impar, lo cual es una contradicción.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2.2, p. 17-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"assume that the sum of 2x + 1 and 2y - 1 is odd. In other words, 2(x + y), which is a multiple of 2, is odd. This is a contradiction.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Una regla de inferencia es un patrón que establece que, si todas las premisas de un conjunto son verdaderas, se puede deducir que cierta conclusión es verdadera.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2.2, p. 17-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An inference rule is a pattern establishing that if a set of premises are all true, then it can be deduced that a certain conclusion statement is true.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "La demostración por contraposición prueba una implicación p → q suponiendo que la conclusión es falsa (¬q) y deduciendo que la hipótesis también lo es (¬p).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2.2, p. 17-4"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.5, p. 35"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"Proof by Contrapositive, takes the opposite approach by assuming the conclusion is false and proving that the hypothesis is also false.\" Gallier: \"to prove an implication P ⇒ Q (from Γ), one may assume ¬Q as proved, and then deduce that ¬P is provable\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "La demostración por contraposición está muy relacionada con la demostración por contradicción: si ¬q → ¬p es verdadera, p → q también tiene que serlo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2.2, p. 17-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"A closely related approach, Proof by Contrapositive ... If it can be shown that ¬q → ¬p is true, then p → q must also be true.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Una demostración por inducción tiene dos partes: primero se demuestra que la propiedad vale para un caso base, y después, que si vale para un número arbitrario k también vale para el siguiente, k + 1.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2.3, p. 17-4"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 2.3, p. 68-69"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"Proof by induction is done in two parts. First ... true for a base case ... if the proposition holds for an arbitrary positive integer k, then ... k + 1.\" Gallier: \"(1) P(0) holds and (2) For every n ∈ N, the implication P(n) ⇒ P(n + 1) holds.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "En la presentación del SWEBOK, el caso base es típicamente el entero positivo 1, y la técnica se basa en una regla de inferencia que establece la verdad de una secuencia infinita de proposiciones P(n).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2.3, p. 17-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"typically for the positive integer 1\"; \"based on the rule of inference that tells us that the truth of an infinite sequence of propositions P(n)\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "En la presentación de Gallier, el caso base es el 0; el primer paso suele llamarse paso base, el segundo es el paso inductivo, y la suposición P(n) del segundo paso es la hipótesis de inducción.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 2.3, p. 68-69"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Step (1) is usually called the basis or base step ... step (2) is called the induction step. In step (2), P (n) is called the induction hypothesis.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En una demostración por inducción no se supone que P(k) sea verdadera para todos los enteros positivos k. Basta con demostrar que, si se supone que P(k) es verdadera para un entero positivo k arbitrario, entonces P(k + 1) también lo es.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2.3, p. 17-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "For a proof by induction, it is not assumed that P(k) is true for all positive integers k.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "La suma de los n primeros enteros positivos impares es n², y se puede demostrar por inducción.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2.3, p. 17-4"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 2.3, p. 69 (enunciado como 1 + 3 + … + (2n + 1) = (n + 1)² para n ∈ ℕ)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"Proposition: The sum of the first n positive odd integers S(n) is n2.\" Gallier: \"1 + 3 + 5 + ... + 2n + 1 = (n + 1)2, where n ∈ N\", probado por inducción (equivalente con índice desplazado para n ≥ 1)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Vale para n = 1, porque S(1) = 1 = 1²; y si 1 + 3 + … + (2k − 1) = k², al sumar el siguiente impar, 2k + 1, se obtiene k² + 2k + 1 = (k + 1)².",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2.3, p. 17-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"true for n = 1 as S(1) = 12 = 1\"; \"1 + 3 + 5 + ... + (2k - 1) = k2\"; \"= S(k) + (2k + 1) = k2 + (2k + 1) ... = k2 + 2k + 1 = (k + 1)2\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "La demostración por ejemplo solo es válida cuando el núcleo de lo que se demuestra es un «existe» y basta mostrar al menos un caso válido. En general, mostrar uno o unos pocos ejemplos en los que se cumple p → q no basta para demostrar que se cumple en todos los casos; a esa práctica se la ha llamado a menudo generalización inapropiada.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 2.4, p. 17-5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Proof by example is only valid when the core of the proof is \"there exists\" ... has often been called Inappropriate Generalization",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Hay un isomorfismo entre proposiciones y tipos por el que las demostraciones en deducción natural de una proposición corresponden a elementos de su tipo asociado.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:halpern-2001-logica",
+     "loc": "secc. 4 (Type Theory in Programming Language Research)"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.7, p. 48"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Halpern: \"there is an isomorphism between propositions and types with the property that the natural deduction proofs of a proposition correspond to the elements of its associated type.\" Gallier: \"a general correspondence between propositions and types, proofs in natural deduction and certain typed λ-terms\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Halpern y sus coautores lo llaman principio de proposiciones como tipos y señalan que se extiende a todos los conectivos lógicos y cuantificadores, incluidos los de la lógica de segundo orden y de orden superior.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:halpern-2001-logica",
+     "loc": "secc. 4 (Type Theory in Programming Language Research)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"according to the propositions-as-types principle ... This principle extends to the full range of logical connectives and quantifiers, including those of second- and higher-order logic.\"",
+    "problema": null,
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Gallier lo llama isomorfismo de Curry-Howard o principio de fórmulas como tipos, y dice que establece una correspondencia profunda entre la noción de demostración y la de computación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 1.7, p. 48"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "\"usually referred to as the Curry/Howard isomorphism or formulae-as-types principle\"; \"The Curry/Howard isomorphism establishes a deep correspondence between the notion of proof and the notion of computation.\"",
+    "problema": null,
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "De Millo, Lipton y Perlis sostienen que una demostración matemática es, ante todo, un mensaje que pasa por filtros sucesivos: primero se cuenta a colegas y, si les resulta interesante y creíble, se escribe, circula como borrador, pasa por árbitros y se publica. Cuando se cree, quien la lee intenta reformularla con sus propias palabras; si es creíble se usa, y a veces se conecta con otras áreas de las matemáticas (las importantes, siempre).",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:demillo-1979-social",
+     "loc": "p. 273-274"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "First of all, the proof of a theorem is a message. [...] That spoken stage is the first filter for a proof. [...] A believable theorem gets used. [...] Believable results sometimes make contact with other areas of mathematics--important ones invariably do.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según De Millo, Lipton y Perlis, las demostraciones matemáticas aumentan la confianza en la verdad de un enunciado solo después de pasar por los mecanismos sociales de la comunidad matemática. Un teorema se considera verdadero en el sentido de que podría demostrarse por lógica deductiva formal, aunque para casi todos los teoremas esa deducción nunca se ha hecho ni se hará.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:demillo-1979-social",
+     "loc": "p. 274-275"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Mathematical proofs increase our confidence in the truth of mathematical statements only after they have been subjected to the social mechanisms of the mathematical community.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Hay demostraciones publicadas por matemáticos competentes que resultaron erróneas: la demostración de la conjetura de los cuatro colores que Kempe publicó en 1879 se mantuvo once años, hasta que Heawood descubrió un error fatal en su razonamiento.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:demillo-1979-social",
+     "loc": "p. 272"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "seldom the work of crackpots or incompetents. In 1879, Kempe [11] published a proof of the four-color conjecture that stood for eleven years before Heawood [8] uncovered a fatal flaw",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "De Millo, Lipton y Perlis sostienen que las verificaciones formales de programas, se obtengan como se obtengan, no desempeñarán en la informática y la ingeniería de software el papel clave que las demostraciones desempeñan en las matemáticas.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:demillo-1979-social",
+     "loc": "p. 271 (resumen)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "formal verifications of programs, no matter how obtained, will not play the same key role in the development of computer science and software engineering as proofs do in mathematics.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "De Millo, Lipton y Perlis plantean una objeción a la verificación formal desde el propio rigor formalista: como el requisito de un programa es informal y el programa es formal, el paso de uno a otro tiene que ser informal. Aclaran que ellos, como antiformalistas, no objetan la verificación por ese motivo. Dicen que esa afirmación les parecía evidente y que les inquietó saber que era controvertida.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:demillo-1979-social",
+     "loc": "p. 275"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Since the requirement for a program is informal and the program is formal, there must be a transition, and the transition itself must necessarily be informal.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Otra objeción de los mismos autores: demostrar formalmente que un programa es consistente con su especificación solo tiene valor si programa y especificación se obtuvieron de forma independiente. En el diseño real, cuando un programa falla se cambia a la vista de la especificación, o se cambia la especificación a la vista del programa, y esa independencia deja de cumplirse.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:demillo-1979-social",
+     "loc": "p. 275"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The formal demonstration that a program is consistent with its specifications has value only if the specifications and the program are independently derived.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "La inducción se parece a una fila de fichas de dominó: si cae la primera y cada ficha que cae tumba a la siguiente, caen todas.",
+  "donde_falla": "Una fila de dominó real es finita y se puede ver caer entera. En la presentación del SWEBOK, la inducción establece la verdad de una secuencia infinita de proposiciones, y nadie comprueba cada caso: lo que se demuestra es el caso base y el paso de k a k + 1."
+ },
+ "para_pensar": [
+  "Si compruebas una propiedad con mil números y en todos se cumple, ¿qué has demostrado y qué no? ¿Qué técnica de esta sección necesitarías?",
+  "Si cada vez que un programa falla se corrige mirando su especificación, ¿siguen siendo independientes programa y especificación?"
+ ],
+ "mirada_critica": "Interpretación: el SWEBOK habla de certezas absolutas dentro de un sistema formal, mientras que De Millo, Lipton y Perlis describen cómo se llega en la práctica a creer una demostración. No se contradicen del todo: uno habla de lo que una demostración garantiza en principio y los otros de cómo se acepta. El artículo de 1979 es un texto de opinión y recibió réplicas que no se han leído para esta ficha. En el ejemplo de inducción, el SWEBOK escribe la regla de inferencia con una notación que parece tener una errata en los límites del cuantificador; por eso la ficha describe la regla en palabras.",
+ "vacios": [
+  "Las definiciones (demostración, teorema, lema, corolario, conjetura y las cuatro técnicas) solo tienen el SWEBOK como fuente. Falta un manual de matemáticas discretas de nivel A o B en abierto.",
+  "No se leyeron las réplicas al artículo de De Millo, Lipton y Perlis, ni el artículo de Hoare de 1969 sobre la base axiomática de la programación: la copia encontrada es un escaneo sin texto.",
+  "El SWEBOK pide estudiar las reglas de inferencia de adición, simplificación y conjunción, pero no las define; quedan pendientes.",
+  "Las definiciones de demostración, axioma, teorema, lema, corolario, conjetura y regla de inferencia, y la demostración por ejemplo, solo tienen el SWEBOK como fuente."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:demillo-1979-social",
+   "loc": "p. 273-275 (el proceso social de las demostraciones)"
+  },
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 17, secc. 3 (Conjuntos, relaciones y funciones)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con el SWEBOK (cap. 17, secc. 2), Halpern et al. 2001 (secc. 4) y De Millo, Lipton y Perlis 1979. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 19 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 17 respaldadas, 2 parciales. a14 recupera los filtros del proceso social («si les resulta creíble», «cuando se cree»); a18 ya no atribuye la objeción a los autores, que la plantean desde el formalismo y dicen no sostenerla. Ambas vuelven a verificación. Localizadores corregidos según el verificador: a16 en p. 272 y a19 en p. 275."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 2 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Segunda verificación: a18 respaldada, a14 parcial. a14 recupera «interesante y creíble» y que la conexión con otras áreas ocurre a veces (siempre en las importantes). a18 se precisa: los autores no conceden la controversia, les inquietó. Ambas vuelven a verificación."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 2 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Tercera verificación: a14 y a18 respaldadas. Las 19 afirmaciones están respaldadas. Estado fuente-unica: las definiciones y técnicas solo tienen el SWEBOK; Halpern et al. y De Millo, Lipton y Perlis aportan el principio de proposiciones como tipos y la discusión sobre cómo se aceptan las demostraciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Segunda fuente para las técnicas: Gallier 2008 (versión de autor, nivel A). a6, a8, a9, a11 y a13 se reducen al núcleo que respaldan dos fuentes, y lo que da una sola pasa a a20 a a26. Pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 12 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente de las 19 afirmaciones nuevas o modificadas de los dos nodos: todas respaldadas (a25 y a26 pasan a «Convención o estándar»; a23 recupera «suele llamarse» y se volvió a verificar). Estado verificado: las técnicas centrales (contradicción, contraposición e inducción, el ejemplo de los impares y el isomorfismo entre proposiciones y tipos) tienen dos fuentes independientes de nivel A o B. Las definiciones de demostración, axioma, teorema, lema, corolario y conjetura siguen con solo el SWEBOK."
+  }
+ ]
+}

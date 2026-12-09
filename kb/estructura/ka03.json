@@ -1,0 +1,618 @@
+{
+ "area": "ATL:00004",
+ "nodos": [
+  {
+   "id": "ATL:00004",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 3,
+   "titulo": {
+    "en": "Software Design",
+    "es": "Diseño de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3",
+    "acm_ccs2012": null
+   },
+   "relaciones": [
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00003",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 3, introducción, p. 3-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    }
+   ]
+  },
+  {
+   "id": "ATL:00089",
+   "tipo": "tema",
+   "padre": "ATL:00004",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Design Fundamentals",
+    "es": "Fundamentos del diseño"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00090",
+   "tipo": "subtema",
+   "padre": "ATL:00089",
+   "orden": 1,
+   "titulo": {
+    "en": "Design Thinking",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00091",
+   "tipo": "subtema",
+   "padre": "ATL:00089",
+   "orden": 2,
+   "titulo": {
+    "en": "Context of Software Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00092",
+   "tipo": "subtema",
+   "padre": "ATL:00089",
+   "orden": 3,
+   "titulo": {
+    "en": "Key Issues in Software Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00093",
+   "tipo": "subtema",
+   "padre": "ATL:00089",
+   "orden": 4,
+   "titulo": {
+    "en": "Software Design Principles",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00094",
+   "tipo": "tema",
+   "padre": "ATL:00004",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Design Processes",
+    "es": "Procesos de diseño"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00095",
+   "tipo": "subtema",
+   "padre": "ATL:00094",
+   "orden": 1,
+   "titulo": {
+    "en": "High-Level Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00096",
+   "tipo": "subtema",
+   "padre": "ATL:00094",
+   "orden": 2,
+   "titulo": {
+    "en": "Detailed Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00097",
+   "tipo": "tema",
+   "padre": "ATL:00004",
+   "orden": 3,
+   "titulo": {
+    "en": "Software Design Qualities",
+    "es": "Cualidades del diseño"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00098",
+   "tipo": "subtema",
+   "padre": "ATL:00097",
+   "orden": 1,
+   "titulo": {
+    "en": "Concurrency",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00099",
+   "tipo": "subtema",
+   "padre": "ATL:00097",
+   "orden": 2,
+   "titulo": {
+    "en": "Control and Event Handling",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00100",
+   "tipo": "subtema",
+   "padre": "ATL:00097",
+   "orden": 3,
+   "titulo": {
+    "en": "Data Persistence",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00101",
+   "tipo": "subtema",
+   "padre": "ATL:00097",
+   "orden": 4,
+   "titulo": {
+    "en": "Distribution of Components",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00102",
+   "tipo": "subtema",
+   "padre": "ATL:00097",
+   "orden": 5,
+   "titulo": {
+    "en": "Errors and Exception Handling, Fault Tolerance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 3.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00103",
+   "tipo": "subtema",
+   "padre": "ATL:00097",
+   "orden": 6,
+   "titulo": {
+    "en": "Integration and Interoperability",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 3.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00104",
+   "tipo": "subtema",
+   "padre": "ATL:00097",
+   "orden": 7,
+   "titulo": {
+    "en": "Assurance, Security, and Safety",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 3.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00105",
+   "tipo": "subtema",
+   "padre": "ATL:00097",
+   "orden": 8,
+   "titulo": {
+    "en": "Variability",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 3.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00106",
+   "tipo": "tema",
+   "padre": "ATL:00004",
+   "orden": 4,
+   "titulo": {
+    "en": "Recording Software Designs",
+    "es": "Registro del diseño"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00107",
+   "tipo": "subtema",
+   "padre": "ATL:00106",
+   "orden": 1,
+   "titulo": {
+    "en": "Model-Based Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00108",
+   "tipo": "subtema",
+   "padre": "ATL:00106",
+   "orden": 2,
+   "titulo": {
+    "en": "Structural Design Descriptions",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00109",
+   "tipo": "subtema",
+   "padre": "ATL:00106",
+   "orden": 3,
+   "titulo": {
+    "en": "Behavioral Design Descriptions",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 4.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00110",
+   "tipo": "subtema",
+   "padre": "ATL:00106",
+   "orden": 4,
+   "titulo": {
+    "en": "Design Patterns and Styles",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 4.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00111",
+   "tipo": "subtema",
+   "padre": "ATL:00106",
+   "orden": 5,
+   "titulo": {
+    "en": "Specialized and Domain-Specific Languages",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 4.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00112",
+   "tipo": "subtema",
+   "padre": "ATL:00106",
+   "orden": 6,
+   "titulo": {
+    "en": "Design Rationale",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 4.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00113",
+   "tipo": "tema",
+   "padre": "ATL:00004",
+   "orden": 5,
+   "titulo": {
+    "en": "Software Design Strategies and Methods",
+    "es": "Estrategias y métodos de diseño"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00114",
+   "tipo": "subtema",
+   "padre": "ATL:00113",
+   "orden": 1,
+   "titulo": {
+    "en": "General Strategies",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 5.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00115",
+   "tipo": "subtema",
+   "padre": "ATL:00113",
+   "orden": 2,
+   "titulo": {
+    "en": "Function-Oriented (or Structured) Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 5.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00116",
+   "tipo": "subtema",
+   "padre": "ATL:00113",
+   "orden": 3,
+   "titulo": {
+    "en": "Data-Centered Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 5.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00117",
+   "tipo": "subtema",
+   "padre": "ATL:00113",
+   "orden": 4,
+   "titulo": {
+    "en": "Object-Oriented Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 5.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00118",
+   "tipo": "subtema",
+   "padre": "ATL:00113",
+   "orden": 5,
+   "titulo": {
+    "en": "User-Centered Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 5.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00119",
+   "tipo": "subtema",
+   "padre": "ATL:00113",
+   "orden": 6,
+   "titulo": {
+    "en": "Component-Based Design (CBD)",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 5.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00120",
+   "tipo": "subtema",
+   "padre": "ATL:00113",
+   "orden": 7,
+   "titulo": {
+    "en": "Event-Driven Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 5.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00121",
+   "tipo": "subtema",
+   "padre": "ATL:00113",
+   "orden": 8,
+   "titulo": {
+    "en": "Aspect-Oriented Design (AOD)",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 5.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00122",
+   "tipo": "subtema",
+   "padre": "ATL:00113",
+   "orden": 9,
+   "titulo": {
+    "en": "Constraint-Based Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 5.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00123",
+   "tipo": "subtema",
+   "padre": "ATL:00113",
+   "orden": 10,
+   "titulo": {
+    "en": "Domain-Driven Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 5.10",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00124",
+   "tipo": "subtema",
+   "padre": "ATL:00113",
+   "orden": 11,
+   "titulo": {
+    "en": "Other Methods",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 5.11",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00125",
+   "tipo": "tema",
+   "padre": "ATL:00004",
+   "orden": 6,
+   "titulo": {
+    "en": "Software Design Quality Analysis and Evaluation",
+    "es": "Análisis y evaluación de la calidad del diseño"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00126",
+   "tipo": "subtema",
+   "padre": "ATL:00125",
+   "orden": 1,
+   "titulo": {
+    "en": "Design Reviews and Audits",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 6.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00127",
+   "tipo": "subtema",
+   "padre": "ATL:00125",
+   "orden": 2,
+   "titulo": {
+    "en": "Quality Attributes",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 6.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00128",
+   "tipo": "subtema",
+   "padre": "ATL:00125",
+   "orden": 3,
+   "titulo": {
+    "en": "Quality Analysis and Evaluation Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 6.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00129",
+   "tipo": "subtema",
+   "padre": "ATL:00125",
+   "orden": 4,
+   "titulo": {
+    "en": "Measures and Metrics",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 6.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00130",
+   "tipo": "subtema",
+   "padre": "ATL:00125",
+   "orden": 5,
+   "titulo": {
+    "en": "Verification, Validation, and Certification",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 3, secc. 6.5",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

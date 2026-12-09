@@ -1,0 +1,689 @@
+{
+ "id": "ATL:00696",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "El SWEBOK cierra el capítulo de fundamentos matemáticos con dos temas que llama «New Advancements»: la neurociencia computacional, que estudia el cerebro con modelos matemáticos y simulaciones y parte del supuesto de que el cerebro computa, y la genómica, que analiza genomas con técnicas de secuenciación y bioinformática y necesita software e ingeniería de software. Dos artículos de Nature Neuroscience y Nature, más una revisión de Genome Biology, completan el cuadro sin reproducir su división.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "El SWEBOK reúne bajo el título «New Advancements» dos temas: Computational Neurosciences y Genomics.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "13. New Advancements 13.1. Computational Neurosciences ... 13.2.Genomics",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En la matriz de temas y material de referencia del capítulo 17 del SWEBOK, la lista de temas llega hasta la sección 12 y no incluye la sección 13.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, matriz de temas y material de referencia, p. 17-22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "11. Algebraic Structures 12. Calculus REFERENCES (sin fila 13)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Según el SWEBOK, la neurociencia computacional (Computational Neurosciences) es una rama de las neurociencias que usa modelos matemáticos, simulaciones por computadora y abstracción del cerebro para comprender y analizar las capacidades cognitivas de los sistemas nerviosos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.1, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Computational Neurosciences is a branch of Neurosciences that uses mathematical models, computer simulations and brain abstraction",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "El SWEBOK añade que esto permite aprender teoría de control, cibernética, psicología cuantitativa, aprendizaje automático, inteligencia artificial, creatividad, imaginación y conexionismo, entre otros.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.1, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This enables the learning of control theory, cybernetics, quantitative psychology, machine learning, artificial intelligence",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según el SWEBOK, el supuesto central de la neurociencia computacional es que el cerebro computa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.1, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The central assumption of computational neuroscience is that the brain computes.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "El SWEBOK dice que, en términos generales, un computador es un sistema dinámico cuyas variables de estado codifican información sobre el mundo exterior, y lo resume así: computación es codificación más dinámica.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.1, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In short, computation equals coding plus dynamics.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según el SWEBOK, algunos neurocientíficos estudian cómo se codifica la información en la actividad neuronal y en otras variables dinámicas del cerebro, y otros intentan caracterizar cómo evolucionan esas variables con el tiempo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.1, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Some neuroscientists study the way that information is encoded in neural activity and other dynamic variables of the brain.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "El SWEBOK distingue dentro del estudio de la dinámica neuronal dos corrientes: una, ejemplificada por el trabajo de Hodgkin y Huxley, se centra en la biofísica de neuronas individuales; la otra se centra en la dinámica de redes y se ocupa de fenómenos que emergen de las interacciones entre neuronas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.1, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "One tradition, exemplified by the work of Hodgkin and Huxley, focuses on the biophysics of single neurons.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Por ello, según el SWEBOK, la neurociencia computacional puede dividirse en tres subespecialidades: codificación neuronal, biofísica de las neuronas y redes neuronales.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.1, p. 17-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "computational neuroscience can be divided into three sub-specialties: neural coding, biophysics of neurons, and neural networks.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según Kriegeskorte y Douglas, la neurociencia computacional ha investigado cómo neuronas que interactúan pueden implementar funciones componentes de la computación cerebral, pero todavía no ha explicado cómo interactúan esos componentes para dar cuenta de la cognición y la conducta humanas.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:kriegeskorte-2018-cognitiva",
+     "loc": "p. 1 (versión de autor)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Computational neuroscience has investigated how interacting neurons can implement component functions of brain computation. However, it has yet to explain",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En la caracterización de Kriegeskorte y Douglas, la neurociencia computacional ha seguido un enfoque de abajo arriba: muestra cómo las interacciones dinámicas entre neuronas biológicas pueden implementar funciones computacionales componentes.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kriegeskorte-2018-cognitiva",
+     "loc": "p. 3 (versión de autor)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Computational neuroscience has taken a bottom-up approach, demonstrating how dynamic interactions between biological neurons can implement computational component functions.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según Kriegeskorte y Douglas, en las dos últimas décadas (contadas desde su artículo de 2018) la neurociencia computacional desarrolló modelos matemáticos de componentes computacionales elementales y de su implementación con neuronas biológicas; entre ellos hay componentes para la codificación sensorial, la normalización, la memoria de trabajo, la acumulación de evidencia y los mecanismos de decisión, y el control motor. Según ellos, la mayoría de estas funciones es computacionalmente simple, pero sirve de bloque de construcción para la cognición.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kriegeskorte-2018-cognitiva",
+     "loc": "p. 3 (versión de autor)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Most of these component functions are computationally simple, but they provide building blocks for cognition.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según Kriegeskorte y Douglas, en la neurociencia computacional los modelos de redes neuronales, a distintos niveles de detalle biológico, han sido esenciales para entender las dinámicas de las redes neuronales biológicas y las funciones computacionales elementales.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kriegeskorte-2018-cognitiva",
+     "loc": "p. 10 (versión de autor)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "neural network models, at various levels of biological detail, have been essential to understanding dynamics in biological neural networks",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Kriegeskorte y Douglas contraponen los modelos biológicamente detallados, que pueden captar potenciales de acción y dinámicas en varios compartimentos de cada neurona, a los modelos de redes neuronales, que abstraen esos detalles biológicos pero pueden explicar ciertas funciones cognitivas, como el reconocimiento visual de objetos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kriegeskorte-2018-cognitiva",
+     "loc": "p. 11 (versión de autor)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In contrast to biologically detailed models, which may capture action potentials and dynamics in multiple compartments of each neuron, these models abstract",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según Kriegeskorte y Douglas, es controvertido si el cerebro usa un algoritmo como la retropropagación para aprender.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:kriegeskorte-2018-cognitiva",
+     "loc": "p. 11 (versión de autor)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Whether the brain uses an algorithm like backpropagation for learning is controversial.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Kriegeskorte y Douglas sostienen que los modelos computacionales capaces de realizar tareas, que expliquen cómo surge la cognición a partir de componentes dinámicos neurobiológicamente plausibles, serán centrales en una nueva neurociencia computacional cognitiva.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:kriegeskorte-2018-cognitiva",
+     "loc": "p. 1 (versión de autor)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "task-performing computational models that explain how cognition arises from neurobiologically plausible dynamic components will be central",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Según el SWEBOK, el análisis in silico de las secuencias de nucleótidos de los cromosomas de un organismo dado se llama «genoma».",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.2, pp. 17-21 y 17-22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The in-silico analysis of nucleotide sequences of chromosome(s) from a given organism is called \"genome\".",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según el SWEBOK, el genoma es el material genético de los organismos vivos, contiene sus características hereditarias y está constituido por ADN.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.2, p. 17-22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The genome is the genetic material of living organisms, containing hereditary characteristics. It is constituted by DNA.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Según el SWEBOK, los estudios genómicos buscan entender cómo se organizan los genes y la información genética dentro del genoma y cómo esa organización determina su función.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.2, p. 17-22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Genomic studies aim to understand how genes and genetic information are organized within the genome",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Según el SWEBOK, la genómica se ocupa de la estructura, la función, el mapeo, la evolución y la edición de genomas, incluidas su secuenciación y su análisis.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.2, p. 17-22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Genomics deals with structure, function, mapping, evolution and editing of genomes",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Según el SWEBOK, la genómica abarca diversas técnicas y enfoques, entre ellos la secuenciación de ADN, el análisis bioinformático, el estudio de la variación genética y el modelado computacional, y mucho más.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.2, p. 17-22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "including DNA sequencing, bioinformatic analysis, study of genetic variation, computational modeling, and much more.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "La secuenciación de genomas produce una gran cantidad de datos en forma de secuencias de nucleótidos.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.2, p. 17-22"
+    },
+    {
+     "ref": "SRC:alser-2021-alineamiento",
+     "loc": "p. 3 (versión de autor)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: large amount of data represented by nucleotide sequences obtained from genome sequencing. Alser p.3: enormous amounts of genomic data in the form of nucleotide sequences",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Según el SWEBOK, por esa gran cantidad de datos se requiere la informática para manejarlos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.2, p. 17-22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "informatics is required to handle these data.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "El SWEBOK dice que el desarrollo del software específico del campo depende en gran medida de la ingeniería de software.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.2, p. 17-22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the development of specific software for the field relies heavily on Software Engineering.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Los avances en las tecnologías de secuenciación de ADN han permitido estudiar los genomas de organismos diversos.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.2, p. 17-22"
+    },
+    {
+     "ref": "SRC:alser-2021-alineamiento",
+     "loc": "p. 3 y p. 4 (versión de autor)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: enabling detailed study of genomes across various organisms. Alser p.4: enabled cost-effective probing of the DNA sequences of living organisms",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Según el SWEBOK, el avance de las tecnologías de secuenciación de ADN y del análisis bioinformático ha impulsado de forma significativa el progreso de la genómica.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.2, p. 17-22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "has significantly propelled progress in genomics",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Según el SWEBOK, se están realizando trabajos de investigación significativos en salud preventiva y terapéutica, sobre todo en la detección, el análisis y la reparación de trastornos genéticos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.2, p. 17-22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Significant research works are being undertaken in the areas of preventive and therapeutic healthcare",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "El SWEBOK menciona entre esos trabajos la seguridad de los datos del genoma, su compartición y la eficiencia de su análisis, entre otros.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 13.2, p. 17-22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "These include genome data security, genome data sharing, efficiency in genome data analysis among others.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Según Alser y colaboradores, la alineación de lecturas por fuerza bruta exige comprobar más de 3.000 millones de posiciones en el genoma humano y, con las plataformas modernas, que producen cientos de millones de lecturas, es inviable en la práctica; en su lugar, algoritmos bioinformáticos eficientes permiten una alineación rápida y precisa.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:alser-2021-alineamiento",
+     "loc": "p. 5 (versión de autor)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "requires checking more than 3 billion positions in the human genome ... making brute force search infeasible in practice. Instead, today's efficient bioinformatics algorithms",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "Según Lander y colaboradores (2001), el último cuarto de siglo ha estado marcado por un empeño constante en descifrar primero genes y luego genomas enteros, lo que dio origen al campo de la genómica.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:lander-2001-genoma",
+     "loc": "p. 860 (Nature, vol. 409)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The last quarter of a century has been marked by a relentless drive to decipher first genes and then entire genomes, spawning the field of genomics.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Según Lander y colaboradores, secuenciar el genoma humano dependió de muchas mejoras tecnológicas en la producción y el análisis de datos de secuencia, y entre los avances importantes citan paquetes de software para analizar esos datos.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:lander-2001-genoma",
+     "loc": "p. 864 (Nature, vol. 409)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Sequencing the human genome depended on many technological improvements ... important advances in the development of software packages",
+    "problema": null
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "Según Lander y colaboradores, navegar por una información que abarca casi diez órdenes de magnitud requiere herramientas computacionales; el consorcio creó y puso a disposición libremente varios «navegadores del genoma» (Genome Browsers).",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:lander-2001-genoma",
+     "loc": "p. 876 (Nature, vol. 409)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "navigating information spanning nearly ten orders of magnitude requires computational tools ... made freely available various 'Genome Browsers'",
+    "problema": null
+   }
+  },
+  {
+   "id": "a33",
+   "texto": "Según Lander y colaboradores, la disponibilidad de la secuencia del genoma permite identificar con rapidez parálogos de genes de enfermedades, algo valioso por dos razones: una mutación en un gen parálogo puede dar lugar a una enfermedad genética relacionada, y el parálogo puede ofrecer una oportunidad de intervención terapéutica.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:lander-2001-genoma",
+     "loc": "p. 912 (Nature, vol. 409)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "rapid identification of paralogues of disease genes, which is valuable for two reasons",
+    "problema": null
+   }
+  },
+  {
+   "id": "a34",
+   "texto": "Lander y colaboradores ponen como ejemplo la acromatopsia: la búsqueda computacional en las secuencias del genoma reveló el gen parálogo CNGB3, que no había resultado evidente en las bases de datos de EST, y se demostró con rapidez que causa acromatopsia en otras familias.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:lander-2001-genoma",
+     "loc": "p. 912 (Nature, vol. 409)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Computational searching of the genome sequences revealed the paralogous gene ... CNGB3 (which had not been apparent from EST databases)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a35",
+   "texto": "En 2001, Lander y colaboradores señalaron que los costes de secuenciación habían bajado 100 veces en los diez años anteriores, es decir, aproximadamente a la mitad cada 18 meses, un ritmo similar al de la «ley de Moore» en la fabricación de semiconductores, y que esa mejora requiere una innovación tecnológica agresiva impulsada por una gran inversión.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:lander-2001-genoma",
+     "loc": "p. 914 (Nature, vol. 409)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Sequencing costs have dropped 100-fold over the last 10 years ... aggressive technological innovation fuelled by major investment.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un genoma leído con ayuda de software se parece a un libro larguísimo que nadie puede recorrer a ojo: hace falta un buscador para moverse por él y encontrar lo que importa.",
+  "donde_falla": "Un libro tiene un orden de lectura y se escribe para ser leído; según el SWEBOK, el genoma es material genético constituido por ADN, y los estudios genómicos buscan entender cómo se organizan los genes y la información genética y cómo esa organización determina su función."
+ },
+ "para_pensar": [
+  "El SWEBOK resume que computación es codificación más dinámica. Si eliges un sistema cualquiera, como un termostato, ¿qué parte describirías como codificación y cuál como dinámica?"
+ ],
+ "mirada_critica": "Interpretación: la sección 13 del SWEBOK es breve y no figura en la matriz de temas y material de referencia del capítulo, de modo que parece que casi todo lo que dice de neurociencia computacional y de genómica descansa en la propia guía. Los tres textos que la acompañan aquí no repiten su estructura: Kriegeskorte y Douglas hablan de modelos y de una dirección de trabajo que defienden, y Lander y colaboradores presentan un artículo de 2001, así que parecen complementos y no confirmaciones de la división en tres subespecialidades. Quizá convenga leer la redacción del SWEBOK con cuidado: por ejemplo, empieza diciendo que el análisis de las secuencias se llama «genoma» y a continuación define el genoma como material genético. Los pronósticos y juicios de valor (qué será central en la neurociencia computacional, qué falta por explicar) son de sus autores y se dejan marcados como tales.",
+ "vacios": [
+  "Hodgkin y Huxley, la biofísica de neuronas individuales y la noción de codificación neuronal como subespecialidad solo tienen el SWEBOK como fuente: Kriegeskorte y Douglas (2018) no desarrollan las ecuaciones de Hodgkin y Huxley ni usan la división en tres subespecialidades.",
+  "La definición de genómica y la lista de sus áreas (mapeo, evolución, edición) solo tienen el SWEBOK; los tres textos adicionales no las definen.",
+  "Los trabajos de salud preventiva y terapéutica (detección, análisis y reparación de trastornos genéticos) y los temas de seguridad y compartición de datos genómicos solo tienen el SWEBOK; Lander y colaboradores (2001) tratan genes de enfermedades y dianas terapéuticas, no la reparación de trastornos genéticos.",
+  "La edición de genomas no tiene ninguna fuente adicional; Lander y colaboradores (2001) son anteriores a esas técnicas y no se leyó una fuente posterior que las trate.",
+  "La búsqueda paralela de Antigravity propuso Green et al. (2020), cuyo texto completo en abierto solo se encontró en PubMed Central, que no es un dominio admitido, y no se usó."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:kriegeskorte-2018-cognitiva",
+   "loc": "pp. 16 y 18 (versión de autor): figura 3 y la integración de los niveles de Marr"
+  },
+  {
+   "ref": "SRC:lander-2001-genoma",
+   "loc": "pp. 912 a 914: genes de enfermedades, dianas terapéuticas y perspectivas"
+  },
+  {
+   "ref": "SRC:alser-2021-alineamiento",
+   "loc": "pp. 3 a 5 (versión de autor): introducción a la alineación de lecturas"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con el SWEBOK (cap. 17, secc. 13), Kriegeskorte y Douglas 2018, Lander et al. 2001 y Alser et al. 2021. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 35 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 35 respaldadas. Queda en fuente-unica: las definiciones de neurociencia y genómica del SWEBOK no tienen segunda fuente."
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "area": "ATL:00012",
+ "nodos": [
+  {
+   "id": "ATL:00012",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 11,
+   "titulo": {
+    "en": "Software Engineering Models and Methods",
+    "es": "Modelos y métodos de ingeniería de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11",
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00434",
+   "tipo": "tema",
+   "padre": "ATL:00012",
+   "orden": 1,
+   "titulo": {
+    "en": "Modeling",
+    "es": "Modelado"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00435",
+   "tipo": "subtema",
+   "padre": "ATL:00434",
+   "orden": 1,
+   "titulo": {
+    "en": "Modeling Principles",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00436",
+   "tipo": "subtema",
+   "padre": "ATL:00434",
+   "orden": 2,
+   "titulo": {
+    "en": "Properties and Expression of Models",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00437",
+   "tipo": "subtema",
+   "padre": "ATL:00434",
+   "orden": 3,
+   "titulo": {
+    "en": "Syntax, Semantics, and Pragmatics",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00438",
+   "tipo": "subtema",
+   "padre": "ATL:00434",
+   "orden": 4,
+   "titulo": {
+    "en": "Preconditions, Postconditions, and Invariants",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00439",
+   "tipo": "tema",
+   "padre": "ATL:00012",
+   "orden": 2,
+   "titulo": {
+    "en": "Types of Models",
+    "es": "Tipos de modelos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00440",
+   "tipo": "subtema",
+   "padre": "ATL:00439",
+   "orden": 1,
+   "titulo": {
+    "en": "Structural Modeling",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00441",
+   "tipo": "subtema",
+   "padre": "ATL:00439",
+   "orden": 2,
+   "titulo": {
+    "en": "Behavioral Modeling",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00442",
+   "tipo": "tema",
+   "padre": "ATL:00012",
+   "orden": 3,
+   "titulo": {
+    "en": "Analysis of Models",
+    "es": "Análisis de modelos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00443",
+   "tipo": "subtema",
+   "padre": "ATL:00442",
+   "orden": 1,
+   "titulo": {
+    "en": "Analyzing for Completeness",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00444",
+   "tipo": "subtema",
+   "padre": "ATL:00442",
+   "orden": 2,
+   "titulo": {
+    "en": "Analyzing for Consistency",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00445",
+   "tipo": "subtema",
+   "padre": "ATL:00442",
+   "orden": 3,
+   "titulo": {
+    "en": "Analyzing for Correctness",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00446",
+   "tipo": "subtema",
+   "padre": "ATL:00442",
+   "orden": 4,
+   "titulo": {
+    "en": "Analyzing for Traceability 11.6",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00447",
+   "tipo": "subtema",
+   "padre": "ATL:00442",
+   "orden": 5,
+   "titulo": {
+    "en": "Analyzing for Interaction",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 3.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00448",
+   "tipo": "tema",
+   "padre": "ATL:00012",
+   "orden": 4,
+   "titulo": {
+    "en": "Software Engineering Methods",
+    "es": "Métodos de ingeniería de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00449",
+   "tipo": "subtema",
+   "padre": "ATL:00448",
+   "orden": 1,
+   "titulo": {
+    "en": "Heuristic Methods",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00450",
+   "tipo": "subtema",
+   "padre": "ATL:00448",
+   "orden": 2,
+   "titulo": {
+    "en": "Formal Methods",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00451",
+   "tipo": "subtema",
+   "padre": "ATL:00448",
+   "orden": 3,
+   "titulo": {
+    "en": "Prototyping Methods",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 4.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00452",
+   "tipo": "subtema",
+   "padre": "ATL:00448",
+   "orden": 4,
+   "titulo": {
+    "en": "Agile Methods",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 11, secc. 4.4",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

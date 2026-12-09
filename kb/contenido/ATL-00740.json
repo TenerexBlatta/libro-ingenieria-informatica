@@ -1,0 +1,497 @@
+{
+ "id": "ATL:00740",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "La planificación automática busca secuencias o políticas de acciones que transformen un estado inicial en una meta o maximicen la recompensa esperada. CS2023 organiza la unidad desde operadores y planificación clásica (como el enfoque simbólico de STRIPS) hasta planificación jerárquica, lenguajes como PDDL y planificación bajo incertidumbre mediante MDP, POMDP y muestreo.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "La unidad AI-Planning de CS2023 tiene carácter Non-core y parte de una revisión de la lógica proposicional y de primer orden, los operadores de planificación y las representaciones de estados, junto con la planificación de orden total.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Planning, Non-core 1-3, p. 16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Non-core: 1. Review of propositional and first-order logic 2. Planning operators and state representations 3. Total order planning",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En el currículo CS2023, la unidad AI-Planning abarca también la planificación de orden parcial, los grafos de planificación y GraphPlan, la planificación jerárquica, los lenguajes y representaciones de planificación (incluido PDDL) y la planificación multiagente.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Planning, Non-core 4-8, p. 16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "4. Partial-order planning 5. Plan graphs and GraphPlan 6. Hierarchical planning 7. Planning languages and representations a. PDDL 8. Multi-agent planning",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "La unidad AI-Planning de CS2023 incluye además la planificación basada en procesos de decisión de Markov (MDP) y la interconexión entre planificación, ejecución y replanificación dinámica, que comprende planificación condicional, continua y probabilística.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Planning, Non-core 9-10c, p. 16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "9. MDP-based planning 10. Interconnecting planning, execution, and dynamic replanning a. Conditional planning b. Continuous planning c. Probabilistic planning",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Los resultados de aprendizaje ilustrativos de AI-Planning en CS2023 proponen construir representaciones de estados, metas y operadores, codificar un problema en PDDL y resolverlo con un planificador, trazar un grafo de planificación de orden parcial con restricciones de ordenamiento para resolver conflictos, y construir el grafo completo de GraphPlan.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "unidad AI-Planning, Illustrative Learning Outcomes 1-4, p. 16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "draw the partial-order planning graph and include ordering constraints to resolve all conflicts.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En la formulación de Fikes y Nilsson, STRIPS pertenece a la clase de resolvedores de problemas que buscan en un espacio de modelos del mundo una secuencia o composición de operadores aplicables que transforme un modelo inicial dado en uno donde se satisfaga una condición o fórmula meta.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 1, pp. 189-190"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "STRIPS is a member of the class of problem solvers that search a space of \"world models\" to find one in which a given goal is achieved.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Para modelar entornos complejos como los de un robot que reorganiza objetos y navega, STRIPS representa cada modelo del mundo como un conjunto de fórmulas bien formadas del cálculo de predicados de primer orden, y supera dificultades ligadas al problema del marco (frame problem) separando por completo la demostración de teoremas (usada solo dentro de un modelo para comprobar aplicabilidad y metas) de la búsqueda en el espacio de modelos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 1, p. 190"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In STRIPS, we surmount these difficulties by separating entirely the processes of theorem proving from those of searching through a space of world models.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según Fikes y Nilsson, el espacio de problemas de STRIPS queda definido por tres entidades: un modelo inicial del mundo como conjunto de fórmulas bien formadas, un conjunto de operadores descritos mediante sus efectos y esquemas de fórmulas para sus precondiciones, y una condición meta expresada como fórmula bien formada; el problema se resuelve cuando STRIPS produce un modelo que satisface la fórmula meta.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 2.1, p. 192"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the problem space for STRIPS is defined by three entities: (1) An initial world model ... (2) A set of operators ... (3) A goal condition stated as a wff.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En STRIPS, cada operador se define mediante esquemas de precondiciones bajo las cuales es aplicable y mediante dos listas que describen sus efectos al instanciar sus parámetros con constantes: la lista de borrado (delete list), con las cláusulas del modelo original que pueden dejar de ser verdaderas, y la lista de adición (add list), con las cláusulas que pasan a ser verdaderas en el nuevo modelo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 3.2, p. 197"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "On the delete list we specify those clauses in the original model that might no longer be true in the new model. On the add list ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Cuando un modelo contiene cláusulas derivadas de otras, STRIPS define un conjunto de predicados primitivos, exige que la lista de borrado indique los átomos con predicados primitivos que deben eliminarse y asocia a cada cláusula no primitiva las cláusulas primitivas de las que depende su validez para poder verificarla al usarla en una deducción.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 3.2, p. 198"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we require the delete list of an operator description to indicate all the atoms containing primitive predicates that should be deleted",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Para evitar generar un árbol de modelos del mundo demasiado grande por aplicación exhaustiva de operadores, STRIPS adopta la estrategia de análisis medios-fines de GPS: intenta demostrar la meta desde el modelo actual, toma la demostración incompleta como «diferencia» si falla, busca operadores relevantes cuyos efectos permitan continuar la demostración y convierte sus precondiciones instanciadas en nuevas submetas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 2.2, pp. 192-193"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we have adopted the GPS strategy of extracting \"differences\" between the present world model and the goal and of identifying operators that are \"relevant\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según Fikes y Nilsson, la estrategia flexible de búsqueda de STRIPS combina muchas de las ventajas de la búsqueda hacia adelante (del modelo inicial hacia la meta) y de la búsqueda hacia atrás (de la meta hacia el modelo inicial), porque al detectar un operador relevante no se sabe de antemano en qué lugar del plan completo aparecerá.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 2.2, p. 195"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This flexible search strategy embodied in STRIPS combines many of the advantages of both forward search ... and backward search",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Fikes y Nilsson señalan que el STRIPS original genera secuencias lineales simples de operadores y plantean como investigación futura la síntesis de procedimientos más complejos con iteración (o recursión) y ramificación condicional, así como el aprendizaje de nuevos operadores parametrizados a partir de soluciones previas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:fikes-1971-strips",
+     "loc": "secc. 5, p. 207"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we want to be able to generate procedures involving iteration (or recursion) and conditional branching.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Un proceso de decisión de Markov (MDP) se compone de cuatro elementos: un conjunto de estados S, un conjunto de acciones A, una función o modelo de transición T(s, a, s') que especifica la probabilidad de pasar del estado s al estado s' al aplicar la acción a, y una función de recompensa R.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 3.1, pp. 247-248"
+    },
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.1.1, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An MDP consists of a set of states S, a set of actions A, a reward function R ... a state transition function T",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según Browne et al., la teoría de la decisión combina la teoría de la probabilidad y la teoría de la utilidad para ofrecer un marco formal de decisión bajo incertidumbre, y un MDP modela problemas de decisión secuencial en entornos totalmente observables buscando una política π (correspondencia de estados a acciones) que maximice la recompensa esperada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.1 y 2.1.1, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Decision theory combines probability theory with utility theory to provide a formal and complete framework for decisions made under uncertainty",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Kaelbling, Littman y Moore señalan que un modelo es markoviano si las transiciones de estado son independientes de estados y acciones anteriores, y que en el modelo con horizonte infinito y descuento existe una política estacionaria determinista óptima cuya función de valor única V*(s) equivale a la recompensa instantánea esperada más el valor descontado esperado del siguiente estado usando la mejor acción.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 3.1 y 3.2, p. 248"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The model is Markov if the state transitions are independent of any previous environment states or agent actions.",
+    "problema": "Kaelbling solo declara apoyarse en el resultado de la politica estacionaria determinista optima (Bellman 1957), sin demostrarlo; el estatus Demostrado no refleja lo que la fuente hace, encaja mejor Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Cuando se conoce el modelo completo de un MDP (funciones T y R), la programación dinámica permite obtener una política óptima mediante iteración de valor (que aproxima iterativamente V*) o mediante iteración de políticas (que alterna el cálculo de la función de valor de una política fija resolviendo ecuaciones lineales con la mejora de la política hasta que ninguna acción mejora el valor).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 3.2, pp. 248-250"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This step is guaranteed to strictly improve the performance of the policy. When no improvements are possible, then the policy is guaranteed to be optimal.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Según Kaelbling, Littman y Moore, cada iteración de la iteración de valor requiere O(|A||S|²) pasos (o menos si las transiciones son dispersas), pero las iteraciones necesarias pueden crecer exponencialmente respecto al factor de descuento al acercarse a 1; en la práctica, la iteración de políticas converge en menos iteraciones con coste O(|A||S|² + |S|³) por iteración, mientras que la programación lineal es el único algoritmo conocido en tiempo polinomial en teoría aunque no se ha mostrado eficiente en la práctica.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 3.2.4, p. 251"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the number of iterations required can grow exponentially in the discount factor ... linear programming is the only known algorithm that can solve MDPs in polynomial time",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En la arquitectura Dyna de Sutton descrita por Kaelbling, Littman y Moore, el agente usa simultáneamente la experiencia real para construir un modelo estimado del entorno (T̂ y R̂) y ajustar la política, y usa el modelo para ajustar la política mediante k actualizaciones adicionales de valores Q sobre pares estado-acción elegidos al azar en cada paso.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 5.2, pp. 255-256"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "It simultaneously uses experience to build a model, uses experience to adjust the policy, and uses the model to adjust the policy.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Para evitar que las actualizaciones de Dyna resulten poco dirigidas, prioritized sweeping (y Queue-Dyna, una técnica muy similar desarrollada de forma independiente) aborda ese problema; en concreto, prioritized sweeping asocia prioridades y valores a los estados, actualiza los k estados con mayor prioridad en lugar de k pares estado-acción al azar y propaga la magnitud del cambio de valor hacia sus estados predecesores.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 5.3, p. 258"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "prioritized sweeping updates k states with the highest priority ... Queue-Dyna ... two independently-developed but very similar techniques",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Según Kaelbling, Littman y Moore, métodos basados en modelos como RTDP (real-time dynamic programming) y el sistema de planificación Plexus concentran el cálculo en las regiones más relevantes del espacio de estados; en particular, Plexus construye una versión aproximada y mucho menor del MDP sobre un conjunto de estados llamado «envolvente» (envelope), alterna entre hallar una política óptima en ese MDP aproximado y añadir estados útiles a la envolvente, y puede ejecutar acciones en paralelo con la planificación podando entonces estados irrelevantes.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 5.4, p. 259"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The planning process is an alternation between finding an optimal policy on the approximate MDP and adding useful states to the envelope.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Cuando el estado del entorno no es completamente observable para el agente, el marco de los procesos de decisión de Markov se extiende a un proceso de decisión de Markov parcialmente observable (POMDP).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 7, p. 267"
+    },
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.1.2, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we will consider extensions to the basic MDP framework for solving partially observable problems. The resulting formal model is called ... POMDP",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Según Browne et al., un POMDP añade al MDP un modelo de observación O(s, o) que especifica la probabilidad de percibir la observación o en el estado s, y en todos los casos de MDP y POMDP la política óptima π es determinista al asignar cada estado a una única acción en lugar de a una distribución de probabilidad sobre acciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.1.2, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "in all cases the optimal policy pi is deterministic, in that each state is mapped to a single action rather than a probability distribution",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "En el enfoque de POMDP descrito por Kaelbling, Littman y Moore, un estimador de estado calcula mediante el modelo del mundo y la regla de Bayes el estado de creencia b (una distribución de probabilidad sobre los estados del entorno), reduciendo el problema a buscar una política sobre el espacio continuo de estados de creencia; obtener la política óptima representándola como una función lineal por tramos y convexa sobre ese espacio es computacionalmente intratable.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 7.3, pp. 269-270"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "state estimator... computes the agent's belief state... representation as a piecewise-linear and convex function over the belief space. This method is computationally intractable",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "En planificación basada en muestreo (sample-based planning), según Browne et al., pueden aprenderse planificadores para muchos dominios complejos estructurados con complejidad muestral tratable si se conocen políticas casi óptimas; en particular, Walsh et al. aplican Forward Search Sparse Sampling (FSSS) a dominios con grandes espacios de estados sin que su eficiencia muestral ni computacional se vuelvan intratables por el número exponencial de estados.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 7.8.4, p. 39"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Planners for many complex structured domains can be learned with tractable sample complexity if near optimal policies are known.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Planificar de forma clásica se parece a seguir una receta de cocina paso a paso: cada acción exige que ciertos ingredientes estén listos sobre la mesa (precondiciones), deja preparados nuevos platos (lista de adición) y consume ingredientes iniciales (lista de borrado). Cuando el entorno es incierto, planificar se parece más a navegar un velero con viento cambiante: no basta una lista fija de maniobras, sino una política que indique qué acción tomar según el estado observado en cada momento.",
+  "donde_falla": "En una receta o en un velero las reglas y las metas son informales y pueden improvisarse; en la planificación clásica tipo STRIPS los estados y operadores se formulan mediante lógica formal para producir secuencias lineales de operadores, mientras que en un MDP o POMDP las transiciones obedecen a probabilidades definidas T(s, a, s') y las políticas maximizan recompensas esperadas."
+ },
+ "para_pensar": [
+  "Un planificador clásico como STRIPS construye una secuencia lineal de operadores suponiendo que cada acción cambia el mundo exactamente según sus listas de adición y borrado. ¿Qué ocurre con ese plan si una acción produce transiciones probabilísticas o si el agente no observa con certeza en qué estado se encuentra?"
+ ],
+ "mirada_critica": "Interpretación: la unidad AI-Planning de CS2023 reúne dos tradiciones que aparecen separadas en las fuentes complementarias consultadas. Por un lado, la planificación clásica simbólica representada por STRIPS formula el mundo en cálculo de predicados de primer orden, describe acciones con precondiciones y listas de adición y borrado y busca secuencias lineales de operadores; por otro, la planificación bajo incertidumbre y secuencial se apoya en la teoría de la decisión, los MDP, los POMDP y el muestreo de trayectorias. Entre ambos extremos quedan en CS2023 técnicas de planificación clásica moderna y multiagente (orden parcial, GraphPlan, planificación jerárquica y PDDL) que las fuentes admitidas del bloque no desarrollan.",
+ "vacios": [
+  "La planificación de orden parcial y sus grafos con restricciones de ordenamiento para resolver conflictos solo aparecen en CS2023 (p. 16), sin segunda fuente entre las admitidas.",
+  "Los grafos de planificación y el algoritmo GraphPlan solo aparecen en CS2023 (p. 16), sin segunda fuente entre las admitidas.",
+  "La planificación jerárquica (como HTN) figura únicamente en CS2023 (p. 16); Kaelbling, Littman y Moore (1996, secc. 6.3) tratan métodos jerárquicos en aprendizaje por refuerzo, pero no planificación jerárquica clásica.",
+  "Los lenguajes de planificación como PDDL (Planning Domain Definition Language) solo figuran en CS2023 (p. 16), sin especificación ni segunda fuente.",
+  "La planificación multiagente, la planificación condicional y la planificación continua solo figuran explícitamente en CS2023 (p. 16), más allá de la propuesta futura de ramificación condicional en Fikes y Nilsson (1971, p. 207).",
+  "No se dispone de una segunda fuente moderna dedicada específicamente a planificación automática (como un manual general de planificación o la especificación formal de PDDL) dentro de las 12 fuentes admitidas del bloque."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:fikes-1971-strips",
+   "loc": "secc. 3.4-3.5 y secc. 4, pp. 199-206 (representación eficiente de modelos y tareas de robot)"
+  },
+  {
+   "ref": "SRC:kaelbling-1996-rl",
+   "loc": "secc. 5.1-5.4, pp. 254-259 (aprendizaje basado en modelos y relación con planificación)"
+  },
+  {
+   "ref": "SRC:browne-2012-mcts",
+   "loc": "secc. 4.10 y secc. 7.8.3-7.8.4, pp. 15-16 y 38-39 (planificadores basados en muestreo como FSSS, MRW y MHSP)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada para la unidad AI-Planning de CS2023 (p. 16) con apoyo de Fikes y Nilsson 1971 (STRIPS), Kaelbling, Littman y Moore 1996 (MDP, Dyna, POMDP) y Browne et al. 2012 (MDP/POMDP y planificación basada en muestreo). Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 24 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

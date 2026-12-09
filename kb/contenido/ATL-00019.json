@@ -1,0 +1,98 @@
+{
+ "id": "ATL:00019",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "La ingeniería de software comparte habilidades y conocimientos con todas las ingenierías. El IEEE define la ingeniería como la aplicación de un enfoque sistemático, disciplinado y cuantificable. Esta área recoge esos fundamentos comunes (diseño, medición, métodos empíricos, estadística, estándares, causa raíz) que sirven de apoyo a las demás áreas.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "El IEEE define la ingeniería como la aplicación de un enfoque sistemático, disciplinado y cuantificable a estructuras, máquinas, productos, sistemas o procesos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 18, introducción, p. 18-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "IEEE defines engineering as 'the application of a systematic, disciplined, quantifiable approach to structures, machines, products, systems or processes'",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "A medida que la teoría y la práctica maduran, resulta cada vez más evidente que la ingeniería de software se basa en habilidades y conocimientos comunes a todas las ingenierías.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 18, introducción, p. 18-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "As the theory and the practice of software engineering mature, it is increasingly apparent that software engineering... is based on skills and knowledge that are common to all engineering disciplines",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "El área cubre los fundamentos de ingeniería que dan soporte a otras áreas, procurando minimizar la duplicación de contenidos tratados en otras partes de la guía.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 18, introducción, p. 18-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "focus is on covering topics that support other KAs while minimizing duplication of content covered elsewhere in this Guide",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Los fundamentos de ingeniería son como el método científico para las ciencias: no pertenecen a una ciencia concreta, pero todas los usan para pasar de la intuición a afirmaciones que se pueden comprobar.",
+  "donde_falla": "El método científico busca explicar el mundo; la ingeniería busca construir cosas útiles dentro de restricciones. Por eso los fundamentos de ingeniería incluyen diseño, estándares y análisis de causa raíz, que no son parte del método científico clásico."
+ },
+ "para_pensar": [
+  "De las tres palabras de la definición (sistemático, disciplinado, cuantificable), ¿cuál crees que cuesta más aplicar al software? ¿Por qué?",
+  "¿Qué significaría medir algo como la mantenibilidad de un programa?"
+ ],
+ "mirada_critica": "La definición de ingeniería del IEEE pone el acento en lo cuantificable. En software, muchas propiedades (mantenibilidad, usabilidad) son difíciles de cuantificar, y esa dificultad es una de las tensiones permanentes de la disciplina.",
+ "vacios": [
+  "Pendiente: medición, métodos empíricos y análisis estadístico (secc. 4, 5 y 7), con una segunda fuente."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 18, secc. 7 (Medición)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 18 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 3 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a3: corregida según el veredicto \"parcial\" del verificador; pendiente de reverificación."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

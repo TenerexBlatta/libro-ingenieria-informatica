@@ -1,0 +1,98 @@
+{
+ "id": "ATL:00018",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "Solo se puede escribir código para algo que sigue una lógica bien entendida y sin ambigüedad. Los fundamentos matemáticos ayudan a comprender esa lógica. Más que la aritmética, el área trata la lógica y el razonamiento: las matemáticas como estudio de sistemas formales, donde lo que se deduce con las reglas es cierto dentro del sistema.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Solo se puede escribir código para algo que sigue una lógica bien entendida y sin ambigüedad; el área de Fundamentos matemáticos ayuda a comprender esa lógica.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, introducción, p. 17-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software engineers can write code only for something that follows well-understood, unambiguous logic. The Mathematical Foundations KA helps software engineers comprehend this logic",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "El área se centra en la lógica y el razonamiento más que en la aritmética.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, introducción, p. 17-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This KA focuses on logic and reasoning... The mathematics in this KA differ greatly from typical arithmetic",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "El área cubre técnicas básicas para identificar un conjunto de reglas de razonamiento en el contexto del sistema estudiado; todo lo que se deduce siguiendo esas reglas es una certeza absoluta dentro del contexto de ese sistema.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, introducción, p. 17-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Anything you can deduce following these rules is an absolute certainty within the context of that system.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un sistema formal se parece a un juego de mesa: hay piezas, una posición inicial y reglas. Todo lo que se alcanza moviendo según las reglas es una jugada válida, sin discusión posible.",
+  "donde_falla": "En un juego de mesa, las reglas son el mundo entero. En ingeniería, el sistema formal es un modelo de un dominio real: lo deducido es cierto dentro del modelo, pero solo vale para el mundo si el modelo lo representa bien."
+ },
+ "para_pensar": [
+  "¿Por qué un computador necesita una lógica \"sin ambigüedad\" y una persona no?",
+  "Si algo es \"absolutamente cierto dentro de un sistema\", ¿qué tendría que pasar para que fuese falso en el mundo real?"
+ ],
+ "mirada_critica": "La certeza de la que habla la guía es relativa a las reglas y supuestos del sistema formal. Este matiz es la base de la verificación formal: demostrar que un programa cumple su especificación no prueba que la especificación sea la correcta.",
+ "vacios": [
+  "Pendiente: lógica proposicional y de predicados, técnicas de demostración y grafos (secc. 1, 2 y 4), contrastado con un manual de matemáticas discretas."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 17, secc. 1 (Lógica básica) y secc. 2 (Técnicas de demostración)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 17 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 3 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a3: corregida según el veredicto \"parcial\" del verificador; pendiente de reverificación."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "ATL:00001",
+ "tipo": "campo",
+ "padre": null,
+ "orden": 1,
+ "titulo": {
+  "en": "Software Engineering",
+  "es": "Ingeniería de software"
+ },
+ "mapeos": {
+  "swebok_v4a": "Guía completa",
+  "acm_ccs2012": null
+ }
+}

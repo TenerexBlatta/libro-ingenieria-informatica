@@ -1,0 +1,319 @@
+{
+ "id": "ATL:00681",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "Una máquina de estados finitos modela un sistema que, en cada momento, está en uno de un número finito de estados y cambia de estado según lo que lee. El SWEBOK la presenta con salidas; la teoría de autómatas usa una variante que solo acepta o rechaza palabras y que es equivalente a las expresiones regulares.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Un sistema informático puede abstraerse como una correspondencia de estado a estado impulsada por entradas: una función de transición T: S × I → S × O, donde S es el conjunto de estados, I las entradas y O las salidas. Si el conjunto de estados S es finito, el sistema se llama máquina de estados finitos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 5, p. 17-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a system may be considered a transition function T: S x I -> S x O, where S is the set of states and I and O are the input and output functions. If the state set S is finite, the system is called a finite-state machine",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Si el dominio S × I es razonablemente pequeño, T puede especificarse explícitamente con diagramas parecidos a un grafo de flujo que muestran cómo avanza la lógica para cada entrada, pero según el SWEBOK eso solo es práctico para máquinas con una capacidad de información muy pequeña.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 5, p. 17-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "if the domain S x I is reasonably small, then one can specify T explicitly, using diagrams similar to a flow graph [...] practical only for machines with a very small information capacity",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Una máquina de estados finitos tiene una memoria interna finita, una entrada que lee símbolos uno a uno en secuencia y una salida.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 5, p. 17-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An FSM has a finite internal memory, an input feature that reads symbols one at a time in a sequence, and an output feature.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "El funcionamiento de una máquina de estados finitos empieza en un estado inicial, pasa por transiciones a distintos estados según la entrada y puede terminar en cualquier estado válido; solo unos pocos estados marcan que la operación ha tenido éxito, y se llaman estados de aceptación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 5, p. 17-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "begins from a start state, goes through transitions depending on the input to different states, and can end in any valid state. However, only a few of the states mark a successful flow",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "La capacidad de información de una máquina de estados finitos es C = log |S|: si se representa como máquina de estados finitos una máquina con una capacidad de información de C bits, su grafo de transiciones tendrá |S| = 2^C nodos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 5, p. 17-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The information capacity of an FSM is C = log |S|. Thus, if we represent a machine having an information capacity of C bits as an FSM, then its state transition graph will have |S| = 2C nodes.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Formalmente, una máquina de estados finitos es M = (S, I, O, f, g, s0): S es el conjunto de estados, I el de símbolos de entrada, O el de símbolos de salida, f la función de transición de estados, g la función de salida y s0 el estado inicial. Ante una entrada x en un estado, la máquina pasa al estado que indica f y produce la salida que indica g.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 5, p. 17-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An FSM is formally defined as M = (S, I, O, f, g, s0). S is the state set. I is the set of input symbols. O is the set of output symbols.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En el ejemplo del SWEBOK, con estados S0, S1 y S2, entradas 0 y 1, salidas 2 y 3, S0 como estado inicial y S1 como estado final, desde S0 la entrada 1 lleva a S1 con salida 2, y la entrada 0 lleva a S2 con salida 3.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 5, p. 17-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "S0 as the start state and S1 as the final state [...] f (S0, 0) = S2; f (S0, 1) = S1; [...] g(S0, 0) = 3; g(S0, 1) = 2",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Las transiciones y salidas de una máquina de estados finitos pueden representarse también con una tabla de estados, en la que cada par asociado a un símbolo de entrada indica el nuevo estado y el símbolo de salida.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 5, p. 17-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "may instead be represented using a state table. [...] Each pair against an input symbol represents the new state and the output symbol.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Gruber y Holzer definen un autómata finito no determinista con transiciones vacías (ε) como una quíntupla A = (Q, Σ, δ, q0, F): Q es el conjunto finito de estados, Σ el conjunto finito de símbolos de entrada, q0 el estado inicial, F el conjunto de estados de aceptación y δ la función de transición, que da un conjunto de estados. Sin transiciones vacías, es un autómata finito no determinista; si δ da exactamente un estado para cada estado y cada símbolo, es determinista.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gruber-holzer-2014-automatas",
+     "loc": "secc. 1, p. 25-26"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a nondeterministic finite automaton with e-transitions (e-NFA) is a quintuple A = (Q, Sigma, delta, q0, F), where Q is the finite set of states",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "El lenguaje que acepta un autómata finito es el conjunto de las palabras con las que, partiendo del estado inicial, se puede llegar a algún estado de aceptación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gruber-holzer-2014-automatas",
+     "loc": "secc. 1, p. 26"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The language accepted by the finite automaton A is defined as L(A) = { w in Sigma* | delta(q0, w) intersect F != empty }",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Las expresiones regulares sobre un alfabeto se definen inductivamente: el conjunto vacío, la palabra vacía y cada letra son expresiones regulares, y si s y t lo son, también lo son su unión (s + t), su concatenación (s · t) y su estrella (s*), que describen la unión, la concatenación y la estrella de sus lenguajes.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gruber-holzer-2014-automatas",
+     "loc": "secc. 1, p. 26"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "defined inductively in the usual way: empty set, lambda, and every letter a with a in Sigma is a regular expression, and when s and t are regular expressions, then (s + t), (s . t), and (s*)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Es bien sabido que los autómatas finitos y las expresiones regulares son formalismos equivalentes, una equivalencia que se remonta al artículo seminal de Kleene de 1956.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gruber-holzer-2014-automatas",
+     "loc": "resumen y secc. 1, p. 25"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The equivalence of finite automata and regular expressions dates back to the seminal paper of Kleene [...] from 1956. / It is well known that these two formalisms are equivalent",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según Gruber y Holzer, las expresiones regulares son adecuadas para usuarios humanos y se usan a menudo como interfaz para especificar patrones o lenguajes: herramientas de UNIX como awk, ed, emacs, egrep, lex, sed o vi usan expresiones regulares o parecidas a ellas. Los autómatas, en cambio, se traducen inmediatamente en estructuras de datos eficientes y se prestan bien a la programación.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gruber-holzer-2014-automatas",
+     "loc": "secc. 1, p. 25"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Regular expressions [...] are well suited for human users and therefore are often used as interfaces to specify certain patterns or languages.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Para los autómatas finitos hay dos medidas comúnmente aceptadas: el número de estados y el número de transiciones.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gruber-holzer-2014-automatas",
+     "loc": "secc. 2, p. 26-27"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "For finite automata there are two commonly accepted measures, namely the number of states and the number of transitions.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Para un lenguaje regular, el menor autómata determinista que lo acepta tiene al menos tantos estados como el menor autómata no determinista, y como mucho 2ⁿ si este tiene n.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gruber-holzer-2014-automatas",
+     "loc": "secc. 2, p. 27 (teorema 1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theorem 1 Let L be a regular language. Then 1. nsc_e(L) = nsc(L) <= sc(L) <= 2^nsc(L)",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una máquina de estados finitos se parece a un torniquete de metro: está cerrado o abierto, y lo que pase depende del estado en que esté y de lo que reciba, una moneda o un empujón.",
+  "donde_falla": "El torniquete es un objeto físico con dos estados y dos entradas; una máquina de estados finitos es un modelo matemático que puede tener muchos más estados y cuyo número de estados mide, según el SWEBOK, su capacidad de información."
+ },
+ "para_pensar": [
+  "Piensa en un semáforo o en un ascensor. ¿Cuáles serían sus estados, sus entradas y sus salidas si los modelaras como una máquina de estados finitos?"
+ ],
+ "mirada_critica": "Interpretación: las dos fuentes no describen exactamente el mismo modelo. La máquina del SWEBOK produce una salida en cada transición; el autómata de Gruber y Holzer no tiene salidas y solo distingue las palabras que acepta. Parecen dos usos de la misma idea, un número finito de estados y de transiciones entre ellos, uno orientado a describir sistemas y otro a reconocer lenguajes.",
+ "vacios": [
+  "La máquina de estados finitos con salidas, la capacidad de información y la tabla de estados solo tienen el SWEBOK como fuente; Lee y Yannakakis (1996), que la trata, no está en abierto.",
+  "La copia de Rabin y Scott (1959) que encontró la búsqueda paralela está en GitHub; no se usa mientras el usuario no admita esa copia.",
+  "No se trataron la minimización de autómatas ni la construcción de subconjuntos."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:gruber-holzer-2014-automatas",
+   "loc": "secc. 3 (de expresiones regulares a autómatas) y secc. 4 (eliminación de estados)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con el SWEBOK (cap. 17, secc. 5) y Gruber y Holzer 2014. La segunda fuente la propuso la búsqueda paralela de Antigravity y se comprobó en esta sesión. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 15 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 14 respaldadas, 1 parcial. a13 recupera que las herramientas de UNIX usan expresiones regulares «o parecidas a ellas»; vuelve a verificación."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "a13 respaldada en la segunda verificación; las 15 afirmaciones están respaldadas. El estado sigue en fuente-unica: la máquina de estados finitos con salidas (la definición central del SWEBOK) solo tiene el SWEBOK; Gruber y Holzer respaldan el autómata finito, que es un modelo emparentado pero sin salidas."
+  }
+ ]
+}

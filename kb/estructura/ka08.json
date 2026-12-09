@@ -1,0 +1,492 @@
+{
+ "area": "ATL:00009",
+ "nodos": [
+  {
+   "id": "ATL:00009",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 8,
+   "titulo": {
+    "en": "Software Configuration Management",
+    "es": "Gestión de la configuración del software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8",
+    "acm_ccs2012": null
+   },
+   "relaciones": [
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00013",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 8, introducción, p. 8-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    }
+   ]
+  },
+  {
+   "id": "ATL:00350",
+   "tipo": "tema",
+   "padre": "ATL:00009",
+   "orden": 1,
+   "titulo": {
+    "en": "Management of the SCM Process",
+    "es": "Gestión del proceso de configuración"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00351",
+   "tipo": "subtema",
+   "padre": "ATL:00350",
+   "orden": 1,
+   "titulo": {
+    "en": "Organizational Context for SCM",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00352",
+   "tipo": "subtema",
+   "padre": "ATL:00350",
+   "orden": 2,
+   "titulo": {
+    "en": "Constraints and Guidance for the SCM Process",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00353",
+   "tipo": "subtema",
+   "padre": "ATL:00350",
+   "orden": 3,
+   "titulo": {
+    "en": "Planning for SCM",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00354",
+   "tipo": "subtema",
+   "padre": "ATL:00353",
+   "orden": 4,
+   "titulo": {
+    "en": "SCM Organization and Responsibilities",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 1.3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00355",
+   "tipo": "subtema",
+   "padre": "ATL:00353",
+   "orden": 5,
+   "titulo": {
+    "en": "SCM Resources and Schedules",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 1.3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00356",
+   "tipo": "subtema",
+   "padre": "ATL:00353",
+   "orden": 6,
+   "titulo": {
+    "en": "Tool Selection and Implementation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 1.3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00357",
+   "tipo": "subtema",
+   "padre": "ATL:00353",
+   "orden": 7,
+   "titulo": {
+    "en": "Vendor/Subcontractor Control",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 1.3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00358",
+   "tipo": "subtema",
+   "padre": "ATL:00353",
+   "orden": 8,
+   "titulo": {
+    "en": "Interface Control",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 1.3.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00359",
+   "tipo": "subtema",
+   "padre": "ATL:00350",
+   "orden": 9,
+   "titulo": {
+    "en": "SCM Plan",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00360",
+   "tipo": "subtema",
+   "padre": "ATL:00350",
+   "orden": 10,
+   "titulo": {
+    "en": "Monitoring of Software Configuration Management 8-5 1.5.1 SCM Measures and Measurement 8-6 1.5.2 In-Process Audits of SCM",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 1.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00361",
+   "tipo": "tema",
+   "padre": "ATL:00009",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Configuration Identification",
+    "es": "Identificación de la configuración"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00362",
+   "tipo": "subtema",
+   "padre": "ATL:00361",
+   "orden": 1,
+   "titulo": {
+    "en": "Identifying Items to Be Controlled",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00363",
+   "tipo": "subtema",
+   "padre": "ATL:00361",
+   "orden": 2,
+   "titulo": {
+    "en": "Configuration Item Identifiers and Attributes",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00364",
+   "tipo": "subtema",
+   "padre": "ATL:00361",
+   "orden": 3,
+   "titulo": {
+    "en": "Baseline Identification",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00365",
+   "tipo": "subtema",
+   "padre": "ATL:00361",
+   "orden": 4,
+   "titulo": {
+    "en": "Baseline Attributes",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00366",
+   "tipo": "subtema",
+   "padre": "ATL:00361",
+   "orden": 5,
+   "titulo": {
+    "en": "Relationships Scheme Definition",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 2.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00367",
+   "tipo": "subtema",
+   "padre": "ATL:00361",
+   "orden": 6,
+   "titulo": {
+    "en": "Software Libraries",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 2.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00368",
+   "tipo": "tema",
+   "padre": "ATL:00009",
+   "orden": 3,
+   "titulo": {
+    "en": "Software Configuration Change Control",
+    "es": "Control de cambios de la configuración"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00369",
+   "tipo": "subtema",
+   "padre": "ATL:00368",
+   "orden": 1,
+   "titulo": {
+    "en": "Requesting, Evaluating, and Approving Software Changes 8-9 3.1.1 Software Configuration Control Board",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00370",
+   "tipo": "subtema",
+   "padre": "ATL:00368",
+   "orden": 2,
+   "titulo": {
+    "en": "Implementing Software Changes",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00371",
+   "tipo": "subtema",
+   "padre": "ATL:00368",
+   "orden": 3,
+   "titulo": {
+    "en": "Deviations and Waivers",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00372",
+   "tipo": "tema",
+   "padre": "ATL:00009",
+   "orden": 4,
+   "titulo": {
+    "en": "Software Configuration Status Accounting",
+    "es": "Registro del estado de la configuración"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00373",
+   "tipo": "subtema",
+   "padre": "ATL:00372",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Configuration Status Information",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00374",
+   "tipo": "subtema",
+   "padre": "ATL:00372",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Configuration Status Reporting",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00375",
+   "tipo": "tema",
+   "padre": "ATL:00009",
+   "orden": 5,
+   "titulo": {
+    "en": "Software Configuration Auditing",
+    "es": "Auditoría de la configuración"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00376",
+   "tipo": "subtema",
+   "padre": "ATL:00375",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Functional Configuration Audit",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 5.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00377",
+   "tipo": "subtema",
+   "padre": "ATL:00375",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Physical Configuration Audit",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 5.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00378",
+   "tipo": "subtema",
+   "padre": "ATL:00375",
+   "orden": 3,
+   "titulo": {
+    "en": "In-Process Audits of a Software Baseline",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 5.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00379",
+   "tipo": "tema",
+   "padre": "ATL:00009",
+   "orden": 6,
+   "titulo": {
+    "en": "Software Release Management and Delivery",
+    "es": "Gestión y entrega de versiones"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00380",
+   "tipo": "subtema",
+   "padre": "ATL:00379",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Building",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 6.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00381",
+   "tipo": "subtema",
+   "padre": "ATL:00379",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Release Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 6.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00382",
+   "tipo": "tema",
+   "padre": "ATL:00009",
+   "orden": 7,
+   "titulo": {
+    "en": "Software Configuration Management Tools",
+    "es": "Herramientas de gestión de la configuración"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 8, secc. 7",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

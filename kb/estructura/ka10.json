@@ -1,0 +1,300 @@
+{
+ "area": "ATL:00011",
+ "nodos": [
+  {
+   "id": "ATL:00011",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 10,
+   "titulo": {
+    "en": "Software Engineering Process",
+    "es": "Proceso de ingeniería de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10",
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00414",
+   "tipo": "tema",
+   "padre": "ATL:00011",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Engineering Process Fundamentals",
+    "es": "Fundamentos del proceso"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00415",
+   "tipo": "subtema",
+   "padre": "ATL:00414",
+   "orden": 1,
+   "titulo": {
+    "en": "Introduction",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00416",
+   "tipo": "subtema",
+   "padre": "ATL:00414",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Engineering Process Definition",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00417",
+   "tipo": "tema",
+   "padre": "ATL:00011",
+   "orden": 2,
+   "titulo": {
+    "en": "Life Cycles",
+    "es": "Ciclos de vida"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00418",
+   "tipo": "subtema",
+   "padre": "ATL:00417",
+   "orden": 1,
+   "titulo": {
+    "en": "Life Cycle Definition, Process Categories, and Terminology",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00419",
+   "tipo": "subtema",
+   "padre": "ATL:00417",
+   "orden": 2,
+   "titulo": {
+    "en": "Rationale for Life Cycles",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00420",
+   "tipo": "subtema",
+   "padre": "ATL:00417",
+   "orden": 3,
+   "titulo": {
+    "en": "The Concepts of Process Models and Life Cycle Models",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00421",
+   "tipo": "subtema",
+   "padre": "ATL:00417",
+   "orden": 4,
+   "titulo": {
+    "en": "Some Paradigms for Development Life Cycle Models",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00422",
+   "tipo": "subtema",
+   "padre": "ATL:00417",
+   "orden": 5,
+   "titulo": {
+    "en": "Development Life Cycle Models and Their Engineering Dimension",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 2.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00423",
+   "tipo": "subtema",
+   "padre": "ATL:00417",
+   "orden": 6,
+   "titulo": {
+    "en": "The Management of SLCPs",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 2.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00424",
+   "tipo": "subtema",
+   "padre": "ATL:00417",
+   "orden": 7,
+   "titulo": {
+    "en": "Software Engineering Process Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 2.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00425",
+   "tipo": "subtema",
+   "padre": "ATL:00417",
+   "orden": 8,
+   "titulo": {
+    "en": "Software Life Cycle Adaptation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 2.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00426",
+   "tipo": "subtema",
+   "padre": "ATL:00417",
+   "orden": 9,
+   "titulo": {
+    "en": "Practical Considerations",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 2.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00427",
+   "tipo": "subtema",
+   "padre": "ATL:00417",
+   "orden": 10,
+   "titulo": {
+    "en": "Software Process Infrastructure, Tools, Methods",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 2.10",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00428",
+   "tipo": "subtema",
+   "padre": "ATL:00417",
+   "orden": 11,
+   "titulo": {
+    "en": "Software Engineering Process Monitoring and its Relationship with the Software Product",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 2.11",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00429",
+   "tipo": "tema",
+   "padre": "ATL:00011",
+   "orden": 3,
+   "titulo": {
+    "en": "Software Process Assessment and Improvement",
+    "es": "Evaluación y mejora del proceso"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00430",
+   "tipo": "subtema",
+   "padre": "ATL:00429",
+   "orden": 1,
+   "titulo": {
+    "en": "Overview of Software Process Assessment and Improvement",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00431",
+   "tipo": "subtema",
+   "padre": "ATL:00429",
+   "orden": 2,
+   "titulo": {
+    "en": "Goal-Question-Metric (GQM)",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00432",
+   "tipo": "subtema",
+   "padre": "ATL:00429",
+   "orden": 3,
+   "titulo": {
+    "en": "Framework-Based Methods",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00433",
+   "tipo": "subtema",
+   "padre": "ATL:00429",
+   "orden": 4,
+   "titulo": {
+    "en": "Process Assessment and Improvement in Agile",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 10, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

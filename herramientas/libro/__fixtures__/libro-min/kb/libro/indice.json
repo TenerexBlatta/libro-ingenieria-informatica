@@ -1,0 +1,4 @@
+{"naturaleza":"Propuesta editorial de prueba","partes":[{"clave":"p1","numero":"I","titulo":"Parte","capitulos":[
+ {"clave":"area","numero":1,"titulo":"Área","cubre":["ATL:00002"],"antes":[],"llevaA":["otro"]},
+ {"clave":"otro","numero":2,"titulo":"Otro","cubre":[],"antes":["area"],"llevaA":[]}
+]}]}

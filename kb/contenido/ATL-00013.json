@@ -1,0 +1,285 @@
+{
+ "id": "ATL:00013",
+ "estado": "verificado",
+ "actualizado": "2026-12-08",
+ "resumen": "\"Calidad del software\" es un término sobrecargado: puede referirse a las características deseables del software, al grado en que un producto las tiene o a los procesos que se usan para conseguirlas. A lo largo del tiempo se ha definido de formas distintas, y las definiciones actuales hablan de satisfacer necesidades declaradas e implícitas en condiciones especificadas.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "El término calidad del software está sobrecargado: puede referirse a las características deseables del software, al grado en que un producto concreto las tiene (calidad del producto) y a los procesos, herramientas y técnicas para lograrlas (calidad del proceso).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 12, introducción, p. 12-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software quality may refer to the desirable characteristics of software products, to the extent to which a particular software product has those characteristics (software product quality), and to the processes",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Autores y organizaciones han definido la calidad de formas distintas: Crosby como \"conformidad con los requisitos\", Humphrey como alcanzar niveles excelentes de \"idoneidad para el uso\" e IBM como \"calidad dirigida por el mercado\", donde el cliente es el árbitro final.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 12, introducción, p. 12-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Phil Crosby defined quality as \"conformance to requirements\" [2]. Watts Humphrey referred to it as \"achieving excellent levels of \"fitness for use\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Más recientemente, la calidad del producto se ha definido como la capacidad del software de satisfacer necesidades declaradas e implícitas en condiciones especificadas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 12, introducción, p. 12-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "More recently, software (product) quality has been defined as the \"capability of a software product to satisfy stated and implied needs under specified conditions\" [4]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Otra definición advierte que la calidad depende de en qué medida los requisitos establecidos representan de verdad las necesidades, deseos y expectativas de los interesados.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 12, introducción, p. 12-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "however, quality depends upon the degree to which those established requirements accurately represent stakeholder needs, wants, and expectations\" [6]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según la norma ISO/IEC 14598-1, que recoge Yan et al., un modelo de calidad es un conjunto de características y de relaciones entre ellas que sirve de base para especificar requisitos y evaluar la calidad.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:yan-2019-qam",
+     "loc": "secc. 1 (introducción)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "According to ISO/IEC 14598-1 [27], a quality model is a set of characteristics and the relationships between them which provide the basis for specifying requirements and evaluating quality.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "La norma ISO/IEC 25010:2011 describe las características de calidad medibles de un producto de software mediante modelos formados por características y subcaracterísticas, tanto para la calidad del producto como para la calidad en uso.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 12, secc. 3.3, p. 12-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This standard proposes several software product quality models, consisting of characteristics and sub-characteristics, for software product quality and software quality in use.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Ejemplos de esas características son la adecuación funcional, la eficiencia de desempeño, la compatibilidad, la usabilidad, la fiabilidad, la seguridad, la mantenibilidad y la portabilidad. Se suelen llamar requisitos de calidad del producto y son requisitos no funcionales.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 12, secc. 3.3, p. 12-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "These software characteristics are commonly called product quality requirements, which are nonfunctional software requirements [...] (e.g., functional suitability, performance efficiency, compatibility, usability, reliability, security, maintainability, and portability)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Algunas características de calidad tienen efectos opuestos: por ejemplo, cifrar los datos para reforzar la seguridad puede perjudicar el rendimiento.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 12, secc. 3.3, p. 12-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "certain quality characteristics have conflicting impacts. For example, trying to augment the security characteristic by encrypting data might adversely affect the performance characteristic.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "El primer modelo completo de calidad de producto lo definieron Boehm, Brown y Lipow en 1976, y le siguió el de McCall, Richards y Walters en 1977. Desde entonces se han propuesto muchos modelos, y algunos se han normalizado, como ISO/IEC 9126 y su sucesora ISO/IEC 25010.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:galli-2020-modelos",
+     "loc": "secc. 1 (introducción); la sucesión de ISO/IEC 9126 a 25010, en secc. 3"
+    },
+    {
+     "ref": "SRC:yan-2019-qam",
+     "loc": "secc. 1 (introducción)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the first complete software product quality model was defined by Boehm, Brown, and Lipow [18] in 1976 [...] followed by McCall, Richards and Walters's quality model in 1977",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Deissenboeck y colaboradores, según recogen Yan et al., clasifican los modelos de calidad por su propósito en modelos de definición, de evaluación y de predicción. Una limitación habitual de los modelos de definición es que sus definiciones son, en su mayoría, demasiado abstractas para guiar un aseguramiento de la calidad constructivo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:yan-2019-qam",
+     "loc": "secc. 1 (introducción)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A general shortcoming in most definition models is that the given definitions are mostly too abstract to perform constructive quality assurance.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Modelos como ISO/IEC 9126 e ISO/IEC 25010 siguen un enfoque jerárquico: descomponen la calidad, que es un concepto abstracto, hasta llegar a unidades manejables, les asignan métricas y pueden agregar sus puntuaciones en un valor de nivel superior.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:galli-2020-modelos",
+     "loc": "secc. 3, párrafo que empieza \"Software quality is an abstract concept\""
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "ISO/IEC 9126 and ISO/IEC 25010 standards [72, 75] apply hierarchical approach ... decompose abstract entities ... as far as they become tractable units, then metrics are assigned",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Aunque muchos modelos de evaluación de la calidad parten de una norma internacional como ISO 9126 o ISO 25010, no hay un estándar para calcular índices de calidad a partir de métricas del código fuente, y la mayoría no usa un benchmark de referencia.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:yan-2019-qam",
+     "loc": "secc. 3.5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Although many of the QAMs are derived from an international standard (e.g., ISO 9126 and ISO 25010), there is not a standard in calculating quality indices from source code metrics.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "La calidad de un restaurante puede medirse por si los platos salen exactamente como dice la receta (conformidad), por si al cliente le gusta lo que come (idoneidad para el uso) o por si la gente vuelve y lo recomienda (calidad dirigida por el mercado). Son tres respuestas distintas a la misma pregunta.",
+  "donde_falla": "Un restaurante sirve platos que el cliente ve y prueba enseguida. El software tiene necesidades implícitas que el usuario no formula y que solo se notan cuando fallan, por eso las definiciones modernas incluyen lo \"implícito\"."
+ },
+ "para_pensar": [
+  "¿Puede un programa cumplir todos sus requisitos y aun así tener mala calidad? Usa la última definición para responder.",
+  "¿Qué ejemplo de \"necesidad implícita\" se te ocurre para una aplicación de mensajería?"
+ ],
+ "mirada_critica": "Aquí no hay una sola definición aceptada: la guía presenta varias y cada una pone el énfasis en un lugar distinto (especificación, uso, mercado). Saber cuál usa un autor ayuda a entender sus conclusiones. Por eso la afirmación de las definiciones históricas está marcada como disputada. Las normas de modelos de calidad (ISO/IEC 25010) dan un vocabulario común, pero no un método único para medir: cómo se pasa de métricas del código a una nota de calidad sigue abierto (a12). Las dos fuentes de nivel B se leyeron en copias de los autores (una versión enviada a revisión y un manuscrito aceptado), no en la versión maquetada por la revista; lo anota fuentes.json.",
+ "vacios": [
+  "Las definiciones de calidad (a1 a a4) solo las respalda el SWEBOK. La fuente natural para contrastarlas es Kitchenham y Pfleeger (1996), \"Software Quality: The Elusive Target\" (IEEE Software 13(1)), pero no se encontró una copia legal accesible.",
+  "Pendiente: coste de la calidad y aseguramiento de procesos (secc. 1.2 y 3.2)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 12, secc. 1 (Fundamentos) y secc. 3.3 (aseguramiento del producto)"
+  },
+  {
+   "ref": "SRC:yan-2019-qam",
+   "loc": "secc. 1 y 3.5: tipos de modelos y retos abiertos"
+  },
+  {
+   "ref": "SRC:galli-2020-modelos",
+   "loc": "secc. 1: historia de los modelos de calidad de producto"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 12 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Añadidas dos fuentes de nivel B (Yan et al. 2019; Galli, Chiclana y Siewe 2020) y pasajes del SWEBOK secc. 3.3: nuevas a5-a12 sobre modelos de calidad. Pendiente de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 12 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente: 10 respaldadas y 2 parciales. a10 atribuye la clasificación a Deissenboeck y colaboradores y recupera \"en su mayoría\"; a11 queda solo con Galli et al., porque Yan describe la jerarquía de los modelos de evaluación, no de las normas. Corregido el localizador de Galli en a9."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 2 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a10 y a11 verificadas en la segunda ronda. Las 12 afirmaciones están respaldadas, con tres fuentes de nivel A o B (SWEBOK, Yan et al., Galli et al.): el nodo pasa a \"verificado\". Las definiciones de calidad (a1 a a4) siguen con una sola fuente, como dice vacios."
+  }
+ ]
+}

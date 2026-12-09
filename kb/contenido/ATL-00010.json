@@ -1,0 +1,90 @@
+{
+ "id": "ATL:00010",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "La gestión de la ingeniería de software reúne las actividades de planificar, estimar, medir, controlar, coordinar, liderar y gestionar riesgos de un proyecto. Trata juntas la gestión de proyectos y la medición porque están muy relacionadas. Lo que la distingue de gestionar otras obras es que el software es intangible y maleable.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "La gestión de la ingeniería de software es el conjunto de actividades de planificar, estimar, medir, controlar, coordinar, liderar y gestionar los riesgos de un proyecto para que productos y servicios se entreguen de forma eficiente, eficaz y en beneficio de los interesados.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 9, introducción, p. 9-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "planning, estimating, measuring, controlling, coordinating, leading and managing risk factors... delivered efficiently, effectively and to the stakeholders' benefit",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Aunque la gestión de proyectos y la gestión de la medición suelen verse como áreas separadas, su estrecha relación hace que el área las trate juntas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 9, introducción, p. 9-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Although project management and measurement management are often seen as separate areas... the close relationship between the two has led to their combined treatment",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "El software es intangible, porque no tiene propiedades físicas, y maleable, porque el código es relativamente fácil de modificar; aunque conseguir el efecto deseado modificando el código puede no ser fácil.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 9, introducción, p. 9-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software is intangible because it has no physical properties and is malleable because of the relative ease with which code can be modified",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Gestionar un proyecto de software se parece a dirigir la reforma de una casa: hay que estimar el coste, fijar un calendario, coordinar oficios, medir el avance y prever qué puede salir mal.",
+  "donde_falla": "En una reforma, los materiales son físicos y deshacer un muro cuesta caro. En software, cambiar el código es directo, pero que el cambio produzca el efecto deseado no está garantizado, y lo intangible no se puede inspeccionar a simple vista para medir cuánto falta."
+ },
+ "para_pensar": [
+  "Si el software es fácil de modificar, ¿por qué crees que los proyectos de software tienen fama de retrasarse?",
+  "¿Cómo medirías el avance de algo que no se puede ver?"
+ ],
+ "mirada_critica": "La guía sostiene a la vez que debería poder gestionarse como otros proyectos complejos y que los ingenieros de software usan modelos y estilos distintos. Esa tensión es una buena pregunta abierta: ¿hasta qué punto se transfieren las técnicas de gestión de otras ingenierías?",
+ "vacios": [
+  "Pendiente: planificación, estimación y medición (secc. 2 y 6), contrastado con un manual de gestión de proyectos de software."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 9, secc. 2 (Planificación) y secc. 6 (Medición)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 9 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 3 afirmaciones."
+  }
+ ]
+}

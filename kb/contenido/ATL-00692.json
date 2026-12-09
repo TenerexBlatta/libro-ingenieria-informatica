@@ -1,0 +1,748 @@
+{
+ "id": "ATL:00692",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "Una estructura algebraica es un conjunto (o dos) con operaciones que cumplen ciertos axiomas. El grupo exige una operación asociativa con identidad e inversos; quitando los inversos queda el monoide, y añadiendo una segunda operación distributiva sobre una suma abeliana se obtiene el anillo, y con inversos multiplicativos para lo no nulo, el cuerpo. El retículo se define aparte, desde el orden.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según el SWEBOK, una estructura algebraica consta de uno o dos conjuntos cerrados bajo ciertas operaciones y que satisfacen varios axiomas, incluso ninguno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An algebraic structure consists of one or two sets closed under some operations and satisfying several axioms, including none.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "El SWEBOK da como ejemplos de estructura algebraica el grupo, el monoide, el anillo y el retículo (lattice), y define en esa sección el grupo, el monoide y el anillo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11, p. 17-19"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Group, monoid, ring and lattice are examples of algebraic structures. Group, monoid and ring are defined in this section.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Un grupo es un conjunto S con una operación binaria que cumple cuatro condiciones: la clausura (el resultado de operar dos elementos de S está en S), la asociatividad, la existencia de un elemento identidad y la existencia de un inverso para cada elemento respecto de la operación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-19"
+    },
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.3, pp. 33-34 (def. 1.27)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A set S closed under a binary operation forms a group if ... four criteria: Associative, Identity, Inverse, Closure property.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Un grupo cuya operación es conmutativa se llama grupo conmutativo o abeliano.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-19"
+    },
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.3, p. 34 (def. 1.28)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A group that is commutative ... is known as a commutative or Abelian group.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Los enteros con la suma forman un grupo: su elemento identidad es el 0 y el inverso de cada entero x es −x.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-19"
+    },
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.3, p. 34 (ej. 1.10.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The identity element of the set is 0 ... In x in Z, the inverse of x would be -x",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según el SWEBOK, los números naturales con la suma no forman un grupo, porque ningún x > 0 tiene inverso en los naturales; se incumple el criterio del inverso.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, pp. 17-19 y 17-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "not a group because there is no inverse for any x > 0 ... (The third criterion, the inverse criterion, is violated.)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Un semigrupo es un conjunto con una operación binaria cerrada y asociativa, y un monoide es un semigrupo con un elemento identidad.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-20"
+    },
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.2, p. 33 (def. 1.24 y 1.25)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Sets with an associative operation ... are called semigroups; if they also have an identity element ... they are called monoids.",
+    "problema": "Nota: SWEBOK no escribe 'cerrada' en la frase del semigrupo, pero la secc. 11.1 parte de un conjunto cerrado bajo la operacion y define el monoide como cerrado; aceptable."
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Un grupo es un monoide en el que, además, todo elemento tiene inverso.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-20"
+    },
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.2-1.10.3, p. 33 (def. 1.26)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A monoid equipped with an inverse (every element has an inverse element) is a group. (Gerbessiotis def. 1.26)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Los números naturales (con el 0) con la suma forman un monoide, pero no un grupo.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, pp. 17-19 y 17-20"
+    },
+    {
+     "ref": "SRC:grinberg-2026-anillos-cuerpos",
+     "loc": "secc. 2.1.2, p. 21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The set of natural numbers N forms a commutative monoid under addition with identity element 0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según el SWEBOK, los números naturales forman también un monoide con la multiplicación, con identidad 1, y los enteros positivos forman un monoide conmutativo con la multiplicación, con identidad 1.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "N also forms a monoid under multiplication with identity element 1. The set of positive integers P forms a commutative monoid under multiplication",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según Grinberg, un monoide es un conjunto con una operación binaria asociativa y un elemento neutro, y viene a ser un grupo sin inversos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:grinberg-2026-anillos-cuerpos",
+     "loc": "secc. 2.1.1, p. 19 (nota 5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Essentially, a monoid is just \"a group without inverses\".",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Un subgrupo de un grupo es un subconjunto que, con la operación del grupo restringida a él, es a su vez un grupo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-20"
+    },
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.3, p. 34 (def. 1.30)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the identity element of G is contained in H, and whenever h1 and h2 are contained in H, so are h1 * h2 and h1^-1 ... form a group.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según el SWEBOK, un subgrupo H de un grupo G contiene la identidad de G y, siempre que h₁ y h₂ están en H, también lo están h₁ • h₂ y el inverso de h₁.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the identity element of G is contained in H, and whenever h1 and h2 are contained in H, so are h1 * h2 and h1^-1",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según el SWEBOK, dado un subconjunto S de un grupo G, el subgrupo generado por S consta de los productos de elementos de S y de sus inversos, y es el menor subgrupo de G que contiene a S.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the subgroup generated by S consists of products of elements of S and their inverses. It is the smallest subgroup of G containing S.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En el ejemplo del SWEBOK, los elementos 0, 2, 4, 6, 1, 3, 5, 7 con la suma módulo 8 forman un grupo abeliano que tiene dos subgrupos no triviales, J = {0, 4} y H = {0, 2, 4, 6}, y J es también subgrupo de H.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This group has a pair of nontrivial subgroups: J = {0, 4} and H = {0, 2, 4, 6}, where J is also a subgroup of H.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Un grupo es cíclico si tiene un elemento a tal que todo elemento del grupo es una potencia aⁿ de a, con n entero y la operación escrita de forma multiplicativa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-20"
+    },
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.3, p. 35 (def. 1.31)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A group G is cyclic if G = {a^n for any integer n}.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En la terminología del SWEBOK, el elemento a con el que se escribe así cada elemento de un grupo cíclico se llama generador del grupo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the group has an element a (called the generator of the group)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En el ejemplo del SWEBOK, el grupo con la suma módulo 8 de los elementos 0, 2, 4, 6, 1, 3, 5, 7 es cíclico, y sus subgrupos J = {0, 4} y H = {0, 2, 4, 6} también lo son.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.1, p. 17-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the group G ... with respect to addition modulo 8 operation, is cyclic. The subgroups J = {0, 4} and H = {0, 2, 4, 6} are also cyclic.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Un anillo tiene dos operaciones binarias, la suma y la multiplicación (escritas + y •): con la suma es un grupo abeliano, la multiplicación es asociativa y la multiplicación es distributiva sobre la suma.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.2, p. 17-20"
+    },
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.4, p. 35 (def. 1.32)"
+    },
+    {
+     "ref": "SRC:grinberg-2026-anillos-cuerpos",
+     "loc": "secc. 2.1.1, pp. 19-20 (def. 2.1.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A ring is a triple (S, +, *), where (S, +) is an Abelian group, (S, *) is a semigroup and * is distributive over +",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Un anillo es conmutativo si su multiplicación es conmutativa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.2, p. 17-20"
+    },
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.4, p. 35 (def. 1.33)"
+    },
+    {
+     "ref": "SRC:grinberg-2026-anillos-cuerpos",
+     "loc": "secc. 2.1.1, p. 20 (def. 2.1.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "if * is commutative, then the ring is said to be commutative.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Se dice que un anillo tiene identidad si su multiplicación tiene un elemento identidad.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.2, p. 17-20"
+    },
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.4, p. 35 (def. 1.34)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If there is an identity element for the * operation, then the ring is said to have an identity.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "En la definición de anillo de Grinberg, la multiplicación forma un monoide, con un elemento unidad 1 que es neutro para ella; no se exige que la multiplicación sea conmutativa ni que sus elementos tengan inverso.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:grinberg-2026-anillos-cuerpos",
+     "loc": "secc. 2.1.1, pp. 19-20 (def. 2.1.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "(R, *, 1) is a monoid ... we do not require that the operation * be commutative; nor do we require elements to have inverses for it.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Grinberg llama anillo no unital a una estructura definida como su anillo pero sin exigir unidad y con la multiplicación solo asociativa, y señala que otro manual (Dummit y Foote) define así los anillos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:grinberg-2026-anillos-cuerpos",
+     "loc": "secc. 2.1.1, p. 31 (def. 2.1.4)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A nonunital ring is defined in the same way ... except we no longer require a unity ... replace ... by 'the operation * is associative'.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Los enteros con la suma y la multiplicación usuales forman un anillo conmutativo.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.2, p. 17-20"
+    },
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.4, p. 35"
+    },
+    {
+     "ref": "SRC:grinberg-2026-anillos-cuerpos",
+     "loc": "secc. 2.1.2, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "(Z, +, *) ... is a ring. As (Z, *) is commutative, this ring is a commutative or Abelian ring.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Según el SWEBOK, en un anillo la segunda operación puede no tener elemento identidad, y no hace falta que todo elemento tenga inverso respecto de ella.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.2, p. 17-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the second operation may not have an identity element, nor do we need to find an inverse for every element with respect to this second operation.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Según Grinberg, el conjunto de los enteros no negativos con la suma y la multiplicación usuales no es un anillo, porque con la suma es un monoide pero no un grupo; es lo que se llama un semianillo.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:grinberg-2026-anillos-cuerpos",
+     "loc": "secc. 2.1.2, p. 21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The set N of nonnegative integers ... is not a ring, since (N, +, 0) is not a group (only a monoid). It's what is called a semiring.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Según el SWEBOK, un cuerpo (field) es un anillo en el que los elementos distintos de 0 forman un grupo abeliano con la segunda operación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.2, p. 17-20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A field is a ring for which the elements of the set, excluding 0, form an Abelian group with the second operation.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "En un cuerpo, todo elemento distinto de 0 tiene inverso multiplicativo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.2, p. 17-20"
+    },
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.5, p. 36 (def. 1.36 y 1.38)"
+    },
+    {
+     "ref": "SRC:grinberg-2026-anillos-cuerpos",
+     "loc": "secc. 2.5.3, p. 57 (def. 2.5.9)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the multiplicative inverse is b/a, provided that a != 0 (SWEBOK); Grinberg: every nonzero element of R is a unit.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Según Grinberg, un cuerpo es un anillo conmutativo, con 0 ≠ 1, en el que todo elemento no nulo es una unidad, es decir, tiene inverso multiplicativo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:grinberg-2026-anillos-cuerpos",
+     "loc": "secc. 2.5.1, pp. 50-51 (def. 2.5.1) y secc. 2.5.3, p. 57 (def. 2.5.9)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Let R be a commutative ring. Assume that 0 [!=] 1 in R. We say that R is a field if every nonzero element of R is a unit.",
+    "problema": "Simbolo perdido en la capa de texto: '0 = 1' debe leerse 0 distinto de 1 (si no, la hipotesis seria absurda); lectura recuperada por contexto."
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "En la presentación de Gerbessiotis, un cuerpo es un anillo con identidad 1 ≠ 0 en el que todo elemento distinto de 0 tiene inverso para la multiplicación (un anillo de división) y cuya multiplicación es conmutativa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gerbessiotis-2026-teoria-numeros",
+     "loc": "secc. 1.10.5, p. 36 (def. 1.36 y 1.38)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A division ring is a ring with identity 1 [!=] 0 with an inverse element over *; A field is a division ring that supports a commutative *.",
+    "problema": "Simbolo perdido en la capa de texto: '1 = 0' en la def. 1.36 debe leerse 1 distinto de 0; recuperado por contexto."
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Los números racionales con la suma y la multiplicación usuales forman un cuerpo.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 11.2, p. 17-20"
+    },
+    {
+     "ref": "SRC:grinberg-2026-anillos-cuerpos",
+     "loc": "secc. 2.5.3, p. 57"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A simple example of a field is the field of rational numbers (Q, +, *)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "Un retículo (lattice) es, en la presentación de Gallier, un conjunto parcialmente ordenado en el que todo par de elementos tiene un ínfimo (meet) y un supremo (join).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.2, p. 121 (def. 4.2.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A lattice is a poset in which any two elements have a meet and a join.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a33",
+   "texto": "Según Gallier, un ejemplo típico de retículo es el conjunto potencia ordenado por inclusión, donde el ínfimo es la intersección y el supremo es la unión.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.2, p. 121"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A typical example is the power set under inclusion, where meet is intersection and join is union.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a34",
+   "texto": "Según Gallier, los enteros positivos con el orden de divisibilidad forman un retículo en el que el ínfimo es el máximo común divisor y el supremo es el mínimo común múltiplo, pero no es un retículo completo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.2, p. 122"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The poset N+ under the divisibility ordering is a lattice ... meet ... greatest common divisor ... join ... least common multiple. However, it is not a complete lattice.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a35",
+   "texto": "En un retículo, el ínfimo y el supremo cumplen la conmutatividad, la asociatividad, la idempotencia y la absorción.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 4.2, p. 122 (prop. 4.2.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "L1 commutativity, L2 associativity, L3 idempotence, L4 absorption (Proposition 4.2.2)",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Los niveles de estructura se parecen a una lista de requisitos que se va ampliando: cada estructura cumple los de la anterior y añade uno más, hasta llegar a las más exigentes.",
+  "donde_falla": "La lista sugiere un único orden de requisitos que todos los textos comparten, pero no es así: el SWEBOK y Gerbessiotis tratan la identidad de la multiplicación como opcional en un anillo, mientras que Grinberg la incluye en la definición y llama anillo no unital al caso sin ella."
+ },
+ "para_pensar": [
+  "El SWEBOK explica por qué los números naturales con la suma no forman un grupo. ¿Qué elementos habría que añadir al conjunto para que sí lo formaran?"
+ ],
+ "mirada_critica": "Interpretación: las tres fuentes no usan exactamente el mismo concepto de anillo. El SWEBOK y Gerbessiotis hablan de «anillo con identidad» como un caso particular, mientras que Grinberg incluye la unidad en la definición y llama no unital al anillo sin ella; quizá convenga comprobar qué definición usa cada texto antes de comparar resultados. Parece también que el SWEBOK presenta el retículo como ejemplo de estructura algebraica sin definirlo, y que Gallier lo define desde el orden, de modo que el vínculo entre ambos puntos de vista queda sin desarrollar en este tema.",
+ "vacios": [
+  "Ninguna fuente de nivel A o B cubre grupos, monoides, anillos y cuerpos y se pudo leer: los manuales de Springer que aparecen en la búsqueda (p. ej. Lee 2018, Hien 2024, Lal 2017) no se pudieron leer, y las dos fuentes complementarias, Gerbessiotis 2026 y Grinberg 2026, son de nivel D (apuntes en arXiv sin revisión ni editorial). Las definiciones centrales siguen con el SWEBOK como única fuente de nivel A.",
+  "El SWEBOK no define el retículo en su secc. 11; solo lo nombra. La definición viene de Gallier (secc. 4.2). Las álgebras de Boole y de Heyting (Gallier, secc. 4.7) no se trataron porque la secc. 11 del SWEBOK no las menciona.",
+  "No se trataron los homomorfismos, los ideales, los anillos de polinomios ni los cuerpos finitos (Grinberg, caps. 2 a 7; Gerbessiotis, secc. 1.10.4 y 1.10.5).",
+  "El SWEBOK afirma que basta comprobar que el único subgrupo que contiene a a es G para ver que G es cíclico; esa afirmación no se incluyó."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:grinberg-2026-anillos-cuerpos",
+   "loc": "cap. 2, secc. 2.1 a 2.6 (anillos, unidades, cuerpos y dominios de integridad)"
+  },
+  {
+   "ref": "SRC:gallier-2008-discretas",
+   "loc": "secc. 4.7 (retículos distributivos, álgebras de Boole y de Heyting)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con el SWEBOK (cap. 17, secc. 11), Gallier 2008 (secc. 4.2, retículos), Gerbessiotis 2026 y Grinberg 2026 (ambos nivel D, arXiv, solo como complemento). Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 35 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 35 respaldadas. a34 y a35 pasan a Consenso de manuales: Gallier las enuncia sin demostración. Queda en fuente-unica: grupos, anillos y cuerpos solo tienen el SWEBOK como fuente de nivel A o B (Gerbessiotis y Grinberg son preprints de nivel D)."
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "ATL:00017",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "SWEBOK distingue entre programar e ingeniar. Quien programa convierte un algoritmo dado en un programa que funciona; quien hace ingeniería de software estudia los requisitos, diseña los grandes bloques, elige algoritmos, criterios de rendimiento y planes de prueba y mantenimiento. Para ello necesita un conocimiento amplio y profundo de la ciencia de la computación: estos son sus fundamentos.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Un programador típico convierte un algoritmo dado en instrucciones, compila, enlaza bibliotecas, carga y ejecuta el programa y obtiene un resultado.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, introducción, p. 16-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A typical programmer converts a given algorithm into a set of computer instructions, compiles the code, creates links with relevant libraries... executes the program, and generates output",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Un ingeniero de software estudia los requisitos, diseña los grandes bloques del sistema, identifica algoritmos óptimos, mecanismos de comunicación, criterios de rendimiento, planes de prueba y aceptación y metodologías de mantenimiento, entre otras cosas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, introducción, p. 16-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a software engineer studies the requirements, architects and designs major system blocks, identifies optimal algorithms, communication mechanisms, performance criteria, test and acceptance plans",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Se espera que los ingenieros de software tengan un conocimiento profundo y amplio de los conceptos de la ciencia de la computación y sepan aplicarlos; esos conceptos forman los fundamentos de la computación.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, introducción, p. 16-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "expected to have deep and broad knowledge of various concepts of computer science and be able to apply them. These concepts form the foundations of computing",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "El área cubre nueve temas: sistemas, arquitectura de computadores, estructuras de datos y algoritmos, programación, sistemas operativos, bases de datos, redes, factores humanos e inteligencia artificial y aprendizaje automático.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 1 a 9 (títulos del índice)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "1. Basic Concepts of a System or Solution ... 9. Artificial Intelligence and Machine Learning (nine top-level sections)",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Los fundamentos de computación son al ingeniero de software lo que la anatomía y la fisiología al médico: no se usan todos los días de forma explícita, pero sin ellos no se puede razonar sobre por qué algo funciona o falla.",
+  "donde_falla": "La anatomía describe un cuerpo que ya existe y cambia poco. Los fundamentos de computación incluyen temas que avanzan rápido; la guía, por ejemplo, ha incorporado la IA y el aprendizaje automático en esta versión."
+ },
+ "para_pensar": [
+  "Según la distinción de la guía, ¿qué tareas de un proyecto que conozcas haría un programador y cuáles un ingeniero?",
+  "¿Por qué un ingeniero que diseña sistemas necesita saber cómo funciona un sistema operativo, si no va a escribir uno?"
+ ],
+ "mirada_critica": "La distinción entre programador e ingeniero es una caracterización de la guía para delimitar su alcance. En el mercado laboral, los títulos de los puestos no siguen esa frontera. Además, este nodo es la puerta hacia la informática general: cada uno de sus nueve temas es una disciplina entera.",
+ "vacios": [
+  "Este nodo será el punto de enlace con la vista de la máquina (arquitectura, sistemas operativos y redes en detalle). Pendiente de investigar con manuales de cada disciplina."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 16, secc. 2 (Arquitectura de computadores) y secc. 3 (Estructuras de datos y algoritmos)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 16 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  }
+ ]
+}

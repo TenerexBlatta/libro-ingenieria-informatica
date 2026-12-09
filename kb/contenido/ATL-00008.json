@@ -1,0 +1,108 @@
+{
+ "id": "ATL:00008",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "El mantenimiento es todo lo necesario para dar soporte rentable al software en operación. Existe porque, una vez en uso, aparecen defectos, cambian los entornos y surgen nuevos requisitos. Empieza antes de la entrega, cuando se planifica la operación y la mantenibilidad, y ha ganado atención con DevOps.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "El mantenimiento de software es la totalidad de actividades necesarias para dar soporte rentable al software en operación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 7, introducción, p. 7-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "software maintenance is defined as the totality of activities required to provide cost-effective support for software in operation",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Una vez en operación, se descubren defectos, cambian los entornos y surgen nuevos requisitos, por lo que el producto debe evolucionar.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 7, introducción, p. 7-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Once the software is in operation, defects are uncovered, operating environments change, and new user requirements surface",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Las actividades de mantenimiento ocurren antes de la entrega (planificar la operación posterior, la mantenibilidad y la logística de soporte) y después de ella.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 7, introducción, p. 7-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "performed during the pre-delivery stage and during the post delivery stage. Pre-delivery activities include planning for post-delivery operations, maintainability and... logistics support",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Históricamente, el mantenimiento ha recibido menos atención que el desarrollo; esto está cambiando a medida que las organizaciones eliminan los silos entre desarrollo, mantenimiento y operación.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 7, introducción, p. 7-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Historically, software development has had a much higher profile... This is now changing as organizations... progressively eliminating the organizational silos",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Mantener software se parece a cuidar un jardín ya plantado: podar, sustituir lo que falla y adaptarlo a cada estación.",
+  "donde_falla": "En el jardín, casi todo el trabajo lo provoca la naturaleza. En software lo provocan defectos que se descubren, entornos que cambian y usuarios con nuevos requisitos, y parte del trabajo (la mantenibilidad) se decide antes de \"plantar\"."
+ },
+ "para_pensar": [
+  "Si el mantenimiento empieza antes de la entrega, ¿qué decisiones de diseño facilitarían o dificultarían mantener el software después?",
+  "¿Por qué crees que el desarrollo ha tenido históricamente más prestigio que el mantenimiento?"
+ ],
+ "mirada_critica": "La definición insiste en el soporte \"rentable\": el mantenimiento se mide también en términos económicos, no solo técnicos. Eso lo conecta con el área de Economía: ¿cuándo deja de ser rentable mantener un sistema y conviene sustituirlo?",
+ "vacios": [
+  "Pendiente: categorías de mantenimiento (correctivo, adaptativo, perfectivo, preventivo) de la secc. 1, contrastadas con una segunda fuente."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 7, secc. 1 (Fundamentos del mantenimiento)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 7 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  }
+ ]
+}

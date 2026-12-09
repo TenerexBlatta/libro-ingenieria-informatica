@@ -1,0 +1,755 @@
+{
+ "area": "ATL:00002",
+ "nodos": [
+  {
+   "id": "ATL:00002",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Requirements",
+    "es": "Requisitos de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1",
+    "acm_ccs2012": null
+   },
+   "relaciones": [
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00003",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 1, introducción, p. 1-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00004",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 1, introducción, p. 1-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00005",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 1, introducción, p. 1-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00006",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 1, introducción, p. 1-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00008",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 1, introducción, p. 1-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00009",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 1, introducción, p. 1-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00010",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 1, introducción, p. 1-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00011",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 1, introducción, p. 1-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00012",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 1, introducción, p. 1-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    },
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00013",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 1, introducción, p. 1-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    }
+   ]
+  },
+  {
+   "id": "ATL:00020",
+   "tipo": "tema",
+   "padre": "ATL:00002",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Requirements Fundamentals",
+    "es": "Fundamentos de los requisitos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00021",
+   "tipo": "subtema",
+   "padre": "ATL:00020",
+   "orden": 1,
+   "titulo": {
+    "en": "Definition of a Software Requirement",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00022",
+   "tipo": "subtema",
+   "padre": "ATL:00020",
+   "orden": 2,
+   "titulo": {
+    "en": "Categories of Software Requirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00023",
+   "tipo": "subtema",
+   "padre": "ATL:00020",
+   "orden": 3,
+   "titulo": {
+    "en": "Software Product Requirements and Software Project Requirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00024",
+   "tipo": "subtema",
+   "padre": "ATL:00020",
+   "orden": 4,
+   "titulo": {
+    "en": "Functional Requirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00025",
+   "tipo": "subtema",
+   "padre": "ATL:00020",
+   "orden": 5,
+   "titulo": {
+    "en": "Nonfunctional Requirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 1.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00026",
+   "tipo": "subtema",
+   "padre": "ATL:00020",
+   "orden": 6,
+   "titulo": {
+    "en": "Technology Constraints",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 1.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00027",
+   "tipo": "subtema",
+   "padre": "ATL:00020",
+   "orden": 7,
+   "titulo": {
+    "en": "Quality of Service Constraints",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 1.7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00028",
+   "tipo": "subtema",
+   "padre": "ATL:00020",
+   "orden": 8,
+   "titulo": {
+    "en": "Why Categorize Requirements This Way?",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 1.8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00029",
+   "tipo": "subtema",
+   "padre": "ATL:00020",
+   "orden": 9,
+   "titulo": {
+    "en": "System Requirements and Software Requirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 1.9",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00030",
+   "tipo": "subtema",
+   "padre": "ATL:00020",
+   "orden": 10,
+   "titulo": {
+    "en": "Derived Requirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 1.10",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00031",
+   "tipo": "subtema",
+   "padre": "ATL:00020",
+   "orden": 11,
+   "titulo": {
+    "en": "Software Requirements Activities",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 1.11",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00032",
+   "tipo": "tema",
+   "padre": "ATL:00002",
+   "orden": 2,
+   "titulo": {
+    "en": "Requirements Elicitation",
+    "es": "Elicitación de requisitos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00033",
+   "tipo": "subtema",
+   "padre": "ATL:00032",
+   "orden": 1,
+   "titulo": {
+    "en": "Requirements Sources",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00034",
+   "tipo": "subtema",
+   "padre": "ATL:00032",
+   "orden": 2,
+   "titulo": {
+    "en": "Common Requirements Elicitation Techniques",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00035",
+   "tipo": "tema",
+   "padre": "ATL:00002",
+   "orden": 3,
+   "titulo": {
+    "en": "Requirements Analysis",
+    "es": "Análisis de requisitos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00036",
+   "tipo": "subtema",
+   "padre": "ATL:00035",
+   "orden": 1,
+   "titulo": {
+    "en": "Basic Requirements Analysis",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00037",
+   "tipo": "subtema",
+   "padre": "ATL:00035",
+   "orden": 2,
+   "titulo": {
+    "en": "Economics of Quality of Service Constraints",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00038",
+   "tipo": "subtema",
+   "padre": "ATL:00035",
+   "orden": 3,
+   "titulo": {
+    "en": "Formal Analysis",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00039",
+   "tipo": "subtema",
+   "padre": "ATL:00035",
+   "orden": 4,
+   "titulo": {
+    "en": "Addressing Conflict in Requirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00040",
+   "tipo": "tema",
+   "padre": "ATL:00002",
+   "orden": 4,
+   "titulo": {
+    "en": "Requirements Specification",
+    "es": "Especificación de requisitos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00041",
+   "tipo": "subtema",
+   "padre": "ATL:00040",
+   "orden": 1,
+   "titulo": {
+    "en": "Unstructured Natural Language Requirements Specification",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00042",
+   "tipo": "subtema",
+   "padre": "ATL:00040",
+   "orden": 2,
+   "titulo": {
+    "en": "Structured Natural Language Requirements Specification",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00043",
+   "tipo": "subtema",
+   "padre": "ATL:00040",
+   "orden": 3,
+   "titulo": {
+    "en": "Acceptance Criteria-Based Requirements Specification",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 4.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00044",
+   "tipo": "subtema",
+   "padre": "ATL:00040",
+   "orden": 4,
+   "titulo": {
+    "en": "Model-Based Requirements Specification",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 4.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00045",
+   "tipo": "subtema",
+   "padre": "ATL:00040",
+   "orden": 5,
+   "titulo": {
+    "en": "Additional Attributes of Requirement",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 4.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00046",
+   "tipo": "subtema",
+   "padre": "ATL:00040",
+   "orden": 6,
+   "titulo": {
+    "en": "Incremental and Comprehensive Requirements Specification",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 4.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00047",
+   "tipo": "tema",
+   "padre": "ATL:00002",
+   "orden": 5,
+   "titulo": {
+    "en": "Requirements Validation",
+    "es": "Validación de requisitos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00048",
+   "tipo": "subtema",
+   "padre": "ATL:00047",
+   "orden": 1,
+   "titulo": {
+    "en": "Requirements Reviews",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 5.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00049",
+   "tipo": "subtema",
+   "padre": "ATL:00047",
+   "orden": 2,
+   "titulo": {
+    "en": "Simulation and Execution",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 5.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00050",
+   "tipo": "subtema",
+   "padre": "ATL:00047",
+   "orden": 3,
+   "titulo": {
+    "en": "Prototyping",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 5.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00051",
+   "tipo": "tema",
+   "padre": "ATL:00002",
+   "orden": 6,
+   "titulo": {
+    "en": "Requirements Management Activities",
+    "es": "Actividades de gestión de requisitos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00052",
+   "tipo": "subtema",
+   "padre": "ATL:00051",
+   "orden": 1,
+   "titulo": {
+    "en": "Requirements Scrubbing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 6.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00053",
+   "tipo": "subtema",
+   "padre": "ATL:00051",
+   "orden": 2,
+   "titulo": {
+    "en": "Requirements Change Control",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 6.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00054",
+   "tipo": "subtema",
+   "padre": "ATL:00051",
+   "orden": 3,
+   "titulo": {
+    "en": "Scope Matching",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 6.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00055",
+   "tipo": "tema",
+   "padre": "ATL:00002",
+   "orden": 7,
+   "titulo": {
+    "en": "Practical Considerations",
+    "es": "Consideraciones prácticas"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 7",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00056",
+   "tipo": "subtema",
+   "padre": "ATL:00055",
+   "orden": 1,
+   "titulo": {
+    "en": "Iterative Nature of the Requirements Process",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 7.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00057",
+   "tipo": "subtema",
+   "padre": "ATL:00055",
+   "orden": 2,
+   "titulo": {
+    "en": "Requirements Prioritization",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 7.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00058",
+   "tipo": "subtema",
+   "padre": "ATL:00055",
+   "orden": 3,
+   "titulo": {
+    "en": "Requirements Tracing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 7.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00059",
+   "tipo": "subtema",
+   "padre": "ATL:00055",
+   "orden": 4,
+   "titulo": {
+    "en": "Requirements Stability and Volatility",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 7.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00060",
+   "tipo": "subtema",
+   "padre": "ATL:00055",
+   "orden": 5,
+   "titulo": {
+    "en": "Measuring Requirements",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 7.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00061",
+   "tipo": "subtema",
+   "padre": "ATL:00055",
+   "orden": 6,
+   "titulo": {
+    "en": "Requirements Process Quality and Improvement",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 7.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00062",
+   "tipo": "tema",
+   "padre": "ATL:00002",
+   "orden": 8,
+   "titulo": {
+    "en": "Software Requirements Tools",
+    "es": "Herramientas de requisitos"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 8",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00063",
+   "tipo": "subtema",
+   "padre": "ATL:00062",
+   "orden": 1,
+   "titulo": {
+    "en": "Requirements Management Tools",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 8.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00064",
+   "tipo": "subtema",
+   "padre": "ATL:00062",
+   "orden": 2,
+   "titulo": {
+    "en": "Requirements Modeling Tools",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 8.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00065",
+   "tipo": "subtema",
+   "padre": "ATL:00062",
+   "orden": 3,
+   "titulo": {
+    "en": "Functional Test Case Generation Tools",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 1, secc. 8.3",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

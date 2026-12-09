@@ -1,0 +1,611 @@
+{
+ "id": "ATL:00682",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "Una gramática es una definición precisa de un lenguaje formal mediante reglas de producción que permiten generar todas sus palabras. El SWEBOK presenta la gramática de estructura de frase como una cuádupla, define el lenguaje que genera y clasifica las gramáticas en la jerarquía de Chomsky (de la de estructura de frase a la regular), con las expresiones regulares como notación para los lenguajes regulares.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según el SWEBOK, la gramática de un lenguaje natural define si una combinación de palabras es una oración válida. A diferencia de los lenguajes naturales, la sintaxis de un lenguaje formal se especifica con un conjunto bien definido de reglas, llamadas reglas de producción, con las que una gramática puede describir las oraciones válidas del lenguaje.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6, p. 17-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The grammar of a natural language defines whether a combination of words makes a valid sentence. Unlike natural languages, the syntax of a formal ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Un lenguaje formal es un conjunto de palabras o cadenas de longitud finita sobre un alfabeto finito, y una gramática especifica las reglas para formar esas palabras o cadenas. El conjunto de todas las palabras válidas para una gramática constituye el lenguaje de la gramática.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6, p. 17-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A formal language is a set of finite-length words or strings over some finite alphabet, and a grammar specifies the rules for forming those ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Según el SWEBOK, la gramática G es cualquier definición matemática compacta y precisa de un lenguaje L, en contraste con un listado en bruto de todas las oraciones legales de ese lenguaje o de ejemplos de ellas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6, p. 17-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the grammar G is any compact, precise mathematical definition of a language L as opposed to a raw listing of all legal sentences or examples",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según el SWEBOK, una gramática implica un algoritmo que puede generar todas las oraciones legales del lenguaje, y existen distintos tipos de gramáticas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6, p. 17-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A grammar implies an algorithm that can generate all legal sentences of the language. There are different types of grammars.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según el SWEBOK, una gramática de estructura de frase (PSG) o de Tipo 0 es una cuádrupla G = (V, T, S, P): V es el vocabulario, es decir, el conjunto de palabras; T ⊆ V es un conjunto de palabras llamadas terminales; S es una palabra especial llamada símbolo inicial; y P es el conjunto de reglas de producción para sustituir un fragmento de oración por otro.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6, p. 17-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A phrase structure grammar (PSG) or Type-0 grammar G = (V, T, S, P) is a 4-tuple",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según el SWEBOK, existe otro conjunto, N = V − T, de palabras llamadas no terminales, que representan conceptos como el sustantivo. Las reglas de producción se aplican sobre cadenas que contienen no terminales hasta que ya no queda ninguno en la cadena. El símbolo inicial S es un no terminal.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6, p. 17-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "There exists another set, N = V − T, of words called nonterminals. The nonterminals represent concepts such as noun.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "El lenguaje generado por una gramática formal G, que se escribe L(G), es el conjunto de todas las cadenas sobre el conjunto V que pueden generarse, empezando por el símbolo inicial, aplicando reglas de producción hasta que todos los no terminales de la cadena han sido sustituidos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6, p. 17-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "set of all strings over the set V that can be generated, starting with the start symbol, by applying production rules until all the ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En el ejemplo del SWEBOK, la gramática G = ({S, A, a, b}, {a, b}, S, {S → aA, S → b, A → aa}) tiene tres reglas de producción: P1: S → aA; P2: S → b; P3: A → aa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6, p. 17-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "let G = ({S, A, a, b}, {a, b}, S, {S → aA, S → b, A → aa}) ... P1: S → aA; ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "En el ejemplo del SWEBOK, aplicando las reglas de todas las formas posibles desde el símbolo inicial se obtiene S → aA (con P1) → aaa (con P3) y S → b (con P2); no se puede derivar nada más de G, de modo que el lenguaje de G tiene solo dos palabras: L(G) = {aaa, b}.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6, pp. 17-13 y 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Nothing else can be derived from G. Thus, the language of the grammar G consists of only two words: L(G) = {aaa, b}.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según el SWEBOK, las gramáticas formales pueden clasificarse según los tipos de producciones que permiten, y la jerarquía de Chomsky, introducida por Noam Chomsky en 1956, describe un esquema de clasificación de este tipo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The Chomsky hierarchy (introduced by Noam Chomsky in 1956) describes such a classification scheme.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "A partir de la figura 17.22 (jerarquía de Chomsky de las gramáticas, con los tipos 0: PSG, 1: CSG, 2: CFG y 3: gramática regular), el SWEBOK infiere que toda gramática regular es una gramática libre de contexto (CFG), toda CFG es una gramática sensible al contexto (CSG) y toda CSG es una gramática de estructura de frase (PSG).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "From Figure 17.22, we can infer ... Every regular grammar is a context-free grammar (CFG). Every CFG is a context-sensitive grammar (CSG). Every CSG ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según el SWEBOK, en una gramática sensible al contexto (CSG) todos los fragmentos del lado derecho de las reglas son más largos que los fragmentos correspondientes del lado izquierdo, o son vacíos; es decir, si β → α, entonces |β| < |α| o α = φ. Un lenguaje formal es sensible al contexto si lo genera una CSG.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "All fragments in the RHS are either longer than the corresponding fragments in the LHS or empty ... A formal language is context-sensitive if ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según el SWEBOK, en una gramática libre de contexto (CFG) todos los fragmentos del lado izquierdo tienen longitud 1; es decir, si A → α, entonces |A| = 1 para todo A ∈ N. Un lenguaje formal es libre de contexto si lo genera una CFG.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "All fragments in the LHS are of length 1; in other words, if A → a, then |A| = 1 for all A ∈ N.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según el SWEBOK, el término libre de contexto procede de que A siempre puede sustituirse por α, sea cual sea el contexto en que aparezca.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The term context-free derives from the fact that A can always be replaced by a, regardless of the context in which it occurs.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según el SWEBOK, los lenguajes libres de contexto son la base teórica de la sintaxis de la mayoría de los lenguajes de programación.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Context-free languages are the theoretical basis for the syntax of most programming languages.",
+    "problema": "Contenido fiel; el estatus Convención no encaja bien: es una afirmación aceptada en general y dada sin demostración (Consenso de manuales).",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según el SWEBOK, en una gramática regular todos los fragmentos del lado derecho son terminales sueltos o un par formado por un terminal y un no terminal; es decir, si A → α, entonces α ∈ T, α = cD o α = Dc, con c ∈ T y D ∈ N.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "All fragments in the RHS are either single terminals or a pair built by a terminal and a nonterminal; if A → a, then ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Según el SWEBOK, si α = cD la gramática se llama lineal por la derecha, y si α = Dc se llama lineal por la izquierda; las gramáticas lineales por la derecha y por la izquierda son gramáticas regulares o de Tipo 3.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If a = cD, the grammar is called a right linear grammar ... if a = Dc, ... left linear grammar. Both ... are ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según el SWEBOK, el lenguaje L(G) generado por una gramática regular G se llama lenguaje regular.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The language L(G) generated by a regular grammar G is called a regular language.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Según el SWEBOK, una expresión regular A es una cadena (o patrón) formada a partir de a ∈ Σ (el conjunto de los alfabetos), ε, 0 y las operaciones que el SWEBOK llama OR (+), PRODUCTO (·) y CONCATENACIÓN (*); su lenguaje es el conjunto de las cadenas x ∈ Σ* que coinciden con ella.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a ∈ Σ, the set of alphabets, ε, 0, and the operations OR (+), PRODUCT (•), and CONCATENATION (*) ... L(G) = {x ∈ ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "El lenguaje descrito por ε es {ε}; el de A + B es L(A) ∪ L(B); y el de A · B es L(A) · L(B), el producto de los lenguajes de A y de B.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    },
+    {
+     "ref": "SRC:gruber-holzer-2014-automatas",
+     "loc": "secc. 1, p. 26"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: L(ε) = {ε}; L(A + B) = L(A) ∪ L(B); L(AB) = L(A) • L(B). Gruber-Holzer: L(s + t) = L(s) ∪ L(t), ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Según el SWEBOK, el asterisco (*) denota lo que llama concatenación: L(A*) = {x1x2 … xn | xi ∈ L(A) y n ≥ 0}.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "* denotes concatenation, L(A*) = {x1x2 … xn | xi ∈ L(A) and n ≥ 0}.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "En el SWEBOK, la expresión regular (ab)* encaja con el conjunto de cadenas {ε, ab, abab, ababab, abababab, …}; (aa)* encaja con las cadenas de una sola letra a de longitud par; y (aaa)* + (aaaaa)* encaja con las cadenas de longitud igual a un múltiplo de 3 o de 5.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 6.1, p. 17-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The regular expression (ab)* matches the set of strings: {ε, ab, abab, ...}. (aa)* ... even length. (aaa)* + (aaaaa)* ... multiple of 3 ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Según Gruber y Holzer, las expresiones regulares sobre un alfabeto Σ y los lenguajes que describen se definen inductivamente de la forma habitual: ∅, ε y cada letra a ∈ Σ son expresiones regulares, y cuando s y t son expresiones regulares, también lo son (s + t), (s · t) y (s*).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gruber-holzer-2014-automatas",
+     "loc": "secc. 1, p. 26"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the regular expressions over an alphabet Σ and the languages they describe are defined inductively in the usual way: ∅, ε, and every letter ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Según Gruber y Holzer, es bien sabido que los autómatas finitos y las expresiones regulares son formalismos equivalentes, y fechan esa equivalencia en el artículo seminal de Kleene de 1956.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gruber-holzer-2014-automatas",
+     "loc": "resumen y secc. 1, p. 25"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The equivalence of finite automata and regular expressions dates back to the seminal paper of Kleene ... from 1956. It is well known that ...",
+    "problema": "Contenido fiel. Estatus: Gruber y Holzer lo presentan como bien sabido y fechado, sin demostrarlo; 'Demostrado' no encaja, mejor Consenso de manuales (o Convención si se atribuye solo a la fuente).",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Según Chomsky (1956), una gramática de estructura de frase se define por un vocabulario (alfabeto) finito, un conjunto finito Σ de cadenas iniciales en ese vocabulario y un conjunto finito F de reglas de la forma X → Y, donde X e Y son cadenas del vocabulario; cada regla se interpreta como la instrucción de reescribir X como Y.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:chomsky-1956-tres-modelos",
+     "loc": "secc. 3.2, p. 117 (pág. 5 del PDF)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "phrase-structure grammar is defined by a finite vocabulary (alphabet) V, a finite set Σ of initial strings in V and a finite set F ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Según Chomsky (1956), en cada una de sus gramáticas [Σ, F] se exige que cada Yi se forme a partir de Xi sustituyendo un solo símbolo de Xi por una cadena.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:chomsky-1956-tres-modelos",
+     "loc": "secc. 3.2, p. 117 (pág. 5 del PDF)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Yi is formed from Xi by the replacement of a single symbol of Xi by some string.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "En la terminología de Chomsky (1956), una derivación de una cadena St es una sucesión D = (S1, …, St) de cadenas en la que S1 pertenece a Σ y cada Si+1 se sigue de Si por una regla; una derivación está terminada si no hay ninguna cadena que se siga de St, y una cadena es terminal si es la última línea de una derivación terminada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:chomsky-1956-tres-modelos",
+     "loc": "secc. 3.2, p. 117 (pág. 5 del PDF)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a derivation of the string S is a sequence D=(S1,...,St) of strings, where S1 ∈ Σ [OCR: 'Sle c'] and for each i<t, Si+1 ...",
+    "problema": "Nota: 'S1 pertenece a Σ' sale del OCR como 'Sle c' (muy ruidoso), pero se confirma por contexto: Σ es el conjunto de cadenas iniciales y el resto de la definición es legible."
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Según Chomsky (1956), un lenguaje L es un lenguaje terminal si es el conjunto de las cadenas terminales de algún sistema [Σ, F].",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:chomsky-1956-tres-modelos",
+     "loc": "secc. 3.2, p. 117 (pág. 5 del PDF)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we say that L is a terminal language if it is the set of terminal strings from some system [Σ,F].",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Chomsky (1956) compara una derivación con una demostración, en la que Σ hace de sistema de axiomas y F de reglas de inferencia.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:chomsky-1956-tres-modelos",
+     "loc": "secc. 3.2, p. 117 (pág. 5 del PDF)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A derivation is thus roughly analogous to a proof, with Σ taken as the axiom system and F as the rules of inference.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "Chomsky (1956) dice haber definido tres tipos de lenguaje: los lenguajes de estados finitos (secc. 2.1) y los lenguajes derivables y terminales (secc. 3.2).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:chomsky-1956-tres-modelos",
+     "loc": "secc. 3.5, p. 118 (pág. 6 del PDF)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We have defined three types of language: finite-state languages (in §2.1), derivable and terminal languages (in §3.2).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Según Chomsky (1956), todo lenguaje de estados finitos es un lenguaje terminal, pero no al revés.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:chomsky-1956-tres-modelos",
+     "loc": "secc. 3.5, p. 118, relación (27)(i), y demostración en p. 119 (págs. 6 y 7 del PDF)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "(27)(i) every finite-state language is a terminal language, but not conversely; proof continues on PDF p. 7 (L1, L2 terminal but not finite-state).",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una gramática se parece a un conjunto de reglas de un juego de construcción: partes de una pieza inicial y vas sustituyendo piezas por otras según las reglas permitidas hasta que ya no queda ninguna pieza sustituible, y lo que has construido es una palabra del lenguaje.",
+  "donde_falla": "Un juego de construcción no distingue tipos de reglas ni tiene un símbolo inicial fijo; en una gramática, según el SWEBOK, el tipo de producciones que se permiten es lo que sitúa la gramática en la jerarquía de Chomsky."
+ },
+ "para_pensar": [
+  "Con la gramática del ejemplo del SWEBOK, G = ({S, A, a, b}, {a, b}, S, {S → aA, S → b, A → aa}), ¿qué pasaría con su lenguaje si añadieras la regla S → aS? ¿Seguiría teniendo solo dos palabras?"
+ ],
+ "mirada_critica": "Interpretación: el SWEBOK atribuye la jerarquía de Chomsky al artículo de 1956, pero en la copia leída de ese artículo (con un OCR ruidoso) aparecen tres tipos de lenguaje, los de estados finitos, los derivables y los terminales, y no se encuentran los nombres Tipo 0 a Tipo 3 ni las gramáticas libres o sensibles al contexto. Quizá la clasificación en cuatro tipos que reproduce el SWEBOK se formalizó en otro trabajo; esta ficha no lo comprobó. Además, la definición de gramática de estructura de frase de Chomsky (1956) y la cuádrupla del SWEBOK no son idénticas, y por eso se han recogido por separado. El ejemplo del SWEBOK escribe N = {S, A} al llamar terminales a S y A, aunque antes define los no terminales como N = V − T; parece una errata del texto y no se ha usado. El SWEBOK también llama concatenación al asterisco y producto al punto, nombres que no coinciden con los de Gruber y Holzer.",
+ "vacios": [
+  "La jerarquía de Chomsky con sus cuatro tipos (Tipo 0 a Tipo 3) y las definiciones de gramática sensible al contexto, libre de contexto y regular solo tienen el SWEBOK como fuente; Chomsky (1959), On Certain Formal Properties of Grammars, no se pudo leer (sciencedirect.com devolvió 403 a la búsqueda paralela y no se ha localizado una copia legal con texto).",
+  "La definición de gramática sensible al contexto del SWEBOK usa una desigualdad estricta (|β| < |α|) o α = φ; no se ha contrastado con un manual.",
+  "La relación entre gramáticas regulares, lenguajes regulares y autómatas finitos no se afirma: el SWEBOK define el lenguaje regular a partir de la gramática regular y Gruber y Holzer enlazan expresiones regulares con autómatas, pero ninguna fuente leída conecta las gramáticas regulares con ambos.",
+  "Faltan las gramáticas libres de contexto con árboles de análisis, la ambigüedad y los autómatas de pila, que el SWEBOK no desarrolla.",
+  "El texto de Chomsky (1956) tiene un OCR ruidoso y no muestra legible el número de página impreso; las páginas citadas son las del PDF más 112 (la cita del artículo es IT-2(3), pp. 113-124)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:chomsky-1956-tres-modelos",
+   "loc": "secc. 3 (estructura de frase) y secc. 3.5 (tipos de lenguaje)"
+  },
+  {
+   "ref": "SRC:gruber-holzer-2014-automatas",
+   "loc": "secc. 1, p. 25-26 (expresiones regulares y autómatas finitos)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con el SWEBOK (cap. 17, secc. 6 y 6.1), Gruber y Holzer 2014 y Chomsky 1956 (copia del autor en chomsky.info, nueva en el registro). Las 31 afirmaciones están pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 31 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 31 respaldadas. a15 y a24 pasan a Consenso de manuales (las fuentes las dan como aceptadas, sin demostración). Queda en fuente-unica: la jerarquía de tipos y las gramáticas libres de contexto, sensibles al contexto y regulares solo tienen el SWEBOK."
+  }
+ ]
+}

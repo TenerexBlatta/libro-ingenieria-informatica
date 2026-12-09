@@ -1,0 +1,547 @@
+{
+ "id": "ATL:00739",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "Esta sección desarrolla la representación del conocimiento y el razonamiento bajo incertidumbre mediante modelos gráficos probabilísticos (redes bayesianas, d-separación, mantos de Markov, redes de Markov y modelos ocultos de Markov), métodos de inferencia exacta y aproximada por muestreo de Monte Carlo (MCMC y muestreo de Gibbs), modelos probabilísticos relacionales en el currículo CS2023 y teoría de la decisión y de juegos.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "En el currículo CS2023, la unidad de representación y razonamiento probabilístico (AI-Probability) organiza el razonamiento bajo incertidumbre en tres bloques: el repaso de la independencia condicional, las representaciones del conocimiento (redes bayesianas, redes de Markov, modelos probabilísticos relacionales y modelos ocultos de Markov) y la teoría de la decisión (preferencias y funciones de utilidad, maximización de la utilidad esperada y teoría de juegos).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Probability, pp. 15-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "1. Conditional Independence review 2. Knowledge representations a. Bayesian Networks... Markov Networks c. Relational probability models d. Hidden Markov Models 3. Decision Theory",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Las afirmaciones de independencia condicional permiten aumentar la eficiencia computacional de los sistemas y cálculos probabilísticos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Probability, p. 16 (resultado de aprendizaje 2)"
+    },
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.2, p. 373; secc. 8.4.1, p. 396"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Explain how conditional independence assertions allow for greater efficiency of probabilistic systems.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Según la formulación de Bishop, una variable aleatoria a es condicionalmente independiente de b dado c (notado a ⊥⊥ b | c) cuando p(a | b, c) = p(a | c) para todo valor posible de c, lo que equivale a factorizar la distribución conjunta condicionada como p(a, b | c) = p(a | c)p(b | c) y simplifica tanto la estructura del modelo como los cálculos de inferencia y aprendizaje.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.2, pp. 372-373 (ec. 8.20-8.22)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "p(a|b, c)=p(a|c)... conditional independence properties play an important role... simplifying both the structure of a model and the computations needed to perform inference and learning",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Una red bayesiana (o modelo gráfico dirigido) representa una distribución conjunta sobre variables aleatorias mediante un grafo acíclico dirigido (DAG), de modo que la distribución conjunta se factoriza como el producto de las distribuciones condicionales de cada nodo dados sus padres: p(x) = ∏_k p(x_k | pa_k).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, intro y secc. 8.1, pp. 360-362 (ec. 8.5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The joint distribution defined by a graph is given by the product, over all of the nodes of the graph, of a conditional distribution for each node conditioned on the variables corresponding to the parents",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En un grafo acíclico dirigido, el criterio de d-separación decide si se cumple A ⊥⊥ B | C comprobando si toda ruta entre A y B queda bloqueada: un nodo la bloquea si las flechas se encuentran cabeza-cola o cola-cola y el nodo pertenece a C, o bien si las flechas se encuentran cabeza-cabeza y ni el nodo ni ninguno de sus descendientes pertenece a C (lo que al observarse produce el fenómeno de explicación alternativa entre causas).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.2.2, pp. 378-379 (fig. 8.22)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the arrows on the path meet either head-to-tail or tail-to-tail at the node, and the node is in the set C, or (b) the arrows meet head-to-head at the node, and neither the node, nor any of its descendants, is in the set C",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "En una red bayesiana, el manto de Markov (o frontera de Markov) de un nodo x_i es el conjunto mínimo de nodos que lo aísla del resto del grafo y está formado por sus padres, sus hijos y los co-padres de sus hijos, de modo que la distribución condicional de x_i dadas todas las demás variables depende únicamente de las variables de su manto de Markov.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.2.2, pp. 382-383 (fig. 8.26)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The set of nodes comprising the parents, the children and the co-parents is called the Markov blanket... the minimal set of nodes that isolates xi from the rest of the graph",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En grafos con estructura de árbol, el algoritmo de paso de mensajes sum-product calcula de forma exacta las distribuciones marginales explotando la factorización para intercambiar sumas y productos; en una cadena de N variables con K estados cada una, evaluar una marginal tiene coste O(N K²), lineal en la longitud de la cadena frente al coste exponencial de operar directamente sobre la distribución conjunta.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.4.1-8.4.2, pp. 396, 398-399 (ec. 8.52-8.54)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the total cost of evaluating the marginal p(xn) is O(NK2). This is linear in the length of the chain, in contrast to the exponential cost of a naive approach.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "El algoritmo max-sum (equivalente a max-product en escala logarítmica) adapta el paso de mensajes sustituyendo las sumas por maximizaciones y los productos por sumas de logaritmos para hallar, mediante un paso de mensajes y retroceso en árboles sin ciclos, una configuración conjunta exacta que maximiza la probabilidad, lo que en general difiere de maximizar cada marginal por separado.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.4.5, pp. 411-415 (tabla 8.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "replacing 'sum' with 'max' and replacing products with sums of logarithms... The max-sum algorithm, with back-tracking, gives an exact maximizing configuration for the variables provided the factor graph is a tree.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Para grafos arbitrarios con ciclos, el algoritmo del árbol de unión (junction tree) moraliza y triangula el grafo para construir un árbol de cliques maximales con la propiedad de intersección continua y realizar inferencia exacta; sin embargo, en variables discretas su coste crece exponencialmente con el tamaño del mayor clique (determinado por el treewidth del grafo), lo que hace inviable la inferencia exacta en grafos de treewidth elevado y en la mayoría de los modelos prácticos.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.4.6-8.4.7, pp. 415-417; cap. 11, p. 523"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the computational cost of the algorithm is determined by the number of variables in the largest clique and will grow exponentially with this number in the case of discrete variables",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Cuando la inferencia exacta resulta inviable en grafos con ciclos, la propagación de creencias con bucles (loopy belief propagation) aplica localmente las reglas de paso de mensajes de sum-product pese a la presencia de ciclos, aunque sin garantía de convergencia ni de obtener resultados exactos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.4.7, p. 417"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The idea is simply to apply the sum-product algorithm even though there is no guarantee that it will yield good results... For some models, the algorithm will converge, whereas for others it will not.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Cuando el cálculo exacto de integrales o valores esperados resulta intratable, los métodos de Monte Carlo permiten aproximarlos promediando los resultados obtenidos sobre un conjunto finito de muestras aleatorias.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, intro y secc. 11.1, pp. 523-524 (ec. 11.1-11.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "allows the expectation (11.1) to be approximated by a finite sum",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Los métodos de Monte Carlo por cadenas de Markov (MCMC) escalan bien con la dimensionalidad del espacio de muestras y generan una secuencia correlacionada z^(1), z^(2), ... que forma una cadena de Markov; cuando la distribución objetivo p(z) es invariante y la cadena es ergódica, la distribución de las muestras converge hacia p(z) como única distribución de equilibrio.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.2 y 11.2.1, pp. 537-540 (ec. 11.39)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "MCMC... scales well with the dimensionality of the sample space; the sequence of samples z(1), z(2),... forms a Markov chain; an ergodic Markov chain can have only one equilibrium distribution",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "El muestreo de Gibbs es un caso particular del algoritmo Metropolis-Hastings cuya probabilidad de aceptación es siempre igual a 1: en cada paso actualiza una variable z_i extrayendo una muestra de su distribución condicional dados los valores actuales de las restantes variables, p(z_i | z_{\\i}), la cual en un modelo gráfico depende únicamente de las variables del manto de Markov del nodo.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.3, pp. 542-545 (ec. 11.49)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Gibbs sampling... can be seen as a special case of the Metropolis-Hastings algorithm; the Metropolis-Hastings steps are always accepted; conditional distributions depend only on the variables in the Markov blankets",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Una red de Markov (también llamada campo aleatorio de Markov o modelo gráfico no dirigido) emplea enlaces sin dirección entre nodos; en ella, la independencia condicional A ⊥⊥ B | C se comprueba mediante separación simple en el grafo (toda ruta entre A y B pasa por algún nodo de C, sin explicación alternativa), y el manto de Markov de un nodo consiste únicamente en sus nodos vecinos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.3 y 8.3.1, pp. 383-385 (ec. 8.37, fig. 8.28)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If all such paths pass through one or more nodes in set C, then all such paths are 'blocked'... a node will be conditionally independent of all other nodes conditioned only on the neighbouring nodes",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En una red de Markov, la distribución conjunta se factoriza como p(x) = (1/Z) ∏_C ψ_C(x_C) sobre los cliques maximales C con potenciales no negativos ψ_C(x_C) y función de partición Z = ∑_x ∏_C ψ_C(x_C) (cuya evaluación puede crecer exponencialmente con el número de nodos); según el teorema de Hammersley-Clifford, para potenciales estrictamente positivos las distribuciones compatibles con la separación del grafo coinciden exactamente con las que admiten dicha factorización.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.3.2, pp. 385-387 (ec. 8.39-8.40)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "p(x)= 1/Z prod psi_C(x_C)... The Hammersley-Clifford theorem states that the sets UI and UF are identical.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Los grafos dirigidos y los no dirigidos definen conjuntos distintos de distribuciones con mapa perfecto: existen independencias condicionales representables exactamente mediante un grafo dirigido (como un nodo cabeza-cabeza) que ningún grafo no dirigido sobre las mismas variables capta sin pérdida, y viceversa (como un ciclo de cuatro nodos).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 8, secc. 8.3.4, p. 393 (fig. 8.34-8.36)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a directed graph that is a perfect map... There is no corresponding undirected graph over the same three variables; the undirected graph over four variables... no directed graph over four variables implies the same set of conditional independence properties",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Dentro de las representaciones del conocimiento probabilístico, el currículo CS2023 incluye los modelos probabilísticos relacionales (relational probability models) junto a las redes bayesianas, las redes de Markov y los modelos ocultos de Markov.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Probability, pp. 15-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "c. Relational probability models d. Hidden Markov Models",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Un modelo oculto de Markov (HMM) es un modelo de espacio de estados para secuencias en el que variables latentes discretas z_n forman una cadena de Markov de primer orden (especificada por una distribución inicial π y una matriz de transición A) y cada observación x_n (discreta o continua) se genera condicionada a z_n mediante una distribución de emisión p(x_n | z_n, φ).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 13, secc. 13.1-13.2, pp. 610-612 (ec. 13.6-13.10)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If the latent variables are discrete, then we obtain the hidden Markov model... transition probabilities A... initial latent node z1... vector of probabilities pi... emission probabilities",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En un HMM, debido a las rutas a través de las variables latentes, las observaciones no cumplen la propiedad de Markov a ningún orden finito y la predicción de x_{n+1} depende de todas las observaciones previas; aun así, el algoritmo forward-backward (o de Baum-Welch, caso particular de sum-product) calcula las marginales posteriores γ(z_n) mediante recursiones cuya pasada hacia adelante α(z_n) tiene coste O(K² N), lineal en la longitud N de la cadena.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 13, secc. 13.1 y 13.2.2, pp. 610, 618, 620-622 (ec. 13.33-13.38)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The observed variables, however, do not satisfy the Markov property at any order.; the overall cost of evaluating these quantities for the whole chain is of O(K2N).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Aunque el número de caminos de estados ocultos en el retículo de un HMM crece exponencialmente con la longitud de la secuencia, el algoritmo de Viterbi aplica el paso de mensajes max-sum en escala logarítmica con retroceso para encontrar la secuencia completa de estados ocultos más probable con un coste computacional lineal en la longitud de la cadena (problema distinto a maximizar cada estado marginalmente por separado).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 13, secc. 13.2.5, pp. 629-630 (ec. 13.68-13.71)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The Viterbi algorithm searches this space of paths efficiently to find the most probable path with a computational cost that grows only linearly with the length of the chain.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "La teoría de la decisión, combinada con la teoría de la probabilidad, proporciona un marco formal que permite tomar decisiones óptimas en situaciones con incertidumbre.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.5 y 1.5.2, pp. 38, 41"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "decision theory that, when combined with probability theory, allows us to make optimal decisions in situations involving uncertainty",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "En la formulación de Bishop, una función de pérdida cuantifica el coste de cada decisión (concepto equivalente al negativo de una función de utilidad que se busca maximizar): dada una matriz de pérdida L_{kj} al asignar la clase C_j cuando la clase real es C_k, la regla de decisión óptima elige para cada entrada x la clase j que minimiza la pérdida esperada ∑_k L_{kj} p(C_k | x).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.5.2, pp. 41-42 (ec. 1.80-1.81)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a loss function... Some authors consider instead a utility function... equivalent concepts if we take the utility to be simply the negative of the loss; minimizes the expected loss is the one that assigns each new x to the class j for which sum_k L_kj p(C_k|x) is a minimum",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "En la unidad AI-Probability de CS2023, la teoría de la decisión incluye describir la relación entre preferencias y funciones de utilidad y explicar cómo combinar funciones de utilidad con razonamiento probabilístico para tomar decisiones racionales (maximizando la utilidad esperada).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-Probability, p. 16 (tópico 3 y resultados de aprendizaje 8-9)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Describe the relationship between preferences and utility functions. Explain how utility functions and probabilistic reasoning can be combined to make rational decisions.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Un proceso de decisión de Markov (MDP) modela problemas de decisión secuencial en entornos totalmente observables mediante un conjunto de estados S, un conjunto de acciones A, un modelo probabilístico de transición T(s, a, s') y una función de recompensa R, con el objetivo de hallar una política que maximice la recompensa esperada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.1.1, p. 3"
+    },
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 3.1-3.2, pp. 247-249; secc. 7, p. 267"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A Markov decision process (MDP) models sequential decision problems in fully observable environments... S, A, T(s,a,s'), R... The aim is to find the policy that yields the highest expected reward.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Cuando el estado del entorno no es completamente observable, se emplea un proceso de decisión de Markov parcialmente observable (POMDP), una formulación más compleja en la que el agente percibe observaciones probabilísticas o incompletas del estado.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.1.2, p. 3"
+    },
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 7, p. 267"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If each state is not fully observable, then a Partially Observable Markov Decision Process (POMDP) model must be used instead. This is a more complex formulation",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "En el enfoque de POMDP descrito por Kaelbling, Littman y Moore, pueden emplearse técnicas de modelos ocultos de Markov (como la adaptación del algoritmo forward-backward) para aprender un modelo del entorno y mantener mediante la regla de Bayes un estado de creencia, definido como una distribución de probabilidad sobre los estados posibles del entorno.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:kaelbling-1996-rl",
+     "loc": "secc. 7.3, p. 269"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "forward-backward algorithm for learning HMMs could be adapted to learning POMDPs; a belief state is a probability distribution over states of the environment... constructed... using the estimated world model and Bayes' rule",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "La teoría de juegos extiende la teoría de la decisión a situaciones en las que interactúan múltiples agentes: una combinación de estrategias forma un equilibrio de Nash si ningún jugador puede beneficiarse cambiando unilateralmente de estrategia (equilibrio que siempre existe, aunque calcularlo en juegos reales suele ser intratable), y en árboles de decisión de juegos expectimax generaliza el enfoque adversario minimax a juegos estocásticos con transiciones probabilísticas ponderando los nodos de azar según sus probabilidades.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:browne-2012-mcts",
+     "loc": "secc. 2.2 y 2.2.2, pp. 3-4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The combination of players' strategies forms a Nash equilibrium if no player can benefit by unilaterally switching strategies. Such an equilibrium always exists, but computing it for real games is generally intractable.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un modelo gráfico probabilístico se parece a una red de estaciones meteorológicas donde cada sensor solo necesita comunicarse con su vecindario inmediato para actualizar su pronóstico, en lugar de esperar el parte conjunto de todo el continente.",
+  "donde_falla": "En un mapa meteorológico real las interacciones físicas son continuas y a menudo cíclicas; en una red bayesiana las relaciones están restringidas a un grafo acíclico dirigido, y si una red de Markov tiene cliques muy grandes, el coste de la inferencia exacta crece de forma exponencial."
+ },
+ "para_pensar": [
+  "¿Por qué en una red bayesiana observar a un descendiente de un nodo cabeza-cabeza conecta causas antes independientes, mientras que en una red de Markov la separación depende solo de si los caminos atraviesan nodos observados?"
+ ],
+ "mirada_critica": "Interpretación: el paso de la inferencia exacta en árboles al muestreo de Monte Carlo parece responder a un compromiso inevitable entre exactitud y escalabilidad. Mientras las estructuras de cadena o árbol permiten algoritmos exactos en tiempo lineal como sum-product, Viterbi o forward-backward, los grafos generales con treewidth elevado hacen intratable la propagación exacta y obligan a recurrir a aproximaciones como el muestreo de Gibbs o la propagación con bucles. Además, la frontera entre modelos probabilísticos y toma de decisiones secuencial aparece muy estrecha en las fuentes, donde la regla de Bayes y los HMM sirven también para actualizar creencias en entornos parcialmente observables.",
+ "vacios": [
+  "Los modelos probabilísticos relacionales (relational probability models), incluidos en CS2023 (AI-Probability, p. 16), no cuentan con cobertura en ninguna de las fuentes admitidas en este bloque.",
+  "La relación axiomática entre preferencias y funciones de utilidad (por ejemplo, axiomas de utilidad esperada) y el desarrollo amplio de la teoría de juegos más allá del equilibrio de Nash, minimax y expectimax no están desarrollados en las fuentes admitidas.",
+  "Pearl (1986) sobre propagación de creencias en redes bayesianas fue descartado durante la auditoría previa de fuentes por timeout de descarga."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 8, secc. 8.4.4, pp. 402-411 (detalles algebraicos del algoritmo sum-product en grafos de factores)"
+  },
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 11, secc. 11.1-11.2, pp. 526-542 (muestreo por rechazo, muestreo por importancia y Metropolis-Hastings)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada para la sección razonamiento-probabilistico (AI-Probability de CS2023 pp. 15-16) usando SRC:cs2023-ia, SRC:bishop-2006-prml, SRC:browne-2012-mcts y SRC:kaelbling-1996-rl. Todas las afirmaciones quedan pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 27 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 2 afirmaciones."
+  }
+ ]
+}

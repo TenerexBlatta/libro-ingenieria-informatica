@@ -1,0 +1,482 @@
+{
+ "area": "ATL:00008",
+ "nodos": [
+  {
+   "id": "ATL:00008",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 7,
+   "titulo": {
+    "en": "Software Maintenance",
+    "es": "Mantenimiento de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7",
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00317",
+   "tipo": "tema",
+   "padre": "ATL:00008",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Maintenance Fundamentals",
+    "es": "Fundamentos del mantenimiento"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00318",
+   "tipo": "subtema",
+   "padre": "ATL:00317",
+   "orden": 1,
+   "titulo": {
+    "en": "Definitions and Terminology",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00319",
+   "tipo": "subtema",
+   "padre": "ATL:00317",
+   "orden": 2,
+   "titulo": {
+    "en": "Nature of Software Maintenance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00320",
+   "tipo": "subtema",
+   "padre": "ATL:00317",
+   "orden": 3,
+   "titulo": {
+    "en": "Need for Software Maintenance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00321",
+   "tipo": "subtema",
+   "padre": "ATL:00317",
+   "orden": 4,
+   "titulo": {
+    "en": "Majority of Maintenance Costs",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 1.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00322",
+   "tipo": "subtema",
+   "padre": "ATL:00317",
+   "orden": 5,
+   "titulo": {
+    "en": "Evolution of Software",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 1.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00323",
+   "tipo": "subtema",
+   "padre": "ATL:00317",
+   "orden": 6,
+   "titulo": {
+    "en": "Categories of Software Maintenance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 1.6",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00324",
+   "tipo": "tema",
+   "padre": "ATL:00008",
+   "orden": 2,
+   "titulo": {
+    "en": "Key Issues in Software Maintenance",
+    "es": "Cuestiones clave del mantenimiento"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00325",
+   "tipo": "subtema",
+   "padre": "ATL:00324",
+   "orden": 1,
+   "titulo": {
+    "en": "Technical Issues",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00326",
+   "tipo": "subtema",
+   "padre": "ATL:00324",
+   "orden": 2,
+   "titulo": {
+    "en": "Management Issues",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00327",
+   "tipo": "subtema",
+   "padre": "ATL:00326",
+   "orden": 3,
+   "titulo": {
+    "en": "Alignment with Organizational Objectives",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 2.2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00328",
+   "tipo": "subtema",
+   "padre": "ATL:00326",
+   "orden": 4,
+   "titulo": {
+    "en": "Staffing",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 2.2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00329",
+   "tipo": "subtema",
+   "padre": "ATL:00326",
+   "orden": 5,
+   "titulo": {
+    "en": "Process",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 2.2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00330",
+   "tipo": "subtema",
+   "padre": "ATL:00326",
+   "orden": 6,
+   "titulo": {
+    "en": "Supplier Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 2.2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00331",
+   "tipo": "subtema",
+   "padre": "ATL:00326",
+   "orden": 7,
+   "titulo": {
+    "en": "Organizational Aspects of Maintenance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 2.2.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00332",
+   "tipo": "subtema",
+   "padre": "ATL:00324",
+   "orden": 8,
+   "titulo": {
+    "en": "Software Maintenance Costs",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00333",
+   "tipo": "subtema",
+   "padre": "ATL:00332",
+   "orden": 9,
+   "titulo": {
+    "en": "Technical Debt Cost Estimation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 2.3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00334",
+   "tipo": "subtema",
+   "padre": "ATL:00332",
+   "orden": 10,
+   "titulo": {
+    "en": "Maintenance Cost Estimation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 2.3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00335",
+   "tipo": "subtema",
+   "padre": "ATL:00324",
+   "orden": 11,
+   "titulo": {
+    "en": "Software Maintenance Measurement",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00336",
+   "tipo": "tema",
+   "padre": "ATL:00008",
+   "orden": 3,
+   "titulo": {
+    "en": "Software Maintenance Processes",
+    "es": "Procesos de mantenimiento"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00337",
+   "tipo": "subtema",
+   "padre": "ATL:00336",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Maintenance Processes",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00338",
+   "tipo": "subtema",
+   "padre": "ATL:00336",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Maintenance Activities and Tasks",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00339",
+   "tipo": "subtema",
+   "padre": "ATL:00338",
+   "orden": 3,
+   "titulo": {
+    "en": "Supporting and Monitoring Activities",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 3.2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00340",
+   "tipo": "subtema",
+   "padre": "ATL:00338",
+   "orden": 4,
+   "titulo": {
+    "en": "Planning Activities",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 3.2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00341",
+   "tipo": "subtema",
+   "padre": "ATL:00338",
+   "orden": 5,
+   "titulo": {
+    "en": "Configuration Management",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 3.2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00342",
+   "tipo": "subtema",
+   "padre": "ATL:00338",
+   "orden": 6,
+   "titulo": {
+    "en": "Software Quality",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 3.2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00343",
+   "tipo": "tema",
+   "padre": "ATL:00008",
+   "orden": 4,
+   "titulo": {
+    "en": "Software Maintenance Techniques",
+    "es": "Técnicas de mantenimiento"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00344",
+   "tipo": "subtema",
+   "padre": "ATL:00343",
+   "orden": 1,
+   "titulo": {
+    "en": "Program Comprehension",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00345",
+   "tipo": "subtema",
+   "padre": "ATL:00343",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Reengineering",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00346",
+   "tipo": "subtema",
+   "padre": "ATL:00343",
+   "orden": 3,
+   "titulo": {
+    "en": "Reverse Engineering",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 4.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00347",
+   "tipo": "subtema",
+   "padre": "ATL:00343",
+   "orden": 4,
+   "titulo": {
+    "en": "Continuous Integration, Delivery, Testing, and Deployment",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 4.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00348",
+   "tipo": "subtema",
+   "padre": "ATL:00343",
+   "orden": 5,
+   "titulo": {
+    "en": "Visualizing Maintenance",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 4.5",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00349",
+   "tipo": "tema",
+   "padre": "ATL:00008",
+   "orden": 5,
+   "titulo": {
+    "en": "Software Maintenance Tools",
+    "es": "Herramientas de mantenimiento"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 7, secc. 5",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

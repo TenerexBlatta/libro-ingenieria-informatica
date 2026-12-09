@@ -1,0 +1,3177 @@
+[
+ {
+  "n": 1,
+  "title": "Software Requirements",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Software Requirements Fundamentals",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Definition of a Software Requirement"
+     },
+     {
+      "num": "1.2",
+      "title": "Categories of Software Requirements"
+     },
+     {
+      "num": "1.3",
+      "title": "Software Product Requirements and Software Project Requirements"
+     },
+     {
+      "num": "1.4",
+      "title": "Functional Requirements"
+     },
+     {
+      "num": "1.5",
+      "title": "Nonfunctional Requirements"
+     },
+     {
+      "num": "1.6",
+      "title": "Technology Constraints"
+     },
+     {
+      "num": "1.7",
+      "title": "Quality of Service Constraints"
+     },
+     {
+      "num": "1.8",
+      "title": "Why Categorize Requirements This Way?"
+     },
+     {
+      "num": "1.9",
+      "title": "System Requirements and Software Requirements"
+     },
+     {
+      "num": "1.10",
+      "title": "Derived Requirements"
+     },
+     {
+      "num": "1.11",
+      "title": "Software Requirements Activities"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Requirements Elicitation",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Requirements Sources"
+     },
+     {
+      "num": "2.2",
+      "title": "Common Requirements Elicitation Techniques"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Requirements Analysis",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Basic Requirements Analysis"
+     },
+     {
+      "num": "3.2",
+      "title": "Economics of Quality of Service Constraints"
+     },
+     {
+      "num": "3.3",
+      "title": "Formal Analysis"
+     },
+     {
+      "num": "3.4",
+      "title": "Addressing Conflict in Requirements"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Requirements Specification",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Unstructured Natural Language Requirements Specification"
+     },
+     {
+      "num": "4.2",
+      "title": "Structured Natural Language Requirements Specification"
+     },
+     {
+      "num": "4.3",
+      "title": "Acceptance Criteria-Based Requirements Specification"
+     },
+     {
+      "num": "4.4",
+      "title": "Model-Based Requirements Specification"
+     },
+     {
+      "num": "4.5",
+      "title": "Additional Attributes of Requirement"
+     },
+     {
+      "num": "4.6",
+      "title": "Incremental and Comprehensive Requirements Specification"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Requirements Validation",
+    "sub": [
+     {
+      "num": "5.1",
+      "title": "Requirements Reviews"
+     },
+     {
+      "num": "5.2",
+      "title": "Simulation and Execution"
+     },
+     {
+      "num": "5.3",
+      "title": "Prototyping"
+     }
+    ]
+   },
+   {
+    "num": "6",
+    "title": "Requirements Management Activities",
+    "sub": [
+     {
+      "num": "6.1",
+      "title": "Requirements Scrubbing"
+     },
+     {
+      "num": "6.2",
+      "title": "Requirements Change Control"
+     },
+     {
+      "num": "6.3",
+      "title": "Scope Matching"
+     }
+    ]
+   },
+   {
+    "num": "7",
+    "title": "Practical Considerations",
+    "sub": [
+     {
+      "num": "7.1",
+      "title": "Iterative Nature of the Requirements Process"
+     },
+     {
+      "num": "7.2",
+      "title": "Requirements Prioritization"
+     },
+     {
+      "num": "7.3",
+      "title": "Requirements Tracing"
+     },
+     {
+      "num": "7.4",
+      "title": "Requirements Stability and Volatility"
+     },
+     {
+      "num": "7.5",
+      "title": "Measuring Requirements"
+     },
+     {
+      "num": "7.6",
+      "title": "Requirements Process Quality and Improvement"
+     }
+    ]
+   },
+   {
+    "num": "8",
+    "title": "Software Requirements Tools",
+    "sub": [
+     {
+      "num": "8.1",
+      "title": "Requirements Management Tools"
+     },
+     {
+      "num": "8.2",
+      "title": "Requirements Modeling Tools"
+     },
+     {
+      "num": "8.3",
+      "title": "Functional Test Case Generation Tools"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "title": "Software Architecture",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Software Architecture Fundamentals",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "The Senses of \"Architecture\""
+     },
+     {
+      "num": "1.2",
+      "title": "Stakeholders and Concerns"
+     },
+     {
+      "num": "1.3",
+      "title": "Uses of Architecture"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Software Architecture Description",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Architecture Views and Viewpoints"
+     },
+     {
+      "num": "2.2",
+      "title": "Architecture Patterns, Styles and Reference Architectures"
+     },
+     {
+      "num": "2.3",
+      "title": "Architecture Description Languages and Architecture Frameworks"
+     },
+     {
+      "num": "2.4",
+      "title": "Architecture as Significant Decisions"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Software Architecture Process",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Architecture in Context"
+     },
+     {
+      "num": "3.1.1",
+      "title": "Relation of Architecture to Design"
+     },
+     {
+      "num": "3.2",
+      "title": "Architectural Design"
+     },
+     {
+      "num": "3.2.1",
+      "title": "Architecture Analysis"
+     },
+     {
+      "num": "3.2.2",
+      "title": "Architecture Synthesis"
+     },
+     {
+      "num": "3.2.3",
+      "title": "Architecture Evaluation"
+     },
+     {
+      "num": "3.3",
+      "title": "Architecture Practices, Methods, and Tactics"
+     },
+     {
+      "num": "3.4",
+      "title": "Architecting in the Large"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Software Architecture Evaluation",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Goodness in Architecture"
+     },
+     {
+      "num": "4.2",
+      "title": "Reasoning about Architectures"
+     },
+     {
+      "num": "4.3",
+      "title": "Architecture Reviews"
+     },
+     {
+      "num": "4.4",
+      "title": "Architecture Metrics"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "title": "Software Design",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Software Design Fundamentals",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Design Thinking"
+     },
+     {
+      "num": "1.2",
+      "title": "Context of Software Design"
+     },
+     {
+      "num": "1.3",
+      "title": "Key Issues in Software Design"
+     },
+     {
+      "num": "1.4",
+      "title": "Software Design Principles"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Software Design Processes",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "High-Level Design"
+     },
+     {
+      "num": "2.2",
+      "title": "Detailed Design"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Software Design Qualities",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Concurrency"
+     },
+     {
+      "num": "3.2",
+      "title": "Control and Event Handling"
+     },
+     {
+      "num": "3.3",
+      "title": "Data Persistence"
+     },
+     {
+      "num": "3.4",
+      "title": "Distribution of Components"
+     },
+     {
+      "num": "3.5",
+      "title": "Errors and Exception Handling, Fault Tolerance"
+     },
+     {
+      "num": "3.6",
+      "title": "Integration and Interoperability"
+     },
+     {
+      "num": "3.7",
+      "title": "Assurance, Security, and Safety"
+     },
+     {
+      "num": "3.8",
+      "title": "Variability"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Recording Software Designs",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Model-Based Design"
+     },
+     {
+      "num": "4.2",
+      "title": "Structural Design Descriptions"
+     },
+     {
+      "num": "4.3",
+      "title": "Behavioral Design Descriptions"
+     },
+     {
+      "num": "4.4",
+      "title": "Design Patterns and Styles"
+     },
+     {
+      "num": "4.5",
+      "title": "Specialized and Domain-Specific Languages"
+     },
+     {
+      "num": "4.6",
+      "title": "Design Rationale"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Software Design Strategies and Methods",
+    "sub": [
+     {
+      "num": "5.1",
+      "title": "General Strategies"
+     },
+     {
+      "num": "5.2",
+      "title": "Function-Oriented (or Structured) Design"
+     },
+     {
+      "num": "5.3",
+      "title": "Data-Centered Design"
+     },
+     {
+      "num": "5.4",
+      "title": "Object-Oriented Design"
+     },
+     {
+      "num": "5.5",
+      "title": "User-Centered Design"
+     },
+     {
+      "num": "5.6",
+      "title": "Component-Based Design (CBD)"
+     },
+     {
+      "num": "5.7",
+      "title": "Event-Driven Design"
+     },
+     {
+      "num": "5.8",
+      "title": "Aspect-Oriented Design (AOD)"
+     },
+     {
+      "num": "5.9",
+      "title": "Constraint-Based Design"
+     },
+     {
+      "num": "5.10",
+      "title": "Domain-Driven Design"
+     },
+     {
+      "num": "5.11",
+      "title": "Other Methods"
+     }
+    ]
+   },
+   {
+    "num": "6",
+    "title": "Software Design Quality Analysis and Evaluation",
+    "sub": [
+     {
+      "num": "6.1",
+      "title": "Design Reviews and Audits"
+     },
+     {
+      "num": "6.2",
+      "title": "Quality Attributes"
+     },
+     {
+      "num": "6.3",
+      "title": "Quality Analysis and Evaluation Techniques"
+     },
+     {
+      "num": "6.4",
+      "title": "Measures and Metrics"
+     },
+     {
+      "num": "6.5",
+      "title": "Verification, Validation, and Certification"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "title": "Software Construction",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Software Construction Fundamentals",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Minimizing Complexity"
+     },
+     {
+      "num": "1.2",
+      "title": "Anticipating and Embracing Change"
+     },
+     {
+      "num": "1.3",
+      "title": "Constructing for Verification"
+     },
+     {
+      "num": "1.4",
+      "title": "Reusing Assets"
+     },
+     {
+      "num": "1.5",
+      "title": "Applying Standards in Construction"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Managing Construction",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Construction in Life Cycle Models"
+     },
+     {
+      "num": "2.2",
+      "title": "Construction Planning"
+     },
+     {
+      "num": "2.3",
+      "title": "Construction Measurement"
+     },
+     {
+      "num": "2.4",
+      "title": "Managing Dependencies"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Practical Considerations",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Construction Design"
+     },
+     {
+      "num": "3.2",
+      "title": "Construction Languages"
+     },
+     {
+      "num": "3.3",
+      "title": "Coding"
+     },
+     {
+      "num": "3.4",
+      "title": "Construction Testing"
+     },
+     {
+      "num": "3.5",
+      "title": "Reuse in Construction"
+     },
+     {
+      "num": "3.6",
+      "title": "Construction Quality"
+     },
+     {
+      "num": "3.7",
+      "title": "Integration"
+     },
+     {
+      "num": "3.8",
+      "title": "Cross-Platform Development and Migration"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Construction Technologies",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "API Design and Use"
+     },
+     {
+      "num": "4.2",
+      "title": "Object-Oriented Runtime Issues"
+     },
+     {
+      "num": "4.3",
+      "title": "Parameterization, Templates, and Generics"
+     },
+     {
+      "num": "4.4",
+      "title": "Assertions, Design by Contract, and Defensive Programming"
+     },
+     {
+      "num": "4.5",
+      "title": "Error Handling, Exception Handling, and Fault Tolerance"
+     },
+     {
+      "num": "4.6",
+      "title": "Executable Models"
+     },
+     {
+      "num": "4.7",
+      "title": "State-Based and Table-Driven Construction Techniques"
+     },
+     {
+      "num": "4.8",
+      "title": "Runtime Configuration and Internationalization"
+     },
+     {
+      "num": "4.9",
+      "title": "Grammar-Based Input Processing"
+     },
+     {
+      "num": "4.10",
+      "title": "Concurrency Primitives"
+     },
+     {
+      "num": "4.11",
+      "title": "Middleware"
+     },
+     {
+      "num": "4.12",
+      "title": "Construction Methods for Distributed and Cloud-Based Software"
+     },
+     {
+      "num": "4.13",
+      "title": "Constructing Heterogeneous Systems"
+     },
+     {
+      "num": "4.14",
+      "title": "Performance Analysis and Tuning"
+     },
+     {
+      "num": "4.15",
+      "title": "Platform Standards"
+     },
+     {
+      "num": "4.16",
+      "title": "Test-First Programming"
+     },
+     {
+      "num": "4.17",
+      "title": "Feedback Loop for Construction"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Software Construction Tools",
+    "sub": [
+     {
+      "num": "5.1",
+      "title": "Development Environments"
+     },
+     {
+      "num": "5.2",
+      "title": "Visual Programming and Low-Code/Zero-Code Platforms"
+     },
+     {
+      "num": "5.3",
+      "title": "Unit Testing Tools"
+     },
+     {
+      "num": "5.4",
+      "title": "Profiling, Performance Analysis, and Slicing Tools"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "title": "Software Testing",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Software Testing Fundamentals",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Faults vs. Failures"
+     },
+     {
+      "num": "1.2",
+      "title": "Key Issues"
+     },
+     {
+      "num": "1.2.1",
+      "title": "Test Case Creation"
+     },
+     {
+      "num": "1.2.2",
+      "title": "Test Selection and Adequacy Criteria"
+     },
+     {
+      "num": "1.2.3",
+      "title": "Prioritization/Minimization"
+     },
+     {
+      "num": "1.2.4",
+      "title": "Purpose of Testing"
+     },
+     {
+      "num": "1.2.5",
+      "title": "Assessment and Certification"
+     },
+     {
+      "num": "1.2.6",
+      "title": "Testing for Quality Assurance/Improvement"
+     },
+     {
+      "num": "1.2.7",
+      "title": "The Oracle Problem"
+     },
+     {
+      "num": "1.2.8",
+      "title": "Theoretical and Practical Limitations"
+     },
+     {
+      "num": "1.2.9",
+      "title": "The Problem of Infeasible Paths"
+     },
+     {
+      "num": "1.2.10",
+      "title": "Testability"
+     },
+     {
+      "num": "1.2.13",
+      "title": "Test Effectiveness"
+     },
+     {
+      "num": "1.2.14",
+      "title": "Controllability, Replication, and Generalization"
+     },
+     {
+      "num": "1.2.15",
+      "title": "Off-Line vs. Online Testing"
+     },
+     {
+      "num": "1.3",
+      "title": "Relationship of Testing to Other Activities"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Test Levels",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "The Target of the Test"
+     },
+     {
+      "num": "2.1.1",
+      "title": "Unit Testing"
+     },
+     {
+      "num": "2.1.2",
+      "title": "Integration Testing"
+     },
+     {
+      "num": "2.1.3",
+      "title": "System Testing"
+     },
+     {
+      "num": "2.1.4",
+      "title": "Acceptance Testing"
+     },
+     {
+      "num": "2.2",
+      "title": "Objectives of Testing"
+     },
+     {
+      "num": "2.2.1",
+      "title": "Conformance Testing"
+     },
+     {
+      "num": "2.2.2",
+      "title": "Compliance Testing"
+     },
+     {
+      "num": "2.2.3",
+      "title": "Installation Testing"
+     },
+     {
+      "num": "2.2.4",
+      "title": "Alpha and Beta Testing"
+     },
+     {
+      "num": "2.2.5",
+      "title": "Regression Testing"
+     },
+     {
+      "num": "2.2.6",
+      "title": "Prioritization Testing"
+     },
+     {
+      "num": "2.2.7",
+      "title": "Non-functional Testing"
+     },
+     {
+      "num": "2.2.8",
+      "title": "Security Testing"
+     },
+     {
+      "num": "2.2.9",
+      "title": "Privacy Testing"
+     },
+     {
+      "num": "2.2.10",
+      "title": "Interface and Application Program Interface (API) Testing"
+     },
+     {
+      "num": "2.2.11",
+      "title": "Configuration Testing"
+     },
+     {
+      "num": "2.2.12",
+      "title": "Usability and Human-Computer Interaction Testing"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Test Techniques",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Specification-Based Techniques"
+     },
+     {
+      "num": "3.1.1",
+      "title": "Equivalence Partitioning"
+     },
+     {
+      "num": "3.1.2",
+      "title": "Boundary-Value Analysis"
+     },
+     {
+      "num": "3.1.3",
+      "title": "Syntax Testing"
+     },
+     {
+      "num": "3.1.4",
+      "title": "Combinatorial Test Techniques"
+     },
+     {
+      "num": "3.1.5",
+      "title": "Decision Table"
+     },
+     {
+      "num": "3.1.6",
+      "title": "Cause-Effect Graphing"
+     },
+     {
+      "num": "3.1.7",
+      "title": "State Transition Testing"
+     },
+     {
+      "num": "3.1.8",
+      "title": "Scenario-Based Testing"
+     },
+     {
+      "num": "3.1.9",
+      "title": "Random Testing"
+     },
+     {
+      "num": "3.1.10",
+      "title": "Evidence-Based"
+     },
+     {
+      "num": "3.1.11",
+      "title": "Forcing Exception"
+     },
+     {
+      "num": "3.2",
+      "title": "Structure-Based Test Techniques"
+     },
+     {
+      "num": "3.2.1",
+      "title": "Control Flow Testing"
+     },
+     {
+      "num": "3.2.2",
+      "title": "Data Flow Testing"
+     },
+     {
+      "num": "3.2.3",
+      "title": "Reference Models for Structure-Based Test Techniques"
+     },
+     {
+      "num": "3.3",
+      "title": "Experience-Based Techniques"
+     },
+     {
+      "num": "3.3.1",
+      "title": "Error Guessing"
+     },
+     {
+      "num": "3.3.2",
+      "title": "Exploratory Testing"
+     },
+     {
+      "num": "3.3.3",
+      "title": "Further Experience-Based Techniques"
+     },
+     {
+      "num": "3.4",
+      "title": "Fault-Based and Mutation Techniques"
+     },
+     {
+      "num": "3.5",
+      "title": "Usage-Based Techniques"
+     },
+     {
+      "num": "3.5.1",
+      "title": "Operational Profile"
+     },
+     {
+      "num": "3.5.2",
+      "title": "User Observation Heuristics"
+     },
+     {
+      "num": "3.6",
+      "title": "Techniques Based on the Nature of the Application"
+     },
+     {
+      "num": "3.7",
+      "title": "Selecting and Combining Techniques"
+     },
+     {
+      "num": "3.7.1",
+      "title": "Combining Functional and Structural"
+     },
+     {
+      "num": "3.7.2",
+      "title": "Deterministic vs. Random"
+     },
+     {
+      "num": "3.8",
+      "title": "Techniques Based on Derived Knowledge"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Test-Related Measures",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Evaluation of the SUT"
+     },
+     {
+      "num": "4.1.1",
+      "title": "SUT Measurements that Aid in Planning and Designing Tests"
+     },
+     {
+      "num": "4.1.2",
+      "title": "Fault Types, Classification and Statistics"
+     },
+     {
+      "num": "4.1.3",
+      "title": "Fault Density"
+     },
+     {
+      "num": "4.1.4",
+      "title": "Life Test, Reliability Evaluation"
+     },
+     {
+      "num": "4.1.5",
+      "title": "Reliability Growth Models"
+     },
+     {
+      "num": "4.2",
+      "title": "Evaluation of the Tests Performed"
+     },
+     {
+      "num": "4.2.1",
+      "title": "Fault Injection"
+     },
+     {
+      "num": "4.2.2",
+      "title": "Mutation Score"
+     },
+     {
+      "num": "4.2.3",
+      "title": "Comparison and Relative Effectiveness of Different Techniques"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Test Process",
+    "sub": [
+     {
+      "num": "5.1",
+      "title": "Practical Considerations"
+     },
+     {
+      "num": "5.1.1",
+      "title": "Attitudes/Egoless Programming"
+     },
+     {
+      "num": "5.1.2",
+      "title": "Test Guides and Organizational Process"
+     },
+     {
+      "num": "5.1.3",
+      "title": "Test Management and Dynamic Test Processes"
+     },
+     {
+      "num": "5.1.4",
+      "title": "Test Documentation"
+     },
+     {
+      "num": "5.1.5",
+      "title": "Test Team"
+     },
+     {
+      "num": "5.1.6",
+      "title": "Test Process Measures"
+     },
+     {
+      "num": "5.1.7",
+      "title": "Test Monitoring and Control"
+     },
+     {
+      "num": "5.1.8",
+      "title": "Test Completion"
+     },
+     {
+      "num": "5.1.9",
+      "title": "Test Reusability"
+     },
+     {
+      "num": "5.2",
+      "title": "Test Sub-Processes and Activities"
+     },
+     {
+      "num": "5.2.1",
+      "title": "Test Planning Process"
+     },
+     {
+      "num": "5.2.2",
+      "title": "Test Design and Implementation"
+     },
+     {
+      "num": "5.2.3",
+      "title": "Test Environment Set-up and Maintenance"
+     },
+     {
+      "num": "5.2.4",
+      "title": "Controlled Experiments and Test Execution"
+     },
+     {
+      "num": "5.2.5",
+      "title": "Test Incident Reporting"
+     },
+     {
+      "num": "5.3",
+      "title": "Staffing"
+     }
+    ]
+   },
+   {
+    "num": "6",
+    "title": "Software Testing in the Development Processes and the Application Domains",
+    "sub": [
+     {
+      "num": "6.1",
+      "title": "Testing Inside Software Development Processes"
+     },
+     {
+      "num": "6.1.1",
+      "title": "Testing in Traditional Processes"
+     },
+     {
+      "num": "6.1.2",
+      "title": "Testing in Line with Shift-Left Movement"
+     },
+     {
+      "num": "6.2",
+      "title": "Testing in the Application Domains"
+     }
+    ]
+   },
+   {
+    "num": "7",
+    "title": "Testing of and Testing Through Emerging Technologies",
+    "sub": [
+     {
+      "num": "7.1",
+      "title": "Testing of Emerging Technologies"
+     },
+     {
+      "num": "7.2",
+      "title": "Testing Through Emerging Technologies"
+     }
+    ]
+   },
+   {
+    "num": "8",
+    "title": "Software Testing Tools",
+    "sub": [
+     {
+      "num": "8.1",
+      "title": "Testing Tool Support and Selection"
+     },
+     {
+      "num": "8.2",
+      "title": "Categories of Tools"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "title": "Software Engineering Operations",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Software Engineering Operations Fundamentals",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Definition of Software Engineering Operations"
+     },
+     {
+      "num": "1.2",
+      "title": "Software Engineering Operations Processes"
+     },
+     {
+      "num": "1.3",
+      "title": "Software Installation"
+     },
+     {
+      "num": "1.4",
+      "title": "Scripting and Automating"
+     },
+     {
+      "num": "1.5",
+      "title": "Effective Testing and Troubleshooting"
+     },
+     {
+      "num": "1.6",
+      "title": "Performance, Reliability and Load Balancing"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Software Engineering Operations Planning",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Operations Plan and Supplier Management"
+     },
+     {
+      "num": "2.1.1",
+      "title": "Operations Plan"
+     },
+     {
+      "num": "2.1.2",
+      "title": "Supplier Management"
+     },
+     {
+      "num": "2.2",
+      "title": "Development and Operational Environments"
+     },
+     {
+      "num": "2.3",
+      "title": "Software Availability, Continuity, and Service Levels"
+     },
+     {
+      "num": "2.4",
+      "title": "Software Capacity Management"
+     },
+     {
+      "num": "2.5",
+      "title": "Software Backup, Disaster Recovery, and Failover"
+     },
+     {
+      "num": "2.6",
+      "title": "Software and Data Safety, Security, Integrity, Protection, and Controls"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Software Engineering Operations Delivery",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Operational Testing, Verification, and Acceptance"
+     },
+     {
+      "num": "3.2",
+      "title": "Deployment/Release Engineering"
+     },
+     {
+      "num": "3.3",
+      "title": "Rollback and Data Migration"
+     },
+     {
+      "num": "3.4",
+      "title": "Problem Resolution"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Software Engineering Operations Control",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Incident Management"
+     },
+     {
+      "num": "4.2",
+      "title": "Change Management"
+     },
+     {
+      "num": "4.3",
+      "title": "Monitor, Measure, Track, and Review"
+     },
+     {
+      "num": "4.4",
+      "title": "Operations Support"
+     },
+     {
+      "num": "4.5",
+      "title": "Service Reporting"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Practical Considerations",
+    "sub": [
+     {
+      "num": "5.1",
+      "title": "Incident and Problem Prevention"
+     },
+     {
+      "num": "5.2",
+      "title": "Operational Risk Management"
+     },
+     {
+      "num": "5.3",
+      "title": "Automating Software Engineering Operations"
+     },
+     {
+      "num": "5.4",
+      "title": "Software Engineering Operations for Small Organizations"
+     }
+    ]
+   },
+   {
+    "num": "6",
+    "title": "Software Engineering Operations Tools",
+    "sub": [
+     {
+      "num": "6.1",
+      "title": "Containers and Virtualization"
+     },
+     {
+      "num": "6.2",
+      "title": "Deployment"
+     },
+     {
+      "num": "6.3",
+      "title": "Automated Test"
+     },
+     {
+      "num": "6.4",
+      "title": "Monitoring and Telemetry"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "title": "Software Maintenance",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Software Maintenance Fundamentals",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Definitions and Terminology"
+     },
+     {
+      "num": "1.2",
+      "title": "Nature of Software Maintenance"
+     },
+     {
+      "num": "1.3",
+      "title": "Need for Software Maintenance"
+     },
+     {
+      "num": "1.4",
+      "title": "Majority of Maintenance Costs"
+     },
+     {
+      "num": "1.5",
+      "title": "Evolution of Software"
+     },
+     {
+      "num": "1.6",
+      "title": "Categories of Software Maintenance"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Key Issues in Software Maintenance",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Technical Issues"
+     },
+     {
+      "num": "2.2",
+      "title": "Management Issues"
+     },
+     {
+      "num": "2.2.1",
+      "title": "Alignment with Organizational Objectives"
+     },
+     {
+      "num": "2.2.2",
+      "title": "Staffing"
+     },
+     {
+      "num": "2.2.3",
+      "title": "Process"
+     },
+     {
+      "num": "2.2.4",
+      "title": "Supplier Management"
+     },
+     {
+      "num": "2.2.5",
+      "title": "Organizational Aspects of Maintenance"
+     },
+     {
+      "num": "2.3",
+      "title": "Software Maintenance Costs"
+     },
+     {
+      "num": "2.3.1",
+      "title": "Technical Debt Cost Estimation"
+     },
+     {
+      "num": "2.3.2",
+      "title": "Maintenance Cost Estimation"
+     },
+     {
+      "num": "2.4",
+      "title": "Software Maintenance Measurement"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Software Maintenance Processes",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Software Maintenance Processes"
+     },
+     {
+      "num": "3.2",
+      "title": "Software Maintenance Activities and Tasks"
+     },
+     {
+      "num": "3.2.1",
+      "title": "Supporting and Monitoring Activities"
+     },
+     {
+      "num": "3.2.2",
+      "title": "Planning Activities"
+     },
+     {
+      "num": "3.2.3",
+      "title": "Configuration Management"
+     },
+     {
+      "num": "3.2.4",
+      "title": "Software Quality"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Software Maintenance Techniques",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Program Comprehension"
+     },
+     {
+      "num": "4.2",
+      "title": "Software Reengineering"
+     },
+     {
+      "num": "4.3",
+      "title": "Reverse Engineering"
+     },
+     {
+      "num": "4.4",
+      "title": "Continuous Integration, Delivery, Testing, and Deployment"
+     },
+     {
+      "num": "4.5",
+      "title": "Visualizing Maintenance"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Software Maintenance Tools",
+    "sub": []
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "title": "Software Configuration Management",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Management of the SCM Process",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Organizational Context for SCM"
+     },
+     {
+      "num": "1.2",
+      "title": "Constraints and Guidance for the SCM Process"
+     },
+     {
+      "num": "1.3",
+      "title": "Planning for SCM 8-3"
+     },
+     {
+      "num": "1.3.1",
+      "title": "SCM Organization and Responsibilities"
+     },
+     {
+      "num": "1.3.2",
+      "title": "SCM Resources and Schedules"
+     },
+     {
+      "num": "1.3.3",
+      "title": "Tool Selection and Implementation"
+     },
+     {
+      "num": "1.3.4",
+      "title": "Vendor/Subcontractor Control"
+     },
+     {
+      "num": "1.3.5",
+      "title": "Interface Control"
+     },
+     {
+      "num": "1.4",
+      "title": "SCM Plan"
+     },
+     {
+      "num": "1.5",
+      "title": "Monitoring of Software Configuration Management 8-5 1.5.1 SCM Measures and Measurement 8-6 1.5.2 In-Process Audits of SCM"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Software Configuration Identification",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Identifying Items to Be Controlled"
+     },
+     {
+      "num": "2.2",
+      "title": "Configuration Item Identifiers and Attributes"
+     },
+     {
+      "num": "2.3",
+      "title": "Baseline Identification"
+     },
+     {
+      "num": "2.4",
+      "title": "Baseline Attributes"
+     },
+     {
+      "num": "2.5",
+      "title": "Relationships Scheme Definition"
+     },
+     {
+      "num": "2.6",
+      "title": "Software Libraries 8-8"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Software Configuration Change Control 8-9",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Requesting, Evaluating, and Approving Software Changes 8-9 3.1.1 Software Configuration Control Board"
+     },
+     {
+      "num": "3.2",
+      "title": "Implementing Software Changes"
+     },
+     {
+      "num": "3.3",
+      "title": "Deviations and Waivers"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Software Configuration Status Accounting",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Software Configuration Status Information"
+     },
+     {
+      "num": "4.2",
+      "title": "Software Configuration Status Reporting"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Software Configuration Auditing",
+    "sub": [
+     {
+      "num": "5.1",
+      "title": "Software Functional Configuration Audit 8-12"
+     },
+     {
+      "num": "5.2",
+      "title": "Software Physical Configuration Audit"
+     },
+     {
+      "num": "5.3",
+      "title": "In-Process Audits of a Software Baseline"
+     }
+    ]
+   },
+   {
+    "num": "6",
+    "title": "Software Release Management and Delivery",
+    "sub": [
+     {
+      "num": "6.1",
+      "title": "Software Building"
+     },
+     {
+      "num": "6.2",
+      "title": "Software Release Management"
+     }
+    ]
+   },
+   {
+    "num": "7",
+    "title": "Software Configuration Management Tools",
+    "sub": []
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "title": "Software Engineering Management",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Initiation and Scope Definition",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Determination and Negotiation of Requirements"
+     },
+     {
+      "num": "1.2",
+      "title": "Feasibility Analysis"
+     },
+     {
+      "num": "1.3",
+      "title": "Process for the Review and Revision of Requirements"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Software Project Planning",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Process Planning"
+     },
+     {
+      "num": "2.2",
+      "title": "Determine Deliverables"
+     },
+     {
+      "num": "2.3",
+      "title": "Effort, Schedule, and Cost Estimation"
+     },
+     {
+      "num": "2.4",
+      "title": "Resource Allocation"
+     },
+     {
+      "num": "2.5",
+      "title": "Risk Management"
+     },
+     {
+      "num": "2.6",
+      "title": "Quality Management"
+     },
+     {
+      "num": "2.7",
+      "title": "Plan Management"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Software Project Execution",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Implementation of Plans"
+     },
+     {
+      "num": "3.2",
+      "title": "Software Acquisition and Supplier Contract Management"
+     },
+     {
+      "num": "3.3",
+      "title": "Implementation of Measurement Process"
+     },
+     {
+      "num": "3.4",
+      "title": "Monitor Process"
+     },
+     {
+      "num": "3.5",
+      "title": "Control Process"
+     },
+     {
+      "num": "3.6",
+      "title": "Reporting"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Software Review and Evaluation",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Determining Satisfaction of Requirements"
+     },
+     {
+      "num": "4.2",
+      "title": "Reviewing and Evaluating Performance"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Closure",
+    "sub": [
+     {
+      "num": "5.1",
+      "title": "Determining Closure"
+     },
+     {
+      "num": "5.2",
+      "title": "Closure Activities"
+     }
+    ]
+   },
+   {
+    "num": "6",
+    "title": "Software Engineering Measurement",
+    "sub": [
+     {
+      "num": "6.1",
+      "title": "Establish and Sustain Measurement Commitment"
+     },
+     {
+      "num": "6.2",
+      "title": "Plan the Measurement Process"
+     },
+     {
+      "num": "6.3",
+      "title": "Perform the Measurement Process"
+     },
+     {
+      "num": "6.4",
+      "title": "Evaluate Measurement"
+     }
+    ]
+   },
+   {
+    "num": "7",
+    "title": "Software Engineering Management Tools",
+    "sub": []
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "title": "Software Engineering Process",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Software Engineering Process Fundamentals",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Introduction"
+     },
+     {
+      "num": "1.2",
+      "title": "Software Engineering Process Definition"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Life Cycles",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Life Cycle Definition, Process Categories, and Terminology"
+     },
+     {
+      "num": "2.2",
+      "title": "Rationale for Life Cycles"
+     },
+     {
+      "num": "2.3",
+      "title": "The Concepts of Process Models and Life Cycle Models"
+     },
+     {
+      "num": "2.4",
+      "title": "Some Paradigms for Development Life Cycle Models"
+     },
+     {
+      "num": "2.5",
+      "title": "Development Life Cycle Models and Their Engineering Dimension"
+     },
+     {
+      "num": "2.6",
+      "title": "The Management of SLCPs"
+     },
+     {
+      "num": "2.7",
+      "title": "Software Engineering Process Management"
+     },
+     {
+      "num": "2.8",
+      "title": "Software Life Cycle Adaptation"
+     },
+     {
+      "num": "2.9",
+      "title": "Practical Considerations"
+     },
+     {
+      "num": "2.10",
+      "title": "Software Process Infrastructure, Tools, Methods"
+     },
+     {
+      "num": "2.11",
+      "title": "Software Engineering Process Monitoring and its Relationship with the Software Product"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Software Process Assessment and Improvement",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Overview of Software Process Assessment and Improvement"
+     },
+     {
+      "num": "3.2",
+      "title": "Goal-Question-Metric (GQM)"
+     },
+     {
+      "num": "3.3",
+      "title": "Framework-Based Methods"
+     },
+     {
+      "num": "3.4",
+      "title": "Process Assessment and Improvement in Agile"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "title": "Software Engineering Models and Methods",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Modeling",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Modeling Principles"
+     },
+     {
+      "num": "1.2",
+      "title": "Properties and Expression of Models"
+     },
+     {
+      "num": "1.3",
+      "title": "Syntax, Semantics, and Pragmatics"
+     },
+     {
+      "num": "1.4",
+      "title": "Preconditions, Postconditions, and Invariants"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Types of Models",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Structural Modeling"
+     },
+     {
+      "num": "2.2",
+      "title": "Behavioral Modeling"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Analysis of Models",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Analyzing for Completeness"
+     },
+     {
+      "num": "3.2",
+      "title": "Analyzing for Consistency"
+     },
+     {
+      "num": "3.3",
+      "title": "Analyzing for Correctness"
+     },
+     {
+      "num": "3.4",
+      "title": "Analyzing for Traceability                               11.6"
+     },
+     {
+      "num": "3.5",
+      "title": "Analyzing for Interaction"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Software Engineering Methods",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Heuristic Methods"
+     },
+     {
+      "num": "4.2",
+      "title": "Formal Methods"
+     },
+     {
+      "num": "4.3",
+      "title": "Prototyping Methods"
+     },
+     {
+      "num": "4.4",
+      "title": "Agile Methods"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "title": "Software Quality",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Software Quality Fundamentals",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Software Engineering Culture and Ethics"
+     },
+     {
+      "num": "1.2",
+      "title": "Value and Costs of Quality"
+     },
+     {
+      "num": "1.3",
+      "title": "Standards, Models, and Certifications"
+     },
+     {
+      "num": "1.4",
+      "title": "Software Dependability and Integrity Levels"
+     },
+     {
+      "num": "1.4.2",
+      "title": "Integrity Levels of Software"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Software Quality Management Process",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Software Quality Improvement"
+     },
+     {
+      "num": "2.2",
+      "title": "Plan Quality Management"
+     },
+     {
+      "num": "2.3",
+      "title": "Evaluate Quality Management"
+     },
+     {
+      "num": "2.4",
+      "title": "Perform Corrective and Preventive Actions"
+     },
+     {
+      "num": "2.4.1",
+      "title": "Defect Characterization"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Software Quality Assurance Process",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Prepare for Quality Assurance"
+     },
+     {
+      "num": "3.2",
+      "title": "Perform Process Assurance"
+     },
+     {
+      "num": "3.3",
+      "title": "Perform Product Assurance"
+     },
+     {
+      "num": "3.4",
+      "title": "V&V and Testing"
+     },
+     {
+      "num": "3.4.2",
+      "title": "Dynamic Analysis Techniques"
+     },
+     {
+      "num": "3.4.3",
+      "title": "Formal Analysis Techniques"
+     },
+     {
+      "num": "3.4.4",
+      "title": "Software Quality Control and Testing"
+     },
+     {
+      "num": "3.4.5",
+      "title": "Technical Reviews and Audits"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Software Quality Tools",
+    "sub": []
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "title": "Software Security",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Software Security Fundamentals",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Software Security"
+     },
+     {
+      "num": "1.2",
+      "title": "Information Security"
+     },
+     {
+      "num": "1.3",
+      "title": "Cybersecurity"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Security Management and Organization",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Capability Maturity Model"
+     },
+     {
+      "num": "2.2",
+      "title": "Information Security Management System"
+     },
+     {
+      "num": "2.3",
+      "title": "Agile Practice for Software Security"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Software Security Engineering and Processes",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Security Engineering and Secure Development Life Cycle (SDLC)"
+     },
+     {
+      "num": "3.2",
+      "title": "Common Criteria for Information Technology Security Evaluation"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Security Engineering for Software Systems",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Security Requirements"
+     },
+     {
+      "num": "4.2",
+      "title": "Security Design"
+     },
+     {
+      "num": "4.3",
+      "title": "Security Patterns"
+     },
+     {
+      "num": "4.4",
+      "title": "Construction for Security"
+     },
+     {
+      "num": "4.5",
+      "title": "Security Testing"
+     },
+     {
+      "num": "4.6",
+      "title": "Vulnerability Management"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Software Security Tools",
+    "sub": [
+     {
+      "num": "5.1",
+      "title": "Security Vulnerability Checking Tools"
+     },
+     {
+      "num": "5.2",
+      "title": "Penetration Testing Tools"
+     }
+    ]
+   },
+   {
+    "num": "6",
+    "title": "Domain-Specific Software Security",
+    "sub": [
+     {
+      "num": "6.1",
+      "title": "Security for Container and Cloud"
+     },
+     {
+      "num": "6.2",
+      "title": "Security for IoT Software"
+     },
+     {
+      "num": "6.3",
+      "title": "Security for Machine Learning-Based Application"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "title": "Software Engineering Professional Practice",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Professionalism",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Accreditation, Certification and Qualification, and Licensing"
+     },
+     {
+      "num": "1.1.1",
+      "title": "Accreditation"
+     },
+     {
+      "num": "1.1.2",
+      "title": "Certification and Qualification"
+     },
+     {
+      "num": "1.1.3",
+      "title": "Licensing"
+     },
+     {
+      "num": "1.2",
+      "title": "CodesofEthicsandProfessionalConduct"
+     },
+     {
+      "num": "1.3",
+      "title": "NatureandRoleofProfessionalSocieties"
+     },
+     {
+      "num": "1.4",
+      "title": "Nature and Role of Software Engineering Standards"
+     },
+     {
+      "num": "1.5",
+      "title": "EconomicImpactofSoftware"
+     },
+     {
+      "num": "1.6",
+      "title": "EmploymentContracts"
+     },
+     {
+      "num": "1.7",
+      "title": "Legal Issues"
+     },
+     {
+      "num": "1.7.1",
+      "title": "Standards"
+     },
+     {
+      "num": "1.7.2",
+      "title": "Trademarks"
+     },
+     {
+      "num": "1.7.3",
+      "title": "Patents"
+     },
+     {
+      "num": "1.7.4",
+      "title": "Copyrights"
+     },
+     {
+      "num": "1.7.5",
+      "title": "TradeSecrets"
+     },
+     {
+      "num": "1.7.6",
+      "title": "ProfessionalLiability"
+     },
+     {
+      "num": "1.7.7",
+      "title": "LegalRequirements"
+     },
+     {
+      "num": "1.7.8",
+      "title": "TradeCompliance"
+     },
+     {
+      "num": "1.7.9",
+      "title": "Cybercrime"
+     },
+     {
+      "num": "1.8",
+      "title": "Documentation"
+     },
+     {
+      "num": "1.9",
+      "title": "Trade-OffAnalysis"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Group Dynamics and Psychology",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "DynamicsofWorkinginTeams/Groups"
+     },
+     {
+      "num": "2.2",
+      "title": "IndividualCognition"
+     },
+     {
+      "num": "2.3",
+      "title": "DealingwithProblemComplexity"
+     },
+     {
+      "num": "2.4",
+      "title": "InteractingwithStakeholders"
+     },
+     {
+      "num": "2.5",
+      "title": "DealingwithUncertaintyandAmbiguity"
+     },
+     {
+      "num": "2.6",
+      "title": "DealingwithEquity, Diversity, and Inclusivity"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Communication Skills",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Reading,Understanding, andSummarizing"
+     },
+     {
+      "num": "3.2",
+      "title": "Writing"
+     },
+     {
+      "num": "3.3",
+      "title": "TeamandGroupCommunication"
+     },
+     {
+      "num": "3.4",
+      "title": "PresentationSkills"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "title": "Software Engineering Economics",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Software Engineering Economics Fundamentals",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Proposals"
+     },
+     {
+      "num": "1.2",
+      "title": "Cash Flow"
+     },
+     {
+      "num": "1.3",
+      "title": "Time-Value of Money"
+     },
+     {
+      "num": "1.4",
+      "title": "Equivalence"
+     },
+     {
+      "num": "1.5",
+      "title": "Bases for Comparison"
+     },
+     {
+      "num": "1.6",
+      "title": "Alternatives"
+     },
+     {
+      "num": "1.7",
+      "title": "Intangible Assets"
+     },
+     {
+      "num": "1.8",
+      "title": "Business Model"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "The Engineering Decision-Making Process",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Process Overview"
+     },
+     {
+      "num": "2.2",
+      "title": "Understand the Real Problem"
+     },
+     {
+      "num": "2.3",
+      "title": "Identify All Reasonable Technically Feasible Solutions"
+     },
+     {
+      "num": "2.4",
+      "title": "Define the Selection Criteria"
+     },
+     {
+      "num": "2.5",
+      "title": "Evaluate Each Alternative Against the Selection Criteria"
+     },
+     {
+      "num": "2.6",
+      "title": "Select the Preferred Alternative"
+     },
+     {
+      "num": "2.7",
+      "title": "Monitor the Performance of the Selected Alternative"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "For-Profit Decision-Making",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Minimum Acceptable Rate of Return"
+     },
+     {
+      "num": "3.2",
+      "title": "Economic Life"
+     },
+     {
+      "num": "3.3",
+      "title": "Planning Horizon"
+     },
+     {
+      "num": "3.4",
+      "title": "Replacement Decisions"
+     },
+     {
+      "num": "3.5",
+      "title": "Retirement Decisions"
+     },
+     {
+      "num": "3.6",
+      "title": "Advanced For-Profit Decision Considerations"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Nonprofit Decision-Making",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Benefit-Cost Analysis"
+     },
+     {
+      "num": "4.2",
+      "title": "Cost-Effectiveness Analysis"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Present Economy Decision-Making",
+    "sub": [
+     {
+      "num": "5.1",
+      "title": "Break-Even Analysis"
+     },
+     {
+      "num": "5.2",
+      "title": "Optimization Analysis"
+     }
+    ]
+   },
+   {
+    "num": "6",
+    "title": "Multiple-Attribute Decision-Making",
+    "sub": [
+     {
+      "num": "6.1",
+      "title": "Compensatory Techniques"
+     },
+     {
+      "num": "6.2",
+      "title": "Non-Compensatory Techniques"
+     }
+    ]
+   },
+   {
+    "num": "7",
+    "title": "Identifying and Characterizing Intangible Assets",
+    "sub": [
+     {
+      "num": "7.1",
+      "title": "Identify Processes and Define Business Goals"
+     },
+     {
+      "num": "7.2",
+      "title": "Identify Intangible Assets Linked with Business Goal"
+     },
+     {
+      "num": "7.3",
+      "title": "Identify Software Products That Support Intangible Assets"
+     },
+     {
+      "num": "7.4",
+      "title": "Define and Measure Indicators"
+     },
+     {
+      "num": "7.5",
+      "title": "Intangible Asset Characterization"
+     },
+     {
+      "num": "7.6",
+      "title": "Link Specific Intangible Assets with the Business Model"
+     },
+     {
+      "num": "7.7",
+      "title": "Decision-Making"
+     }
+    ]
+   },
+   {
+    "num": "8",
+    "title": "Estimation",
+    "sub": [
+     {
+      "num": "8.1",
+      "title": "Expert Judgment"
+     },
+     {
+      "num": "8.2",
+      "title": "Analogy"
+     },
+     {
+      "num": "8.3",
+      "title": "Decomposition"
+     },
+     {
+      "num": "8.4",
+      "title": "Parametric"
+     },
+     {
+      "num": "8.5",
+      "title": "Multiple Estimates"
+     }
+    ]
+   },
+   {
+    "num": "9",
+    "title": "Practical Considerations",
+    "sub": [
+     {
+      "num": "9.1",
+      "title": "Business Case"
+     },
+     {
+      "num": "9.2",
+      "title": "Multiple-Currency Analysis"
+     },
+     {
+      "num": "9.3",
+      "title": "Systems Thinking"
+     }
+    ]
+   },
+   {
+    "num": "10",
+    "title": "Related Concepts",
+    "sub": [
+     {
+      "num": "10.1",
+      "title": "Accounting"
+     },
+     {
+      "num": "10.2",
+      "title": "Cost and Costing"
+     },
+     {
+      "num": "10.3",
+      "title": "Finance"
+     },
+     {
+      "num": "10.4",
+      "title": "Controlling"
+     },
+     {
+      "num": "10.5",
+      "title": "Efficiency and Effectiveness"
+     },
+     {
+      "num": "10.6",
+      "title": "Productivity"
+     },
+     {
+      "num": "10.7",
+      "title": "Product or Service"
+     },
+     {
+      "num": "10.8",
+      "title": "Project"
+     },
+     {
+      "num": "10.9",
+      "title": "Program"
+     },
+     {
+      "num": "10.10",
+      "title": "Portfolio"
+     },
+     {
+      "num": "10.11",
+      "title": "Product Life Cycle"
+     },
+     {
+      "num": "10.12",
+      "title": "Project Life Cycle"
+     },
+     {
+      "num": "10.13",
+      "title": "Price and Pricing"
+     },
+     {
+      "num": "10.14",
+      "title": "Prioritization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "title": "Computing Foundations",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Basic Concepts of a System or Solution",
+    "sub": []
+   },
+   {
+    "num": "2",
+    "title": "Computer Architecture and Organization",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Computer Architecture"
+     },
+     {
+      "num": "2.2",
+      "title": "Types of Computer Architectures"
+     },
+     {
+      "num": "2.2.1",
+      "title": "Von Neumann Architecture"
+     },
+     {
+      "num": "2.2.2",
+      "title": "Harvard Architecture"
+     },
+     {
+      "num": "2.2.3",
+      "title": "Instruction Set Architecture"
+     },
+     {
+      "num": "2.2.4",
+      "title": "Flynn's Architecture or Taxonomy"
+     },
+     {
+      "num": "2.2.5",
+      "title": "System Architecture"
+     },
+     {
+      "num": "2.3",
+      "title": "Microarchitecture or Computer Organization"
+     },
+     {
+      "num": "2.3.1",
+      "title": "Arithmetic Logic Unit"
+     },
+     {
+      "num": "2.3.2",
+      "title": "Memory Unit"
+     },
+     {
+      "num": "2.3.3",
+      "title": "Input/Output Devices"
+     },
+     {
+      "num": "2.3.4",
+      "title": "Control Unit"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Data Structures and Algorithms",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Types of Data Structures"
+     },
+     {
+      "num": "3.2",
+      "title": "Operations on Data Structures"
+     },
+     {
+      "num": "3.3",
+      "title": "Algorithms and Attributes of Algorithms"
+     },
+     {
+      "num": "3.4",
+      "title": "Algorithm Complexity"
+     },
+     {
+      "num": "3.5",
+      "title": "Measurement of Complexity"
+     },
+     {
+      "num": "3.6",
+      "title": "Designing Algorithms"
+     },
+     {
+      "num": "3.7",
+      "title": "Sorting Techniques"
+     },
+     {
+      "num": "3.8",
+      "title": "Searching Techniques"
+     },
+     {
+      "num": "3.9",
+      "title": "Hashing"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Programming Fundamentals and Languages",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Programming Language Types"
+     },
+     {
+      "num": "4.2",
+      "title": "Programming Syntax, Semantics, Type Systems"
+     },
+     {
+      "num": "4.3",
+      "title": "Subprograms and Coroutines"
+     },
+     {
+      "num": "4.4",
+      "title": "Object-Oriented Programming"
+     },
+     {
+      "num": "4.5",
+      "title": "Distributed Programming and Parallel Programming"
+     },
+     {
+      "num": "4.6",
+      "title": "Debugging"
+     },
+     {
+      "num": "4.7",
+      "title": "Standards and Guidelines"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Operating Systems",
+    "sub": [
+     {
+      "num": "5.1",
+      "title": "Processor Management"
+     },
+     {
+      "num": "5.2",
+      "title": "Memory Management"
+     },
+     {
+      "num": "5.3",
+      "title": "Device Management"
+     },
+     {
+      "num": "5.4",
+      "title": "Information Management"
+     },
+     {
+      "num": "5.5",
+      "title": "Network Management"
+     }
+    ]
+   },
+   {
+    "num": "6",
+    "title": "Database Management",
+    "sub": [
+     {
+      "num": "6.1",
+      "title": "Schema"
+     },
+     {
+      "num": "6.2",
+      "title": "Data Models and Storage Models"
+     },
+     {
+      "num": "6.3",
+      "title": "Database Management Systems"
+     },
+     {
+      "num": "6.4",
+      "title": "Relational Database Management Systems and Normalization"
+     },
+     {
+      "num": "6.5",
+      "title": "Structured Query Language"
+     },
+     {
+      "num": "6.6",
+      "title": "Data Mining and Data Warehousing"
+     },
+     {
+      "num": "6.7",
+      "title": "Database Backup and Recovery"
+     }
+    ]
+   },
+   {
+    "num": "7",
+    "title": "Computer Networks and Communications",
+    "sub": [
+     {
+      "num": "7.1",
+      "title": "Types of Computer Networks"
+     },
+     {
+      "num": "7.2",
+      "title": "Layered Architectures of Networks"
+     },
+     {
+      "num": "7.3",
+      "title": "Open Systems Interconnection Model"
+     },
+     {
+      "num": "7.4",
+      "title": "Encapsulation and Decapsulation"
+     },
+     {
+      "num": "7.5",
+      "title": "Application Layer Protocols"
+     },
+     {
+      "num": "7.6",
+      "title": "Design Techniques for Reliable and Efficient Network"
+     },
+     {
+      "num": "7.7",
+      "title": "Internet Protocol Suite"
+     },
+     {
+      "num": "7.8",
+      "title": "Wireless and Mobile Networks"
+     },
+     {
+      "num": "7.9",
+      "title": "Security and Vulnerabilities"
+     }
+    ]
+   },
+   {
+    "num": "8",
+    "title": "User and Developer Human Factors",
+    "sub": [
+     {
+      "num": "8.1",
+      "title": "User Human Factors"
+     },
+     {
+      "num": "8.2",
+      "title": "Developer Human Factors"
+     }
+    ]
+   },
+   {
+    "num": "9",
+    "title": "Artificial Intelligence and Machine Learning",
+    "sub": [
+     {
+      "num": "9.1",
+      "title": "Reasoning"
+     },
+     {
+      "num": "9.2",
+      "title": "Learning"
+     },
+     {
+      "num": "9.3",
+      "title": "Models"
+     },
+     {
+      "num": "9.4",
+      "title": "Perception and Problem-Solving"
+     },
+     {
+      "num": "9.5",
+      "title": "Natural Language Processing"
+     },
+     {
+      "num": "9.6",
+      "title": "AI and Software Engineering"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "title": "Mathematical Foundations",
+  "topics": [
+   {
+    "num": "1",
+    "title": "Basic Logic",
+    "sub": [
+     {
+      "num": "1.1",
+      "title": "Propositional Logic"
+     },
+     {
+      "num": "1.2",
+      "title": "Predicate Logic"
+     }
+    ]
+   },
+   {
+    "num": "2",
+    "title": "Proof Techniques",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Direct Proof"
+     },
+     {
+      "num": "2.2",
+      "title": "Proof by Contradiction"
+     },
+     {
+      "num": "2.3",
+      "title": "Proof by Induction"
+     },
+     {
+      "num": "2.4",
+      "title": "Proof by Example"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Set, Relation, Function",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Set Operations"
+     },
+     {
+      "num": "3.2",
+      "title": "Properties of Sets"
+     },
+     {
+      "num": "3.3",
+      "title": "Relation and Function"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Graph and Tree",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Graph"
+     },
+     {
+      "num": "4.2",
+      "title": "Tree"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Finite-State Machine",
+    "sub": []
+   },
+   {
+    "num": "6",
+    "title": "Grammar",
+    "sub": [
+     {
+      "num": "6.1",
+      "title": "Language Recognition"
+     }
+    ]
+   },
+   {
+    "num": "7",
+    "title": "Number Theory",
+    "sub": [
+     {
+      "num": "7.1",
+      "title": "Types of Numbers"
+     },
+     {
+      "num": "7.2",
+      "title": "Divisibility"
+     },
+     {
+      "num": "7.3",
+      "title": "Prime Number"
+     },
+     {
+      "num": "7.4",
+      "title": "Greatest Common Divisor"
+     }
+    ]
+   },
+   {
+    "num": "8",
+    "title": "Basics of Counting",
+    "sub": []
+   },
+   {
+    "num": "9",
+    "title": "Discrete Probability",
+    "sub": []
+   },
+   {
+    "num": "10",
+    "title": "Numerical Precision, Accuracy, and Error",
+    "sub": []
+   },
+   {
+    "num": "11",
+    "title": "Algebraic Structures",
+    "sub": [
+     {
+      "num": "11.1",
+      "title": "Group"
+     },
+     {
+      "num": "11.2",
+      "title": "Ring"
+     }
+    ]
+   },
+   {
+    "num": "12",
+    "title": "Engineering Calculus",
+    "sub": []
+   },
+   {
+    "num": "13",
+    "title": "New Advancements",
+    "sub": [
+     {
+      "num": "13.1",
+      "title": "Computational Neurosciences"
+     },
+     {
+      "num": "13.2",
+      "title": "Genomics"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "title": "Engineering Foundations",
+  "topics": [
+   {
+    "num": "1",
+    "title": "The Engineering Process",
+    "sub": []
+   },
+   {
+    "num": "2",
+    "title": "Engineering Design",
+    "sub": [
+     {
+      "num": "2.1",
+      "title": "Engineering Design in Engineering Education"
+     },
+     {
+      "num": "2.2",
+      "title": "Design as a Problem-Solving Activity"
+     }
+    ]
+   },
+   {
+    "num": "3",
+    "title": "Abstraction and Encapsulation",
+    "sub": [
+     {
+      "num": "3.1",
+      "title": "Levels of Abstraction"
+     },
+     {
+      "num": "3.2",
+      "title": "Encapsulation"
+     },
+     {
+      "num": "3.3",
+      "title": "Hierarchy"
+     },
+     {
+      "num": "3.4",
+      "title": "Alternate Abstractions"
+     }
+    ]
+   },
+   {
+    "num": "4",
+    "title": "Empirical Methods and Experimental Techniques",
+    "sub": [
+     {
+      "num": "4.1",
+      "title": "Designed Experiment"
+     },
+     {
+      "num": "4.2",
+      "title": "Observational Study"
+     },
+     {
+      "num": "4.3",
+      "title": "Retrospective Study"
+     }
+    ]
+   },
+   {
+    "num": "5",
+    "title": "Statistical Analysis",
+    "sub": [
+     {
+      "num": "5.1",
+      "title": "Unit of Analysis (Sampling Units), Population, and Sample"
+     },
+     {
+      "num": "5.2",
+      "title": "Correlation and Regression"
+     }
+    ]
+   },
+   {
+    "num": "6",
+    "title": "Modeling, Simulation, and Prototyping",
+    "sub": [
+     {
+      "num": "6.1",
+      "title": "Modeling"
+     },
+     {
+      "num": "6.2",
+      "title": "Simulation"
+     },
+     {
+      "num": "6.3",
+      "title": "Prototyping"
+     }
+    ]
+   },
+   {
+    "num": "7",
+    "title": "Measurement",
+    "sub": [
+     {
+      "num": "7.1",
+      "title": "Levels (Scales) of Measurement"
+     },
+     {
+      "num": "7.2",
+      "title": "Implications of Measurement Theory for Programming Languages"
+     },
+     {
+      "num": "7.3",
+      "title": "Direct and Derived Measures"
+     },
+     {
+      "num": "7.4",
+      "title": "Reliability and Validity"
+     },
+     {
+      "num": "7.5",
+      "title": "Assessing Reliability"
+     },
+     {
+      "num": "7.6",
+      "title": "Goal-Question-Metric Paradigm: Why Measure?"
+     }
+    ]
+   },
+   {
+    "num": "8",
+    "title": "Standards",
+    "sub": []
+   },
+   {
+    "num": "9",
+    "title": "Root Cause Analysis",
+    "sub": [
+     {
+      "num": "9.1",
+      "title": "Root Cause Analysis Techniques"
+     },
+     {
+      "num": "9.2",
+      "title": "Root Cause-Based Improvement"
+     }
+    ]
+   },
+   {
+    "num": "10",
+    "title": "Industry 4.0 and Software Engineering",
+    "sub": []
+   }
+  ]
+ }
+]

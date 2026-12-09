@@ -1,0 +1,672 @@
+{
+ "id": "ATL:00689",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "Contar sin enumerar se apoya en pocas reglas: la de la suma para alternativas que no coinciden, la del producto para pasos encadenados y la de inclusión-exclusión para no contar dos veces lo que está en la intersección. Sobre ellas se definen las permutaciones (el orden importa) y las combinaciones (no importa), y la recursión permite definir funciones y algoritmos en términos de sí mismos. El SWEBOK cierra la sección con las nociones básicas de probabilidad.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "La regla de la suma dice que si una tarea t1 puede hacerse de n1 maneras y una segunda tarea t2 de n2 maneras, y si esas tareas no pueden hacerse a la vez, hay n1 + n2 maneras de hacer una de las dos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The sum rule states that if a task t1 can be done in n1 ways and a second task t2 can be done in n2 ways, and if these tasks cannot be done at the same time, then there are n1 + n2 ways to do either task.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En términos de conjuntos, si A y B son conjuntos disjuntos, |A ∪ B| = |A| + |B|; en general, si A1, A2, …, An son conjuntos disjuntos, |A1 ∪ A2 ∪ … ∪ An| = |A1| + |A2| + … + |An|.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If A and B are disjoint sets, then |A ∪ B|=|A| + |B|. In general if A1, A2, ..., An are disjoint sets, then |A1 ∪ ... ∪ An| = |A1| + ... + |An|.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En el ejemplo del SWEBOK, si 200 atletas hacen pruebas de velocidad y otros 30 participan en salto de longitud, hay 200 + 30 = 230 maneras de elegir a un atleta que sea velocista o saltador.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If 200 athletes do sprint events and 30 other athletes participate in the long jump event... Using the sum rule, the answer would be 200 + 30 = 230.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "La regla del producto dice que si una tarea t1 puede hacerse de n1 maneras y una segunda tarea t2 de n2 maneras después de haber hecho la primera, hay n1 * n2 maneras de llevar a cabo el procedimiento.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "if a task t1 can be done in n1 ways and a second task t2 can be done in n2 ways after the first task has been done, then there are n1 * n2 ways",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En términos de conjuntos, el SWEBOK enuncia que si A y B son conjuntos disjuntos, |A × B| = |A| * |B|, y que en general, si A1, A2, …, An son conjuntos disjuntos, |A1 × A2 × … × An| = |A1| * |A2| * … * |An|.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If A and B are disjoint sets, then |A × B| = |A| * |B|. In general, if A1, A2, ..., An are disjoint sets, then |A1 × ... × An| = |A1| * ... * |An|.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "En el ejemplo del SWEBOK, con los mismos 200 velocistas y 30 saltadores, hay 200 * 30 = 6.000 maneras de elegir a dos atletas de modo que uno sea velocista y el otro saltador.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Using the product rule, the answer would be 200 * 30 = 6,000.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En la presentación del SWEBOK, el principio de inclusión-exclusión dice que si una tarea t1 puede hacerse de n1 maneras y una segunda tarea t2 de n2 maneras al mismo tiempo que t1, para hallar el total de maneras de hacer las dos tareas hay que restar de n1 + n2 el número de maneras de hacer ambas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "one must subtract the number of ways to do both tasks from n1 + n2.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Para dos conjuntos finitos A y B, que pueden no ser disjuntos, la fórmula |A ∪ B| = |A| + |B| − |A ∩ B| da el cardinal de su unión.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.3, p. 106 (prop. 3.3.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: \"If A and B are not disjoint, |A ∪ B| = |A| + |B| - |A ∩ B|.\" Gallier: \"Given any two finite sets, A, and B, we have |A ∪ B| = |A| + |B| - |A ∩ B|.\"",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "En la fórmula de inclusión-exclusión para dos conjuntos, la resta de |A ∩ B| sirve para que los elementos de la intersección no se cuenten más de una vez.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16"
+    },
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.3, p. 107 (demostración de la prop. 3.3.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SWEBOK: the principle of inclusion-exclusion aims to ensure that the objects in the intersection of two sets are not counted more than once. Gallier: counted twice in |A|+|B|",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Gallier escribe la fórmula para tres conjuntos: |A ∪ B ∪ C| = |A| + |B| + |C| − |A ∩ B| − |A ∩ C| − |B ∩ C| + |A ∩ B ∩ C|.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.3, p. 107"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "|A ∪ B ∪ C| = |A| + |B| + |C| - |A ∩ B| - |A ∩ C| - |B ∩ C| + |A ∩ B ∩ C|.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Gallier demuestra el principio de inclusión-exclusión para cualquier sucesión A1, …, An de n ≥ 2 subconjuntos de un conjunto finito X: |A1 ∪ … ∪ An| es la suma, sobre los subconjuntos no vacíos I de {1, …, n}, de (−1)^(|I|−1) por el cardinal de la intersección de los Ai con i en I.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.3, p. 108 (teorema 3.3.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theorem 3.3.2 (Inclusion-Exclusion Principle) For any finite sequence, A1, . . . , An, of n ≥ 2 subsets of a finite set, X",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Gallier señala que esta identidad se atribuye según el autor a Nicholas Bernoulli, de Moivre, Sylvester y Poincaré, y que tiene muchas aplicaciones a problemas de conteo y a la teoría de la probabilidad.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.3, p. 106"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This identity variously attributed Nicholas Bernoulli, de Moivre, Sylvester and Poincaré has many applications to counting problems and to probability theory.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según el SWEBOK, la recursión es el término general para definir un objeto en términos de sí mismo, y hay algoritmos recursivos, funciones, relaciones y conjuntos definidos recursivamente, entre otros.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Recursion is the general term for defining an object in terms of itself. There are recursive algorithms, recursively defined functions, relations, sets, etc.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En el SWEBOK, una función recursiva es una función que se llama a sí misma; como ejemplo, se puede definir f(n) = 3 * f(n − 1) para todo n natural distinto de 0, con f(0) = 5.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A recursive function is a function that calls itself. For example, we can define f(n) = 3 * f (n - 1) for all n ∈ N and n ≠ 0 and f (0) = 5.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En el SWEBOK, un algoritmo es recursivo si resuelve un problema reduciéndolo a una instancia del mismo problema con una entrada menor.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An algorithm is recursive if it solves a problem by reducing it to an instance of the same problem with a smaller input.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Gallier llama definición recursiva (o definición por recursión primitiva) a la manera de definir una función h de los naturales en un conjunto A dando un elemento fijo a de A y una función g de A en A, de modo que h(0) = a y h(n + 1) = g(h(n)) para todo n natural.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 2.5, p. 71"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This way of defining h is called a recursive definition (or a definition by primitive recursion).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Gallier enuncia el teorema de recursión sobre los naturales: dados un conjunto A, un elemento a de A y una función g de A en A, existe una única función h de los naturales en A tal que h(0) = a y h(n + 1) = g(h(n)) para todo n. Gallier no da la demostración completa, solo su idea, y remite a Enderton.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 2.5, p. 71-72 (teorema 2.5.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we will not give a proof of the following theorem but instead the main idea of the proof. The reader will find a complete proof in Enderton [14]",
+    "problema": "Estatus dudoso: es un teorema demostrado (Gallier da la idea y remite a Enderton para la prueba completa), no una afirmación sin prueba; encajaría mejor 'Demostrado'.",
+    "estatus_sugerido": "Demostrado"
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Gallier define la función factorial recursivamente: 0! = 1 y (n + 1)! = (n + 1) n!.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.1, p. 97"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the factorial function, n ↦ n! (n ∈ N), is given recursively by: 0! = 1, (n + 1)! = (n + 1)n!.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En el SWEBOK, una permutación es una disposición de objetos en la que importa el orden y no hay repetición; por ejemplo, se pueden elegir r objetos en un orden particular de entre n objetos de nPr maneras, con nPr = n! / (n − r)!.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Permutation is an arrangement of objects in which the order matters without repetition. For example, one can choose r objects in a particular order from a total of n objects by using nPr ways, where nPr = n! / (n - r)!.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Según el SWEBOK, para el número de permutaciones de un conjunto de n objetos tomados de r en r se usan notaciones como nPr y P(n, r).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Various notations, such as nPr and P(n, r), are used to represent the number of permutations of a set of n objects taken r at a time.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Gallier demuestra que el número de permutaciones de un conjunto de n elementos, es decir, de biyecciones del conjunto consigo mismo, es n!.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.1, p. 97-98 (prop. 3.1.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Proposition 3.1.1 The number of permutations of a set of n elements is n!. Proof. ... by induction on n.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Gallier demuestra que el número de inyecciones de un conjunto A de m elementos en un conjunto B de n elementos, con m ≤ n, es n!/(n − m)! = n(n − 1)⋯(n − m + 1).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.2, p. 102 (prop. 3.2.4)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Proposition 3.2.4 The number of injections between a set, A, with m elements and a set, B, with n elements, where m ≤ n, is given by n!/(n-m)! = n(n - 1)···(n - m + 1).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Gallier demuestra que si A y B son conjuntos finitos con |A| = m y |B| = n, el conjunto de las funciones de A en B tiene nᵐ elementos.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.1, p. 98 (prop. 3.1.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Proposition 3.1.2 If A and B are finite sets with |A| = m and |B| = n, then the set of function, B^A, from A to B has n^m elements.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Gallier deduce que, para todo conjunto finito A con |A| = n, el conjunto de sus partes tiene 2ⁿ elementos.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.1, p. 98 (corolario 3.1.3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Corollary 3.1.3 For any finite set, A, if |A| = n, then |2^A| = 2^n.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "En el SWEBOK, una combinación es una selección de objetos en la que el orden no importa y no hay repetición. Se distingue de la permutación porque, si solo cambia el orden y no los miembros, no se forma una combinación nueva.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Combination is a selection of objects in which the order does not matter without repetition... If only the order is changed (and not the members), no new combination is formed.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Según el SWEBOK, se pueden elegir r objetos en cualquier orden de entre n objetos de nCr maneras, con nCr = n! / [r! * (n − r)!].",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "One can choose r objects in any order from a total of n objects using nCr ways, where nCr = n! / [r! * (n - r)!].",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Gallier llama C(n, k) (se lee «n sobre k») al número de subconjuntos de cardinal k de un conjunto de cardinal n, con 0 ≤ k ≤ n, y llama coeficientes binomiales a estos números.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.2, p. 99 y p. 100"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Denote this number by C(n,k) (say \"n choose k\"). ... The numbers C(n,k) are also called binomial coefficients",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Gallier establece que, para 0 ≤ k ≤ n, C(n, k) = n! / (k! (n − k)!), y que C(n, k) = C(n, n − k).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.2, p. 101 (prop. 3.2.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Proposition 3.2.2 For all n, k ∈ N, with 0 ≤ k ≤ n, we have C(n,k) = n!/(k!(n - k)!). Proof. Left as an exercise to the reader",
+    "problema": "Estatus dudoso: Gallier enuncia la proposición pero deja la prueba como ejercicio, así que no la demuestra en la fuente; no cuadra con 'Demostrado' (y la simetría solo se dice 'it is very easy to see').",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Gallier demuestra que C(0, 0) = 1, que C(n, k) = 0 si k no está en {0, 1, …, n}, y que C(n, k) = C(n − 1, k) + C(n − 1, k − 1) para n ≥ 1 (recurrencia de Pascal), que permite calcular los coeficientes binomiales formando el triángulo de Pascal.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.2, p. 100 (prop. 3.2.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Proposition 3.2.1 ... C(0,0)=1; C(n,k) = 0 if k ∉ {0, 1, . . . , n}; C(n,k) = C(n-1,k) + C(n-1,k-1) (n ≥ 1). Pascal's triangle",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "Gallier demuestra la fórmula del binomio: para dos reales a y b (o, más en general, dos variables que conmutan), (a + b)ⁿ es la suma, para k de 0 a n, de C(n, k) aⁿ⁻ᵏ bᵏ.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:gallier-2008-discretas",
+     "loc": "secc. 3.2, p. 101 (prop. 3.2.3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Proposition 3.2.3 (Binomial Formula) For any two reals a, b ∈ R (or more generally, any two commuting variables a, b, i.e. satisfying ab = ba)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Según el SWEBOK, un fenómeno es aleatorio si los resultados individuales son inciertos pero el patrón a largo plazo de muchos resultados individuales es predecible.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-16 y 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A phenomenon is said to be random if individual outcomes are uncertain but the long-term pattern of many individual outcomes is predictable.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "En el SWEBOK, la probabilidad de un resultado de un fenómeno aleatorio es la proporción de veces que ocurriría el resultado en una serie muy larga de repeticiones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The probability of any outcome for a random phenomenon is the proportion of times the outcome would occur in a very long series of repetitions.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a33",
+   "texto": "Según el SWEBOK, la probabilidad P(A) de cualquier suceso A cumple 0 ≤ P(A) ≤ 1, y si S es el espacio muestral de un modelo de probabilidad, P(S) = 1.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The probability P(A) of any event A satisfies 0 ≤ P(A) ≤ 1... If S is the sample space in a probability model, then P(S) = 1.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a34",
+   "texto": "En el SWEBOK, dos sucesos son disjuntos si no tienen resultados en común y por tanto nunca pueden ocurrir juntos; si A y B son disjuntos, P(A o B) = P(A) + P(B), lo que se conoce como la regla de la adición para sucesos disjuntos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 17, secc. 8, p. 17-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Two events are disjoint if they have no outcomes in common and so can never occur together. If A and B are two disjoint events, P(A or B) = P(A) + P(B). This is known as the addition rule for disjoint events.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Contar maneras de vestirse se parece a la regla de la suma y a la del producto. Si se elige una sola prenda, de entre dos cajones distintos, se suman las opciones de ambos cajones. Si se elige una camiseta y después un pantalón, se multiplican las opciones de cada paso.",
+  "donde_falla": "La imagen de los cajones separados no muestra el caso de la inclusión-exclusión: cuando algunos elementos pertenecen a los dos conjuntos, hay que restar |A ∩ B| para no contarlos más de una vez. Tampoco muestra la diferencia entre permutación y combinación, que depende de si importa el orden."
+ },
+ "para_pensar": [
+  "Si 200 atletas hacen pruebas de velocidad, 30 participan en salto de longitud y algunos de ellos hacen las dos cosas, ¿qué regla de conteo usarías para saber cuántos atletas distintos hay y qué dato adicional necesitarías?"
+ ],
+ "mirada_critica": "Interpretación: el SWEBOK describe las permutaciones y las combinaciones por si el orden importa y por una fórmula, mientras que Gallier las cuenta como inyecciones y como subconjuntos de cardinal k. Parece que ambas descripciones apuntan a los mismos números, pero ninguna de las dos fuentes lo dice, por lo que conviene comprobarlo antes de equipararlas. Además, el SWEBOK escribe la condición «conjuntos disjuntos» también en la regla del producto de conjuntos y no explica por qué, y las fuentes leídas no lo aclaran. Por último, la sección del SWEBOK mezcla en pocas líneas conteo, recursión y probabilidad, y por eso cada idea queda con muy poca explicación.",
+ "vacios": [
+  "La regla de la suma, la del producto, la recursión (como función o algoritmo que se llama a sí mismo) y las nociones de probabilidad de esta sección solo tienen el SWEBOK como fuente. Gallier no enuncia la regla de la suma ni la del producto con ese nombre, y no trata los algoritmos recursivos ni la probabilidad como tal.",
+  "El SWEBOK define permutaciones y combinaciones solo con la fórmula; la demostración y la relación con inyecciones y subconjuntos vienen de Gallier, sin que ninguna fuente las equipare explícitamente.",
+  "Antigravity propuso Lo, Niang y Okereke (2020), un curso abierto de probabilidad elemental en arXiv, como fuente de nivel D para la suma, el producto y la probabilidad; no se leyó ni se usó en esta ficha.",
+  "No se trataron el principio del palomar (Gallier, secc. 2.9), los multiconjuntos ni los coeficientes multinomiales (Gallier, secc. 3.2), que el SWEBOK no menciona en esta sección."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:gallier-2008-discretas",
+   "loc": "secc. 3.2 (coeficientes multinomiales y multiconjuntos) y secc. 2.9 (principio del palomar)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada con el SWEBOK (cap. 17, secc. 8, pp. 17-16 y 17-17) y Gallier 2008 (secc. 2.5 y cap. 3). Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 34 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente: 32 respaldadas, 2 parciales. a8 añade que los conjuntos son finitos (Gallier); a14 recupera la condición «n natural distinto de 0» del ejemplo del SWEBOK; ambas vuelven a verificación. a17 pasa a Demostrado y a28 a Consenso de manuales, según el verificador."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 2 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación de las correcciones: a8 y a14 respaldadas. Queda en fuente-unica: suma, producto y combinaciones solo tienen el SWEBOK o solo Gallier, con planteamientos distintos."
+  }
+ ]
+}

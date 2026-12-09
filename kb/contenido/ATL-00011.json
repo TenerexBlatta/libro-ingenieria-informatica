@@ -1,0 +1,98 @@
+{
+ "id": "ATL:00011",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "El área de proceso estudia cómo se organiza el trabajo de ingeniería de software desde tres perspectivas: conceptos, ciclos de vida y evaluación del proceso. Es uno de los aspectos más estandarizados de la disciplina. El ciclo de vida determina cuándo se hace cada trabajo, por ejemplo en cascada, iterativo o ágil.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "El capítulo trata el proceso de ingeniería de software desde tres perspectivas: conceptos, ciclos de vida y evaluación del proceso.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 10, introducción, p. 10-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "considers the software engineering process from several perspectives: concepts, life cycles, and software engineering process assessment",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "La comunidad de ingeniería de software ha sido muy activa en la estandarización de muchos aspectos del proceso.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 10, introducción, p. 10-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The software engineering community has been very active concerning the standardization of many of the aspects of the software engineering process",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "El ciclo de vida de un proyecto determina cuándo se realiza el trabajo de requisitos: en cascada, se hace esencialmente en una fase propia y se espera que esté sustancialmente completo antes de la arquitectura y el diseño; en algunos ciclos iterativos, se esboza en una fase de inicio y se detalla en fases de elaboración; en ágil, se trabaja de forma incremental y justo a tiempo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 1, introducción, p. 1-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In an Agile life cycle, requirements work is done incrementally, just in time, as each additional element of functionality is constructed.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un ciclo de vida se parece a la forma de organizar un viaje: puedes planificar cada día antes de salir (cascada), fijar solo las primeras etapas y concretar las demás por el camino (iterativo) o decidir cada día la etapa siguiente según lo que has visto (ágil).",
+  "donde_falla": "En un viaje, el destino suele estar claro desde el principio. En software, el propio \"destino\" (los requisitos) puede cambiar durante el camino, y esa incertidumbre es una de las razones por las que existen ciclos de vida distintos."
+ },
+ "para_pensar": [
+  "¿Qué tipo de proyecto encajaría bien con una cascada y cuál sería un desastre con ella?",
+  "Si el ciclo de vida solo decide cuándo se hace el trabajo, ¿qué decide qué se hace?"
+ ],
+ "mirada_critica": "La introducción del capítulo es muy breve; buena parte de lo que aquí se dice sobre ciclos de vida procede del área de Requisitos. Que el proceso esté muy estandarizado no implica que haya consenso sobre cuál es el mejor: los estándares describen procesos, no los prescriben para todos los casos.",
+ "vacios": [
+  "La introducción es muy breve. Pendiente: modelos de ciclo de vida (secc. 2) y evaluación y mejora del proceso (secc. 3), con una segunda fuente."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 10, secc. 2 (Ciclos de vida)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 10 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 3 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a3: corregida según el veredicto \"parcial\" del verificador; pendiente de reverificación."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

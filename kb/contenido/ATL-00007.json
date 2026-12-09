@@ -1,0 +1,120 @@
+{
+ "id": "ATL:00007",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-08",
+ "resumen": "Las operaciones son las actividades necesarias para desplegar, operar y dar soporte a un sistema preservando su integridad y estabilidad, desde que se instala hasta que se retira. Sus buenas prácticas nacieron en ITIL y se recogieron en el estándar IEEE 20000; hoy, con DevOps y la infraestructura como código, gran parte de ese trabajo lo hacen los propios equipos de desarrollo.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Las operaciones de ingeniería de software son el conjunto de actividades y tareas necesarias para desplegar, operar y dar soporte a una aplicación o sistema preservando su integridad y estabilidad. Incluyen el despliegue y la configuración en los entornos de operación y la supervisión y gestión de la aplicación mientras está en uso, hasta su retirada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 6, introducción, p. 6-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "activities and tasks necessary to deploy, operate and support a software application or system while preserving its integrity and stability",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Las buenas prácticas de operaciones se publicaron inicialmente en ITIL y se resumieron después en el estándar IEEE 20000.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 6, introducción, p. 6-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Best practices... were initially published by the IT infrastructure library (ITIL)... summarized and published in the IEEE 20000 standard",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Las organizaciones más avanzadas reúnen desarrollo, mantenimiento y parte de las operaciones (lo que suele llamarse DevOps) para eliminar los silos y compartir procesos y herramientas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 6, introducción, p. 6-1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Progressive organizations now co-locate software development, software maintenance and some software engineering operations activities (often... coined DevOps)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Gestionar recursos y configuración como código, con prácticas como la infraestructura como código (IaC) y la plataforma como código (PaC), aporta, entre otros beneficios, repetibilidad, consistencia, políticas de seguridad conocidas, autodocumentación, una única fuente de verdad, control de la configuración y escalabilidad.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 6, introducción, p. 6-2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-08",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "improved repeatability, consistency/standardization, known security policies, self-documentation (transparency), single source of truth, configuration control, and scalability",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Las operaciones se parecen al trabajo de la tripulación de un barco ya botado: mantener el rumbo, vigilar los instrumentos, reaccionar a incidencias y reparar averías sin dejar de navegar.",
+  "donde_falla": "Un barco no se rediseña en alta mar. Un sistema en operación, en cambio, recibe nuevos requisitos y cambios de entorno que hay que gestionar sin detenerlo, y con IaC su \"casco\" se describe en código y puede reconstruirse."
+ },
+ "para_pensar": [
+  "¿Qué problema concreto resuelve tener la configuración de los servidores escrita como código en lugar de hecha a mano?",
+  "Si desarrollo y operaciones están en equipos separados, ¿quién se entera primero de un fallo en producción y quién puede corregirlo?"
+ ],
+ "mirada_critica": "La guía presenta DevOps como la práctica de las organizaciones \"progresistas\". Es una valoración: conviene preguntarse en qué contextos (sistemas regulados, organizaciones muy pequeñas) la separación de funciones sigue teniendo sentido. La propia área dedica una sección a entidades muy pequeñas (secc. 5).",
+ "vacios": [
+  "Pendiente: planificación de capacidad, disponibilidad y gestión de incidentes (secc. 2 y 4), con una segunda fuente."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 6, secc. 1 (Fundamentos de operaciones)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Creación a partir de la introducción del cap. 6 del SWEBOK v4.0a."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 4 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a1: corregida según el veredicto \"parcial\" del verificador; pendiente de reverificación."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "a4: corregida según el veredicto \"parcial\" del verificador; pendiente de reverificación."
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambio": "Verificación independiente aplicada a 2 afirmaciones."
+  }
+ ]
+}

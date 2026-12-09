@@ -1,0 +1,352 @@
+{
+ "area": "ATL:00003",
+ "nodos": [
+  {
+   "id": "ATL:00003",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Architecture",
+    "es": "Arquitectura de software"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2",
+    "acm_ccs2012": null
+   },
+   "relaciones": [
+    {
+     "tipo": "relacionada",
+     "con": "ATL:00004",
+     "fuente": {
+      "ref": "SRC:swebok-v4a",
+      "loc": "cap. 2, introducción, p. 2-1 y ss."
+     },
+     "nota": "Mencionada en la introducción del capítulo"
+    }
+   ]
+  },
+  {
+   "id": "ATL:00066",
+   "tipo": "tema",
+   "padre": "ATL:00003",
+   "orden": 1,
+   "titulo": {
+    "en": "Software Architecture Fundamentals",
+    "es": "Fundamentos de arquitectura"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00067",
+   "tipo": "subtema",
+   "padre": "ATL:00066",
+   "orden": 1,
+   "titulo": {
+    "en": "The Senses of \"Architecture\"",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00068",
+   "tipo": "subtema",
+   "padre": "ATL:00066",
+   "orden": 2,
+   "titulo": {
+    "en": "Stakeholders and Concerns",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 1.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00069",
+   "tipo": "subtema",
+   "padre": "ATL:00066",
+   "orden": 3,
+   "titulo": {
+    "en": "Uses of Architecture",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 1.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00070",
+   "tipo": "tema",
+   "padre": "ATL:00003",
+   "orden": 2,
+   "titulo": {
+    "en": "Software Architecture Description",
+    "es": "Descripción de la arquitectura"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00071",
+   "tipo": "subtema",
+   "padre": "ATL:00070",
+   "orden": 1,
+   "titulo": {
+    "en": "Architecture Views and Viewpoints",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00072",
+   "tipo": "subtema",
+   "padre": "ATL:00070",
+   "orden": 2,
+   "titulo": {
+    "en": "Architecture Patterns, Styles and Reference Architectures",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00073",
+   "tipo": "subtema",
+   "padre": "ATL:00070",
+   "orden": 3,
+   "titulo": {
+    "en": "Architecture Description Languages and Architecture Frameworks",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00074",
+   "tipo": "subtema",
+   "padre": "ATL:00070",
+   "orden": 4,
+   "titulo": {
+    "en": "Architecture as Significant Decisions",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 2.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00075",
+   "tipo": "tema",
+   "padre": "ATL:00003",
+   "orden": 3,
+   "titulo": {
+    "en": "Software Architecture Process",
+    "es": "Proceso de arquitectura"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00076",
+   "tipo": "subtema",
+   "padre": "ATL:00075",
+   "orden": 1,
+   "titulo": {
+    "en": "Architecture in Context",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 3.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00077",
+   "tipo": "subtema",
+   "padre": "ATL:00076",
+   "orden": 2,
+   "titulo": {
+    "en": "Relation of Architecture to Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 3.1.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00078",
+   "tipo": "subtema",
+   "padre": "ATL:00075",
+   "orden": 3,
+   "titulo": {
+    "en": "Architectural Design",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 3.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00079",
+   "tipo": "subtema",
+   "padre": "ATL:00078",
+   "orden": 4,
+   "titulo": {
+    "en": "Architecture Analysis",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 3.2.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00080",
+   "tipo": "subtema",
+   "padre": "ATL:00078",
+   "orden": 5,
+   "titulo": {
+    "en": "Architecture Synthesis",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 3.2.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00081",
+   "tipo": "subtema",
+   "padre": "ATL:00078",
+   "orden": 6,
+   "titulo": {
+    "en": "Architecture Evaluation",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 3.2.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00082",
+   "tipo": "subtema",
+   "padre": "ATL:00075",
+   "orden": 7,
+   "titulo": {
+    "en": "Architecture Practices, Methods, and Tactics",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 3.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00083",
+   "tipo": "subtema",
+   "padre": "ATL:00075",
+   "orden": 8,
+   "titulo": {
+    "en": "Architecting in the Large",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 3.4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00084",
+   "tipo": "tema",
+   "padre": "ATL:00003",
+   "orden": 4,
+   "titulo": {
+    "en": "Software Architecture Evaluation",
+    "es": "Evaluación de la arquitectura"
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 4",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00085",
+   "tipo": "subtema",
+   "padre": "ATL:00084",
+   "orden": 1,
+   "titulo": {
+    "en": "Goodness in Architecture",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 4.1",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00086",
+   "tipo": "subtema",
+   "padre": "ATL:00084",
+   "orden": 2,
+   "titulo": {
+    "en": "Reasoning about Architectures",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 4.2",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00087",
+   "tipo": "subtema",
+   "padre": "ATL:00084",
+   "orden": 3,
+   "titulo": {
+    "en": "Architecture Reviews",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 4.3",
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00088",
+   "tipo": "subtema",
+   "padre": "ATL:00084",
+   "orden": 4,
+   "titulo": {
+    "en": "Architecture Metrics",
+    "es": null
+   },
+   "mapeos": {
+    "swebok_v4a": "cap. 2, secc. 4.4",
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

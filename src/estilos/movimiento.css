@@ -1,0 +1,22 @@
+/*
+  Cambio de vista (View Transitions), con los tiempos de contribuir.cl: lo que se leía sale subiendo 6px
+  y la vista nueva entra subiendo 14px. La barra, el índice y la barra de avance llevan nombre propio, así
+  que no se mueven, y su imagen nueva es la página en vivo (el índice puede desplegarse durante el cambio).
+*/
+::view-transition-old(root) { animation: var(--dur-salida) var(--ease-out) both pagina-sale; }
+::view-transition-new(root) { animation: var(--dur-entrada) var(--ease-out) var(--retraso-entrada) both pagina-entra; }
+
+::view-transition-group(barra), ::view-transition-group(indice), ::view-transition-group(avance) { animation: none; }
+::view-transition-old(barra), ::view-transition-old(indice), ::view-transition-old(avance) { display: none; }
+::view-transition-new(barra), ::view-transition-new(indice), ::view-transition-new(avance) { animation: none; }
+
+@keyframes pagina-sale { to { opacity: 0; transform: translateY(-6px); } }
+@keyframes pagina-entra { from { opacity: 0; transform: translateY(14px); } }
+@keyframes desvanece { to { opacity: 0; } }
+@keyframes aparece { from { opacity: 0; } }
+
+/* Movimiento reducido: el cambio se sigue notando, pero solo como fundido, sin desplazamiento. */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root) { animation: 120ms var(--ease-out) both desvanece; }
+  ::view-transition-new(root) { animation: 120ms var(--ease-out) both aparece; }
+}

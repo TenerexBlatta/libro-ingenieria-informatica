@@ -1,0 +1,771 @@
+{
+ "id": "ATL:00736",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-09",
+ "resumen": "Las redes neuronales feedforward componen capas de transformaciones lineales ponderadas y activaciones no lineales diferenciables para aprender representaciones directamente de los datos. Mediante retropropagación, descenso de gradiente estocástico y regularización, arquitecturas profundas como las CNN, las RNN/LSTM y los Transformers han transformado la visión por computador, el modelado de secuencias y los grandes modelos generativos, apoyados en aceleradores como GPU y TPU.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "En la presentación de Bishop, el perceptrón de Rosenblatt es un modelo discriminante lineal de dos clases que aplica una función escalón (+1 o −1) a una combinación lineal de características fijas y actualiza sus pesos ante patrones mal clasificados; converge en un número finito de pasos si los datos son linealmente separables, pero una red de una sola capa solo puede aprender soluciones para problemas linealmente separables.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 4, secc. 4.1.7, pp. 192-194, 196"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "step function f(a)=+1 if a>=0, -1 otherwise; perceptron convergence in a finite number of steps; limitations only for single-layer networks.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Una red neuronal feedforward transforma las entradas hacia adelante a través de una o varias capas ocultas antes de producir la salida: cada unidad oculta calcula una suma ponderada de las salidas de la capa anterior y le aplica una función de activación no lineal.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.1, pp. 227-229"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.1-10.2, pp. 400-404"
+    },
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 438"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bishop p.227-229: hidden units: weighted sums passed through a differentiable, nonlinear activation function h(.)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Bishop señala que, aunque la red feedforward suele llamarse perceptrón multicapa (MLP), utiliza funciones de activación no lineales diferenciables en lugar de funciones escalón discontinuas, y que en su formulación cada combinación lineal incluye parámetros de peso y un parámetro de sesgo (bias).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, pp. 226-227, 229"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "multilayer perceptron is really a misnomer ... multiple layers of logistic regression models (with continuous nonlinearities) rather than ... discontinuous",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "La no linealidad de las funciones de activación ocultas es esencial, ya que sin ella una red neuronal con unidades ocultas colapsa en un modelo lineal equivalente de las variables de entrada.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.1, p. 229"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.1, pp. 401-402"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If the activation functions of all the hidden units are taken to be linear, ... we can always find an equivalent network without hidden units.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En teoría, una red neuronal feedforward con una sola capa oculta dotada de un número suficientemente grande de unidades puede aproximar una clase muy general de funciones.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.1, p. 230"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.2, p. 402"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Neural networks are therefore said to be universal approximators ... provided the network has a sufficiently large number of hidden units.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "A diferencia de los enfoques con características diseñadas manualmente, las redes neuronales y el aprendizaje profundo aprenden automáticamente sus representaciones o capas de características a partir de los datos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "Preámbulo, p. 3; AI-ML, tópicos 6c y 23c, pp. 9, 11"
+    },
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 436"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LeCun p.436: features are learned from data using a general-purpose learning procedure; CS2023 preamble: shift to learned representations.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según LeCun, Bengio y Hinton (2015), los métodos de aprendizaje profundo son métodos de aprendizaje de representaciones con múltiples niveles obtenidos al componer módulos simples no lineales que transforman cada nivel, desde la entrada bruta, en una representación de nivel superior ligeramente más abstracto.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "pp. 436, 438"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "representation-learning methods with multiple levels of representation, obtained by composing simple but non-linear modules",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "James et al. señalan que las redes neuronales modernas suelen tener más de una capa oculta porque, mediante una cadena de transformaciones, la red construye transformaciones complejas de las variables de entrada y facilita la tarea de descubrir una buena solución frente a una única capa oculta.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.2, pp. 402, 404"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a single hidden layer with a large number of units has the ability to approximate most functions ... discovering a solution is made easier with multiple layers",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Frente a la activación sigmoide logística empleada en redes neuronales tempranas, las redes modernas suelen preferir la unidad lineal rectificada (ReLU), definida como f(z) = max(0, z).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 438"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.1, p. 401"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the sigmoid activation function was favored in the early instances ... preferred choice in modern neural networks is the ReLU",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Para entrenar una red neuronal se minimiza una función de pérdida acorde con el problema: típicamente el error cuadrático con salida lineal en regresión, y la entropía cruzada con activación de salida softmax (cuyas salidas no negativas suman 1 y se interpretan como probabilidades de clase) en clasificación multiclase.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.2, pp. 233-236"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.1-10.2, pp. 402, 405"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "squared-error loss for a quantitative response; softmax activations (non-negative and sum to one); cross-entropy",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "La función de error de una red neuronal es no convexa respecto a sus parámetros y presenta múltiples mínimos locales, por lo que su minimización requiere algoritmos numéricos iterativos basados en el gradiente.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.2-5.2.1, pp. 234, 236-237"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.7, pp. 427-428"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The problem is nonconvex in the parameters ... local minimum and ... global minimum.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según LeCun, Bengio y Hinton (2015), en redes neuronales grandes los mínimos locales pobres rara vez suponen un problema práctico, pues la superficie de pérdida contiene un número combinatoriamente grande de puntos de silla con valores muy parecidos de la función objetivo.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "pp. 438-439"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In practice, poor local minima are rarely a problem with large networks ... combinatorially large number of saddle points",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "La retropropagación evalúa el gradiente de la función objetivo respecto a los pesos de una red multicapa propagando hacia atrás los errores o derivadas mediante la regla de la cadena, desde la salida hasta las capas anteriores.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.3-5.3.1, pp. 241-244"
+    },
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 438"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bishop 5.3.1 error backpropagation via chain rule; LeCun: chain rule of derivatives, working backwards from the output.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En el descenso de gradiente estocástico (SGD), los pesos se actualizan iterativamente en sentido opuesto al gradiente calculado sobre un único ejemplo o un pequeño subconjunto (minibatch) de ejemplos de entrenamiento, en lugar de usar todo el conjunto de datos en cada paso.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.2.4, pp. 240-241"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.7.2, p. 429"
+    },
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 437"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "sample a small fraction or minibatch ... stochastic gradient descent (SGD); Bishop: update based on one data point at a time.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Para controlar el sobreajuste en redes neuronales se emplean técnicas de regularización como la penalización cuadrática sobre los pesos (ridge o decaimiento de pesos), la parada temprana al aumentar el error en un conjunto de validación y el aumento de datos con copias transformadas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.5, 5.5.2-5.5.3, pp. 257, 259-262"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3.4, 10.7.2, pp. 411-412, 430"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "ridge regularization on the weights; early stopping can also be used; data augmentation (James 10.3.4); Bishop 5.5.2-5.5.3.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "El dropout es una técnica de regularización utilizada en redes neuronales para prevenir el sobreajuste durante el entrenamiento.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.7.3, p. 431"
+    },
+    {
+     "ref": "SRC:vaswani-2017-transformer",
+     "loc": "secc. 5.4, p. 8; secc. 6.2, p. 9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Dropout ... a relatively new and efficient form of regularization; Vaswani residual dropout as regularization.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En el mecanismo de dropout descrito por James et al., en cada paso de entrenamiento se desactiva aleatoriamente una fracción φ de unidades de una capa (poniendo sus activaciones a cero) y se reescalan los pesos de las unidades restantes por 1/(1 − φ), lo que impide que los nodos se sobreespecialicen.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.7.3, p. 431"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "randomly remove a fraction phi of the units in a layer ... weights are scaled up by a factor of 1/(1 - phi) ... prevents nodes from becoming over-specialized",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según James et al., en redes neuronales sobreparametrizadas entrenadas hasta anular el error de entrenamiento puede observarse el fenómeno de doble descenso: el error de prueba aumenta alrededor del umbral de interpolación y vuelve a descender al crecer los parámetros cuando SGD favorece soluciones interpolantes suaves en problemas con alta razón señal-ruido, sin contradecir el compromiso sesgo-varianza.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.8, pp. 432-435"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the same phenomenon can arise for deep learning ... does not contradict the bias-variance trade-off",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "James et al. señalan que el aprendizaje profundo suele ser atractivo cuando el tamaño muestral del conjunto de entrenamiento es muy grande y la interpretabilidad del modelo no es prioritaria, mientras que en conjuntos pequeños (como Hitters, con 263 observaciones y 19 variables) métodos más simples como la regresión lineal o lasso pueden rendir de forma equivalente siendo más fáciles de ajustar e interpretar.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.6, pp. 425-427"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we expect deep learning to be an attractive choice when the sample size of the training set is extremely large, and when interpretability ... is not a high priority.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Las redes neuronales convolucionales (CNN) procesan datos en arreglos (como imágenes) mediante capas de convolución (con campos receptivos locales y compartición de pesos en filtros aprendidos) alternadas con capas de submuestreo o pooling, lo que aporta invarianza aproximada a pequeñas traslaciones o desplazamientos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.5.6, pp. 267-269"
+    },
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 439"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3, pp. 407-411"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "local connections, shared weights, pooling; convolutional layers and pooling layers; pooling gives invariance to small shifts.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Las CNN profundas explotan la estructura composicional de señales como las imágenes: las primeras capas aprenden detectores locales simples (como bordes) y las capas superiores los combinan progresivamente en características compuestas más abstractas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "pp. 436, 439"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3, p. 407"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "combinations of edges form motifs, motifs assemble into parts, and parts form objects (LeCun p.439).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Los modelos preentrenados sobre grandes conjuntos de datos pueden adaptarse a tareas posteriores nuevas mediante ajuste fino (aprendizaje por transferencia).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "p. 439"
+    },
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 2.12.1-2.12.2, pp. 6-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "pre-trained models are fine-tuned with the task-specific data, known as transfer learning (Naveed p.7).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "En la presentación de James et al., las capas ocultas de una CNN preentrenada sobre corpus masivos (como ImageNet) pueden reutilizarse como características para problemas nuevos con conjuntos de entrenamiento mucho más pequeños congelando sus pesos (weight freezing) y entrenando solo las últimas capas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.3.5, p. 412"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "One can use these pretrained hidden layers for new problems with much smaller training sets (weight freezing), and just train the last few layers.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Las redes neuronales recurrentes (RNN) procesan datos secuenciales paso a paso manteniendo un vector de estado oculto que resume el historial previo y se actualiza en cada posición t a partir de la entrada actual y del estado oculto del paso anterior.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "pp. 441-442"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.5, pp. 417-418"
+    },
+    {
+     "ref": "SRC:vaswani-2017-transformer",
+     "loc": "secc. 1, p. 2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "RNN hidden state summarizing history; Vaswani: hidden states h_t as a function of h_(t-1) and the input for position t.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "En secuencias largas, las RNN simples tienen dificultad para retener señales o información temprana a lo largo del tiempo, problema que abordan las redes LSTM (Long Short-Term Memory) para aprender dependencias a largo plazo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "pp. 441-442"
+    },
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 10, secc. 10.5.1, p. 420"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "this LSTM RNN overcomes the problem of early signals being washed out by the end of the sequence.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "En la formulación de Vaswani et al., una función de atención asigna una consulta (query) y un conjunto de pares clave-valor (key-value) a una salida calculada como suma ponderada de los valores según la compatibilidad entre consulta y clave; en la atención multicabeza las consultas, claves y valores se proyectan linealmente en paralelo varias veces, distinguiéndose la autoatención dentro de una secuencia de la atención codificador-decodificador.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:vaswani-2017-transformer",
+     "loc": "secc. 3.2, pp. 3-5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Vaswani 3.2: attention maps a query and a set of key-value pairs to an output ... weighted sum of the values; multi-head; self- vs encoder-decoder attention.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Naveed et al. resumen que el mecanismo de atención en Transformers calcula mapeos de consulta, clave y valor para asignar pesos de importancia a los tokens de entrada, distinguiendo la autoatención (dentro de un mismo bloque codificador o decodificador) de la atención cruzada usada en arquitecturas codificador-decodificador.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 2.3, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Self-Attention: queries, keys, and values from the same block (encoder or decoder). Cross Attention: used in encoder-decoder architectures.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "La arquitectura Transformer prescinde de la recurrencia y las convoluciones y apila capas de autoatención multicabeza y redes feedforward por posición con conexiones residuales y normalización de capa; así reduce a O(1) las operaciones secuenciales y la longitud máxima de camino entre posiciones, frente a las O(n) operaciones secuenciales de una capa recurrente.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:vaswani-2017-transformer",
+     "loc": "secc. 1-4, pp. 2-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Transformer dispenses with recurrence and convolutions; Table 1: self-attention O(1) sequential operations and path length vs O(n) for recurrent.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Dado que la autoatención procesa todas las posiciones en paralelo sin capturar el orden secuencial por sí sola, los Transformers añaden codificaciones posicionales a las representaciones de entrada; además, la autoatención completa tiene complejidad temporal cuadrática O(n²) respecto a la longitud de secuencia n.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:vaswani-2017-transformer",
+     "loc": "secc. 3.5, 4, p. 6"
+    },
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 2.2-2.3, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the attention module in the transformer does not capture positional information ... positional encodings; Self-attention has O(n2) time complexity.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "En el currículo CS2023, el aprendizaje profundo incluye también los modelos generativos profundos (como los grandes modelos de lenguaje y las redes generativas antagónicas con entrenamiento adversarial), los autoencoders, la visualización de representaciones aprendidas y el estudio del entrenamiento mediante el núcleo tangente neuronal (neural tangent kernel).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-ML, tópicos 8b, 12c-d, 22b, 22d, 22g, pp. 9-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "CS2023 8b LLMs, 12c-d, 22b neural tangent kernel, 22d autoencoders, 22g adversarial training and generative adversarial networks.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "En los grandes modelos de lenguaje (LLM) basados en variantes del Transformer, la adaptación suele combinar un preentrenamiento autosupervisado sobre grandes corpus con fases de ajuste fino (por tareas o por instrucciones) y alineación con preferencias humanas mediante aprendizaje por refuerzo con retroalimentación humana (RLHF).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 2.9-2.12, pp. 5-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "trained in a self-supervised manner on a large corpus; fine-tuned; Alignment-tuning ... reinforcement learning with human feedback (RLHF).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "Según Naveed et al., los LLM multimodales (MLLM) amplían a los LLM estándar que solo procesan texto para percibir modalidades como imagen, vídeo o audio mediante flujos de preentrenamiento, ajuste fino con instrucciones multimodales o prompting.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 3.7, pp. 22-23"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "MLLMs ... perceive different modalities ... image, video, audio; three streams: pre-training, fine-tuning, and prompting.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a33",
+   "texto": "El currículo CS2023 incluye las GPU y las TPU dentro del hardware específico para aprendizaje automático.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cs2023-ia",
+     "loc": "AI-ML, tópico 33, p. 12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "CS2023 AI-ML tópico 33: Hardware for machine learning: GPUs / TPUs.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a34",
+   "texto": "El uso de GPU resulta fundamental para acelerar el entrenamiento de redes neuronales profundas y reducir su tiempo o costo computacional.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:lecun-2015-dl",
+     "loc": "pp. 439-440"
+    },
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 7, p. 35"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LeCun: GPUs ... allowed researchers to train networks 10 or 20 times faster; Naveed p.35: GPUs have played a crucial role in meeting the hardware requirements.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a35",
+   "texto": "Según Naveed et al., entrenar grandes modelos de lenguaje exige recursos computacionales masivos que elevan el costo económico, tienden a concentrar su desarrollo en organizaciones bien financiadas y generan preocupación ambiental por el consumo energético; además, aunque el rendimiento mejora al aumentar los recursos de cómputo, la tasa de mejora decrece gradualmente según una ley de potencia de rendimientos decrecientes cuando tanto el tamaño del modelo como el del conjunto de datos permanecen fijos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:naveed-2025-llms",
+     "loc": "secc. 7, p. 34"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-09",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Training LLMs require extensive computational resources ... environmental concerns ... power law of diminishing returns; economic and research inequality.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una red neuronal profunda se parece a una cadena de montaje en una fábrica de reconocimiento: la primera estación detecta trazos simples como bordes, la siguiente los junta en piezas y la última decide qué objeto es, ajustando los mandos de cada estación cada vez que se equivoca en el control de calidad.",
+  "donde_falla": "En una fábrica las estaciones se diseñan a mano con reglas fijas; en una red neuronal profunda, según las fuentes, las representaciones se aprenden automáticamente ajustando parámetros numéricos mediante retropropagación y descenso de gradiente estocástico, y el aprendizaje profundo puede no superar a modelos lineales simples en conjuntos de datos pequeños."
+ },
+ "para_pensar": [
+  "Si una red neuronal profunda con diez capas ocultas no tuviera ninguna función de activación no lineal entre capas, ¿por qué tendría exactamente la misma capacidad de representación que una sola capa lineal?"
+ ],
+ "mirada_critica": "Interpretación: las fuentes muestran dos énfasis complementarios al explicar el auge y el uso del aprendizaje profundo. Mientras LeCun, Bengio y Hinton destacan que la composición de múltiples capas no lineales y el uso de ReLU y GPU permiten aprender representaciones jerárquicas sin ingeniería manual de características, James et al. advierten que esa potencia depende de contar con conjuntos de datos muy grandes y conlleva poca interpretabilidad y alto costo de ajuste frente a modelos lineales en conjuntos pequeños. Quizá convenga también señalar que, entre las fuentes locales admitidas, tópicos avanzados listados en CS2023 como el núcleo tangente neuronal (neural tangent kernel), los autoencoders y las redes generativas antagónicas (GAN) quedan cubiertos solo a nivel de listado curricular y requieren fuentes adicionales.",
+ "vacios": [
+  "Los tópicos Non-core de CS2023 sobre el núcleo tangente neuronal (22b), los autoencoders como arquitectura detallada (22d) y las redes generativas antagónicas o entrenamiento adversarial clásico (22g) figuran en SRC:cs2023-ia (p. 11), pero no cuentan con desarrollo dedicado en profundidad en las fuentes secundarias leídas para esta sección (salvo el preentrenamiento por reconstrucción citado brevemente en SRC:lecun-2015-dl, p. 439, y la evaluación adversarial de LLMs en SRC:naveed-2025-llms, p. 34).",
+  "La formulación matemática detallada de la matriz hessiana, las redes de densidad mixta y las redes neuronales bayesianas en Bishop (cap. 5, secc. 5.4, 5.6 y 5.7, pp. 249-283) no se incluyó en las afirmaciones atómicas por tratarse de extensiones especializadas fuera del núcleo CS/KA de CS2023.",
+  "Las variantes recientes de generación profunda de imágenes (difusión) mencionadas en CS2023 AI-SEP tampoco se desarrollan en las fuentes admitidas de esta sección."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 5, secc. 5.6-5.7, pp. 272-283"
+  },
+  {
+   "ref": "SRC:vaswani-2017-transformer",
+   "loc": "secc. 5-6, pp. 7-10"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha creada en Fase 2 a partir de CS2023 (AI-ML parte 2), Bishop 2006, James et al. 2023, LeCun et al. 2015, Vaswani et al. 2017 y Naveed et al. 2025."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Corregidas las 9 afirmaciones parciales detectadas en autoverificacion.json (ajustando fuentes en a6 y a13, dividiendo a7/a8, a22/a23, a26/a27, a31/a32 y a33/a34, precisando a19 sin el término tabular y añadiendo en a35 la condición de modelo y datos fijos) y actualizado el localizador de Bishop en a11 y a13. Las 35 afirmaciones quedan pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Segunda corrección tras la re-verificación: retirada SRC:vaswani-2017-transformer de a34 (manteniendo SRC:lecun-2015-dl y SRC:naveed-2025-llms) y actualizado el localizador de SRC:naveed-2025-llms en a22 a secc. 2.12.1-2.12.2, pp. 6-7."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Ficha redactada por Antigravity (encargo 3, esquema de CS2023) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Verificación independiente aplicada a 35 afirmaciones."
+  }
+ ]
+}
