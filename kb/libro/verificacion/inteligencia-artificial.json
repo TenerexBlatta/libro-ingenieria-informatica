@@ -1,0 +1,1169 @@
+{
+ "capitulo": "inteligencia-artificial",
+ "bloques": {
+  "inteligencia-artificial#fundamentos#387a7f04": {
+   "veredicto": "fiel",
+   "hash": "e9c886e93a4e2528",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#fundamentos#ca24aea1": {
+   "veredicto": "fiel",
+   "hash": "a01786168740afa1",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#fundamentos#556ea0cd": {
+   "veredicto": "fiel",
+   "hash": "66b717b6e688f095",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#fundamentos#a81083e4": {
+   "veredicto": "fiel",
+   "hash": "4272de58a176a3d2",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#fundamentos#04b0f476": {
+   "veredicto": "fiel",
+   "hash": "260ab47d9852e86b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#fundamentos#2bb0e01d": {
+   "veredicto": "fiel",
+   "hash": "daefde9245a8f766",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#fundamentos#1cc4afae": {
+   "veredicto": "fiel",
+   "hash": "155b8e06fd2b98d6",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#fundamentos#a8dbddab": {
+   "veredicto": "fiel",
+   "hash": "6458b65b4365b812",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#fundamentos#e6dcb3ef": {
+   "veredicto": "fiel",
+   "hash": "88233fcc1f7d8682",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#fundamentos#1379684e": {
+   "veredicto": "parcial",
+   "hash": "fcd6672234b0a2f9",
+   "fecha": "2026-12-09",
+   "problema": "Dice que CS2023 \"reduce ligeramente los métodos simbólicos\" (la afirmación a4 solo habla de mayor énfasis en redes neuronales y de conservar lo simbólico); presenta como establecido \"un desplazamiento claro de foco\" y \"las cuestiones filosóficas siguen abiertas en la unidad\", sin respaldo en las afirmaciones (a26 solo dice que son contenido optativo)."
+  },
+  "inteligencia-artificial#fundamentos#136b9188": {
+   "veredicto": "fiel",
+   "hash": "cacf479400a37ccf",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#fundamentos#05810748": {
+   "veredicto": "fiel",
+   "hash": "0d81ec7b52f31228",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#etica-y-sociedad#4603cae1": {
+   "veredicto": "fiel",
+   "hash": "fc5fc50a0117b118",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#etica-y-sociedad#65d45498": {
+   "veredicto": "fiel",
+   "hash": "773f085550e51852",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#etica-y-sociedad#f907d3d7": {
+   "veredicto": "fiel",
+   "hash": "61774345cf0dc494",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#etica-y-sociedad#c19552d1": {
+   "veredicto": "fiel",
+   "hash": "49bf3ddbb8da1e08",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#etica-y-sociedad#6f17a540": {
+   "veredicto": "fiel",
+   "hash": "95d8edd76d2bb5e6",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#etica-y-sociedad#97e95f87": {
+   "veredicto": "fiel",
+   "hash": "f8ae76d0e854d2d5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#etica-y-sociedad#1e607a38": {
+   "veredicto": "fiel",
+   "hash": "66c5ddd39c2f5bb0",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#etica-y-sociedad#926da334": {
+   "veredicto": "fiel",
+   "hash": "b69a21a519859bb6",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#etica-y-sociedad#9f6bc131": {
+   "veredicto": "fiel",
+   "hash": "7864530f55491730",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#planificacion#cc093fda": {
+   "veredicto": "fiel",
+   "hash": "870786f6f7374f98",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#planificacion#5ebbc2e4": {
+   "veredicto": "fiel",
+   "hash": "0bf3e54f5690e88a",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#planificacion#ce59e50b": {
+   "veredicto": "fiel",
+   "hash": "6d3a5d5c7f7bd12f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#planificacion#8e9be803": {
+   "veredicto": "fiel",
+   "hash": "440526849d2c05fa",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#planificacion#99bf78d8": {
+   "veredicto": "fiel",
+   "hash": "4fb64423cfe52fa5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#planificacion#0b955b97": {
+   "veredicto": "fiel",
+   "hash": "be7cf679d955f791",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#planificacion#1db142ac": {
+   "veredicto": "fiel",
+   "hash": "e3ddeb5bb49347b1",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#robotica#e0cd2885": {
+   "veredicto": "fiel",
+   "hash": "667ef8a534aea6d6",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#robotica#02020c42": {
+   "veredicto": "fiel",
+   "hash": "02fddfa44820befc",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#robotica#98eb36ca": {
+   "veredicto": "fiel",
+   "hash": "c933c4fce07614b8",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#robotica#eed9c65d": {
+   "veredicto": "fiel",
+   "hash": "1b10fffe6dce9492",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#robotica#8f764101": {
+   "veredicto": "fiel",
+   "hash": "1918ddc88c0b0a8b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#robotica#ad0166c5": {
+   "veredicto": "fiel",
+   "hash": "be5f62cd9a90d9a8",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#robotica#8f99bdcc": {
+   "veredicto": "fiel",
+   "hash": "2b00fe5054628be4",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#fea5fdfb": {
+   "veredicto": "fiel",
+   "hash": "5d4299f82fffe712",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#4a5e78a8": {
+   "veredicto": "fiel",
+   "hash": "25b9bb751bdd461b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#3ef5a790": {
+   "veredicto": "fiel",
+   "hash": "4aa65fc335ab088f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#6c8d023f": {
+   "veredicto": "fiel",
+   "hash": "7e2496a0317e8a09",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#ee3cfa87": {
+   "veredicto": "fiel",
+   "hash": "767a89352c85e4f7",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#c0429015": {
+   "veredicto": "fiel",
+   "hash": "2f3bb57698e61797",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#e9d01d17": {
+   "veredicto": "fiel",
+   "hash": "2653b98bce5dafdc",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#9b7d0d8f": {
+   "veredicto": "fiel",
+   "hash": "7e44b0d6fe0fb6b8",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#2d74c7c9": {
+   "veredicto": "fiel",
+   "hash": "ce34e3236cae55c8",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#bd396173": {
+   "veredicto": "fiel",
+   "hash": "7cb042757f0dbcc5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#0e25435d": {
+   "veredicto": "parcial",
+   "hash": "091d03edd6b6778d",
+   "fecha": "2026-12-09",
+   "problema": "Las palabras \"sobre objetos discretos\" y \"en percepción o lenguaje natural a gran escala\" se presentan como premisas de hecho que ninguna afirmación respalda (la 3 solo habla de fórmulas bien formadas, la 4 de datos en bruto y la 5 de vectores distribuidos)."
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#dabb01dd": {
+   "veredicto": "fiel",
+   "hash": "615d8fe876aade51",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#4939a2e3": {
+   "veredicto": "fiel",
+   "hash": "0e1f9ebb838aa61c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#94146aac": {
+   "veredicto": "fiel",
+   "hash": "d18913379af6f93a",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#7b2f2848": {
+   "veredicto": "fiel",
+   "hash": "f1af896e1be4c4dc",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#0fe449a5": {
+   "veredicto": "fiel",
+   "hash": "683c247630b6cc06",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#53890d8b": {
+   "veredicto": "fiel",
+   "hash": "9404a7eebb702100",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#3c9789ee": {
+   "veredicto": "fiel",
+   "hash": "8d0b5b605555d2b8",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#ffd38ddb": {
+   "veredicto": "fiel",
+   "hash": "b71bfceb617620e2",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#2d7a998d": {
+   "veredicto": "fiel",
+   "hash": "ac6129dc9dfa7b1f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#b26bb026": {
+   "veredicto": "fiel",
+   "hash": "090294d521139a4c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#ab4cb181": {
+   "veredicto": "fiel",
+   "hash": "ffecbc8471b9cd03",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#2b09522f": {
+   "veredicto": "fiel",
+   "hash": "0346dccc75c02545",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#35e29396": {
+   "veredicto": "fiel",
+   "hash": "34af588fce061029",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#23770b37": {
+   "veredicto": "fiel",
+   "hash": "cff8fa580b5018cc",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#7455376a": {
+   "veredicto": "fiel",
+   "hash": "82488be13b3d260d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#e13792f4": {
+   "veredicto": "fiel",
+   "hash": "4bf682cff27776b7",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#2ddb4708": {
+   "veredicto": "fiel",
+   "hash": "a74dcb7d0fedf4c5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#eab16d9d": {
+   "veredicto": "fiel",
+   "hash": "2ad561c45bdf546f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#9e97231e": {
+   "veredicto": "fiel",
+   "hash": "b97bce7f0b314b7f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#2f6bee36": {
+   "veredicto": "fiel",
+   "hash": "54faa5961f0e3b4f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#619dcfbc": {
+   "veredicto": "fiel",
+   "hash": "03c1ddad09772d27",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#6a83e5de": {
+   "veredicto": "fiel",
+   "hash": "4dd9af8eaa2ca616",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#65f0402b": {
+   "veredicto": "fiel",
+   "hash": "2a15681771641ea7",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#0e25586b": {
+   "veredicto": "fiel",
+   "hash": "82794f9b41152d95",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#1eca7020": {
+   "veredicto": "fiel",
+   "hash": "3ebc4284437f7ab9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#6df01672": {
+   "veredicto": "fiel",
+   "hash": "d1e19511d2883ea5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#b10fc5e3": {
+   "veredicto": "fiel",
+   "hash": "90f404880abd4e88",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#122b4437": {
+   "veredicto": "parcial",
+   "hash": "0a4b110454596216",
+   "fecha": "2026-12-09",
+   "problema": "\"según la literatura citada por Browne et al., no hay un algoritmo único mejor para todo dominio\" atribuye a la fuente una conclusion que ninguna afirmacion contiene; ademas \"las dos fuentes tecnicas de apoyo\" se presenta como premisa no respaldada."
+  },
+  "inteligencia-artificial#busqueda#2c645e54": {
+   "veredicto": "fiel",
+   "hash": "622cc35671fdbb9e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#bd92e56e": {
+   "veredicto": "fiel",
+   "hash": "9e6c734339b3fe08",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-logico#d1166065": {
+   "veredicto": "fiel",
+   "hash": "abab164506193b34",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-logico#8c7ba6b2": {
+   "veredicto": "fiel",
+   "hash": "b3c5b47201a5e55b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-logico#551ca874": {
+   "veredicto": "fiel",
+   "hash": "473380dda64cfdc2",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-logico#cb4a71ad": {
+   "veredicto": "fiel",
+   "hash": "324171a3befe7c16",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-logico#68b3bcdd": {
+   "veredicto": "fiel",
+   "hash": "d13ca1711382ef64",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-logico#0520a596": {
+   "veredicto": "fiel",
+   "hash": "2af1ee3d3cb12f5c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-logico#b1f32440": {
+   "veredicto": "fiel",
+   "hash": "35239f35ac36c1ed",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-logico#9ac7a912": {
+   "veredicto": "fiel",
+   "hash": "83224c0efbd607ac",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-logico#a2bd0c13": {
+   "veredicto": "fiel",
+   "hash": "09374df5dd62a202",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-logico#260baefe": {
+   "veredicto": "parcial",
+   "hash": "cbab23571a74d3f6",
+   "fecha": "2026-12-09",
+   "problema": "\"las unidades siguientes sobre razonamiento probabilistico y planificacion\" presenta como hecho una estructura del curriculo que ninguna afirmacion respalda."
+  },
+  "inteligencia-artificial#razonamiento-logico#728d2837": {
+   "veredicto": "fiel",
+   "hash": "c32ad4c8474579f1",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-logico#f3337828": {
+   "veredicto": "fiel",
+   "hash": "d555bafb9e09926f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#agentes#292afce2": {
+   "veredicto": "fiel",
+   "hash": "fb43adacb8ebe00b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#agentes#3414fb7a": {
+   "veredicto": "fiel",
+   "hash": "5fb7acd6bda44447",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#agentes#37a39ed8": {
+   "veredicto": "fiel",
+   "hash": "d21fd5ab9f0995f0",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#agentes#6cb31514": {
+   "veredicto": "fiel",
+   "hash": "2f0688d5f96f7035",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#agentes#33e65348": {
+   "veredicto": "fiel",
+   "hash": "9938cb70bb0cd28e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#agentes#7ab42d2c": {
+   "veredicto": "fiel",
+   "hash": "34fb951661661a6e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#agentes#208fb19f": {
+   "veredicto": "fiel",
+   "hash": "32bdc34ad9cf7f79",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#agentes#ccac25c1": {
+   "veredicto": "fiel",
+   "hash": "2f66ac79be801c29",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#agentes#2af5c5eb": {
+   "veredicto": "fiel",
+   "hash": "aa664c4ce7531635",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#vision-por-computador#eb30def5": {
+   "veredicto": "fiel",
+   "hash": "2b320be524f19f07",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#vision-por-computador#271df2db": {
+   "veredicto": "fiel",
+   "hash": "73aece188f6a288d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#vision-por-computador#2fa4c50a": {
+   "veredicto": "fiel",
+   "hash": "353dbbf463ef7518",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#vision-por-computador#bd1e8e80": {
+   "veredicto": "fiel",
+   "hash": "0492bf2c38b429c5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#vision-por-computador#b2d7bba5": {
+   "veredicto": "fiel",
+   "hash": "6580ebc514170f01",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#vision-por-computador#b1eee47b": {
+   "veredicto": "fiel",
+   "hash": "891924a4d96b4830",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#vision-por-computador#e1c7e74f": {
+   "veredicto": "fiel",
+   "hash": "8177d4c0317baebb",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#vision-por-computador#57c3cf6b": {
+   "veredicto": "fiel",
+   "hash": "e1b011e2115b61e6",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#vision-por-computador#018b7b52": {
+   "veredicto": "parcial",
+   "hash": "7daabcf8acb25145",
+   "fecha": "2026-12-09",
+   "problema": "\"la bibliografia complementaria de nivel A disponible en este capitulo se concentra sobre todo en las CNN\" es una premisa factica sin respaldo, y \"conviven en la unidad\" K-means (ejemplo de Bishop) y CNN atribuye a la unidad CS2023 enfoques que las afirmaciones no sitúan en ella."
+  },
+  "inteligencia-artificial#vision-por-computador#a15776cb": {
+   "veredicto": "parcial",
+   "hash": "9671e84f00f48ffc",
+   "fecha": "2026-12-09",
+   "problema": "En \"Donde falla\", \"aumento de datos con deformaciones naturales\" anade \"naturales\", que a15 no dice (solo deformar o distorsionar imagenes)."
+  },
+  "inteligencia-artificial#vision-por-computador#5a837ca9": {
+   "veredicto": "parcial",
+   "hash": "8fd2b20f0bf0a51f",
+   "fecha": "2026-12-09",
+   "problema": "\"ignoraria la forma de los objetos\" reformula a6 (ignora la proximidad espacial entre pixeles) como otra cosa, y \"campos receptivos locales\" y \"dividiéramos en mitades\" no estan en las afirmaciones."
+  },
+  "inteligencia-artificial#aprendizaje-automatico#51f6d482": {
+   "veredicto": "fiel",
+   "hash": "bbc9edeaef68bec0",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#4e2697dd": {
+   "veredicto": "fiel",
+   "hash": "52ee1fbec36fceec",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#9eb75233": {
+   "veredicto": "fiel",
+   "hash": "45f7b1c7c5005b47",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#f0dfa33e": {
+   "veredicto": "fiel",
+   "hash": "aa02040ce6add825",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#1ccd3d1d": {
+   "veredicto": "fiel",
+   "hash": "341044976af55fcd",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#f3cafefc": {
+   "veredicto": "fiel",
+   "hash": "42c4adeafd18c2fe",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#f643fa9e": {
+   "veredicto": "fiel",
+   "hash": "174a8bf83c5eaff9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#2f195f5d": {
+   "veredicto": "fiel",
+   "hash": "599848133b55234b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#ed8482a8": {
+   "veredicto": "fiel",
+   "hash": "1ae8b93dc0d140b5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#3fe4c3d8": {
+   "veredicto": "fiel",
+   "hash": "e542fbf5673ae8de",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#bb7a9431": {
+   "veredicto": "fiel",
+   "hash": "119d91606d93ccf4",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#e2751413": {
+   "veredicto": "fiel",
+   "hash": "851d72d822c2482b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#5dd1e6d3": {
+   "veredicto": "fiel",
+   "hash": "8ee9333509c76d5f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#8392932a": {
+   "veredicto": "fiel",
+   "hash": "5684e11608add7f9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#56cfed38": {
+   "veredicto": "fiel",
+   "hash": "e84983e99c610085",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#73a95f72": {
+   "veredicto": "fiel",
+   "hash": "53c526ee42418fa5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#18d3d17e": {
+   "veredicto": "fiel",
+   "hash": "25a721c8ce5d6ef5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#98341ca4": {
+   "veredicto": "fiel",
+   "hash": "4f82e5d7b579c298",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#3ce223d7": {
+   "veredicto": "fiel",
+   "hash": "7bebeebfc726a768",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#c0d3cb39": {
+   "veredicto": "fiel",
+   "hash": "75b773c95cf68587",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#a1190ff9": {
+   "veredicto": "fiel",
+   "hash": "2546901081c0099c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#5f9bcfec": {
+   "veredicto": "fiel",
+   "hash": "2381460a2b5dce9d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#b89ec341": {
+   "veredicto": "fiel",
+   "hash": "847fddd7c4f1e0e0",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#d64009fc": {
+   "veredicto": "fiel",
+   "hash": "76db4cd27eeb6c60",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#397c4ccb": {
+   "veredicto": "fiel",
+   "hash": "91f5bde46c7ee954",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#c7657e8e": {
+   "veredicto": "fiel",
+   "hash": "4e48a40a602b37fb",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#0f318f20": {
+   "veredicto": "parcial",
+   "hash": "ddd764cb83790ec6",
+   "fecha": "2026-12-09",
+   "problema": "Atribuye a LeCun, Bengio y Hinton que la composición de capas no lineales \"con ReLU y GPU\" permite descubrir representaciones \"jerárquicas\"; su afirmación (a7) solo habla de niveles múltiples de representación, y ReLU (a9) y GPU (a34) provienen de otras afirmaciones sin esa atribución."
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#749fd3f4": {
+   "veredicto": "fiel",
+   "hash": "b8e3567f381c5172",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#77c9ea01": {
+   "veredicto": "fiel",
+   "hash": "72e9bfa009065e33",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#fundamentos#7e2878c3": {
+   "veredicto": "fiel",
+   "hash": "16253ae48c693974",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#9432aa11": {
+   "veredicto": "parcial",
+   "hash": "ae9a0bfe2ae8a98d",
+   "fecha": "2026-12-09",
+   "problema": "Atribuye a Browne et al. ('según Browne et al., minimax con profundización iterativa funciona relativamente bien...') lo que la afirmación presenta como el argumento de Ramanujan et al. que Browne et al. recogen."
+  },
+  "inteligencia-artificial#representacion-del-conocimiento#8656d0fa": {
+   "veredicto": "fiel",
+   "hash": "70cc1ac37f1e7217",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#445b958d": {
+   "veredicto": "fiel",
+   "hash": "fe407e33a8dd8ae4",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#7b85c202": {
+   "veredicto": "parcial",
+   "hash": "5613a8197c56139e",
+   "fecha": "2026-12-09",
+   "problema": "'Domingos insiste en que ... el éxito suele depender más de la ingeniería de características, el volumen de datos y los conjuntos de modelos' no está en las afirmaciones (Domingos solo señala que las cotas PAC son conservadoras); tampoco 'a costa de menor interpretabilidad' del aprendizaje profundo."
+  },
+  "inteligencia-artificial#aprendizaje-automatico#55dd1116": {
+   "veredicto": "parcial",
+   "hash": "4df560952bdf5961",
+   "fecha": "2026-12-09",
+   "problema": "En 'Dónde falla', 'sobre características numéricas dentro de un espacio de hipótesis fijado' añade hechos sobre el algoritmo supervisado que ninguna afirmación respalda."
+  },
+  "inteligencia-artificial#aprendizaje-automatico#f643cda6": {
+   "veredicto": "fiel",
+   "hash": "9826fdb6d6da80bd",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#f0041fe5": {
+   "veredicto": "parcial",
+   "hash": "4a475ad81cc326d5",
+   "fecha": "2026-12-09",
+   "problema": "'ese potencial suele requerir conjuntos de datos muy grandes' convierte el 'suele ser atractivo cuando' de James et al. en un requisito."
+  },
+  "inteligencia-artificial#etica-y-sociedad#039347d5": {
+   "veredicto": "fiel",
+   "hash": "dd5f155fcb52d719",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#etica-y-sociedad#9f956972": {
+   "veredicto": "parcial",
+   "hash": "3e94a7de254ebc3d",
+   "fecha": "2026-12-09",
+   "problema": "'no ... resuelven la opacidad interna' no está respaldado (a23 solo dice que siguen siendo susceptibles a respuestas dañinas ante sondeo adversarial) y 'desde el inicio' no figura en la recomendación de CS2023 (integrar junto a métodos y teoría); además presenta ambas cosas como hecho ('cabe notar')."
+  },
+  "inteligencia-artificial#etica-y-sociedad#d4a40a85": {
+   "veredicto": "parcial",
+   "hash": "423e5893cc2fcacb",
+   "fecha": "2026-12-09",
+   "problema": "En 'Dónde falla', 'los modelos más complejos tienen un funcionamiento interno opaco' y 'son vulnerables a ... prompts adversariales' generalizan sin los matices 'suelen' ni la restricción a los LLM que traen las afirmaciones."
+  },
+  "inteligencia-artificial#etica-y-sociedad#2a0a272e": {
+   "veredicto": "fiel",
+   "hash": "4dae8262eedc50ff",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-logico#0f657608": {
+   "veredicto": "fiel",
+   "hash": "f294c6deedb981e4",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#4ced2d61": {
+   "veredicto": "fiel",
+   "hash": "4690a27cf372d480",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#4b42b34b": {
+   "veredicto": "fiel",
+   "hash": "e9ad72aabf4d8b7b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#8c9fbc8e": {
+   "veredicto": "fiel",
+   "hash": "2054963581b29b27",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#44749289": {
+   "veredicto": "parcial",
+   "hash": "0c0d768566a5bcda",
+   "fecha": "2026-12-09",
+   "problema": "'si una red de Markov tiene cliques muy grandes, el coste de la inferencia exacta crece de forma exponencial' omite que la afirmación lo limita al árbol de unión con variables discretas."
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#25beb71e": {
+   "veredicto": "fiel",
+   "hash": "68b7c1ec7a34d1f1",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#planificacion#abe195ea": {
+   "veredicto": "fiel",
+   "hash": "c881ada2f6c8274b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#planificacion#9d1c6746": {
+   "veredicto": "fiel",
+   "hash": "73860421b26f7328",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#planificacion#a827c5c7": {
+   "veredicto": "fiel",
+   "hash": "d014da0248a9bf63",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#planificacion#2ab91617": {
+   "veredicto": "parcial",
+   "hash": "f7495b05b965abe5",
+   "fecha": "2026-12-09",
+   "problema": "'suponiendo que cada acción cambia el mundo exactamente según sus listas de adición y borrado' es un supuesto sobre STRIPS que ninguna afirmación enuncia."
+  },
+  "inteligencia-artificial#agentes#c1ed6df5": {
+   "veredicto": "fiel",
+   "hash": "0c3d3d42391c2795",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#agentes#7f4f16e8": {
+   "veredicto": "fiel",
+   "hash": "fbb064f364857148",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#agentes#a699204c": {
+   "veredicto": "fiel",
+   "hash": "59bd600adcf6740e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#agentes#82e53bb5": {
+   "veredicto": "fiel",
+   "hash": "acc8e7bb592b7715",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#1ae02cbc": {
+   "veredicto": "fiel",
+   "hash": "94a02a4590e1bb14",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#e8d2e3d9": {
+   "veredicto": "fiel",
+   "hash": "9a8fe4282a43c835",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#3d982118": {
+   "veredicto": "parcial",
+   "hash": "e9f00afcdb9faf9f",
+   "fecha": "2026-12-09",
+   "problema": "'gramáticas formales' y 'bolsa de palabras' tratadas como 'símbolos atómicos' no está respaldado (solo los N-gramas, a6) y 'muestra un desplazamiento claro' presenta la inferencia como lo que las fuentes muestran."
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#7f956b89": {
+   "veredicto": "parcial",
+   "hash": "d412588f2666352b",
+   "fecha": "2026-12-09",
+   "problema": "'un embedding, según James et al., tiene decenas o centenares de dimensiones' añade un dato numérico ausente de las afirmaciones y se lo atribuye a James et al."
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#6db98e80": {
+   "veredicto": "fiel",
+   "hash": "45f2e2107ee0fb55",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#robotica#71eb9e05": {
+   "veredicto": "fiel",
+   "hash": "3f3f8c3824867084",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#robotica#7a0a91ed": {
+   "veredicto": "parcial",
+   "hash": "7a4b789fe690df8e",
+   "fecha": "2026-12-09",
+   "problema": "'STRIPS en el SRI en 1971' añade una fecha que ninguna afirmación contiene."
+  },
+  "inteligencia-artificial#robotica#4bd6dfe4": {
+   "veredicto": "fiel",
+   "hash": "5fdf0b2523fa2a1d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#robotica#6d3d7b76": {
+   "veredicto": "fiel",
+   "hash": "0341eceb31e7223e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#vision-por-computador#d2480478": {
+   "veredicto": "fiel",
+   "hash": "ffdaf570b506591e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#vision-por-computador#29b6f989": {
+   "veredicto": "fiel",
+   "hash": "7848c174df07f4e7",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#vision-por-computador#29ac693b": {
+   "veredicto": "fiel",
+   "hash": "80f8945829877d44",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#a2584758": {
+   "veredicto": "parcial",
+   "hash": "acd7e282e305f431",
+   "fecha": "2026-12-09",
+   "problema": "La frase «según el argumento de Ramanujan et al. que recogen Browne et al., minimax con profundización iterativa funciona relativamente bien ... mientras que MCTS es aplicable cuando el árbol es no trivial y no existe una heurística fiable» atribuye a Ramanujan et al. también la parte sobre MCTS, que según la afirmación ATL:00733#a25 es de Browne et al."
+  },
+  "inteligencia-artificial#aprendizaje-automatico#846a39d1": {
+   "veredicto": "parcial",
+   "hash": "f4851b85e708c9da",
+   "fecha": "2026-12-09",
+   "problema": "«Bishop y James et al. fundamentan la disciplina en la teoría estadística, la descomposición sesgo-varianza y los modelos probabilísticos o de margen» atribuye a esos autores un énfasis que ninguna afirmación les asigna, y «salto de tablas de Q-learning» añade el carácter tabular, que no figura en las afirmaciones."
+  },
+  "inteligencia-artificial#aprendizaje-automatico#8bdcd6f8": {
+   "veredicto": "parcial",
+   "hash": "118c73f256168732",
+   "fecha": "2026-12-09",
+   "problema": "En «Dónde falla», «supuestos estadísticos o sesgos inductivos» añade «estadísticos» y «sesgos inductivos», que las afirmaciones no dicen (a8 habla de conocimiento o supuestos previos); además «fallará tanto en los apuntes como en el examen» implica que un sesgo alto da mal rendimiento en entrenamiento, algo que a9/a10 no afirman."
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#94823494": {
+   "veredicto": "parcial",
+   "hash": "ff43615642580bff",
+   "fecha": "2026-12-09",
+   "problema": "«LeCun, Bengio y Hinton destacan que ... permite descubrir representaciones jerárquicas sin diseño manual de características»: la ausencia de diseño manual figura en ATL:00736#a6 (sin autor), no en la afirmación a7 de LeCun et al., así que se atribuye a ellos algo que no se les asigna."
+  },
+  "inteligencia-artificial#etica-y-sociedad#960a1e4a": {
+   "veredicto": "parcial",
+   "hash": "574b26d5cf32eb56",
+   "fecha": "2026-12-09",
+   "problema": "«(Naveed et al. 2025 y Chang et al. 2024)» añade años que no están en las afirmaciones, y «se concentra casi por completo en grandes modelos de lenguaje» es una afirmación sobre el conjunto de esas fuentes que las afirmaciones no respaldan."
+  },
+  "inteligencia-artificial#etica-y-sociedad#43f977de": {
+   "veredicto": "fiel",
+   "hash": "0260e6fbb72edde2",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#razonamiento-probabilistico#c75cc0b7": {
+   "veredicto": "fiel",
+   "hash": "97d00f3986782af3",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#planificacion#24a13a7a": {
+   "veredicto": "fiel",
+   "hash": "0a86cf06c00e928e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#00e1b80c": {
+   "veredicto": "fiel",
+   "hash": "b7fb658f8f6088a6",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#procesamiento-del-lenguaje-natural#e066021b": {
+   "veredicto": "fiel",
+   "hash": "9f068aea9a61a52c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#robotica#338bf8b3": {
+   "veredicto": "fiel",
+   "hash": "12aabde4f3493c8f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#busqueda#a0b1f687": {
+   "veredicto": "fiel",
+   "hash": "cc5704b455e42ef3",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#56990ae9": {
+   "veredicto": "parcial",
+   "hash": "6a004f2290afb33a",
+   "fecha": "2026-12-09",
+   "problema": "\"los métodos modernos tienden a unificar paradigmas clásicos\" y \"el contraste entre fuentes revela\" se presentan como hechos establecidos, y ninguna afirmación dice que se unifiquen paradigmas (ATL:00735#a33 solo describe que el DRL combina redes profundas con RL); además atribuye solo a Domingos lo que ATL:00735#a30 atribuye a Bishop y Domingos."
+  },
+  "inteligencia-artificial#aprendizaje-automatico#43e60484": {
+   "veredicto": "fiel",
+   "hash": "738dd4f69e99df90",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#redes-neuronales-y-aprendizaje-profundo#2d6ff1b2": {
+   "veredicto": "fiel",
+   "hash": "aee6fc5504895668",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#etica-y-sociedad#160f05b5": {
+   "veredicto": "fiel",
+   "hash": "51447ad8eac25fdc",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#aprendizaje-automatico#5132ed00": {
+   "veredicto": "fiel",
+   "hash": "bbcef331f38eb398",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "inteligencia-artificial#etica-y-sociedad#46758fa8": {
+   "veredicto": "parcial",
+   "hash": "2cb48957ae7a773d",
+   "fecha": "2026-12-09",
+   "problema": "\"un marco amplio para todo tipo de aplicaciones\" generaliza lo que dicen las afirmaciones (a2 y a7 hablan de \"ámbitos diversos\" y de ejemplos concretos), y \"las fuentes complementarias disponibles en este corpus (Naveed et al. y Chang et al.)\" omite que las afirmaciones también citan a Domingos, cuya fuente no se centra en los grandes modelos de lenguaje."
+  },
+  "inteligencia-artificial#etica-y-sociedad#9866f544": {
+   "veredicto": "fiel",
+   "hash": "af15814d56a07a98",
+   "fecha": "2026-12-09",
+   "problema": null
+  }
+ }
+}

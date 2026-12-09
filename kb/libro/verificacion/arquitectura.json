@@ -1,0 +1,113 @@
+{
+ "capitulo": "arquitectura",
+ "bloques": {
+  "arquitectura#que-es#26a70dba": {
+   "veredicto": "fiel",
+   "hash": "47177e889e9433b4",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#que-es#c6abe595": {
+   "veredicto": "fiel",
+   "hash": "cbf4fb21661c5062",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#que-es#eba280ee": {
+   "veredicto": "fiel",
+   "hash": "b935817e861cf082",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#que-es#7321b0ad": {
+   "veredicto": "fiel",
+   "hash": "6f15110ac6287ef3",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#que-es#867f44ca": {
+   "veredicto": "fiel",
+   "hash": "af3e66a0220ff991",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#que-es#4b598303": {
+   "veredicto": "fiel",
+   "hash": "ee46b4f38735fc52",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#preocupaciones-y-usos#02dc6253": {
+   "veredicto": "fiel",
+   "hash": "f8bf0ef74e1bdcde",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#preocupaciones-y-usos#f27134bd": {
+   "veredicto": "fiel",
+   "hash": "9ab8047cbe4c16c9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#preocupaciones-y-usos#c0056765": {
+   "veredicto": "fiel",
+   "hash": "ef5cdfb2834df56b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#preocupaciones-y-usos#127dec80": {
+   "veredicto": "fiel",
+   "hash": "4ec243392221d401",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#como-se-describe#98576ed8": {
+   "veredicto": "fiel",
+   "hash": "96353fbe947a3eca",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#como-se-describe#a013570b": {
+   "veredicto": "fiel",
+   "hash": "7b23a4e559ff8c09",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#como-se-describe#4f0156a6": {
+   "veredicto": "fiel",
+   "hash": "2df38d726cd5e63d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#como-se-describe#794e9c22": {
+   "veredicto": "fiel",
+   "hash": "8160054cff60326a",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#como-se-describe#a281d096": {
+   "veredicto": "fiel",
+   "hash": "442d8584805e6e5b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#arquitectura-y-diseno#92a164bc": {
+   "veredicto": "fiel",
+   "hash": "4679f281d580760c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#arquitectura-y-diseno#e170b470": {
+   "veredicto": "fiel",
+   "hash": "821ac7d048550ced",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "arquitectura#arquitectura-y-diseno#7b1f23f6": {
+   "veredicto": "fiel",
+   "hash": "a5cdda5354965052",
+   "fecha": "2026-12-09",
+   "problema": null
+  }
+ }
+}

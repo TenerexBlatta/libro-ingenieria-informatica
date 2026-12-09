@@ -1,0 +1,113 @@
+{
+ "capitulo": "pruebas",
+ "bloques": {
+  "pruebas#que-es-probar#dd49c933": {
+   "veredicto": "fiel",
+   "hash": "b080fb3df7edc7e1",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#que-es-probar#d8bca874": {
+   "veredicto": "fiel",
+   "hash": "7ba1189a674e15fe",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#que-es-probar#0c9ec20c": {
+   "veredicto": "fiel",
+   "hash": "b20424f2a3876bff",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#que-es-probar#edcbce35": {
+   "veredicto": "fiel",
+   "hash": "137d34000e1aeef9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#que-es-probar#ee44a127": {
+   "veredicto": "fiel",
+   "hash": "ed09ae35800dd951",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#lo-que-no-demuestra#91e16519": {
+   "veredicto": "fiel",
+   "hash": "b4c0d181e79e2b89",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#lo-que-no-demuestra#6d4f85bf": {
+   "veredicto": "fiel",
+   "hash": "39e4e281850eb7c6",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#lo-que-no-demuestra#792e3337": {
+   "veredicto": "fiel",
+   "hash": "a406cf2e355c3615",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#lo-que-no-demuestra#765dba35": {
+   "veredicto": "fiel",
+   "hash": "421c40f0d3d9f689",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#lo-que-no-demuestra#325561f4": {
+   "veredicto": "fiel",
+   "hash": "c375b750cc580efc",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#lo-que-no-demuestra#1803e01a": {
+   "veredicto": "fiel",
+   "hash": "09df6e7b5faf4e2b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#lo-que-no-demuestra#4f7d0f48": {
+   "veredicto": "fiel",
+   "hash": "12269b89070ed8a9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#el-oraculo#52677d51": {
+   "veredicto": "fiel",
+   "hash": "ce4fd9ad07a5b7ce",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#el-oraculo#5198a682": {
+   "veredicto": "fiel",
+   "hash": "cae06e3dca723956",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#el-oraculo#8ca265d5": {
+   "veredicto": "fiel",
+   "hash": "186da7a3f28e2541",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#criterios-y-cobertura#9977a085": {
+   "veredicto": "fiel",
+   "hash": "fbef7ee26f52e195",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#criterios-y-cobertura#4e10061c": {
+   "veredicto": "fiel",
+   "hash": "cba9fcb2dab934af",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "pruebas#criterios-y-cobertura#ff3d8c05": {
+   "veredicto": "fiel",
+   "hash": "fa402f7679723a02",
+   "fecha": "2026-12-09",
+   "problema": null
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "capitulo": "requisitos",
+ "bloques": {
+  "requisitos#que-son#f45c4854": {
+   "veredicto": "fiel",
+   "hash": "f5ec4e774bc93d51",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#que-son#ff176d13": {
+   "veredicto": "fiel",
+   "hash": "2f19cb1f614251f5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#que-son#c0f980ea": {
+   "veredicto": "fiel",
+   "hash": "cb46ff810a5a9b2c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#que-son#b7596ba3": {
+   "veredicto": "fiel",
+   "hash": "de9c60187c16c086",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#que-son#e684a489": {
+   "veredicto": "fiel",
+   "hash": "e72c2462046e3b35",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#que-son#f5a52935": {
+   "veredicto": "fiel",
+   "hash": "dbb210f1a4554641",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#por-que-es-dificil#91638e83": {
+   "veredicto": "fiel",
+   "hash": "cc231abccc4c12ad",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#por-que-es-dificil#e4dcf0ed": {
+   "veredicto": "fiel",
+   "hash": "a8a1463eda7e78b9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#por-que-es-dificil#f7478d14": {
+   "veredicto": "fiel",
+   "hash": "99ada00e45e034c9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#por-que-es-dificil#50268db6": {
+   "veredicto": "fiel",
+   "hash": "d2d453a46f9584d2",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#a-lo-largo-del-ciclo#30bb5c6e": {
+   "veredicto": "fiel",
+   "hash": "d770733eca74ddc3",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#a-lo-largo-del-ciclo#498a08e7": {
+   "veredicto": "fiel",
+   "hash": "1a9ba32e0d47c191",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#a-lo-largo-del-ciclo#86d703d2": {
+   "veredicto": "fiel",
+   "hash": "307cbb8d28df123d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#a-lo-largo-del-ciclo#c0c514e1": {
+   "veredicto": "fiel",
+   "hash": "f1b3791622d1506c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#a-lo-largo-del-ciclo#ae0fe964": {
+   "veredicto": "fiel",
+   "hash": "b2be93b93f6b1dba",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#debates-abiertos#73f85bf1": {
+   "veredicto": "fiel",
+   "hash": "c05db57356adfd2d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#debates-abiertos#e9ea044f": {
+   "veredicto": "fiel",
+   "hash": "0a0b78f759607067",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "requisitos#debates-abiertos#42a9d209": {
+   "veredicto": "fiel",
+   "hash": "9f4954cc6fd4e3be",
+   "fecha": "2026-12-09",
+   "problema": null
+  }
+ }
+}

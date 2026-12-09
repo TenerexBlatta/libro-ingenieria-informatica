@@ -1,0 +1,1571 @@
+{
+ "capitulo": "fundamentos-matematicos",
+ "bloques": {
+  "fundamentos-matematicos#por-que-logica#9ce306c3": {
+   "veredicto": "parcial",
+   "hash": "35de63494e0e3804",
+   "fecha": "2026-12-09",
+   "problema": "«existe para ayudar a comprender esa lógica» convierte en razón de ser del área lo que la afirmación solo describe («ayuda a comprender esa lógica»), y la atribución «Según el SWEBOK» no figura en el texto de la afirmación."
+  },
+  "fundamentos-matematicos#por-que-logica#93384ff4": {
+   "veredicto": "parcial",
+   "hash": "45cc7de2c07dae52",
+   "fecha": "2026-12-09",
+   "problema": "«se parecen poco a la aritmética del colegio» añade una comparación con la aritmética escolar y exagera lo que dice la afirmación, que solo indica que el área se centra más en la lógica y el razonamiento que en la aritmética."
+  },
+  "fundamentos-matematicos#por-que-logica#df31fad1": {
+   "veredicto": "parcial",
+   "hash": "ccb684aa371d6cdb",
+   "fecha": "2026-12-09",
+   "problema": "«Lo que se aprende aquí son técnicas» omite el calificativo «básicas» de la afirmación («técnicas básicas») y presenta esas técnicas como todo lo que se aprende."
+  },
+  "fundamentos-matematicos#por-que-logica#8aaa6e22": {
+   "veredicto": "fiel",
+   "hash": "cfd4e8571a8e2683",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#por-que-logica#c56b415f": {
+   "veredicto": "parcial",
+   "hash": "014bfc951b8fc737",
+   "fecha": "2026-12-09",
+   "problema": "La pregunta da por hecho, sin apoyo en ninguna afirmación, que «una persona no» necesita una lógica sin ambigüedad."
+  },
+  "fundamentos-matematicos#logica-basica#cfd3c07c": {
+   "veredicto": "fiel",
+   "hash": "8e45196430740397",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#380f1771": {
+   "veredicto": "fiel",
+   "hash": "32dc913fe8d38336",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#bc7fc552": {
+   "veredicto": "parcial",
+   "hash": "70b22baaa99c63f9",
+   "fecha": "2026-12-09",
+   "problema": "«Para estudiarlas se usa la tabla de verdad» añade un uso o finalidad que la afirmación no dice; esta solo indica que una tabla de verdad muestra las relaciones entre valores de verdad."
+  },
+  "fundamentos-matematicos#logica-basica#6d0db32d": {
+   "veredicto": "fiel",
+   "hash": "97748a4a68313051",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#e356fa9d": {
+   "veredicto": "fiel",
+   "hash": "30890506ed14a21c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#2719fea1": {
+   "veredicto": "fiel",
+   "hash": "38cdd3e9bc10fb3c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#f34dd466": {
+   "veredicto": "parcial",
+   "hash": "611c5beaf7673268",
+   "fecha": "2026-12-09",
+   "problema": "«Las equivalencias más comunes tienen nombre propio» cambia «Entre las equivalencias comunes están» por un superlativo, añade el dato de que tienen nombre propio y presenta como cerrada una lista que la afirmación deja abierta."
+  },
+  "fundamentos-matematicos#logica-basica#260afe78": {
+   "veredicto": "fiel",
+   "hash": "c370104d44e19c3b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#17946728": {
+   "veredicto": "fiel",
+   "hash": "dd7ec82b823eba90",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#bfae457b": {
+   "veredicto": "fiel",
+   "hash": "2cadae41da1645a4",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#9a72cc58": {
+   "veredicto": "fiel",
+   "hash": "705b2149278ce5f7",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#b3f99dd1": {
+   "veredicto": "fiel",
+   "hash": "afada9fc68b1a904",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#bbc5c1fb": {
+   "veredicto": "fiel",
+   "hash": "c0f820c199479d92",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#cbc2d8dc": {
+   "veredicto": "infiel",
+   "hash": "761b439c7df949ac",
+   "fecha": "2026-12-09",
+   "problema": "«El SWEBOK da un ejemplo de lo fácil que es equivocarse con las variables ligadas» y la fórmula ∃x (Gato(x) ∧ ∀x Negro(x)) se atribuyen a una fuente sin que ninguna afirmación lo recoja, y tanto eso como «Es el mismo error que ocultar sin querer una variable» se presentan como hechos y no como inferencia del autor."
+  },
+  "fundamentos-matematicos#logica-basica#d9b85c9a": {
+   "veredicto": "parcial",
+   "hash": "d3308bb74b5df6fd",
+   "fecha": "2026-12-09",
+   "problema": "Una transición no puede contener hechos, y «tomados de un survey de 2001 sobre la lógica en la informática» afirma el tipo de fuente y su fecha."
+  },
+  "fundamentos-matematicos#logica-basica#8a633f09": {
+   "veredicto": "fiel",
+   "hash": "193a2e6e986aab99",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#ee88b7d0": {
+   "veredicto": "parcial",
+   "hash": "e1ef488774ff1905",
+   "fecha": "2026-12-09",
+   "problema": "«las bases de datos: la lógica de primer orden está en su núcleo» generaliza al omitir el calificativo de la afirmación, que habla de «los sistemas de bases de datos modernos»."
+  },
+  "fundamentos-matematicos#logica-basica#b93c8c83": {
+   "veredicto": "fiel",
+   "hash": "d1041feb56844ae5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#8a6968c1": {
+   "veredicto": "fiel",
+   "hash": "6667ee702154d625",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#51e1fae4": {
+   "veredicto": "fiel",
+   "hash": "a36120b937ff9dfd",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#7e53c0cb": {
+   "veredicto": "parcial",
+   "hash": "830b51be7775b933",
+   "fecha": "2026-12-09",
+   "problema": "En «Dónde falla», «una proposición tiene un único valor de verdad», puesto frente a un interruptor «que cambia con el tiempo», atribuye a las proposiciones una invariancia temporal que ninguna afirmación establece (a1 y a2 solo dicen verdadero o falso y no ambas cosas) y que choca con la LTL de a17, donde las proposiciones atómicas se combinan con conectivos temporales."
+  },
+  "fundamentos-matematicos#logica-basica#259cb032": {
+   "veredicto": "fiel",
+   "hash": "cbbe64f245f2a4ef",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#por-que-logica#18d90707": {
+   "veredicto": "fiel",
+   "hash": "b670d63180e7fe0f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#por-que-logica#d3958433": {
+   "veredicto": "fiel",
+   "hash": "2741112b445fc60b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#por-que-logica#9d03fb1c": {
+   "veredicto": "fiel",
+   "hash": "56b6684b11408060",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#por-que-logica#8a63fbf2": {
+   "veredicto": "fiel",
+   "hash": "5c41493dbe636097",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#f37ee163": {
+   "veredicto": "fiel",
+   "hash": "a59b2f00ae945777",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#5fef2966": {
+   "veredicto": "fiel",
+   "hash": "a9f64521bfbf095e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#415d60ac": {
+   "veredicto": "fiel",
+   "hash": "9099acffdeccf440",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#177c3933": {
+   "veredicto": "fiel",
+   "hash": "d98621d6192afafc",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#55bf6fd5": {
+   "veredicto": "fiel",
+   "hash": "5dd461b5f1aa8e9f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#548af42f": {
+   "veredicto": "fiel",
+   "hash": "47aca916eba0148b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#17f2a2c9": {
+   "veredicto": "fiel",
+   "hash": "b329cea4f42494ae",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#ab98d7b8": {
+   "veredicto": "fiel",
+   "hash": "4c3b66bde1dce73e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#f614a926": {
+   "veredicto": "fiel",
+   "hash": "328f76f8f9d8d692",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#d7848c35": {
+   "veredicto": "fiel",
+   "hash": "5b69e833e2a9dcea",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#2de23643": {
+   "veredicto": "fiel",
+   "hash": "3ba3e67acc1741a8",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#8eb93fda": {
+   "veredicto": "fiel",
+   "hash": "286bb3b0ccfff173",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#bee9651f": {
+   "veredicto": "fiel",
+   "hash": "8ee514d6e4f26207",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#fd33c13f": {
+   "veredicto": "fiel",
+   "hash": "1ad5dc6bab0f0889",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#78dfeaf8": {
+   "veredicto": "fiel",
+   "hash": "b4994a10e77508b1",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#b141fc47": {
+   "veredicto": "fiel",
+   "hash": "6a6ea9000d65766b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#c3d8836e": {
+   "veredicto": "fiel",
+   "hash": "8eb1ae71af74537a",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#93ba480a": {
+   "veredicto": "fiel",
+   "hash": "f41cff7ce14c5c30",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#0c7cdd3f": {
+   "veredicto": "fiel",
+   "hash": "7b2cfb8148740790",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#a7549e1a": {
+   "veredicto": "parcial",
+   "hash": "55f4d21dd1ebd31e",
+   "fecha": "2026-12-09",
+   "problema": "En el \"Dónde falla\", \"La inducción establece la verdad de una secuencia infinita de proposiciones\" generaliza a toda inducción lo que ATL:00669#a22 enmarca como \"En la presentación del SWEBOK\", y suprime ese calificador."
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#332456e2": {
+   "veredicto": "fiel",
+   "hash": "9d43d7027dd6892a",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#fe440911": {
+   "veredicto": "fiel",
+   "hash": "33f4e69a1cc777fb",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#cfbfa217": {
+   "veredicto": "fiel",
+   "hash": "05ea1fec4eb316f4",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#f4d3c0e3": {
+   "veredicto": "fiel",
+   "hash": "83f3713bd53c5cf1",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#d5654c4e": {
+   "veredicto": "fiel",
+   "hash": "b27317cbe44521d3",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#8238891e": {
+   "veredicto": "fiel",
+   "hash": "775685dde088282b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#648acfb9": {
+   "veredicto": "fiel",
+   "hash": "c3e8a312cd539a61",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#b05e06bb": {
+   "veredicto": "parcial",
+   "hash": "af967f609678b05f",
+   "fecha": "2026-12-09",
+   "problema": "La frase «Conviene recordar que su artículo es un texto de opinión que recibió réplicas» presenta como hecho establecido, fuera de la inferencia rotulada, un dato histórico que ninguna afirmación respalda (que el artículo recibió réplicas y su género), y además atribuye las afirmaciones a1-a13 a «el SWEBOK», un origen que ninguna afirmación nombra."
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#85ff0e08": {
+   "veredicto": "fiel",
+   "hash": "63080c5bb7e463b5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#33427af7": {
+   "veredicto": "fiel",
+   "hash": "e5c8a4928f287131",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#6f01316f": {
+   "veredicto": "fiel",
+   "hash": "9a1a6a3593d49a8d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#acda96ac": {
+   "veredicto": "fiel",
+   "hash": "2633ea1f27f97f15",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#deb4a12a": {
+   "veredicto": "fiel",
+   "hash": "60861c5b03d988c0",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#03c91440": {
+   "veredicto": "fiel",
+   "hash": "8cab57c70ca01f20",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#4ca71d9b": {
+   "veredicto": "fiel",
+   "hash": "712e7a0aefe1fe72",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#2da45b67": {
+   "veredicto": "fiel",
+   "hash": "74b17ce57e2ddf39",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#6bfef6fe": {
+   "veredicto": "fiel",
+   "hash": "e77c610f2ead1416",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#4bac04f4": {
+   "veredicto": "fiel",
+   "hash": "aa04baa7dff80722",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#bddee135": {
+   "veredicto": "fiel",
+   "hash": "653e1ac9e2c302f9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#0b2c536c": {
+   "veredicto": "fiel",
+   "hash": "7153729a7d49c7f9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#ee0681dc": {
+   "veredicto": "fiel",
+   "hash": "b2facc751a3119e0",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#a819b072": {
+   "veredicto": "fiel",
+   "hash": "fc3d6afca3dfec92",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#9db3e3d4": {
+   "veredicto": "fiel",
+   "hash": "60a7da8823aa29a8",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#c5f1a797": {
+   "veredicto": "fiel",
+   "hash": "f6c161f7d8e1df1b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#36d3e5c6": {
+   "veredicto": "fiel",
+   "hash": "2c85aa5b6104c998",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#a4d8f334": {
+   "veredicto": "fiel",
+   "hash": "e0775bb2e01076d8",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#6457c2bf": {
+   "veredicto": "fiel",
+   "hash": "3111d7831b41bc20",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#d6b635d6": {
+   "veredicto": "fiel",
+   "hash": "c3f16b143369a250",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#8a2b5131": {
+   "veredicto": "fiel",
+   "hash": "550d7591ec31dc65",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#a080304f": {
+   "veredicto": "fiel",
+   "hash": "9eda3c6dfa338ac9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#4fb756c8": {
+   "veredicto": "fiel",
+   "hash": "a727ed36f2bd79f9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#bb958b34": {
+   "veredicto": "fiel",
+   "hash": "3133babd4c6f8588",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#7eae03db": {
+   "veredicto": "fiel",
+   "hash": "f601e0c139c80765",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#2326ef46": {
+   "veredicto": "parcial",
+   "hash": "d729ae5df7209d43",
+   "fecha": "2026-12-09",
+   "problema": "La subordinada «donde muchas operaciones no están definidas para todas sus entradas» afirma como hecho establecido, sin matiz y sin respaldo en ninguna afirmación, algo sobre la programación; el «parece» solo matiza la utilidad de la distinción, no esa premisa."
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#fb2af91c": {
+   "veredicto": "fiel",
+   "hash": "214295b951887078",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#558f0d23": {
+   "veredicto": "fiel",
+   "hash": "010d99bf5c733af3",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#b14aac93": {
+   "veredicto": "fiel",
+   "hash": "2890d07e1773da4b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#aca39dcd": {
+   "veredicto": "fiel",
+   "hash": "f519cb0af8a8aed6",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#4cfea77e": {
+   "veredicto": "fiel",
+   "hash": "55284a932390e489",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#a1f49d57": {
+   "veredicto": "fiel",
+   "hash": "33c797532bcd4755",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#logica-basica#47d01be7": {
+   "veredicto": "fiel",
+   "hash": "4e156c2b29665841",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#1c17fafe": {
+   "veredicto": "fiel",
+   "hash": "435a920d8aa2251f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#b91d118a": {
+   "veredicto": "fiel",
+   "hash": "36e40ff76a8c1098",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#7ac9de5c": {
+   "veredicto": "fiel",
+   "hash": "2d09a55bdc92dad0",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#4065fd65": {
+   "veredicto": "fiel",
+   "hash": "990b3ff00ddf9c9d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#d85bece9": {
+   "veredicto": "fiel",
+   "hash": "55c3845ab1c62035",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#tecnicas-de-demostracion#ae395b53": {
+   "veredicto": "fiel",
+   "hash": "e0ed97ab2248d14d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#0a0a30e0": {
+   "veredicto": "fiel",
+   "hash": "f99d9e0b8e2b8ac8",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#ed627abf": {
+   "veredicto": "fiel",
+   "hash": "8808322b58a166e0",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#370bbc1c": {
+   "veredicto": "fiel",
+   "hash": "d22141330045af47",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#dc0cbb07": {
+   "veredicto": "fiel",
+   "hash": "4ea34d56cfb91227",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#8db25f4c": {
+   "veredicto": "fiel",
+   "hash": "6c10fd6c58e9dde9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#d8a36021": {
+   "veredicto": "fiel",
+   "hash": "7666e1d3f46f7812",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#ad47f774": {
+   "veredicto": "fiel",
+   "hash": "48122919673748df",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#6276ed2a": {
+   "veredicto": "fiel",
+   "hash": "653186b01556eb1c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#8a69b66a": {
+   "veredicto": "fiel",
+   "hash": "98b1919adaa632b5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#f90eecb3": {
+   "veredicto": "fiel",
+   "hash": "e0f0dc8d114e5553",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#fb0fc177": {
+   "veredicto": "fiel",
+   "hash": "ee79f1af196f86fd",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#1dbda78e": {
+   "veredicto": "fiel",
+   "hash": "033957f0d3ff92f5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#8672a610": {
+   "veredicto": "fiel",
+   "hash": "652ff7b5d2d03921",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#dbd0c9ee": {
+   "veredicto": "fiel",
+   "hash": "2a9ee825a345ca3b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#bec65342": {
+   "veredicto": "fiel",
+   "hash": "6687f4cc95808a55",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#f2108b3f": {
+   "veredicto": "fiel",
+   "hash": "305bed1ff4e6745e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#27816b8b": {
+   "veredicto": "fiel",
+   "hash": "aa4121d4c01944e3",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#40b85a3f": {
+   "veredicto": "fiel",
+   "hash": "530c3208483c8472",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#aaf34f47": {
+   "veredicto": "fiel",
+   "hash": "a137c9778fdb635c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#3f043cba": {
+   "veredicto": "fiel",
+   "hash": "c817b95773f8985e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#a8057c0f": {
+   "veredicto": "fiel",
+   "hash": "98ed60020f7ae620",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#1cdde5d5": {
+   "veredicto": "fiel",
+   "hash": "30e452b0f1bc0e6f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#021605c2": {
+   "veredicto": "fiel",
+   "hash": "b85137e9d812cc2d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#dafd5ca1": {
+   "veredicto": "fiel",
+   "hash": "b5901c59d672e02f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#8deb586c": {
+   "veredicto": "fiel",
+   "hash": "14973def57bb344e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#b1cf2e5b": {
+   "veredicto": "parcial",
+   "hash": "a6b3b0b68a7f251a",
+   "fecha": "2026-12-09",
+   "problema": "«el SWEBOK habla de caminos y circuitos donde Gallier habla de cadenas y ciclos» atribuye al SWEBOK la definición de camino y circuito, que ATL:00678#a17 da sin atribuir a ningún autor, y presenta circuito y ciclo como equivalentes cuando a17 (circuito: camino con u = v) y a18 (ciclo: cadena cerrada sin aristas repetidas) los definen de forma distinta."
+  },
+  "fundamentos-matematicos#grafos-y-arboles#4be9d11a": {
+   "veredicto": "parcial",
+   "hash": "08633024601851f1",
+   "fecha": "2026-12-09",
+   "problema": "«en un árbol, cada nodo tiene un solo padre» generaliza en exceso: ATL:00678#a27 dice que la raíz no tiene padre, y a26 limita la restricción a «cada nodo hijo»."
+  },
+  "fundamentos-matematicos#grafos-y-arboles#80bdc3a6": {
+   "veredicto": "fiel",
+   "hash": "03a30c8ee3680294",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#e6a106b1": {
+   "veredicto": "fiel",
+   "hash": "eeddcbe521d7a7fb",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#grafos-y-arboles#41104561": {
+   "veredicto": "parcial",
+   "hash": "11a96a00d8481b1f",
+   "fecha": "2026-12-09",
+   "problema": "La frase \"en un grafo solo importa qué está conectado con qué, salvo que se le añadan pesos\" es una afirmación nueva sobre el tema que ninguna afirmación sostiene y que generaliza de más, porque según ATL:00678#a5 (y a3) en un grafo dirigido también importa el orden de los extremos de cada arista, no solo qué está conectado con qué."
+  },
+  "fundamentos-matematicos#grafos-y-arboles#32c20959": {
+   "veredicto": "fiel",
+   "hash": "d96d7e828655324d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#223a1764": {
+   "veredicto": "fiel",
+   "hash": "a8e484f2a13a79ea",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#d7a5f238": {
+   "veredicto": "fiel",
+   "hash": "5e8022ad1e256afd",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#915a52ad": {
+   "veredicto": "fiel",
+   "hash": "006610e506aa78e1",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#63efbfd5": {
+   "veredicto": "fiel",
+   "hash": "cf0f5681d88ba386",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#a3bd9ee6": {
+   "veredicto": "fiel",
+   "hash": "2f2b8da60b35f64d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#34b5c058": {
+   "veredicto": "fiel",
+   "hash": "e97c38ccce8d5722",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#82c2943f": {
+   "veredicto": "fiel",
+   "hash": "2a751f491b1a8a0f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#98456946": {
+   "veredicto": "fiel",
+   "hash": "5abe0eabea838d05",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#2df03dca": {
+   "veredicto": "fiel",
+   "hash": "2260cd471a49082f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#e8e57fc4": {
+   "veredicto": "fiel",
+   "hash": "e5c4f497d1dc5d0f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#9d6997ef": {
+   "veredicto": "fiel",
+   "hash": "dcbac90c346eb925",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#738de7c3": {
+   "veredicto": "fiel",
+   "hash": "55e5ca5107950885",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#9977ce25": {
+   "veredicto": "fiel",
+   "hash": "6daca07836cfe61a",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#maquinas-de-estados#9038ddae": {
+   "veredicto": "fiel",
+   "hash": "66ce33733d4ca02e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conjuntos-relaciones-funciones#61f26274": {
+   "veredicto": "fiel",
+   "hash": "11d2dbdede3600ed",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#445bd510": {
+   "veredicto": "fiel",
+   "hash": "c724653c2f1ca033",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#ea745d10": {
+   "veredicto": "fiel",
+   "hash": "e6ed01dfafc96b05",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#afaa629c": {
+   "veredicto": "fiel",
+   "hash": "68dbfefebd7394e6",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#2744d8a3": {
+   "veredicto": "fiel",
+   "hash": "5ff335bdb6c43e7b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#05e3b402": {
+   "veredicto": "fiel",
+   "hash": "db2478876be24834",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#e2ba322e": {
+   "veredicto": "fiel",
+   "hash": "7bf4652b3eb4639c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#11c7e33a": {
+   "veredicto": "fiel",
+   "hash": "9e3f94942f53ad54",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#35fee1e1": {
+   "veredicto": "fiel",
+   "hash": "9ccf6043dccf8c77",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#5156999b": {
+   "veredicto": "fiel",
+   "hash": "3a246c81316816a9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#ee43d386": {
+   "veredicto": "fiel",
+   "hash": "c713267fbd593b04",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#1f2db85a": {
+   "veredicto": "fiel",
+   "hash": "55d38fab9923a281",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#06645f6d": {
+   "veredicto": "fiel",
+   "hash": "db9f712b3d456a18",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#52628cd7": {
+   "veredicto": "parcial",
+   "hash": "4f64737d8117f4b3",
+   "fecha": "2026-12-09",
+   "problema": "La premisa «el SWEBOK da definiciones breves y sin demostración» se presenta como hecho y ninguna afirmación la respalda; además «lo que otros textos llaman función de masa de probabilidad» y «la densidad de las variables continuas» introducen hechos externos a las afirmaciones."
+  },
+  "fundamentos-matematicos#probabilidad-discreta#b3d0db2c": {
+   "veredicto": "parcial",
+   "hash": "68b74304f0c279e5",
+   "fecha": "2026-12-09",
+   "problema": "«Una tirada concreta casi nunca cae en el punto de equilibrio» es una generalización sobre el tema que ninguna afirmación respalda (las afirmaciones solo dicen que 3,5 no está entre los valores 1 a 6 del dado, de modo que nunca ocurre, no «casi nunca»)."
+  },
+  "fundamentos-matematicos#gramaticas#ec966d67": {
+   "veredicto": "fiel",
+   "hash": "11b440865cb8cdac",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#e9490b99": {
+   "veredicto": "fiel",
+   "hash": "e51a3a583c879a35",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#d1b9b37d": {
+   "veredicto": "fiel",
+   "hash": "24373a7ae2bedcdb",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#97cd3929": {
+   "veredicto": "fiel",
+   "hash": "75d6f1ffe23b4840",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#e2d3a20a": {
+   "veredicto": "fiel",
+   "hash": "ba14568aa7fa0f56",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#5ffffa53": {
+   "veredicto": "fiel",
+   "hash": "c5fef795ac3bb0b9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#c354120e": {
+   "veredicto": "fiel",
+   "hash": "7d9f121d9dbc8f58",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#1c6963f9": {
+   "veredicto": "fiel",
+   "hash": "b97dd0de5fe81a28",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#8a3af3f7": {
+   "veredicto": "fiel",
+   "hash": "cfa7119e387bf6a0",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#5b1876a4": {
+   "veredicto": "fiel",
+   "hash": "79761b70fd32cc81",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#eef345c8": {
+   "veredicto": "fiel",
+   "hash": "f74390733cb52ee2",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#b29dec8d": {
+   "veredicto": "parcial",
+   "hash": "a9b9afa24b0101dc",
+   "fecha": "2026-12-09",
+   "problema": "Presenta como hechos premisas que ningun claim respalda: \"en la copia leida de ese artículo (con un OCR ruidoso)\" y \"no se encuentran los nombres Tipo 0 a Tipo 3\"; los claims solo dicen que Chomsky (1956) define tres tipos de lenguaje."
+  },
+  "fundamentos-matematicos#gramaticas#27bee079": {
+   "veredicto": "fiel",
+   "hash": "976c68ce7af3b3b5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#e44603b6": {
+   "veredicto": "fiel",
+   "hash": "945c2c99979e08b0",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conteo#bc463c49": {
+   "veredicto": "fiel",
+   "hash": "fab9e186eea6bec1",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conteo#a2e84a3d": {
+   "veredicto": "fiel",
+   "hash": "9c6833d266893f65",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conteo#a064106d": {
+   "veredicto": "fiel",
+   "hash": "9af5b410ae769a14",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conteo#7acdc24c": {
+   "veredicto": "fiel",
+   "hash": "f40e99d5cc2c6c84",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conteo#92d37094": {
+   "veredicto": "fiel",
+   "hash": "8bfa33f9406456ea",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conteo#8b120c30": {
+   "veredicto": "fiel",
+   "hash": "4d954cf4f17f8301",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conteo#06fd78d7": {
+   "veredicto": "fiel",
+   "hash": "8d89a0e448e389a2",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conteo#b2935fce": {
+   "veredicto": "fiel",
+   "hash": "9375e4c7699be1d3",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conteo#6f00008c": {
+   "veredicto": "fiel",
+   "hash": "cf713956d3f17c47",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#conteo#67a157fc": {
+   "veredicto": "fiel",
+   "hash": "9277d13122a53cd3",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#cae0730a": {
+   "veredicto": "parcial",
+   "hash": "2f1db05a86e080aa",
+   "fecha": "2026-12-09",
+   "problema": "Dice que el SWEBOK llama función de distribución (densidad) de probabilidad \"a la descripción de los valores de una variable aleatoria discreta\", pero el claim ATL:00690#a8 la define para \"una variable aleatoria\" sin restringirla a discreta; la restricción es un añadido presentado como lo que dice el SWEBOK."
+  },
+  "fundamentos-matematicos#probabilidad-discreta#5132b58f": {
+   "veredicto": "fiel",
+   "hash": "2ad3bc96280900dc",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#c9a29caf": {
+   "veredicto": "fiel",
+   "hash": "3511a94b63219ae8",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#bdc5a59f": {
+   "veredicto": "fiel",
+   "hash": "2829d2504a471b86",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#50fd809b": {
+   "veredicto": "fiel",
+   "hash": "cdb842d98bf99e83",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#ab08c73b": {
+   "veredicto": "fiel",
+   "hash": "1e2cdd29ba27ede5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#ac4d5ebb": {
+   "veredicto": "fiel",
+   "hash": "3638a06bd5d6eac8",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#340c3b30": {
+   "veredicto": "fiel",
+   "hash": "4e2fb6b99ef06288",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#00fe8b49": {
+   "veredicto": "fiel",
+   "hash": "816b85877bb1ffed",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#b0fb2277": {
+   "veredicto": "fiel",
+   "hash": "1995904349570c92",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#56142f52": {
+   "veredicto": "fiel",
+   "hash": "d74740b27caa8b2e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#a794f11e": {
+   "veredicto": "fiel",
+   "hash": "49ac9a303b31d228",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#4e4cdceb": {
+   "veredicto": "fiel",
+   "hash": "ec382cbd2db6e53b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#4f2a0995": {
+   "veredicto": "fiel",
+   "hash": "1e3339a3aa37b8e0",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#d0c52a63": {
+   "veredicto": "fiel",
+   "hash": "4c78154e8f2edf4b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#1bca51e3": {
+   "veredicto": "fiel",
+   "hash": "25df41805f747583",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#calculo#c354d29a": {
+   "veredicto": "fiel",
+   "hash": "994e140966285867",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#gramaticas#15c9a85a": {
+   "veredicto": "fiel",
+   "hash": "52eea96b8fc1563c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#probabilidad-discreta#ccb947a7": {
+   "veredicto": "fiel",
+   "hash": "c5cac64d835cda67",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#b36e018b": {
+   "veredicto": "fiel",
+   "hash": "7b5518516907d869",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#64542086": {
+   "veredicto": "fiel",
+   "hash": "26c9e5e1bae458fb",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#51441298": {
+   "veredicto": "fiel",
+   "hash": "62bf4e44791e5a7e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#14a04ac9": {
+   "veredicto": "fiel",
+   "hash": "ac42e993b69b30e1",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#6933fb6d": {
+   "veredicto": "fiel",
+   "hash": "52482eef28135051",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#74516e23": {
+   "veredicto": "fiel",
+   "hash": "6e9fa08ef7ee6705",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#57026af9": {
+   "veredicto": "fiel",
+   "hash": "ef6c6e5e1318250f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#afe5ba71": {
+   "veredicto": "fiel",
+   "hash": "17dd8a21277d2dbe",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#bf2947b9": {
+   "veredicto": "fiel",
+   "hash": "b700513bd94326d8",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#a1a2ed07": {
+   "veredicto": "fiel",
+   "hash": "b3cb0fccac5f45d9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#41479380": {
+   "veredicto": "fiel",
+   "hash": "5b67e48f604f05bd",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#d32b9221": {
+   "veredicto": "fiel",
+   "hash": "4f361899648aa988",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#66c61e46": {
+   "veredicto": "parcial",
+   "hash": "97f7a88482683e9e",
+   "fecha": "2026-12-09",
+   "problema": "\"el SWEBOK y Gerbessiotis tratan la identidad de la multiplicación como opcional en un anillo\": solo el SWEBOK (a25, a21) lo dice; ninguna afirmación dice que Gerbessiotis trate la identidad como opcional (a30 solo habla de un cuerpo como anillo con identidad)."
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#424796ba": {
+   "veredicto": "fiel",
+   "hash": "69f2c0a6cbe22e2f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#avances-recientes#646082fa": {
+   "veredicto": "fiel",
+   "hash": "92560a1da8387440",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#avances-recientes#40e5524b": {
+   "veredicto": "fiel",
+   "hash": "8f26983264b612db",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#avances-recientes#9a77d4e4": {
+   "veredicto": "fiel",
+   "hash": "f8e337876340861d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#avances-recientes#db6954a3": {
+   "veredicto": "fiel",
+   "hash": "108d1fd0db1aad48",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#avances-recientes#f623430c": {
+   "veredicto": "fiel",
+   "hash": "d52b607ed9545912",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#avances-recientes#4b9bd1d4": {
+   "veredicto": "fiel",
+   "hash": "b59a702562469e9c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#avances-recientes#49a18c01": {
+   "veredicto": "fiel",
+   "hash": "5d9b1b3e1388f10b",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#avances-recientes#3ddc5156": {
+   "veredicto": "fiel",
+   "hash": "3f153954e92bc764",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#avances-recientes#648d13d2": {
+   "veredicto": "fiel",
+   "hash": "0a6c905f22ee64c9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#07ff9082": {
+   "veredicto": "fiel",
+   "hash": "6196ab1831b5b37e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#eaa0d072": {
+   "veredicto": "fiel",
+   "hash": "3bd1f814d2f26f13",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#e466fbd2": {
+   "veredicto": "fiel",
+   "hash": "6ddf7184318ba7bf",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#ad991649": {
+   "veredicto": "fiel",
+   "hash": "3ba8a0eb9b0aa3d4",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#6b50ae7a": {
+   "veredicto": "fiel",
+   "hash": "53c4e834a3a5e288",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#7b391f6e": {
+   "veredicto": "fiel",
+   "hash": "3e5c78b93169790f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#581f55b7": {
+   "veredicto": "fiel",
+   "hash": "7cb99f6f5fe63c78",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#faa32a8e": {
+   "veredicto": "fiel",
+   "hash": "d0b1eb06e2850b11",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#9f1d957b": {
+   "veredicto": "fiel",
+   "hash": "0f0091eca025e60c",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#36dd47a9": {
+   "veredicto": "fiel",
+   "hash": "ff49da493d7fb358",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#101ca2b0": {
+   "veredicto": "fiel",
+   "hash": "2b1bf5a93972b18a",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#7fed3e58": {
+   "veredicto": "fiel",
+   "hash": "04e9427b565353a1",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#d3c84cdb": {
+   "veredicto": "fiel",
+   "hash": "cf8a50d1b2589ea9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#0322e692": {
+   "veredicto": "fiel",
+   "hash": "92b115ab5db7c718",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#8c602a3d": {
+   "veredicto": "fiel",
+   "hash": "19343ea3e0958aef",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#e666724c": {
+   "veredicto": "fiel",
+   "hash": "0281bfa2710484e3",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#a9ce9ffe": {
+   "veredicto": "fiel",
+   "hash": "bbce4e636061096a",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#24f32a10": {
+   "veredicto": "fiel",
+   "hash": "92994a6e6d18e2ef",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#f25dd75b": {
+   "veredicto": "fiel",
+   "hash": "a26fea81d97f7206",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#c8f3b03f": {
+   "veredicto": "parcial",
+   "hash": "7ecada62aff43737",
+   "fecha": "2026-12-09",
+   "problema": "«en su sección 4.4» no aparece en ninguna afirmación (a18 solo dice «su sección sobre factorización prima y máximo común divisor»); el número de sección es un dato añadido."
+  },
+  "fundamentos-matematicos#teoria-de-numeros#152c9635": {
+   "veredicto": "fiel",
+   "hash": "14d797df52878adc",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#0b73c5b9": {
+   "veredicto": "fiel",
+   "hash": "48a785e165fa9bb3",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#precision-numerica#328ca149": {
+   "veredicto": "fiel",
+   "hash": "b57f354cb48fcb15",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#precision-numerica#802ea401": {
+   "veredicto": "fiel",
+   "hash": "1559bdc3f661aebf",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#precision-numerica#d2810f2b": {
+   "veredicto": "fiel",
+   "hash": "bba58025287e4d95",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#precision-numerica#c58f8e24": {
+   "veredicto": "fiel",
+   "hash": "1d53986abb51f6ed",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#precision-numerica#c439274d": {
+   "veredicto": "fiel",
+   "hash": "cf5cb3cad20b7e0f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#precision-numerica#1118b69a": {
+   "veredicto": "fiel",
+   "hash": "639e698ede337035",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#precision-numerica#8470ad86": {
+   "veredicto": "fiel",
+   "hash": "6f8ff4c7acde9834",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#precision-numerica#50222128": {
+   "veredicto": "fiel",
+   "hash": "5b3a230b0dfd2657",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#precision-numerica#c89343de": {
+   "veredicto": "fiel",
+   "hash": "3bfdb751ceb649d9",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#precision-numerica#7002310b": {
+   "veredicto": "fiel",
+   "hash": "4f7e43f10a5c0562",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#precision-numerica#34abc11d": {
+   "veredicto": "fiel",
+   "hash": "f9e9866803980c2d",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#f3069670": {
+   "veredicto": "parcial",
+   "hash": "24756074a67ca284",
+   "fecha": "2026-12-09",
+   "problema": "«las tres fuentes no usan exactamente el mismo concepto de anillo» se presenta como hecho y ninguna afirmación respalda una diferencia de definición entre tres fuentes (Gallier no tiene afirmación sobre anillos y Gerbessiotis solo define cuerpo); solo SWEBOK y Grinberg se contrastan en las afirmaciones."
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#7dd27342": {
+   "veredicto": "fiel",
+   "hash": "97b54e09c0a378fe",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#teoria-de-numeros#4cdface6": {
+   "veredicto": "fiel",
+   "hash": "352aa2b59b5ac4c6",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "fundamentos-matematicos#estructuras-algebraicas#921e6d34": {
+   "veredicto": "fiel",
+   "hash": "6d1254fe9cd97d6c",
+   "fecha": "2026-12-09",
+   "problema": null
+  }
+ }
+}

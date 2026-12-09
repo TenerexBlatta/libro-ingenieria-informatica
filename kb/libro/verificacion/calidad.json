@@ -1,0 +1,83 @@
+{
+ "capitulo": "calidad",
+ "bloques": {
+  "calidad#que-es#a3ded157": {
+   "veredicto": "fiel",
+   "hash": "9104753ce8e37ef3",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "calidad#que-es#93b42830": {
+   "veredicto": "fiel",
+   "hash": "67e22095471cda45",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "calidad#que-es#7eff2bb8": {
+   "veredicto": "fiel",
+   "hash": "31eceec061124aef",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "calidad#que-es#9e8e7278": {
+   "veredicto": "fiel",
+   "hash": "8bcbe669788f2032",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "calidad#que-es#89d4d222": {
+   "veredicto": "fiel",
+   "hash": "fce666bc7bc1f560",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "calidad#que-es#5bfde6de": {
+   "veredicto": "fiel",
+   "hash": "99190d4e5511a555",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "calidad#modelos#8718ca62": {
+   "veredicto": "fiel",
+   "hash": "eab192f389b57f7e",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "calidad#modelos#d01cbb21": {
+   "veredicto": "fiel",
+   "hash": "2dbe73567d591b1f",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "calidad#modelos#e3f49de3": {
+   "veredicto": "fiel",
+   "hash": "88e9895bd0d104e5",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "calidad#modelos#f50c2cd8": {
+   "veredicto": "fiel",
+   "hash": "427581b1be48ec25",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "calidad#medicion#80534294": {
+   "veredicto": "fiel",
+   "hash": "66c95a221ea18b55",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "calidad#medicion#cfa7678c": {
+   "veredicto": "fiel",
+   "hash": "bfc35bbc8f06d19a",
+   "fecha": "2026-12-09",
+   "problema": null
+  },
+  "calidad#medicion#bcb18601": {
+   "veredicto": "fiel",
+   "hash": "f7d8605620943e73",
+   "fecha": "2026-12-09",
+   "problema": null
+  }
+ }
+}
