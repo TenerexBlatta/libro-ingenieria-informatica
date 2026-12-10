@@ -1,0 +1,146 @@
+[
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "f is increasing at x0 if there is (a,b) containing x0 with f(x)<f(x0) for x<x0 and f(x)>f(x0) for x>x0; increasing on I.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If f'(x0)>0, f is increasing at x0. If f'(x0)<0, decreasing. If f'(x0)=0, the test is inconclusive.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "x0 is a local minimum point if there is an open interval (a,b) around x0 with f(x)>=f(x0)... critical points where f'(x0)=0.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If x0 is a local maximum or minimum point of a (differentiable) function f, then x0 is a critical point, i.e., f'(x0) = 0.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Suppose x0 is a critical point. If f'(x) changes sign from negative to positive at x0, then x0 is a (strict) local minimum point.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Suppose f'(x0)=0. If f''(x0)>0, x0 is a (strict) local minimum; if f''(x0)<0, maximum; if f''(x0)=0, inconclusive.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If there is (a,b) about x0 such that f(x)>l(x) for x in (a,b) other than x0, f is concave upward; graph lies locally above.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If f''(x0)>0, f is concave upward at x0; if f''(x0)<0, concave downward; if f''(x0)=0, upward, downward, or neither.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If x0 is an inflection point, f''(x0)=0. If f''(x0)=0 and f'''(x0)!=0, then x0 is an inflection point for f.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If M is a real number with f(x)<=M for all x in I and f(x0)=M for some x0, M is the maximum value.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "two conditions together are sufficient to ensure f has maximum and minimum on I: f is continuous on I and I is closed.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Make a list x1,...,xn consisting of critical points of f on (a,b) and endpoints a and b. Compute f(x1),...,f(xn).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Let f be continuous on [a,b] and differentiable on (a,b), with f(a)=f(b)=0. Then there is x0 in (a,b) with f'(x0)=0.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "f'(x0)=[f(b)-f(a)]/(b-a) for some x0 in (a,b)... secant line parallel to tangent line... average velocity equals instantaneous velocity.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Assume A<=f'(x)<=B on (a,b). Then A<=[f(x2)-f(x1)]/[x2-x1]<=B... If f'(x)=0 on (a,b), f is constant on [a,b].",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "X is convex if it contains all of its segments... f is convex if it lies below its chords... epigraph is convex.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "g is a subgradient of f at x if f(x)-f(y)<=g^T(x-y)... if f is convex and differentiable at x then nabla f(x) in df(x).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-extremos-concavidad-y-teorema-del-valor-medio#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If x is a local minimum of convex f then x is a global minimum... iff 0 in df(x)... nabla f(x*)^T(x*-y)<=0.",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

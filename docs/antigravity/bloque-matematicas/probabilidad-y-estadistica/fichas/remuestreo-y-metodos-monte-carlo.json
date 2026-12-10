@@ -1,0 +1,362 @@
+{
+ "id": "ATL:PROB-remuestreo-y-metodos-monte-carlo",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-10",
+ "resumen": "El remuestreo reutiliza repetidamente los datos observados mediante validación cruzada y bootstrap para estimar el error fuera de muestra y la incertidumbre de los estimadores. Los métodos de Monte Carlo aproximan esperanzas intratables mediante muestras numéricas, desde la transformación inversa, el rechazo y el muestreo por importancia hasta las cadenas de Markov Monte Carlo (Metropolis-Hastings, Gibbs y Monte Carlo hamiltoniano).",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Los métodos de remuestreo consisten en extraer repetidamente muestras de un conjunto de entrenamiento y reajustar un modelo en cada muestra para obtener información adicional sobre el ajuste; dos de los más usados son la validación cruzada, que sirve tanto para evaluar el rendimiento de un modelo (model assessment) como para elegir su nivel adecuado de flexibilidad (model selection), y el bootstrap, empleado sobre todo para medir la precisión de un estimador o método de aprendizaje estadístico.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 5, p. 201 (PDF p. 209)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "El enfoque del conjunto de validación divide aleatoriamente las observaciones disponibles en un conjunto de entrenamiento y otro de validación (o hold-out) para estimar la tasa de error de prueba, pero presenta dos inconvenientes potenciales: la estimación puede variar mucho según qué observaciones caigan en cada partición y, como el modelo se entrena con menos datos que el conjunto completo, la tasa de error de validación suele sobrestimar el error de prueba del modelo ajustado con todos los datos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 5, secc. 5.1.1, pp. 202-204 (PDF pp. 210-212)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "La validación cruzada dejando uno fuera (LOOCV) reserva una sola observación como validación, ajusta el modelo en las n − 1 observaciones restantes, repite el proceso para las n observaciones y promedia los n errores; frente al conjunto de validación, tiene mucho menos sesgo y produce siempre el mismo resultado porque no hay aleatoriedad en la partición. En regresión lineal o polinómica por mínimos cuadrados, el coste de LOOCV se reduce al de un único ajuste mediante CV(n) = (1/n) ∑_{i=1}^n ((y_i − ŷ_i)/(1 − h_i))², donde h_i es el apalancamiento (leverage) entre 1/n y 1.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 5, secc. 5.1.2, pp. 204-206 (PDF pp. 212-214)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "La validación cruzada en k pliegues (k-fold CV) divide aleatoriamente las observaciones en k grupos o pliegues de tamaño aproximadamente igual, usa cada pliegue una vez como conjunto de validación tras ajustar el modelo en los k − 1 restantes y promedia los k errores obtenidos (CV(k) = (1/k) ∑_{i=1}^k MSE_i en regresión, o la tasa de observaciones mal clasificadas en clasificación); LOOCV es el caso particular con k = n.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 5, secc. 5.1.3 y 5.1.5, pp. 206-207 y 209 (PDF pp. 214-215 y 217)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "La elección de k en la validación cruzada en k pliegues implica un compromiso entre sesgo y varianza: LOOCV produce estimaciones casi insesgadas al entrenar con n − 1 observaciones, pero suele tener mayor varianza porque promedia n modelos ajustados sobre conjuntos casi idénticos y fuertemente correlacionados; en la práctica suele usarse k = 5 o k = 10, valores que empíricamente evitan tanto un sesgo excesivo como una varianza muy alta, además de reducir el coste computacional frente a LOOCV.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 5, secc. 5.1.3-5.1.4, pp. 207-209 (PDF pp. 215-217)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "El bootstrap emula la obtención de nuevas muestras de la población generando B conjuntos de datos bootstrap Z*₁, …, Z*B de tamaño n mediante muestreo con reemplazo desde el conjunto original, de modo que una misma observación puede aparecer más de una vez en cada remuestra; el error estándar de un estimador α̂ se estima entonces como SE_B(α̂) = √((1/(B − 1)) ∑_{r=1}^B (α̂*r − (1/B) ∑_{r'=1}^B α̂*r')²).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 5, secc. 5.2, pp. 212-214 (PDF pp. 220-222)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Para aproximar la esperanza E[f] = ∫ f(z) p(z) dz (o una suma en el caso discreto), el método de Monte Carlo extrae muestras independientes z⁽¹⁾, …, z⁽ᴸ⁾ de p(z) y calcula f̂ = (1/L) ∑_{l=1}^L f(z⁽ˡ⁾), que es insesgado (E[f̂] = E[f]) y tiene varianza var[f̂] = (1/L) E[(f − E[f])²]. Su precisión no depende de la dimensión de z, pero si las muestras no son independientes el tamaño muestral efectivo disminuye, y si f(z) es grande en regiones donde p(z) es pequeña pueden requerirse muestras mucho mayores.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, pp. 523-524 (PDF pp. 543-544)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Los generadores informáticos producen números pseudoaleatorios calculados de forma determinista que deben superar pruebas de aleatoriedad; partiendo de z uniforme en (0, 1), el método de transformación obtiene muestras de una distribución continua p(y) aplicando y = h⁻¹(z), donde h(y) = ∫_{-∞}^y p(ŷ) dŷ es la integral indefinida de p(y), por lo que su aplicabilidad queda limitada a distribuciones cuya integral indefinida puede calcularse e invertirse.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.1 y 11.1.1, pp. 526-528 (PDF pp. 546-548)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "En sus notas de curso en preprint sin revisión, Mana indica que los generadores pseudoaleatorios más populares se basan en relaciones congruenciales combinadas con operaciones binarias o de barajado, y expone cómo la transformación inversa se extiende al caso multivariante mediante la factorización secuencial de marginales y condicionales p(x₁, …, xₙ) = pₙ(xₙ | xₙ₋₁, …, x₁) ··· p₁(x₁), así como al caso discreto mediante probabilidades acumuladas F_k = ∑_{j≤k} p_j.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mana-2017-prob",
+     "loc": "Lecture 3, secc. 1 y 2.1, pp. 125-128 (PDF pp. 131-134)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "El muestreo por rechazo permite muestrear de p(z) = p̃(z)/Z_p aunque la constante de normalización Z_p sea desconocida: se elige una distribución propuesta q(z) fácil de muestrear y una constante k tal que k q(z) ≥ p̃(z) para todo z, se genera z₀ ∼ q(z) y u₀ uniforme en [0, k q(z₀)], y se acepta z₀ si u₀ ≤ p̃(z₀); la probabilidad global de aceptación es (1/k) ∫ p̃(z) dz.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.1.2, pp. 528-529 (PDF pp. 548-549)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En espacios de alta dimensión, la tasa de aceptación del muestreo por rechazo cae exponencialmente con la dimensión D: al muestrear una gaussiana isótropa de varianza σ_p² con otra gaussiana propuesta de varianza σ_q² ≥ σ_p², la constante óptima es k = (σ_q/σ_p)^D y la tasa de aceptación es 1/k, por lo que el rechazo puro resulta inadecuado en alta dimensión aunque puede servir como subrutina en algoritmos más sofisticados.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.1.3, pp. 531-532 (PDF pp. 551-552)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "El muestreo por importancia aproxima directamente E[f] sin descartar muestras extrayendo z⁽ˡ⁾ de una propuesta q(z) y ponderando cada término con r_l = p(z⁽ˡ⁾)/q(z⁽ˡ⁾), o bien con pesos normalizados w_l = r̃_l / ∑_m r̃_m cuando p y q solo se conocen hasta constantes de normalización; su principal riesgo es producir estimaciones arbitrariamente erróneas sin señal diagnóstica si q(z) es pequeña o nula en regiones donde p(z) es significativa.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.1.4, pp. 532-534 (PDF pp. 552-554)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "El esquema de muestreo-importancia-remuestreo (SIR) evita determinar la constante envolvente k del muestreo por rechazo: extrae L muestras de q(z), calcula sus pesos normalizados w₁, …, w_L y remuestrea L valores desde la distribución discreta definida por esos pesos; las muestras obtenidas siguen solo aproximadamente p(z) para L finito, pero su distribución converge a p(z) en el límite L → ∞.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.1.5, pp. 534-535 (PDF pp. 554-555)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En una cadena de Markov homogénea de primer orden con transiciones T(z', z), una distribución p⋆(z) es invariante (o estacionaria) si p⋆(z) = ∑_{z'} T(z', z) p⋆(z'); la condición de balance detallado p⋆(z) T(z, z') = p⋆(z') T(z', z) garantiza la invariancia de forma suficiente aunque no necesaria, y la ergodicidad exige además que p(z⁽ᵐ⁾) converja a la única distribución de equilibrio p⋆(z) cuando m → ∞, independientemente de la distribución inicial.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.2.1, pp. 539-540 (PDF pp. 559-560)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "El algoritmo de Metropolis-Hastings genera una cadena de Markov proponiendo en cada paso τ un estado candidato z⋆ ∼ q_k(z | z⁽τ⁾) y aceptándolo con probabilidad A_k(z⋆, z⁽τ⁾) = min(1, [p̃(z⋆) q_k(z⁽τ⁾ | z⋆)]/[p̃(z⁽τ⁾) q_k(z⋆ | z⁽τ⁾)]), sin requerir la constante de normalización Z_p; si se rechaza, el estado actual se repite (z⁽τ⁺¹⁾ = z⁽τ⁾). Este criterio satisface balance detallado respecto a p(z) y se reduce al algoritmo de Metropolis cuando la propuesta es simétrica.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.2 y 11.2.2, pp. 538 y 541 (PDF pp. 558 y 561)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En Metropolis-Hastings existe un compromiso al elegir la varianza de una propuesta gaussiana centrada en el estado actual: una varianza pequeña mantiene alta la aceptación pero produce un paseo aleatorio lento (donde la distancia media recorrida en τ pasos crece como √τ), mientras que una varianza grande eleva la tasa de rechazo; en distribuciones correlacionadas con escalas σ_max y σ_min muy distintas, el número de pasos hasta obtener estados aproximadamente independientes puede escalar como (σ_max/σ_min)² (o (σ_max/σ_2)² en más de dos dimensiones).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.2 y 11.2.2, pp. 539 y 541-542 (PDF pp. 559 y 561-562)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "El muestreo de Gibbs actualiza una variable cada vez reemplazando z_i por una muestra de su distribución condicional completa p(z_i | z_{\\i}) dado el resto de variables; cada paso deja invariante la distribución conjunta p(z), equivale a un paso de Metropolis-Hastings cuya probabilidad de aceptación es siempre 1 y resulta ergódico bajo la condición suficiente de que ninguna distribución condicional sea nula en parte alguna.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.3, pp. 542-544 (PDF pp. 562-564)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Cuando las variables están fuertemente correlacionadas, el muestreo de Gibbs también exhibe comportamiento de paseo aleatorio: en una gaussiana bivariante con anchura condicional l y anchura marginal L, el paso típico es de orden l y obtener muestras independientes requiere del orden de (L/l)² pasos; en modelos gráficos, la condicional completa de cada nodo depende únicamente de las variables en su manto de Markov (Markov blanket).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.3, pp. 544-545 (PDF pp. 564-565)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Para distribuciones continuas cuyo gradiente de la log-densidad es evaluable, el algoritmo de Monte Carlo híbrido o hamiltoniano (HMC) introduce variables de momento auxiliares r, define el hamiltoniano H(z, r) = E(z) + (1/2)‖r‖² con p(z) = (1/Z_p) exp(−E(z)), y alterna el remuestreo gaussiano del momento con integración discreta leapfrog (reversible en el tiempo y que conserva el volumen del espacio de fases) seguida de un paso de aceptación de Metropolis con probabilidad min(1, exp{H(z, r) − H(z⋆, r⋆)}), lo que corrige el error numérico, garantiza balance detallado y permite grandes desplazamientos evitando el paseo aleatorio.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 11, secc. 11.5, pp. 548-553 (PDF pp. 568-573)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En su introducción conceptual en preprint sin revisión, Betancourt explica que en espacios de alta dimensión el volumen crece exponencialmente lejos de la moda mientras la densidad decae, de modo que la masa de probabilidad π(q) dq y las contribuciones dominantes a las esperanzas se concentran en una vecindad estrecha e invariante ante reparametrizaciones llamada conjunto típico (typical set); allí las propuestas difusivas de Metropolis con paseo aleatorio tienden a salir del conjunto típico o moverse muy despacio, mientras que HMC aprovecha la estructura diferencial de la densidad para trazar trayectorias coherentes a lo largo del conjunto típico.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:betancourt-2018-hmc",
+     "loc": "secc. 1.3-1.4 y 3-3.1, pp. 6-9 y 17-18 (PDF pp. 6-9 y 17-18)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Evaluar una esperanza o la incertidumbre de un estimador por muestreo se parece a estimar la altitud media de una cordillera enviando exploradores en lugar de medir cada metro cuadrado: la validación cruzada y el bootstrap reutilizan el mapa ya levantado para comprobar cuánta incertidumbre queda, mientras que MCMC envía a un caminante que, en lugar de saltar a ciegas por todo el territorio, recorre preferentemente las zonas donde se concentra la masa de probabilidad.",
+  "donde_falla": "En la analogía geográfica el espacio tiene solo dos o tres dimensiones y las zonas altas coinciden con las de mayor área; en estadística en alta dimensión la moda ocupa un volumen despreciable y la masa de probabilidad se concentra en un conjunto típico estrecho, además de que en el bootstrap se remuestrea con reemplazo desde datos finitos y no desde una superficie continua conocida."
+ },
+ "para_pensar": [
+  "¿Por qué en la validación cruzada dejando uno fuera (LOOCV) reducir el sesgo al entrenar con n − 1 observaciones puede aumentar la varianza del estimador del error de prueba frente a la validación cruzada en 5 o 10 pliegues?",
+  "¿Qué diferencia práctica existe entre descartar una propuesta rechazada en el muestreo por rechazo y conservar repetido el estado anterior cuando se rechaza una propuesta en Metropolis-Hastings?"
+ ],
+ "mirada_critica": "Interpretación: el remuestreo (validación cruzada y bootstrap) y los métodos de Monte Carlo comparten la estrategia de sustituir cálculos analíticos intratables por cómputo repetido sobre muestras, pero responden a problemas distintos. En el remuestreo de James et al. (2023) la población verdadera es desconocida y se reutiliza una muestra observada finita; en los métodos de Monte Carlo de Bishop (2006) se conoce la distribución objetivo al menos hasta una constante de normalización y el reto central es generar muestras eficientes en alta dimensión sin quedar atrapado en rechazos exponenciales ni en paseos aleatorios lentos.",
+ "vacios": [
+  "Cada bloque principal (remuestreo en James et al. 2023 y muestreo Monte Carlo/MCMC en Bishop 2006) descansa en un único manual de nivel A; las fuentes complementarias de Mana (2017) y Betancourt (2018) son preprints de nivel D sin revisión editorial confirmada.",
+  "No se cubrieron en detalle el muestreo por rebanadas (slice sampling), el diagnóstico cuantitativo de convergencia MCMC (como R-hat o tamaño muestral efectivo) ni las variantes adaptativas de HMC como NUTS.",
+  "No se abordaron los intervalos de confianza bootstrap (percentil, BCa) ni las adaptaciones de la validación cruzada a datos dependientes como series temporales."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:james-2023-islp",
+   "loc": "cap. 5, secc. 5.3, pp. 215-224 (laboratorio en Python de validación cruzada y bootstrap)"
+  },
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 11, secc. 11.4 y 11.6, pp. 546-548 y 554-556 (slice sampling y estimación de la función de partición)"
+  },
+  {
+   "ref": "SRC:betancourt-2018-hmc",
+   "loc": "secc. 4-5, pp. 26-44 (integración simpléctica y ajuste dinámico de trayectorias en HMC; preprint)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada con James et al. 2023 (ISLP, cap. 5), Bishop 2006 (PRML, cap. 11) y complementos de nivel D atribuidos explícitamente de Mana 2017 (Lecture 3) y Betancourt 2018 (secc. 1 y 3). Las 20 afirmaciones quedan pendientes de verificación independiente."
+  }
+ ]
+}

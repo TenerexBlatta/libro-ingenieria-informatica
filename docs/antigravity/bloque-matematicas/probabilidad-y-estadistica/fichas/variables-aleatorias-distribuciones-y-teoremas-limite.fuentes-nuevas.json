@@ -1,0 +1,42 @@
+[
+  {
+    "id": "SRC:axler-2020-mira",
+    "etiqueta": "Axler 2020 (MIRA)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Axler, S. (2020). Measure, Integration & Real Analysis. Cham: Springer Nature Switzerland AG, serie Graduate Texts in Mathematics, vol. 282.",
+    "titulo": "Measure, Integration & Real Analysis",
+    "autores": [
+      "Sheldon Axler"
+    ],
+    "editorial": "Springer Nature Switzerland AG",
+    "anio": 2020,
+    "edicion": "Edicion publicada (2020), Open Access CC BY-NC 4.0 en SpringerLink",
+    "doi": "10.1007/978-3-030-33143-6",
+    "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-33143-6.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Fuente de nivel A para integracion de Riemann y Lebesgue (Cap. 1-5), espacios de Hilbert y operadores (Cap. 6, 8, 10) y medidas de probabilidad y teoremas limite (Cap. 12).",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado directamente en link.springer.com (dominio admitido), edicion publicada oficial Open Access."
+  },
+  {
+    "id": "SRC:bishop-2006-prml",
+    "etiqueta": "Bishop 2006 (PRML)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Bishop, C. M. (2006). Pattern Recognition and Machine Learning. Springer Science+Business Media, LLC, New York.",
+    "titulo": "Pattern Recognition and Machine Learning",
+    "autores": [
+      "Christopher M. Bishop"
+    ],
+    "editorial": "Springer",
+    "anio": 2006,
+    "edicion": "Edicion publicada por Springer (2006), copia electronica oficial del autor en Microsoft Research; numeracion impresa i-xx y 1-738 (pagina PDF = impresa + 20)",
+    "isbn": "978-0387-31073-2",
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Fuente de nivel A para probabilidad, distribuciones y familia exponencial (Cap. 1.2, Cap. 2), metodos de muestreo y MCMC/Gibbs (Cap. 11), propiedades de matrices (Apendice C) y multiplicadores de Lagrange (Apendice E).",
+    "admision": "Excepcion de copias legales (PROTOCOLO.md §2): version publicada por Springer alojada gratuitamente en la pagina oficial del autor en Microsoft Research."
+  }
+]

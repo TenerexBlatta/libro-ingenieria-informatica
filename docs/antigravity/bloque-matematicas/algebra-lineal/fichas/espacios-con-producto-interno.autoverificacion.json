@@ -1,0 +1,162 @@
+[
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a1",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "An inner product on V takes (u, v) to \u003cu, v\u003e in F with positivity, definiteness, additivity, homogeneity in first slot, conjugate symmetry.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a2",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "the norm of v is defined by ||v|| = sqrt(\u003cv, v\u003e)... ||v|| = 0 iff v = 0... ||lambda v|| = |lambda|||v||.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a3",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Two vectors u, v are orthogonal if \u003cu, v\u003e = 0; 0 is orthogonal to every vector and is the only self-orthogonal vector.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a4",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "If u, v are orthogonal, ||u+v||^2 = ||u||^2 + ||v||^2; with c = \u003cu,v\u003e/||v||^2 and w = u - cv, \u003cw,v\u003e = 0.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a5",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "|\u003cu, v\u003e| \u003c= ||u||||v||. This inequality is an equality if and only if one of u, v is a scalar multiple of the other.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a6",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "||u + v|| \u003c= ||u|| + ||v||... equality iff nonnegative real multiple... ||u + v||^2 + ||u - v||^2 = 2(||u||^2 + ||v||^2).",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a7",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "||a1e1 + ... + amem||^2 = |a1|^2 + ... + |am|^2... Every orthonormal list is linearly independent... length dim V is an orthonormal basis.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a8",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "|\u003cv, e1\u003e|^2 + ... + |\u003cv, em\u003e|^2 \u003c= ||v||^2... v = \u003cv, e1\u003ee1 + ... + \u003cv, en\u003een... Parseval\u0027s identity ||v||^2 = sum |\u003cv, ek\u003e|^2.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a9",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Gram-Schmidt procedure... span(v1, ..., vk) = span(e1, ..., ek)... Every finite-dimensional inner product space has an orthonormal basis... extends to an orthonormal basis.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a10",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "unique v in V with phi(u) = \u003cu, v\u003e; v -\u003e phi_v is bijective onto V\u0027, linear if F=R, not linear if F=C.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a11",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "U^perp is a subspace of V... V = U oplus U^perp and U = (U^perp)^perp... dim U^perp = dim V - dim U.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a12",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "P_U in L(V), range P_U = U, null P_U = U^perp, P_U^2 = P_U, ||P_Uv|| \u003c= ||v||, P_Uv = sum \u003cv, ek\u003eek.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a13",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "An orthogonal projector is an Hermitian matrix P that satisfies P^2 = P. This implies 0 \u003c= P \u003c= I... P_M = M(M*M)^{-1}M*.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a14",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "U unitary implies U*P_M U = P_{U*M}; range(N) subset range(M) implies ||P_N A|| \u003c= ||P_M A|| and ||(I-P_M)A|| \u003c= ||(I-P_N)A||.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a15",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "For finite-dimensional subspace U of V, v in V, u in U: ||v - P_Uv|| \u003c= ||v - u||, with equality iff u = P_Uv.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a16",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "T|_{(null T)^perp} is one-to-one onto range T... T^dagger w = (T|_{(null T)^perp})^{-1} P_{range T} w... TT^dagger = P_{range T}, T^dagger T = P_{(null T)^perp}.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a17",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "||T(T^dagger b) - b|| \u003c= ||Tx - b||, equality iff x in T^dagger b + null T; ||T^dagger b|| \u003c= ||x||, equality iff x =",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a18",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "maximization of the likelihood under Gaussian noise is equivalent to minimizing E_D(w)... w_ML = (Phi^T Phi)^{-1} Phi^T t... Phi^dagger = (Phi^T Phi)^{-1} Phi^T.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a19",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "M vectors span a linear subspace S of dimensionality M... sum-of-squares error is equal (up to 1/2) to squared Euclidean distance between y and t.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-con-producto-interno#a20",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "direct solution of the normal equations can lead to numerical difficulties when Phi^T Phi is close to singular... addressed using SVD... regularization term",
+        "localizador_correcto":  null,
+        "problema":  null
+    }
+]

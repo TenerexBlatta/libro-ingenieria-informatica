@@ -1,0 +1,48 @@
+[
+  {
+    "id": "SRC:herzog-2019-stats",
+    "etiqueta": "Herzog, Francis y Clarke 2019",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Herzog, M. H., Francis, G., y Clarke, A. (2019). Understanding Statistics and Experimental Design: How to Not Lie with Statistics. Cham: Springer Nature Switzerland AG.",
+    "titulo": "Understanding Statistics and Experimental Design: How to Not Lie with Statistics",
+    "autores": [
+      "Michael H. Herzog",
+      "Gregory Francis",
+      "Aaron Clarke"
+    ],
+    "editorial": "Springer Nature Switzerland AG",
+    "anio": 2019,
+    "edicion": "Edicion publicada (2019), Open Access CC BY-NC 4.0 en SpringerLink",
+    "doi": "10.1007/978-3-030-03499-3",
+    "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-03499-3.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Manual universitario de nivel A para probabilidad basica, inferencia frecuentista, pruebas de hipotesis, p-valores, errores tipo I y II, potencia, pruebas multiples, correlacion, regresion y replicabilidad.",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado directamente en link.springer.com (dominio admitido), edicion publicada oficial Open Access."
+  },
+  {
+    "id": "SRC:james-2023-islp",
+    "etiqueta": "James et al. 2023 (ISLP)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "James, G., Witten, D., Hastie, T., Tibshirani, R., y Taylor, J. (2023). An Introduction to Statistical Learning: with Applications in Python. Springer Texts in Statistics, Cham.",
+    "titulo": "An Introduction to Statistical Learning: with Applications in Python",
+    "autores": [
+      "Gareth James",
+      "Daniela Witten",
+      "Trevor Hastie",
+      "Robert Tibshirani",
+      "Jonathan Taylor"
+    ],
+    "editorial": "Springer",
+    "anio": 2023,
+    "edicion": "1.a edicion Python (2023), copia electronica oficial gratuita de los autores (ISLP_website.pdf)",
+    "doi": "10.1007/978-3-031-38747-0",
+    "url": "https://hastie.su.domains/ISLP/ISLP_website.pdf.download.html",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Fuente de nivel A para remuestreo, validacion cruzada y bootstrap (Cap. 5) y pruebas multiples (Cap. 13).",
+    "admision": "Excepcion de copias legales (PROTOCOLO.md §2): edicion electronica oficial gratuita de los autores enlazada desde statlearning.com y Stanford (hastie.su.domains) para una obra publicada por Springer."
+  }
+]

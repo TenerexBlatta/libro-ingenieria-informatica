@@ -1,0 +1,358 @@
+{
+  "id": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite",
+  "estado": "fuente-unica",
+  "actualizado": "2026-12-10",
+  "resumen": "Una variable aleatoria asigna valores reales a los resultados de un espacio de probabilidad y se describe mediante su función de distribución, su densidad (cuando existe) y momentos como la esperanza, la varianza y la covarianza. Las familias discretas y continuas clásicas (Bernoulli, binomial, beta, multinomial, Dirichlet, uniforme, exponencial y gaussiana) se unifican en gran medida bajo la familia exponencial, mientras la desigualdad de Chebyshev, la ley débil de los grandes números y el teorema del límite central rigen el comportamiento de promedios y sumas al crecer el número de observaciones.",
+  "afirmaciones": [
+    {
+      "id": "a1",
+      "texto": "En un espacio de probabilidad (Ω, F, P), una variable aleatoria sobre (Ω, F) se define como una función medible de Ω en ℝ; si X ∈ L¹(P), su esperanza (o valor esperado) se denota EX y se define como la integral EX = ∫_Ω X dP.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2020-mira",
+          "loc": "cap. 12, def. 12.13, p. 385"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a2",
+      "texto": "Toda variable aleatoria X determina una medida de probabilidad P_X sobre los conjuntos de Borel de ℝ definida por P_X(B) = P(X ∈ B) y una función de distribución X̃: ℝ → [0, 1] dada por X̃(s) = P(X ≤ s). Una función H: ℝ → [0, 1] es la función de distribución de alguna variable aleatoria en algún espacio de probabilidad si y solo si es creciente, continua por la derecha, tiene límite 0 cuando t → −∞ y tiene límite 1 cuando t → ∞.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2020-mira",
+          "loc": "cap. 12, def. 12.27 y teorema 12.29, pp. 392-393"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a3",
+      "texto": "En la formulación de Axler, una función h ∈ L¹(ℝ) es la función de densidad de una variable aleatoria X si X̃(s) = ∫_{-∞}^s h dλ para todo s ∈ ℝ (donde λ denota la medida de Lebesgue); cuando existe, es única salvo cambios en conjuntos de medida de Lebesgue cero, cumple h(s) ≥ 0 casi en todas partes y, recíprocamente, cualquier h ∈ L¹(ℝ) no negativa casi en todas partes con ∫_{-∞}^∞ h dλ = 1 define una medida de probabilidad P(B) = ∫_B h dλ cuya variable identidad tiene densidad h.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2020-mira",
+          "loc": "cap. 12, def. 12.32 y resultado 12.33, pp. 394-395"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a4",
+      "texto": "En la presentación de Bishop, una densidad de probabilidad p(x) sobre una variable continua x satisface p(x) ≥ 0 y ∫_{-∞}^∞ p(x) dx = 1, y asigna al intervalo (a, b) la probabilidad ∫_a^b p(x) dx. Bajo un cambio de variable no lineal x = g(y), la densidad se transforma mediante el factor jacobiano como p_y(y) = p_x(g(y)) |g'(y)|, por lo que la ubicación del máximo de una densidad depende de la elección de la variable.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "cap. 1, secc. 1.2.1, pp. 17-19"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a5",
+      "texto": "Para una función f(x) bajo una distribución p(x), la esperanza E[f] se expresa como la suma ponderada ∑_x p(x) f(x) en el caso discreto y como la integral ∫ p(x) f(x) dx en el caso continuo; con un conjunto finito de N puntos extraídos de la distribución o densidad, E[f] puede aproximarse mediante el promedio muestral (1/N) ∑_{n=1}^N f(x_n), aproximación que se vuelve exacta en el límite N → ∞.",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "cap. 1, secc. 1.2.2, pp. 19-20"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a6",
+      "texto": "La varianza de una variable aleatoria X ∈ L²(P) se define como E[(X − E[X])²], mide la variabilidad de X alrededor de su esperanza y satisface la identidad E[X²] − (E[X])².",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2020-mira",
+          "loc": "cap. 12, def. 12.18 y resultado 12.20, pp. 388-389"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a7",
+      "texto": "Dos variables aleatorias X e Y en (Ω, F, P) son independientes si los sucesos {X ∈ U} y {Y ∈ V} son independientes para todos los conjuntos de Borel U, V ⊆ ℝ. Si X e Y son independientes y f, g: ℝ → ℝ son Borel medibles, entonces f ∘ X y g ∘ Y también son independientes; además, si X, Y ∈ L²(P) son independientes, entonces E(XY) = EX · EY.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2020-mira",
+          "loc": "cap. 12, def. 12.14 y resultados 12.16-12.17, pp. 386-388"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a8",
+      "texto": "Si X₁, ..., X_n ∈ L²(P) son variables aleatorias independientes en un espacio de probabilidad (Ω, F, P), la varianza de su suma coincide con la suma de sus varianzas: σ²(X₁ + ... + X_n) = σ²(X₁) + ... + σ²(X_n).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2020-mira",
+          "loc": "cap. 12, resultado 12.22, p. 390"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a9",
+      "texto": "Para dos variables aleatorias x e y, la covarianza se define como cov[x, y] = E_{x,y}[(x − E[x])(y − E[y])] = E_{x,y}[xy] − E[x]E[y] y expresa en qué medida varían juntas; si x e y son independientes, su covarianza se anula. Para dos vectores aleatorios x e y, la covarianza es la matriz cov[x, y] = E_{x,y}[xyᵀ] − E[x]E[yᵀ].",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "cap. 1, secc. 1.2.2, p. 20"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a10",
+      "texto": "La desigualdad de Chebyshev establece que, para toda variable aleatoria X ∈ L²(P) con desviación típica σ(X) y todo t > 0, se cumple P(|X − EX| ≥ t σ(X)) ≤ 1/t²; en particular, para t = 2, la probabilidad de que X difiera de su media en al menos dos desviaciones típicas es como mucho 1/4.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2020-mira",
+          "loc": "cap. 12, resultado 12.21, p. 389"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a11",
+      "texto": "Una familia de variables aleatorias es independiente e idénticamente distribuida (i.i.d.) si es independiente y todas sus variables comparten la misma función de distribución, lo que en L²(P) implica igual esperanza y desviación típica. La ley débil de los grandes números demuestra que, para una familia i.i.d. {X_k}_{k∈ℤ⁺} en L²(P) con esperanza μ, lim_{n→∞} P(|(1/n) ∑_{k=1}^n X_k − μ| ≥ ε) = 0 para todo ε > 0.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2020-mira",
+          "loc": "cap. 12, def. 12.35, resultado 12.37 y teorema 12.38, pp. 396-397"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a12",
+      "texto": "Según la exposición de Bishop, el teorema del límite central (atribuido a Laplace) indica que, sujeto a ciertas condiciones suaves, la suma de un conjunto de variables aleatorias tiene una distribución cada vez más cercana a una gaussiana conforme aumenta el número de términos; como consecuencia, la distribución binomial sobre m (definida por la suma de N observaciones binarias) tiende a una gaussiana cuando N → ∞.",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "cap. 2, secc. 2.3, pp. 78-79"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a13",
+      "texto": "Para una variable binaria x ∈ {0, 1} con p(x = 1 | μ) = μ (donde 0 ≤ μ ≤ 1), la distribución de Bernoulli es Bern(x | μ) = μˣ(1 − μ)^{1−x}, con E[x] = μ y var[x] = μ(1 − μ). Para el número m de observaciones con x = 1 en N ensayos independientes, la distribución binomial es Bin(m | N, μ) = C(N, m) μᵐ(1 − μ)^{N−m}, con E[m] = Nμ y var[m] = Nμ(1 − μ).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "cap. 2, secc. 2.1, pp. 68-71"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a14",
+      "texto": "La distribución beta Beta(μ | a, b) = [Γ(a + b) / (Γ(a)Γ(b))] μ^{a−1}(1 − μ)^{b−1}, con media a / (a + b) y varianza ab / [(a + b)²(a + b + 1)], es la distribución a priori conjugada para el parámetro μ de las distribuciones de Bernoulli y binomial, por lo que al multiplicarla por la verosimilitud binomial se obtiene una distribución a posteriori que vuelve a tener forma beta con los conteos observados sumados a los hiperparámetros a y b.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "cap. 2, secc. 2.1.1, pp. 71-72"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a15",
+      "texto": "Una variable discreta con K estados mutuamente excluyentes puede representarse en esquema 1-de-K con parámetros μ_k ≥ 0 tales que ∑_{k=1}^K μ_k = 1. Para N observaciones independientes, la distribución conjunta de los conteos m₁, ..., m_K (con ∑_{k=1}^K m_k = N) es la distribución multinomial Mult(m₁, ..., m_K | μ, N) = [N! / (m₁! ... m_K!)] ∏_{k=1}^K μ_k^{m_k}, cuya distribución a priori conjugada es la distribución de Dirichlet Dir(μ | α) confinada al símplice de dimensión K − 1.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "cap. 2, secc. 2.2 y 2.2.1, pp. 74-77"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a16",
+      "texto": "Como ejemplos básicos de densidades continuas sobre ℝ, Axler recoge la densidad uniforme 1_{[0,1]} (con EX = 1/2 y σ(X) = 1/(2√3)), la densidad exponencial a e^{-ax} para x ≥ 0 con a > 0 (con EX = 1/a y σ(X) = 1/a) y la densidad normal estándar (1/√(2π)) e^{-x²/2} (con EX = 0 y σ(X) = 1, cuya función de distribución no admite fórmula en términos de funciones elementales).",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2020-mira",
+          "loc": "cap. 12, ej. 12.34, p. 395"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a17",
+      "texto": "La distribución gaussiana (o normal) univariante N(x | μ, σ²) = (2πσ²)^{-1/2} exp(-(x − μ)² / (2σ²)) tiene media μ, varianza σ², precisión β = 1/σ² y moda coincidente con la media. En dimensión D, la gaussiana multivariante es N(x | μ, Σ) = (2π)^{-D/2} |Σ|^{-1/2} exp(-(1/2)(x − μ)ᵀ Σ⁻¹ (x − μ)), donde la dependencia respecto a x entra a través de la forma cuadrática Δ² = (x − μ)ᵀ Σ⁻¹ (x − μ), siendo Δ la distancia de Mahalanobis entre μ y x.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "cap. 1, secc. 1.2.4, pp. 24-25; cap. 2, secc. 2.3, pp. 78-80"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a18",
+      "texto": "La familia exponencial de distribuciones sobre x (escalar o vectorial, discreta o continua) con parámetros naturales η se define como p(x | η) = h(x) g(η) exp(ηᵀ u(x)), donde g(η) garantiza la normalización. Las distribuciones de Bernoulli, multinomial y gaussiana pertenecen a esta familia; en la parametrización natural, la de Bernoulli introduce la función sigmoide logística σ(η) = 1 / (1 + exp(-η)) y la multinomial (eliminando la restricción de suma) conduce a la función softmax.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "cap. 2, secc. 2.4, pp. 113-116"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a19",
+      "texto": "En la familia exponencial, derivar la condición de normalización produce la identidad -∇ ln g(η) = E[u(x)]. Para un conjunto de datos i.i.d. {x₁, ..., x_N}, el estimador de máxima verosimilitud η_ML cumple -∇ ln g(η_ML) = (1/N) ∑_{n=1}^N u(x_n), de modo que la estimación depende de los datos únicamente a través del estadístico suficiente ∑_{n=1}^N u(x_n).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "cap. 2, secc. 2.4.1, pp. 116-117"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a20",
+      "texto": "Para todo miembro de la familia exponencial p(x | η) = h(x) g(η) exp(ηᵀ u(x)) existe una distribución a priori conjugada de la forma p(η | χ, ν) = f(χ, ν) g(η)^ν exp(ν ηᵀ χ), cuya combinación con N observaciones i.i.d. genera una distribución a posteriori de la misma forma funcional en la que ν se interpreta como un número efectivo de pseudo-observaciones con valor χ del estadístico suficiente u(x).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "cap. 2, secc. 2.4.2, p. 117"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    }
+  ],
+  "adaptacion": {
+    "texto": "Una distribución de probabilidad se parece a repartir exactamente un kilogramo de arena a lo largo de una recta: las variables discretas colocan montoncitos en puntos concretos, mientras las continuas extienden una capa de altura variable (la densidad). La esperanza es el centro de gravedad donde equilibrarías la recta, la varianza mide cuán esparcida está la arena respecto a ese punto y la ley débil de los grandes números dice que, si tomas cada vez más muestras independientes de la misma forma, su promedio se concentra alrededor del centro de gravedad.",
+    "donde_falla": "La arena física ocupa un tramo acotado y tiene densidad continua en el espacio ordinario; en teoría de la medida existen variables aleatorias con soporte no acotado, sin función de densidad respecto a la medida de Lebesgue o incluso sin esperanza ni varianza finitas, y bajo cambios de variable no lineales la altura de la densidad se reescala por el factor jacobiano, algo que no ocurre con una función ordinaria."
+  },
+  "para_pensar": [
+    "Si transformas una variable aleatoria continua mediante un cambio de variable no lineal x = g(y), ¿por qué cambia el punto donde la densidad alcanza su máximo aunque los sucesos físicos sean los mismos?",
+    "¿Qué diferencia práctica hay entre saber por la ley débil de los grandes números que el promedio muestral se concentra cerca de la media y saber por el teorema del límite central que la distribución de la suma se aproxima a una gaussiana?"
+  ],
+  "mirada_critica": "Interpretación: combinar Axler y Bishop expone dos planos complementarios del mismo edificio. Axler construye variables aleatorias, distribuciones, densidades y la ley débil de los grandes números desde la teoría de la medida, cuidando hipótesis exactas como pertenencia a L¹(P) o L²(P) y conjuntos de medida cero; Bishop trabaja de forma más operacional con densidades, familias paramétricas, conjugación y la familia exponencial orientadas al modelado estadístico. En la práctica de la ingeniería conviene mantener ambos registros a la vista: las fórmulas paramétricas simplifican el cálculo, pero descansan en hipótesis (como varianza finita, independencia o validez de la densidad) que solo el marco formal permite comprobar.",
+  "vacios": [
+    "El capítulo 12 de Axler demuestra la ley débil de los grandes números (12.38), pero no trata la ley fuerte de los grandes números ni una demostración formal del teorema del límite central; Bishop (secc. 2.3, pp. 78-79) presenta el teorema del límite central de forma intuitiva sin enunciar condiciones técnicas explícitas ni demostración.",
+    "Las definiciones formales en espacios de medida, la caracterización de funciones de distribución, la desigualdad de Chebyshev y la ley débil de los grandes números descansan solo en Axler, mientras que las distribuciones discretas y conjugadas (Bernoulli, binomial, beta, multinomial, Dirichlet), la gaussiana multivariante y la familia exponencial descansan solo en Bishop.",
+    "No se cubrieron distribuciones de colas pesadas sin segundo momento finito (como Cauchy), funciones generadoras de momentos ni funciones características."
+  ],
+  "siguiente_lectura": [
+    {
+      "ref": "SRC:axler-2020-mira",
+      "loc": "cap. 12, pp. 385-397 (variables aleatorias, distribución, densidad y ley débil de los grandes números)"
+    },
+    {
+      "ref": "SRC:bishop-2006-prml",
+      "loc": "cap. 2, secc. 2.3.1-2.3.9, pp. 85-113 (condicionales y marginales gaussianas, inferencia bayesiana de la gaussiana, t de Student y mezclas de gaussianas)"
+    }
+  ],
+  "historial": [
+    {
+      "fecha": "2026-12-10",
+      "cambio": "Ficha creada a partir de Axler 2020 (MIRA, cap. 12, pp. impresas reales 385-397) y Bishop 2006 (PRML, cap. 1 secc. 1.2.1-1.2.4 y cap. 2 secc. 2.1-2.4). 20 afirmaciones atómicas pendientes de verificación independiente."
+    }
+  ]
+}

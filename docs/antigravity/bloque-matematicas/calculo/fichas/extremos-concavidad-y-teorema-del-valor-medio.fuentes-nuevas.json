@@ -1,0 +1,22 @@
+[
+  {
+    "id": "SRC:bubeck-2015-convex",
+    "etiqueta": "Bubeck 2015 (Convex Optimization)",
+    "nivel": "B",
+    "tipo": "monografia/survey revisado por pares (version de autor)",
+    "cita": "Bubeck, S. (2015). Convex Optimization: Algorithms and Complexity. Foundations and Trends in Machine Learning, 8(3-4), 231-358. Copia leida: arXiv:1405.4980v2.",
+    "titulo": "Convex Optimization: Algorithms and Complexity",
+    "autores": [
+      "Sebastien Bubeck"
+    ],
+    "editorial": "Now Publishers (Foundations and Trends in Machine Learning); version de autor en arXiv",
+    "anio": 2015,
+    "edicion": "Version de autor arXiv:1405.4980v2 (16 de noviembre de 2015, 130 pp. PDF; conserva paginacion 231-358)",
+    "doi": "10.1561/2200000050",
+    "url": "https://arxiv.org/pdf/1405.4980.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Fuente de esquema y definiciones para optimizacion convexa, modelos de oraculo, planos de corte, gradiente, aceleracion de Nesterov, mirror descent, metodos proximales, punto interior y SGD.",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org. Monografia revisada publicada en Foundations and Trends in Machine Learning (nota: Now Publishers no figura en los 12 dominios, indexado en dblp.org)."
+  }
+]

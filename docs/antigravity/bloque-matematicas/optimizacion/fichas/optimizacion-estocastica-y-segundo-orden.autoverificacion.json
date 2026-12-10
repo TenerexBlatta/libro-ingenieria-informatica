@@ -1,0 +1,162 @@
+[
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "stochastic oracle for a convex function... E(g~(x)|x) in partial f(x)... expected loss... limited to m queries... single pass over the data... empirical loss... as many passes as one wishes.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 6.1... S-MD with eta = (R/B)sqrt(2/t) satisfies Ef((1/t) sum xs) - min f(x) <= RB sqrt(2/t)... Theorem 6.2... SGD with eta_s = 2/(alpha(s+1)) satisfies... <= 2B^2/(alpha(t+1)).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "smoothness does not bring any acceleration for a general stochastic oracle... Theorem 6.3... <= R sigma sqrt(2/t) + beta R^2/t... distributed between multiple processors... calculations can be re-used",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 4.6... 0 < alpha_bar <= mu/(L M_G)... E[F(wk) - F*] -> alpha_bar L M / (2 c mu)... selecting a smaller stepsize worsens the contraction constant... arrive closer to the optimal value.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 4.7... alpha_k = beta/(gamma + k) for some beta > 1/(c mu)... E[F(wk) - F*] <= nu/(gamma + k)... additional requirement is critical to ensure the O(1/k) convergence rate.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 4.8... -> alpha_bar L M / mu... Theorem 4.10... weighted average norm of the squared gradients converges to zero even if... M > 0... Theorem 4.9... lim inf E[||nabla F(wk)||_2^2] = 0.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "E(n, epsilon) ~ 1/n + epsilon... T_stoch(n, epsilon) ~ 1/epsilon... optimal error is proportional to 1/T_max... T_batch(n, epsilon) ~ n log(1/epsilon)... proportional to log(T_max)/T_max + 1/T_max.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 5.1... V[g(wk, xi_k)] <= M zeta^(k-1)... Corollary 5.2... Theorem 5.3... tau in (1, (1 - alpha_bar c mu / 2)^-1]... total number of evaluations... is O(epsilon^-1).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "gradient descent requires O(m kappa log(1/epsilon))... SGD... O(1/(alpha epsilon))... SAG... SDCA... O((m+kappa)log(1/epsilon))... Theorem 6.5... SVRG with eta = 1/(10 beta) and k = 20 kappa satisfies... <= 0.9^s",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "SAGA... gk <- nabla fj(wk) - nabla fj(w[j]) + (1/n) sum nabla fi(w[i])... unbiased... linear rate... need to store n stochastic gradient vectors... SAG... not an unbiased estimator... linear rate",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "computing times for SVRG, SAGA, and SAG are T(n, epsilon) ~ (n + kappa) log(1/epsilon)... if kappa is close to 1, then SG is clearly more efficient... regime with kappa >> n",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Polyak [125]... Juditsky [126]... stepsizes diminishing at a slower rate of O(1/(k^a)) for some a in (1/2, 1)... E[||w~k - w*||_2^2] = O(1/k)... adverse effects caused by ill-conditioning disappear.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "first-order methods... are not scale invariant... Newton's method... quadratic rate of convergence... invariant to linear transformations... stochastic methods... cannot achieve a convergence rate that is faster than sublinear... constant is independent of the conditioning",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "CG applied to (6.4b) does not require access to the Hessian itself, only Hessian-vector products... more tolerant to noise in the Hessian estimate... trust region... terminate CG if... direction of negative curvature",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "BFGS... secant equation H_{k+1}^-1 sk = vk... local superlinear rate... L-BFGS... O(d)... 4md operations... only provably linear... use of mini-batches... same seed xi_k... decouple",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Gauss-Newton... affine approximation of the prediction function... using only first-order information... guaranteed to be positive semidefinite... generalized Gauss-Newton matrix... regularizing it by adding... a positive multiple of the identity",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "natural gradient method aims to be invariant with respect to all differentiable and invertible transformations... D_KL(hw || h_{w+delta w}) approx (1/2) delta w^T G(w) delta w... wk+1 = wk - alpha_k G^-1(wk) nabla F(wk)... G(wk) approaches the Hessian",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "diagonal or block-diagonal scaling matrices... RMSprop... dividing each component of g(wk, xi_k) by the square root of the corresponding running average... Adagrad... replaces the running average by a sum... stepsizes decrease too aggressively early",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a19",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "directional smoothness... RCD(gamma)... Theorem 6.7... Ef(xt) - f(x*) <= 2 R_{1-gamma}^2(x1) (sum beta_i^gamma) / (t-1)... Theorem 6.8... <= (1 - 1/kappa_gamma)^t (f(x1) - f(x*)).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-optimizacion-estocastica-y-segundo-orden#a20",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Powell [127]... nonconvex continuously differentiable function of three variables... Theorem 7.1... E[F(wk+1)] - F* <= (1 - c/(d L_hat))^k (F(w1) - F*)... d coordinate updates... SDCA",
+    "localizador_correcto": "secc. 7.3, pp. 71-73 (teorema 7.1)",
+    "problema": "El localizador indica secc. 7.2, pero Coordinate Descent Methods corresponde a la secc. 7.3 (pp. 71-73)."
+  }
+]

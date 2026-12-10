@@ -1,0 +1,86 @@
+[
+  {
+    "id": "SRC:james-2023-islp",
+    "etiqueta": "James et al. 2023 (ISLP)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "James, G., Witten, D., Hastie, T., Tibshirani, R., y Taylor, J. (2023). An Introduction to Statistical Learning: with Applications in Python. Springer Texts in Statistics, Cham.",
+    "titulo": "An Introduction to Statistical Learning: with Applications in Python",
+    "autores": [
+      "Gareth James",
+      "Daniela Witten",
+      "Trevor Hastie",
+      "Robert Tibshirani",
+      "Jonathan Taylor"
+    ],
+    "editorial": "Springer",
+    "anio": 2023,
+    "edicion": "1.a edicion Python (2023), copia electronica oficial gratuita de los autores (ISLP_website.pdf)",
+    "doi": "10.1007/978-3-031-38747-0",
+    "url": "https://hastie.su.domains/ISLP/ISLP_website.pdf.download.html",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Fuente de nivel A para remuestreo, validacion cruzada y bootstrap (Cap. 5) y pruebas multiples (Cap. 13).",
+    "admision": "Excepcion de copias legales (PROTOCOLO.md §2): edicion electronica oficial gratuita de los autores enlazada desde statlearning.com y Stanford (hastie.su.domains) para una obra publicada por Springer."
+  },
+  {
+    "id": "SRC:bishop-2006-prml",
+    "etiqueta": "Bishop 2006 (PRML)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Bishop, C. M. (2006). Pattern Recognition and Machine Learning. Springer Science+Business Media, LLC, New York.",
+    "titulo": "Pattern Recognition and Machine Learning",
+    "autores": [
+      "Christopher M. Bishop"
+    ],
+    "editorial": "Springer",
+    "anio": 2006,
+    "edicion": "Edicion publicada por Springer (2006), copia electronica oficial del autor en Microsoft Research; numeracion impresa i-xx y 1-738 (pagina PDF = impresa + 20)",
+    "isbn": "978-0387-31073-2",
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Fuente de nivel A para probabilidad, distribuciones y familia exponencial (Cap. 1.2, Cap. 2), metodos de muestreo y MCMC/Gibbs (Cap. 11), propiedades de matrices (Apendice C) y multiplicadores de Lagrange (Apendice E).",
+    "admision": "Excepcion de copias legales (PROTOCOLO.md §2): version publicada por Springer alojada gratuitamente en la pagina oficial del autor en Microsoft Research."
+  },
+  {
+    "id": "SRC:mana-2017-prob",
+    "etiqueta": "Mana 2017 (preprint, sin revision)",
+    "nivel": "D",
+    "tipo": "notas de curso (preprint sin revision)",
+    "cita": "Mana, C. (2017). Three Lectures on Probability and Statistics. arXiv:1610.05590v3 [physics.data-an].",
+    "titulo": "Three Lectures on Probability and Statistics",
+    "autores": [
+      "Carlos Mana"
+    ],
+    "editorial": "arXiv (CIEMAT, Madrid)",
+    "anio": 2017,
+    "edicion": "v3, 10 de enero de 2017 (171 pp. PDF; paginacion impresa 1-165)",
+    "doi": null,
+    "url": "https://arxiv.org/pdf/1610.05590.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Complemento de nivel D (siempre rotulado como preprint) para inferencia bayesiana (Lecture 2) y metodos Monte Carlo (Lecture 3).",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org. Nivel D: notas de curso sin revision por pares ni publicacion editorial confirmada; solo complementa."
+  },
+  {
+    "id": "SRC:betancourt-2018-hmc",
+    "etiqueta": "Betancourt 2018 (HMC, preprint)",
+    "nivel": "D",
+    "tipo": "articulo tutorial (preprint sin revision)",
+    "cita": "Betancourt, M. (2018). A Conceptual Introduction to Hamiltonian Monte Carlo. arXiv:1701.02434v2 [stat.ME].",
+    "titulo": "A Conceptual Introduction to Hamiltonian Monte Carlo",
+    "autores": [
+      "Michael Betancourt"
+    ],
+    "editorial": "arXiv",
+    "anio": 2018,
+    "edicion": "v2, 16 de julio de 2018 (60 pp.)",
+    "doi": null,
+    "url": "https://arxiv.org/pdf/1701.02434.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Complemento de nivel D (siempre rotulado como preprint) para geometria de distribuciones en alta dimension y Monte Carlo Hamiltoniano.",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org. Nivel D: preprint sin publicacion en revista revisada confirmada; solo complementa."
+  }
+]

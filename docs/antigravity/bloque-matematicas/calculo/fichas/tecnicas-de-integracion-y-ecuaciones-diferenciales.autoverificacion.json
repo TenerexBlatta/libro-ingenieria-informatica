@@ -1,0 +1,146 @@
+[
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "integration by substitution is based on the chain rule... find in a given integrand u=g(x) whose derivative g'(x) also occurs.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Although du/dx is not really a fraction, we can still justify solving for dx when we integrate by substitution... h(x)/g'(x) = f(u).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "possible to evaluate the definite integral directly in the u variable, provided that we change the endpoints a and b to g(a) and g(b).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "integration is a trial-and-error process that involves educated guessing... antiderivatives of innocent-looking functions cannot be expressed... differential algebra.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Integrating the product rule leads to integration by parts... integral u dv = uv - integral v du becomes simpler than original.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "we can integrate f if we know how to integrate its inverse... F(x)=xf(x)-G(f(x)) is an antiderivative for f.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "differential equation in x, an equation involving x and its derivatives with respect to t... second-order since the second derivative appears.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Every solution of the spring equation has the form x=Acos(wt)+Bsin(wt)... energy E=(1/2)([h'(t)]^2+[wh(t)]^2) is constant over time.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Given f(0), there is one and only one solution f(t)=f(0)e^(gamma t)... natural growth and uniform growth are equivalent... half-life t=(1/k)ln2.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "(cosh t, sinh t) parametrizes one branch of x^2-y^2=1... cosh^2(t)-sinh^2(t)=1... (d/dx)sinh x=cosh x, (d/dx)cosh x=sinh x.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "equation dy/dx=g(x)h(y) is called separable... assuming h(y)!=0... implicitly defines y... solution blows up at x=2.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "little hope of solving such equations explicitly, except special cases... direction field... Euler method replaces solution curve by polygonal line.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "exp(-int P(x)dx) is called an integrating factor... general solution y=exp(int P)(int Q exp(-int P)dx+C).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "S lies between Pa and Pb; the area of the slice cut by Px is A(x). Then volume is integral_a^b A(x)dx.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "total volume of the solid is integral 2*pi*x*f(x)dx... between f and g, volume is 2*pi*integral x[g(x)-f(x)]dx.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "adopt formula (2) as the definition of average value for any integrable function... height of rectangle with base [a,b].",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Let f be continuous on [a,b]. Then there is a point x0 in (a,b) such that f(x0)=(1/(b-a)) integral_a^b f(x)dx.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Power is rate of change of energy... work W=integral F dx... total change in kinetic energy equals sum of works.",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

@@ -1,0 +1,170 @@
+[
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a1",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A linear map from a vector space to itself is called an operator. ... V has a one-dimensional invariant subspace iff T has an eigenvalue.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a2",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "every list of eigenvectors of T corresponding to distinct eigenvalues of T is linearly independent. ... at most dim V distinct eigenvalues.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a3",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Every nonconstant polynomial with complex coefficients has a zero in C. ... p has a unique factorization (except for the order of the factors)",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a4",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Every operator on a finite-dimensional nonzero complex vector space has an eigenvalue. The hypothesis ... cannot be replaced with ... F = R",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a5",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "there is a unique monic polynomial p in P(F) of smallest degree such that p(T) = 0. Furthermore, deg p \u003c= dim V.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a6",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "the eigenvalues of T are precisely the entries on the diagonal of that upper-triangular matrix. ... if F = C, every operator...",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a7",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "An operator on V is called diagonalizable if the operator has a diagonal matrix ... E(lambda, T) = null(T - lambda I)",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a8",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "E(lambda_1, T) + ... + E(lambda_m, T) is a direct sum. ... T is diagonalizable ... V has a basis consisting of eigenvectors of T.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a9",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "T is diagonalizable if and only if the minimal polynomial of T equals (z - lambda_1)...(z - lambda_m) for some list of distinct numbers",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a10",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "each eigenvalue of T is contained in some Gershgorin disk of T with respect to the basis v_1, ..., v_n.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a11",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "for symmetric matrices the eigenvalues lambda_i are real. ... U^T A U = Lambda ... A = U Lambda U^T.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a12",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "G(lambda, T) = {v in V : (T - lambda I)^k v = 0 for some k}. ... G(lambda, T) = null(T...",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a13",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "G(lambda_k, T) is invariant under T ... (T - lambda_k I)|_{G(lambda_k, T)} is nilpotent ... V = G(lambda_1, T) + ... + G(lambda_m, T).",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a14",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "the sum of the multiplicities of all eigenvalues of T equals dim V. ... algebraic multiplicity of lambda = dim G(lambda, T)",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a15",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Suppose F = C, T in L(V), and q is the characteristic polynomial of T. Then q(T) = 0. ... multiple of the minimal polynomial",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a16",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A basis of V is called a Jordan basis for T if with respect to this basis T has a block diagonal matrix",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a17",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Suppose T in L(V) is nilpotent. Then there is a basis of V that is a Jordan basis for T.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a18",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "The trace of A, denoted by tr A, is defined to be the sum of the diagonal entries of A. ... tr(AB) = tr(BA).",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a19",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "tr M(T, (u_1, ..., u_n)) = tr M(T, (v_1, ..., v_n)). ... tr: L(V) -\u003e F is a linear functional ... tr(ST) = tr(TS)",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a20",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "tr T equals the sum of the eigenvalues of T, with each eigenvalue included as many times as its multiplicity.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-valores-y-vectores-propios#a21",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Tr(ABC)=Tr(CAB)=Tr(BCA) which is known as the cyclic property of the trace operator ... d/dA Tr(AB)=B^T ... d/dx ln |A| = Tr(A^{-1} dA/dx)",
+        "localizador_correcto":  null,
+        "problema":  null
+    }
+]

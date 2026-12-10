@@ -1,0 +1,146 @@
+[
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Coincide fielmente con la Definicion 1.1 de Bubeck (p. 232, PDF p. 5).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Recoge con precision la forma general (1.1) y los cinco ejemplos concretos de Bubeck (secc. 1.1, p. 233, PDF p. 6).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Refleja exactamente los Teoremas 1.1 y 1.2 y la nota sobre conjuntos no cerrados en Bubeck (p. 234, PDF p. 7).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Fiel a la Definicion 1.2 y a la Proposicion 1.1 de Bubeck (p. 235, PDF p. 8; demostracion en pp. 235-236).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Coincide con el fenomeno local-a-global y la Proposicion 1.2 de Bubeck (p. 237, PDF p. 10).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Fiel a la Proposicion 1.3 de Bubeck (p. 238, PDF p. 11).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Coincide con la definicion del modelo de caja negra y los oraculos de orden cero, primer orden y separacion en Bubeck (pp. 238-239, PDF pp. 11-12).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Fiel a la discusion de complejidad de oraculo y motivacion del modelo de caja negra en Bubeck (pp. 238-239, PDF pp. 11-12).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Recoge con fidelidad la introduccion a optimizacion estructurada, LP, SDP y el ejemplo de completado de matrices en Bubeck (p. 240, PDF p. 13).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Fiel a la derivacion geometrica de los multiplicadores de Lagrange con restriccion de igualdad en Bishop (apendice E, pp. 707-708, PDF pp. 727-728).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Coincide con la definicion del lagrangiano (E.4) y el sistema de D + 1 ecuaciones en Bishop (apendice E, p. 708, PDF p. 728).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Refleja con precision los casos de restriccion inactiva y activa para maximizacion con desigualdad en Bishop (apendice E, p. 709, PDF p. 729).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Fiel a las condiciones KKT (E.9)-(E.11) y al comentario sobre minimizacion en Bishop (apendice E, pp. 709-710, PDF pp. 729-730).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Coincide con la extension a multiples restricciones de igualdad y desigualdad (E.12) en Bishop (apendice E, p. 710, PDF p. 730).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Fiel a la formalizacion de riesgo esperado (3.1) y riesgo empirico (3.2) en Bottou, Curtis y Nocedal (secc. 3.1, pp. 13-14).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Coincide con la notacion simplificada (3.3)-(3.6) de Bottou, Curtis y Nocedal (secc. 3.1, pp. 14-15).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Refleja con fidelidad la clasificacion en metodos estocasticos (SG, 3.7) y por lotes (3.8) y su analogia con SA y SAA en Bottou, Curtis y Nocedal (secc. 3.2, pp. 15-16).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-convexidad-y-modelos-de-oraculo#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Fiel a Def. 2.17, Lema 2.18 y Lema 2.22 de Garrigos y Gower (pp. 9-11); atribuye explicitamente el caracter de preprint sin revision por pares (Nivel D) sin sobreafirmar.",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler p. 385 (def. 12.13): 'A random variable on (Omega, F) is a measurable function from Omega to R... EX = integral_Omega X dP.'",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler pp. 392-393 (def. 12.27 y teorema 12.29): define P_X y X_tilde, y demuestra la caracterizacion necesaria y suficiente de las funciones de distribucion.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler pp. 394-395 (def. 12.32 y resultado 12.33): define densidad h en L^1(R), unicidad salvo medida cero, no negatividad c.t.p. y construccion reciproca.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop pp. 17-19 (secc. 1.2.1): recoge condiciones de densidad, probabilidad en (a, b), transformacion p_y(y) = p_x(g(y)) |g'(y)| y dependencia del maximo.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop pp. 19-20 (secc. 1.2.2, ecs. 1.33-1.35): formulas discreta y continua de E[f] y aproximacion muestral exacta en el limite N -> infinity.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler pp. 388-389 (def. 12.18 y resultado 12.20): define varianza para X en L^2(P) como E[(X - EX)^2] y demuestra sigma^2(X) = E(X^2) - (EX)^2.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler pp. 386-388 (def. 12.14 y resultados 12.16-12.17): define independencia de variables aleatorias, demuestra preservacion bajo composiciones Borel y E(XY) = EX * EY en L^2(P).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler p. 390 (resultado 12.22): demuestra sigma^2(X_1 + ... + X_n) = sigma^2(X_1) + ... + sigma^2(X_n) para variables independientes en L^2(P).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop p. 20 (secc. 1.2.2, ecs. 1.41-1.42): define covarianza escalar y matricial, indica que mide variacion conjunta y que se anula bajo independencia.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler p. 389 (resultado 12.21): demuestra la desigualdad de Chebyshev P(|X - EX| >= t sigma(X)) <= 1/t^2 y cita el caso t = 2 con cota 1/4.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler pp. 396-397 (def. 12.35, 12.37 y teorema 12.38): define i.i.d., demuestra igual media y desviacion tipica en L^2(P) y demuestra la ley debil de los grandes numeros.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop pp. 78-79 (secc. 2.3): 'central limit theorem (due to Laplace)... subject to certain mild conditions... binomial distribution... will tend to a Gaussian as N -> infinity.'",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop pp. 68-71 (secc. 2.1, ecs. 2.1-2.4 y 2.9-2.12): formulas exactas de Bernoulli y binomial con sus respectivas medias y varianzas.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop pp. 71-72 (secc. 2.1.1, ecs. 2.13-2.18): formula de Beta(mu|a, b), media, varianza y conjugacion con Bernoulli/binomial sumando conteos a los hiperparametros.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop pp. 74-77 (secc. 2.2 y 2.2.1): esquema 1-de-K, distribucion multinomial y distribucion de Dirichlet como a priori conjugada en el simplice de dimension K - 1.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler p. 395 (ej. 12.34): recoge exactamente uniforme en [0, 1], exponencial y normal estandar con sus medias, desviaciones tipicas y comentario sobre funciones elementales.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop pp. 24-25 (secc. 1.2.4) y pp. 78-80 (secc. 2.3): gaussiana univariante (precision, moda = media) y multivariante con distancia de Mahalanobis Delta.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop pp. 113-116 (secc. 2.4): define la familia exponencial, muestra Bernoulli (sigmoide logistica), multinomial (softmax al eliminar restriccion) y gaussiana.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a19",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop pp. 116-117 (secc. 2.4.1, ecs. 2.224-2.228): deriva -nabla ln g(eta) = E[u(x)], ecuacion de maxima verosimilitud y estadistico suficiente sum u(x_n).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-variables-aleatorias-distribuciones-y-teoremas-limite#a20",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop p. 117 (secc. 2.4.2, ecs. 2.229-2.230): formula de la a priori conjugada para cualquier miembro de la familia exponencial e interpretacion de nu y chi.",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "A partition of [a, b] is a finite list x0, x1, ..., xn, where a = x0 < x1 < ... < xn = b.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Sigma is the capital Greek letter sigma... i is called a dummy index... Sum c a_i = c Sum a_i, where c is a constant.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The lower and upper Riemann sums... approximate the area under the graph of a nonnegative function (or, more generally, the signed area).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "adjoining more points to a partition increases the lower Riemann sum and decreases the upper Riemann sum.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "A bounded function on a closed bounded interval is called Riemann integrable if its lower Riemann integral equals its upper Riemann integral... Gaston Darboux.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "f is integrable if upper and lower sums for f can be found which are arbitrarily close together... lim(Un - Ln) = 0.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "It lies above all the lower sums and below all the upper sums... the Riemann sums approach the integral... as n -> infinity.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Every continuous real-valued function on each closed bounded interval is Riemann integrable.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "f is bounded and is uniformly continuous... U(f,[a,b]) - L(f,[a,b]) <= (b-a)epsilon... (b-a) inf f <= integral <= (b-a) sup f.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "These properties hold for all functions f and g that have integrals... If a = b, we define integral_a^b f(x) dx to be zero.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Note that a definite integral is a number, while an indefinite integral is a function (determined up to an additive constant).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Suppose that F is differentiable everywhere on [a, b] and F' is integrable on [a, b]... a telescoping sum which collapses to F(xn) - F(x0).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Differentiating the integral of f with respect to the upper limit gives f... the rate of change of exposed area A... equals f(x).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The integral is always the displacement; to get the actual distance travelled, we must change the sign of the integral... when the velocity is negative.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Riemann integration does not handle functions with many discontinuities... L(f, [0, 1]) = 0 and U(f, [0, 1]) = 1... f is not Riemann integrable.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "U(f, P, [0, 1]) = infinity for every partition P... lim_{a->0+} integral_a^1 f = 2... the function f is unbounded on every such subinterval.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the pointwise limit of a sequence of Riemann integrable functions bounded by 1 need not be Riemann integrable... undesirable hypothesis that f is Riemann integrable.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-integral-y-teorema-fundamental#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Suppose f in L^1(R)... if f is continuous at b, then g'(b) = f(b)... Then g'(b) = f(b) for almost every b in R.",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

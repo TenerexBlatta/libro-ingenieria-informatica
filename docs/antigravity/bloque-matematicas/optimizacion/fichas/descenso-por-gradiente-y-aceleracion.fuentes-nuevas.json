@@ -1,0 +1,64 @@
+[
+  {
+    "id": "SRC:bubeck-2015-convex",
+    "etiqueta": "Bubeck 2015 (Convex Optimization)",
+    "nivel": "B",
+    "tipo": "monografia/survey revisado por pares (version de autor)",
+    "cita": "Bubeck, S. (2015). Convex Optimization: Algorithms and Complexity. Foundations and Trends in Machine Learning, 8(3-4), 231-358. Copia leida: arXiv:1405.4980v2.",
+    "titulo": "Convex Optimization: Algorithms and Complexity",
+    "autores": [
+      "Sebastien Bubeck"
+    ],
+    "editorial": "Now Publishers (Foundations and Trends in Machine Learning); version de autor en arXiv",
+    "anio": 2015,
+    "edicion": "Version de autor arXiv:1405.4980v2 (16 de noviembre de 2015, 130 pp. PDF; conserva paginacion 231-358)",
+    "doi": "10.1561/2200000050",
+    "url": "https://arxiv.org/pdf/1405.4980.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Fuente de esquema y definiciones para optimizacion convexa, modelos de oraculo, planos de corte, gradiente, aceleracion de Nesterov, mirror descent, metodos proximales, punto interior y SGD.",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org. Monografia revisada publicada en Foundations and Trends in Machine Learning (nota: Now Publishers no figura en los 12 dominios, indexado en dblp.org)."
+  },
+  {
+    "id": "SRC:bottou-2018-optimization",
+    "etiqueta": "Bottou, Curtis y Nocedal 2018",
+    "nivel": "B",
+    "tipo": "survey revisado por pares (version de autor)",
+    "cita": "Bottou, L., Curtis, F. E., y Nocedal, J. (2018). Optimization Methods for Large-Scale Machine Learning. SIAM Review, 60(2), 223-311. Copia leida: arXiv:1606.04838v3.",
+    "titulo": "Optimization Methods for Large-Scale Machine Learning",
+    "autores": [
+      "Leon Bottou",
+      "Frank E. Curtis",
+      "Jorge Nocedal"
+    ],
+    "editorial": "SIAM (SIAM Review); version de autor en arXiv",
+    "anio": 2018,
+    "edicion": "Version de autor arXiv:1606.04838v3 (8 de febrero de 2018, 95 pp.; difiere en paginacion de SIAM Review pp. 223-311)",
+    "doi": "10.1137/16M1080173",
+    "url": "https://arxiv.org/pdf/1606.04838.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Segunda fuente de nivel B para optimizacion a gran escala, SGD, reduccion de varianza (SVRG, SAGA), metodos de segundo orden (Newton, quasi-Newton) y metodos proximales/regularizacion.",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org. Survey revisado por pares publicado en SIAM Review (nota: SIAM no figura en los 12 dominios)."
+  },
+  {
+    "id": "SRC:bishop-2006-prml",
+    "etiqueta": "Bishop 2006 (PRML)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Bishop, C. M. (2006). Pattern Recognition and Machine Learning. Springer Science+Business Media, LLC, New York.",
+    "titulo": "Pattern Recognition and Machine Learning",
+    "autores": [
+      "Christopher M. Bishop"
+    ],
+    "editorial": "Springer",
+    "anio": 2006,
+    "edicion": "Edicion publicada por Springer (2006), copia electronica oficial del autor en Microsoft Research; numeracion impresa i-xx y 1-738 (pagina PDF = impresa + 20)",
+    "isbn": "978-0387-31073-2",
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Fuente de nivel A para probabilidad, distribuciones y familia exponencial (Cap. 1.2, Cap. 2), metodos de muestreo y MCMC/Gibbs (Cap. 11), propiedades de matrices (Apendice C) y multiplicadores de Lagrange (Apendice E).",
+    "admision": "Excepcion de copias legales (PROTOCOLO.md §2): version publicada por Springer alojada gratuitamente en la pagina oficial del autor en Microsoft Research."
+  }
+]

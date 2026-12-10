@@ -1,0 +1,154 @@
+[
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the limit of the average rate of change is the derivative f'(x0)... the second derivative is defined to be the derivative of f'(x).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "To differentiate a composition f(g(x)), differentiate g at x, differentiate f at g(x), and multiply the results: (f o g)'(x) = f'(g(x)) . g'(x).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "differentiating the relation y^n = x and then solving for dy/dx, is called implicit differentiation... rational powers follows the same rule as integer powers.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "A function F for which F' = f is called an antiderivative of f. Unlike the derivative, the antiderivative of a function is never unique.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Differentiation rules for sine and cosine follow from arguments using limits and the addition formulas... The quotient rule gives: d/dtheta tan theta = sec^2 theta.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Suppose that f is continuous on [a, b] and increasing at each point of (a, b)... Then f is invertible on [a, b].",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The derivatives of the inverse trigonometric functions have algebraic formulas... Notice that the derivative of sin^-1 y is not defined at y = +-1.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If b > 0, then exp_b(x) = b^x is differentiable and exp_b'(x) = exp_b'(0)exp_b(x)... the value of e is approximately 2.718.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The function log_b is the inverse of exp_b... d/dx ln x = 1/x... so ln|x| is an antiderivative for 1/x, for x != 0.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Methods for the computation of derivatives in computer programs can be classified into four categories... (4) automatic differentiation, also called algorithmic differentiation.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Numerical approximations of derivatives are inherently ill-conditioned and unstable, with the exception of complex variable methods... computing a Jacobian matrix... requires 2mn evaluations.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Symbolic differentiation is the automatic manipulation of expressions for obtaining derivative expressions... can easily produce exponentially large symbolic expressions... known as expression swell.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "AD performs a non-standard interpretation of a computer program... compositions of a finite set of elementary operations... allowing branching, loops, recursion, and procedure calls.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "giving us one column of the Jacobian matrix J_f... computed in n evaluations... matrix-free way of computing Jacobian-vector products... in just one forward pass.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Mathematically, forward mode AD can be viewed as evaluating a function using dual numbers... v + v_dot epsilon, where epsilon^2 = 0.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "In reverse mode AD, derivatives are computed in the second phase of a two-phase process... only one application is sufficient to compute the full gradient.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "forward mode is n c ops(f), whereas... reverse mode in m c ops(f), where c < 6 and typically c ~ [2, 3].",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "transforming the network evaluation function composed with the objective function under reverse mode AD, which, as we shall see, actually generalizes the backpropagation idea.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-reglas-de-derivacion-y-diferenciacion-automatica#a19",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Times are measured by averaging a thousand runs... using DiffSharp 0.5.7... Relative n in column [n=50]: numerical diff. 28.63, forward AD 7.69, reverse AD 1.96.",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

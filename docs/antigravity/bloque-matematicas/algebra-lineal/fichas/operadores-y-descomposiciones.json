@@ -1,0 +1,410 @@
+{
+  "id": "ATL:AL-operadores-y-descomposiciones",
+  "estado": "fuente-unica",
+  "actualizado": "2026-12-10",
+  "resumen": "En espacios con producto interno de dimensión finita sobre ℝ o ℂ, el adjunto permite clasificar los operadores autoadjuntos, normales, positivos y unitarios, y fundamenta el teorema espectral y las grandes factorizaciones matriciales: QR, Cholesky, descomposición en valores singulares (SVD) y descomposición polar, junto con sus versiones truncadas y aleatorizadas para aproximación de rango bajo.",
+  "afirmaciones": [
+    {
+      "id": "a1",
+      "texto": "Para espacios con producto interno V y W de dimensión finita sobre ℝ o ℂ y una aplicación lineal T ∈ ℒ(V, W), el adjunto de T es la única aplicación lineal T* ∈ ℒ(W, V) que satisface ⟨Tv, w⟩ = ⟨v, T*w⟩ para todo v ∈ V y todo w ∈ W.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7A, pp. 227-229 (supuestos del cap., def. 7.1 y res. 7.4)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a2",
+      "texto": "Para toda aplicación lineal T ∈ ℒ(V, W) entre espacios con producto interno de dimensión finita se cumplen null T* = (range T)⟂ y range T* = (null T)⟂; además, respecto de bases ortonormales de V y W, la matriz de T* es la traspuesta conjugada (ℳ(T))* de la matriz de T, igualdad que no se cumple necesariamente respecto de bases no ortonormales.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7A, pp. 231-232 (res. 7.6 y 7.9)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a3",
+      "texto": "Un operador T ∈ ℒ(V) sobre un espacio con producto interno de dimensión finita se llama autoadjunto si T = T* (lo que equivale a ⟨Tv, w⟩ = ⟨v, Tw⟩ para todos v, w ∈ V), y todo autovalor de un operador autoadjunto es real.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7A, p. 233 (def. 7.10 y res. 7.12)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a4",
+      "texto": "En el caso matricial real, una matriz simétrica A de tamaño M × M (Aᵀ = A) tiene autovalores reales, sus autovectores asociados a autovalores distintos son ortogonales y pueden elegirse M autovectores ortonormales que, dispuestos como columnas de una matriz ortogonal U (con UᵀU = UUᵀ = I), diagonalizan la matriz en la forma A = UΛUᵀ; además, multiplicar vectores por U conserva tanto sus longitudes como los ángulos entre ellos.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "apendice C, pp. 698-700 (ecs. C.29-C.43)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a5",
+      "texto": "Un operador T ∈ ℒ(V) se llama normal si conmuta con su adjunto (TT* = T*T). Todo operador autoadjunto es normal, y en todo operador normal los autovectores correspondientes a autovalores distintos son ortogonales.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7A, pp. 235 y 238 (def. 7.18 y res. 7.22)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a6",
+      "texto": "Según el teorema espectral real, para un operador T ∈ ℒ(V) en un espacio con producto interno real de dimensión finita son equivalentes: que T sea autoadjunto, que T tenga una matriz diagonal respecto de alguna base ortonormal de V y que V posea una base ortonormal formada por autovectores de T.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7B, p. 245 (teorema 7.29)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a7",
+      "texto": "Según el teorema espectral complejo, para un operador T ∈ ℒ(V) en un espacio con producto interno complejo de dimensión finita son equivalentes: que T sea normal, que T tenga una matriz diagonal respecto de alguna base ortonormal de V y que V posea una base ortonormal formada por autovectores de T.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7B, p. 246 (teorema 7.31)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a8",
+      "texto": "En la terminología de Axler, un operador T ∈ ℒ(V) se llama positivo (otros matemáticos lo denominan semidefinido positivo) si es autoadjunto y cumple ⟨Tv, v⟩ ≥ 0 para todo v ∈ V; esto equivale a que T sea autoadjunto con todos sus autovalores no negativos, a que tenga matriz diagonal con entradas no negativas en alguna base ortonormal, a que admita una raíz cuadrada positiva o a que pueda escribirse como T = R*R para algún R ∈ ℒ(V).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7C, pp. 251-252 (def. 7.34 y res. 7.38)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a9",
+      "texto": "Todo operador positivo T sobre un espacio con producto interno de dimensión finita posee una única raíz cuadrada positiva, denotada √T, aunque puede tener infinitas raíces cuadradas que no son positivas.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7C, p. 253 (res. 7.39 y notación 7.40)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a10",
+      "texto": "Una matriz hermítica M es semidefinida positiva (M ≽ 0) si u*Mu ≥ 0 para todo u ≠ 0 (equivalentemente, si todos sus autovalores son no negativos) y definida positiva si la desigualdad es estricta (autovalores positivos); las matrices semidefinidas positivas forman un cono convexo que induce un orden parcial entre matrices hermíticas (M ≼ N si y solo si N − M ≽ 0), y la congruencia A*MA preserva la semidefinición positiva para toda matriz A.",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:halko-2011-randomness",
+          "loc": "secc. 8.1, pp. 46-47 (prop. 8.1)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a11",
+      "texto": "Una aplicación lineal S ∈ ℒ(V, W) es una isometría si preserva normas (‖Sv‖ = ‖v‖ para todo v ∈ V); toda isometría es inyectiva y la condición equivale a S*S = I, a preservar productos internos (⟨Su, Sv⟩ = ⟨u, v⟩), a transformar una base ortonormal de V en una lista ortonormal de W o a que las columnas de su matriz respecto de bases ortonormales formen una lista ortonormal.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7D, pp. 258-259 (def. 7.44 y res. 7.49)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a12",
+      "texto": "Un operador S ∈ ℒ(V) es unitario si es una isometría invertible (en dimensión finita, toda isometría de V en V es invertible), lo que equivale a S*S = SS* = I (es decir, S⁻¹ = S*) o a llevar una base ortonormal en una base ortonormal; de forma análoga, una matriz cuadrada Q de orden n × n es unitaria si sus columnas (equivalentemente, sus filas) forman una base ortonormal de 𝔽ⁿ, lo que equivale a Q*Q = QQ* = I y a ‖Qv‖ = ‖v‖ para todo v ∈ 𝔽ⁿ.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7D, pp. 260-261 y 263 (def. 7.51, res. 7.53, def. 7.56 y res. 7.57)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a13",
+      "texto": "En la notación de Halko, Martinsson y Tropp, una matriz U se denomina ortonormal si sus columnas forman un conjunto ortonormal respecto del producto interno hermítico, una matriz unitaria es una matriz ortonormal cuadrada (UU* = U*U = I) y una matriz ortogonal es una matriz unitaria real; tanto la norma de operador (o espectral) ‖A‖ = max_{x ≠ 0} ‖Ax‖ / ‖x‖ como la norma de Frobenius ‖A‖_F son unitariamente invariantes (‖UAV*‖ = ‖A‖ y ‖UAV*‖_F = ‖A‖_F para toda A y cualesquiera matrices ortonormales U y V).",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:halko-2011-randomness",
+          "loc": "secc. 3.1, pp. 17-18"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a14",
+      "texto": "Toda matriz cuadrada A con columnas linealmente independientes admite una factorización QR única A = QR, donde Q es unitaria y R es triangular superior con solo números positivos en su diagonal; esta factorización transforma el sistema lineal Ax = b en el sistema triangular Rx = Q*b.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7D, pp. 264 y 266 (teorema 7.58 y aplicación a sistemas lineales)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a15",
+      "texto": "Una matriz cuadrada B ∈ 𝔽ⁿˣⁿ es definida positiva si B* = B y ⟨Bx, x⟩ > 0 para todo x ∈ 𝔽ⁿ no nulo; según la factorización de Cholesky, toda matriz definida positiva B posee una única matriz triangular superior R con solo números positivos en su diagonal tal que B = R*R.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7D, pp. 266-267 (def. 7.62 y teorema 7.63)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a16",
+      "texto": "Para toda aplicación lineal T ∈ ℒ(V, W), el operador T*T es positivo sobre V, tiene el mismo núcleo que T y cumple dim range T = dim range T* = dim range T*T; los valores singulares de T se definen como las raíces cuadradas no negativas de los autovalores de T*T, ordenados en forma decreciente y repetidos según la dimensión del autoespacio correspondiente de T*T.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7E, pp. 270-271 (res. 7.64 y def. 7.65)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a17",
+      "texto": "Según el teorema de descomposición en valores singulares (SVD), si T ∈ ℒ(V, W) tiene valores singulares positivos s₁, …, s_m, existen listas ortonormales e₁, …, e_m en V y f₁, …, f_m en W tales que Tv = s₁⟨v, e₁⟩f₁ + ⋯ + s_m⟨v, e_m⟩f_m para todo v ∈ V; con esas mismas listas, el adjunto viene dado por T*w = s₁⟨w, f₁⟩e₁ + ⋯ + s_m⟨w, f_m⟩e_m y la pseudoinversa por T†w = (⟨w, f₁⟩/s₁)e₁ + ⋯ + (⟨w, f_m⟩/s_m)e_m.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7E, pp. 273 y 275 (teoremas 7.70 y 7.75)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a18",
+      "texto": "Toda matriz A de tamaño m × n y rango k ≥ 1 admite una factorización en valores singulares A = UΣV*, donde U es una matriz m × k con columnas ortonormales, V es una matriz n × k con columnas ortonormales y Σ es una matriz diagonal k × k con los valores singulares no negativos en orden no creciente.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7E, p. 277 (teorema 7.80)"
+        },
+        {
+          "ref": "SRC:halko-2011-randomness",
+          "loc": "secc. 3.2.2, pp. 18-19"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a19",
+      "texto": "La norma de operador de T ∈ ℒ(V, W), definida como ‖T‖ = max{‖Tv‖ : v ∈ V y ‖v‖ ≤ 1}, es igual al mayor valor singular s₁ de T; además, si 1 ≤ k < m (con m igual al número de valores singulares positivos), el mínimo error ‖T − S‖ entre las aplicaciones lineales S ∈ ℒ(V, W) cuya imagen tiene dimensión ≤ k es exactamente s_{k+1}, y se alcanza truncando la SVD a sus primeros k términos.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7F, pp. 280 y 284 (res. 7.85, def. 7.86 y teorema 7.92)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a20",
+      "texto": "Según la descomposición polar, todo operador T ∈ ℒ(V) sobre un espacio con producto interno real o complejo de dimensión finita puede expresarse como T = S√(T*T), producto de un operador unitario S ∈ ℒ(V) y del operador positivo √(T*T).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 7, secc. 7F, p. 286 (teorema 7.93)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a21",
+      "texto": "En álgebra lineal numérica, las versiones truncadas de factorizaciones como la QR pivoteada, la descomposición en autovalores y la SVD producen aproximaciones de rango bajo A ≈ BC (donde la dimensión interna k se denomina rango numérico), lo que permite almacenar y multiplicar la matriz de forma eficiente cuando k es mucho menor que m y n; en particular, toda matriz m × n de rango k admite una factorización QR pivoteada A = QR con Q ortonormal m × k y R débilmente triangular superior k × n.",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:halko-2011-randomness",
+          "loc": "secc. 1.1, pp. 2-3; secc. 3.2.1, p. 18"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a22",
+      "texto": "El cálculo de la factorización QR completa o de la SVD completa de una matriz m × n con precisión doble requiere O(mn min{m, n}) operaciones en coma flotante; en las factorizaciones parciales clásicas de rango numérico k, el algoritmo de Businger-Golub cuesta O(ℓmn) (donde ℓ suele aproximarse a k pero en principio puede sobreestimarlo significativamente), el algoritmo de Gu-Eisenstat cuesta típicamente O(kmn) aunque puede ser algo mayor en casos raros, y la SVD parcial obtenida tras una QR parcial requiere O(kmn) operaciones, si bien todas estas técnicas exigen acceso aleatorio intensivo a la matriz y pueden resultar muy lentas cuando esta no cabe en memoria rápida.",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:halko-2011-randomness",
+          "loc": "secc. 3.3.1 y 3.3.2, pp. 19-20"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a23",
+      "texto": "Para afrontar matrices de gran tamaño y el coste de transferencia de datos, Halko, Martinsson y Tropp proponen un esquema aleatorizado en dos etapas cuyo algoritmo prototipo aproxima la imagen de A multiplicándola por una matriz de prueba aleatoria Ω de tamaño n × (k + p) (con un pequeño sobremuestreo p, típicamente p = 5 o p = 10), ortonormaliza las columnas de Y = AΩ para obtener una base ortonormal Q y usa después Q para construir determinísticamente factorizaciones reducidas como la SVD aproximada.",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:halko-2011-randomness",
+          "loc": "secc. 1 (intro., 1.2 y 1.3), pp. 2-6"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    }
+  ],
+  "adaptacion": {
+    "texto": "La descomposición en valores singulares y la descomposición polar actúan como desmontar una transformación geométrica compleja en pasos elementales: primero se rota o refleja el sistema de coordenadas sin deformarlo (un operador unitario), luego se estira o encoge a lo largo de ejes perpendiculares según los valores singulares (un operador positivo o diagonal) y, en la SVD, se vuelve a rotar en el espacio de llegada.",
+    "donde_falla": "La imagen geométrica sugiere transformaciones en dos o tres dimensiones reales, mientras que la SVD, la descomposición polar y el teorema espectral complejo se aplican a espacios de cualquier dimensión finita, reales o complejos, donde las bases ortonormales y las matrices unitarias no siempre corresponden a rotaciones rígidas visuales de ℝ³."
+  },
+  "para_pensar": [
+    "Si un operador T en un espacio real de dimensión finita no es autoadjunto, el teorema espectral real no garantiza una base ortonormal de autovectores, pero la SVD sigue existiendo. ¿Qué información diferente capturan las bases ortonormales de la SVD frente a una base de autovectores?",
+    "¿En qué situaciones prácticas de almacenamiento o cómputo con matrices grandes conviene renunciar a una SVD exacta de coste O(mn min{m, n}) y optar por una aproximación de rango bajo con sobremuestreo aleatorio?"
+  ],
+  "mirada_critica": "Interpretación: las tres fuentes abordan la misma arquitectura matemática desde ángulos complementarios. Axler construye la teoría sin coordenadas desde el adjunto y el producto interno para demostrar el teorema espectral, QR, Cholesky, la SVD y la descomposición polar en espacios de dimensión finita; Bishop concentra el caso matricial real simétrico orientado a covarianzas, núcleos y hessianos en aprendizaje automático; y Halko, Martinsson y Tropp trasladan esas mismas factorizaciones al régimen de gran escala, donde el coste de acceso a memoria y la aproximación de rango bajo obligan a combinar muestreo aleatorio con álgebra lineal determinista. También conviene vigilar la terminología: lo que Axler llama operador positivo coincide con lo que otros autores y Halko denominan semidefinido positivo.",
+  "vacios": [
+    "La mayoría de los teoremas de operadores (teorema espectral real y complejo, unicidad de la raíz cuadrada positiva, isometrías, Cholesky y descomposición polar) se respaldan solo con Axler; conviene incorporar una segunda fuente de nivel A/B para promover la ficha a consolidada.",
+    "No se han desarrollado en esta ficha las cotas probabilísticas de error de los algoritmos aleatorizados (secciones 9-11 de Halko, Martinsson y Tropp) ni el algoritmo QR iterativo para el cálculo práctico de autovalores.",
+    "Los resultados presentados asumen espacios de dimensión finita; la teoría espectral de operadores en espacios de Hilbert de dimensión infinita queda fuera del alcance de esta sección."
+  ],
+  "siguiente_lectura": [
+    {
+      "ref": "SRC:axler-2024-ladr",
+      "loc": "cap. 7, secc. 7F, pp. 287-293 (elipsoides, paralelepípedos y cambio de volumen por valores singulares)"
+    },
+    {
+      "ref": "SRC:halko-2011-randomness",
+      "loc": "secc. 4 y 5, pp. 21-35 (implementación práctica de las etapas A y B en factorizaciones aleatorizadas)"
+    }
+  ],
+  "historial": [
+    {
+      "fecha": "2026-12-10",
+      "cambio": "Ficha creada con Axler 2024 (cap. 7, secc. 7A-7F), Bishop 2006 (apéndice C, secc. C.3) y Halko, Martinsson y Tropp 2011 (secc. 1.1-1.3, 3.1-3.3 y 8.1). 23 afirmaciones atómicas pendientes de verificación independiente."
+    }
+  ]
+}

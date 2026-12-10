@@ -1,0 +1,378 @@
+{
+  "id": "ATL:AL-valores-y-vectores-propios",
+  "estado": "fuente-unica",
+  "actualizado": "2026-12-10",
+  "resumen": "Los autovalores y autovectores describen las direcciones invariantes unidimensionales de un operador lineal y permiten simplificar su matriz mediante triangularización o diagonalización. Cuando no bastan los autovectores para formar una base, los autoespacios generalizados sobre ℂ conducen al polinomio característico, al teorema de Cayley-Hamilton y a la forma de Jordan, mientras que la traza ofrece un invariante lineal e independiente de la base que iguala la suma de los autovalores con multiplicidad.",
+  "afirmaciones": [
+    {
+      "id": "a1",
+      "texto": "Una aplicación lineal T de un espacio vectorial V (sobre 𝐅 = ℝ o ℂ) en sí mismo se denomina operador (T ∈ ℒ(V)), y un subespacio U ⊆ V es invariante bajo T si Tu ∈ U para todo u ∈ U. Un escalar λ ∈ 𝐅 es un autovalor de T si existe v ∈ V con v ≠ 0 tal que Tv = λv, en cuyo caso v es un autovector correspondiente a λ; además, V tiene un subespacio invariante de dimensión 1 bajo T si y solo si T tiene un autovalor.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 5, secc. 5A (defs. 5.1, 5.2, 5.5, 5.8), pp. 132-135"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a2",
+      "texto": "Si V es de dimensión finita, T ∈ ℒ(V) y λ ∈ 𝐅, las siguientes condiciones son equivalentes: λ es un autovalor de T, T − λI no es inyectiva, T − λI no es sobreyectiva y T − λI no es invertible. Además, para cualquier T ∈ ℒ(V), toda lista de autovectores correspondientes a autovalores distintos es linealmente independiente, por lo que en dimensión finita un operador tiene a lo sumo dim V autovalores distintos.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 5, secc. 5A (5.7, 5.11, 5.12), pp. 135-136"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a3",
+      "texto": "Por el teorema fundamental del álgebra, todo polinomio no constante con coeficientes en ℂ tiene al menos una raíz en ℂ y una factorización única (salvo el orden de los factores) de la forma p(z) = c(z − λ₁)⋯(z − λₘ) con c, λ₁, …, λₘ ∈ ℂ. Sobre ℝ, todo polinomio no constante factoriza de manera única (salvo orden) como producto de una constante real, factores lineales (x − λₖ) y factores cuadráticos reales (x² + bₖx + cₖ) con bₖ² < 4cₖ.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 4 (4.12, 4.13, 4.16), pp. 125-126, 128"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a4",
+      "texto": "Todo operador sobre un espacio vectorial complejo no nulo de dimensión finita tiene al menos un autovalor. Esta garantía no se mantiene en general si se sustituye ℂ por ℝ (como muestra la rotación antihoraria de 90° en ℝ², que carece de autovalores reales) ni si el espacio complejo es de dimensión infinita (como el operador (Tp)(z) = zp(z) sobre 𝒫(ℂ)).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 5, secc. 5A (ej. 5.9) y secc. 5B (5.19, ej. 5.20), pp. 135, 143"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a5",
+      "texto": "Si V es de dimensión finita y T ∈ ℒ(V), existe un único polinomio mónico p ∈ 𝒫(𝐅) de grado mínimo tal que p(T) = 0, llamado polinomio mínimo de T, cuyo grado cumple deg p ≤ dim V. Las raíces en 𝐅 del polinomio mínimo de T son exactamente los autovalores de T.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 5, secc. 5B (5.21, 5.22, def. 5.24, 5.27), pp. 144-146"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a6",
+      "texto": "Si T ∈ ℒ(V) tiene una matriz triangular superior respecto a alguna base de un espacio V de dimensión finita, sus autovalores son precisamente las entradas de la diagonal de dicha matriz. Tal base existe si y solo si el polinomio mínimo de T tiene la forma (z − λ₁)⋯(z − λₘ) con λ₁, …, λₘ ∈ 𝐅; en particular, si 𝐅 = ℂ, todo operador en dimensión finita admite una matriz triangular superior respecto a alguna base.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 5, secc. 5C (5.41, 5.44, 5.47), pp. 157, 159-160"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a7",
+      "texto": "Un operador T ∈ ℒ(V) se llama diagonalizable si tiene una matriz diagonal (cero en todas las entradas excepto posiblemente en la diagonal) respecto a alguna base de V. Para cada λ ∈ 𝐅, el autoespacio de T asociado a λ es el subespacio E(λ, T) = null(T − λI) = {v ∈ V : Tv = λv}, formado por todos los autovectores correspondientes a λ junto con el vector cero.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 5, secc. 5D (defs. 5.48, 5.50, 5.52), pp. 163-164"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a8",
+      "texto": "Si V es de dimensión finita y λ₁, …, λₘ son los autovalores distintos de T ∈ ℒ(V), la suma E(λ₁, T) + ⋯ + E(λₘ, T) es siempre una suma directa, y T es diagonalizable si y solo si se cumple cualquiera de estas condiciones equivalentes: V posee una base de autovectores de T, V = E(λ₁, T) ⊕ ⋯ ⊕ E(λₘ, T), o dim V = dim E(λ₁, T) + ⋯ + dim E(λₘ, T). Tener dim V autovalores distintos es condición suficiente pero no necesaria para la diagonalizabilidad, y existen operadores sobre ℝ o ℂ que no son diagonalizables.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 5, secc. 5D (5.54, 5.55, ej. 5.57, 5.58), pp. 164-166"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a9",
+      "texto": "Si V es de dimensión finita, un operador T ∈ ℒ(V) es diagonalizable si y solo si su polinomio mínimo es igual a (z − λ₁)⋯(z − λₘ) para alguna lista de números distintos λ₁, …, λₘ ∈ 𝐅.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 5, secc. 5D (5.62), p. 169"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a10",
+      "texto": "Según el teorema de los discos de Gershgorin, si A es la matriz de un operador T ∈ ℒ(V) respecto a una base v₁, …, vₙ de V, cada autovalor de T está contenido en alguno de los n discos de Gershgorin {z ∈ 𝐅 : |z − A_{j,j}| ≤ ∑_{k≠j} |A_{j,k}|}, que son discos cerrados en ℂ (o intervalos cerrados en ℝ) centrados en cada entrada diagonal A_{j,j} con radio igual a la suma de los valores absolutos de las demás entradas de la fila j.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 5, secc. 5D (def. 5.66, 5.67), pp. 170-171"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a11",
+      "texto": "En la presentación matricial de Bishop para una matriz cuadrada real A de tamaño M × M, la ecuación de autovectores A uᵢ = λᵢ uᵢ conduce a la ecuación característica |A − λᵢ I| = 0. Si además A es simétrica (Aᵀ = A), todos sus autovalores λᵢ son reales y sus autovectores pueden elegirse ortonormales como columnas de una matriz ortogonal U (UᵀU = UUᵀ = I), lo que diagonaliza A mediante UᵀAU = Λ y permite escribir A = UΛUᵀ (y A⁻¹ = UΛ⁻¹Uᵀ cuando A es invertible).",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "apénd. C, secc. C.3 (ecs. C.29-C.44), pp. 698-700"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a12",
+      "texto": "Para un operador T ∈ ℒ(V) sobre un espacio vectorial no nulo de dimensión finita V (sobre ℝ o ℂ) y un autovalor λ de T, un vector v ∈ V con v ≠ 0 se llama autovector generalizado correspondiente a λ si (T − λI)ᵏv = 0 para algún entero positivo k. El autoespacio generalizado G(λ, T) reúne estos vectores junto con el cero, satisface E(λ, T) ⊆ G(λ, T) y coincide con null(T − λI)^{dim V}; por su parte, un operador es nilpotente si alguna potencia suya es el operador nulo.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 8, secc. 8A y 8B (supuestos p. 297; defs. 8.8, 8.14, 8.19; 8.20), pp. 297, 300, 303, 308"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a13",
+      "texto": "Por el teorema de descomposición en autoespacios generalizados, si 𝐅 = ℂ, V es de dimensión finita no nula y λ₁, …, λₘ son los autovalores distintos de T ∈ ℒ(V), entonces cada G(λₖ, T) es invariante bajo T, la restricción (T − λₖI)|_{G(λₖ, T)} es un operador nilpotente para cada k, y el espacio se descompone como suma directa V = G(λ₁, T) ⊕ ⋯ ⊕ G(λₘ, T).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 8, secc. 8B (supuestos p. 297; 8.22), pp. 297, 309"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a14",
+      "texto": "En la presentación de Axler (sobre un espacio V de dimensión finita no nula), la multiplicidad o multiplicidad algebraica de un autovalor λ de T ∈ ℒ(V) se define como dim G(λ, T) = dim null(T − λI)^{dim V}, mientras que la multiplicidad geométrica es dim E(λ, T) = dim null(T − λI). Cuando 𝐅 = ℂ, la suma de las multiplicidades de todos los autovalores de T es igual a dim V, y cada multiplicidad coincide con el número de veces que λ aparece en la diagonal de cualquier matriz triangular superior que represente a T.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 8, secc. 8B (supuestos p. 297; def. 8.23, 8.25, 8.31), pp. 297, 310-311, 313"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a15",
+      "texto": "Si 𝐅 = ℂ, V es de dimensión finita no nula y λ₁, …, λₘ son los autovalores distintos de T ∈ ℒ(V) con multiplicidades d₁, …, dₘ, el polinomio característico de T se define en Axler como q(z) = (z − λ₁)^{d₁}⋯(z − λₘ)^{dₘ} (equivalente a la definición tradicional mediante determinantes). Por el teorema de Cayley-Hamilton se cumple q(T) = 0, de lo que se deduce que el polinomio característico es un múltiplo polinómico del polinomio mínimo de T.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 8, secc. 8B (supuestos p. 297; def. 8.26, 8.29, 8.30), pp. 297, 311-312"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a16",
+      "texto": "Una base de V se denomina base de Jordan para T ∈ ℒ(V) si respecto a ella la matriz de T es diagonal por bloques, donde cada bloque Aₖ es una matriz triangular superior con un autovalor λₖ de T en toda su diagonal, unos en la línea inmediatamente superior a la diagonal y ceros en todas las demás entradas; los bloques pueden ser de tamaño 1 × 1 y los autovalores λₖ de distintos bloques no tienen por qué ser distintos.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 8, secc. 8C (supuestos p. 297; def. 8.44), pp. 297, 322"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a17",
+      "texto": "Todo operador nilpotente sobre un espacio vectorial no nulo de dimensión finita (sobre ℝ o ℂ) admite una base de Jordan. Al combinar este hecho con la descomposición en autoespacios generalizados, el teorema de la forma de Jordan establece que si 𝐅 = ℂ y V es de dimensión finita no nula, todo operador T ∈ ℒ(V) tiene una base de Jordan.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 8, secc. 8C (supuestos p. 297; 8.45, 8.46), pp. 297, 322, 324"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a18",
+      "texto": "La traza de una matriz cuadrada A, denotada tr A o Tr(A), se define como la suma de las entradas de su diagonal principal. Aunque el producto de matrices no es conmutativo, para matrices A y B de dimensiones compatibles tales que AB y BA sean cuadradas se cumple tr(AB) = tr(BA).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 8, secc. 8D (def. 8.47, 8.49), p. 326"
+        },
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "apénd. C, secc. C.1 (ec. C.8), pp. 695-696"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a19",
+      "texto": "A partir de tr(AB) = tr(BA) y de la fórmula de cambio de base A = C⁻¹BC, la traza de la matriz de un operador T ∈ ℒ(V) (en dimensión finita no nula) no depende de la base elegida, lo que permite definir tr T como la traza de su matriz en cualquier base. Además, tr: ℒ(V) → 𝐅 es un funcional lineal que cumple tr(ST) = tr(TS) para todos S, T ∈ ℒ(V), y en un espacio con producto interno con base ortonormal e₁, …, eₙ satisface tr T = ⟨Te₁, e₁⟩ + ⋯ + ⟨Teₙ, eₙ⟩.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 8, secc. 8D (supuestos p. 297; 8.50, def. 8.51, 8.55, 8.56), pp. 297, 327, 329"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a20",
+      "texto": "Si 𝐅 = ℂ, V es de dimensión finita n > 0 y T ∈ ℒ(V), entonces tr T es igual a la suma de los autovalores de T, incluyendo cada autovalor tantas veces como su multiplicidad, y coincide con el opuesto del coeficiente de z^{n−1} en el polinomio característico de T.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 8, secc. 8D (supuestos p. 297; 8.52, 8.54), pp. 297, 328"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a21",
+      "texto": "Al aplicar reiteradamente Tr(AB) = Tr(BA) a un producto de matrices se obtiene la propiedad cíclica de la traza, como Tr(ABC) = Tr(CAB) = Tr(BCA), válida para cualquier número de factores con dimensiones compatibles. En el cálculo matricial que recopila Bishop, la traza interviene además en identidades derivadas como ∂/∂A Tr(AB) = Bᵀ, ∂/∂A Tr(A) = I y ∂/∂x ln|A| = Tr(A⁻¹ ∂A/∂x).",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:bishop-2006-prml",
+          "loc": "apénd. C, secc. C.1 y C.2 (ecs. C.9, C.22, C.24, C.26), pp. 695-696, 698"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    }
+  ],
+  "adaptacion": {
+    "texto": "Encontrar autovectores de un operador se parece a buscar los ejes propios de un estiramiento: en esas direcciones la transformación no gira el vector, solo lo escala por un factor λ. Si esos ejes alcanzan para cubrir todo el espacio, el operador se diagonaliza; si no alcanzan, la forma de Jordan agrupa las direcciones que se encadenan por un desplazamiento antes de escalarse.",
+    "donde_falla": "La imagen geométrica de ejes de estiramiento funciona bien para operadores reales diagonalizables o matrices reales simétricas, pero no captura autovalores complejos ni los bloques nilpotentes con unos sobre la diagonal que aparecen en la forma de Jordan."
+  },
+  "para_pensar": [
+    "¿Por qué un operador en ℝ² como la rotación de 90° no tiene autovalores reales, pero el mismo operador sobre ℂ² sí admite autovalores y una matriz diagonal?",
+    "Si dos matrices A y B representan al mismo operador en bases distintas, ¿por qué su traza coincide siempre aunque las entradas de sus diagonales cambien?"
+  ],
+  "mirada_critica": "Interpretación: Axler y Bishop abordan el mismo edificio conceptual desde dos puertas complementarias. Axler construye autovalores, polinomio mínimo, multiplicidades, Cayley-Hamilton, forma de Jordan y traza sin recurrir a determinantes, privilegiando operadores y subespacios invariantes; Bishop parte directamente de matrices cuadradas, de la ecuación característica con determinante y del caso simétrico real habitual en aprendizaje automático. Comprender ambas vistas ayuda a conectar la teoría estructural con las fórmulas matriciales de la práctica.",
+  "vacios": [
+    "La mayoría de los teoremas estructurales (polinomio mínimo, triangularización, discos de Gershgorin, autoespacios generalizados, Cayley-Hamilton y forma de Jordan) tienen como única fuente a Axler (2024); solo la definición de traza matricial y tr(AB) = tr(BA) cuenta con respaldo independiente de ambas fuentes.",
+    "No se aborda en esta sección la unicidad de los bloques de Jordan salvo permutación ni los algoritmos numéricos iterativos (como el algoritmo QR) para aproximar autovalores en la práctica.",
+    "La equivalencia entre la definición de polinomio característico sin determinantes (cap. 8 de Axler) y la definición mediante det(zI − A) se trata posteriormente en el capítulo 9 de Axler y en la sección de determinantes."
+  ],
+  "siguiente_lectura": [
+    {
+      "ref": "SRC:axler-2024-ladr",
+      "loc": "cap. 5, secc. 5E (operadores que conmutan, pp. 175-180) y cap. 8, secc. 8C (consecuencias de la descomposición en autoespacios generalizados, pp. 319-325)"
+    },
+    {
+      "ref": "SRC:bishop-2006-prml",
+      "loc": "apénd. C, secc. C.3 (ecuación de autovectores y propiedades de matrices simétricas, pp. 698-700)"
+    }
+  ],
+  "historial": [
+    {
+      "fecha": "2026-12-10",
+      "cambio": "Ficha creada a partir de Axler 2024 (caps. 4, 5 y 8) y Bishop 2006 (apéndice C, seccs. C.1-C.3) con 21 afirmaciones atómicas pendientes de verificación independiente."
+    }
+  ]
+}

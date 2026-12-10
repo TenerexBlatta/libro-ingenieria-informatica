@@ -1,0 +1,64 @@
+[
+  {
+    "id": "SRC:axler-2024-ladr",
+    "etiqueta": "Axler 2024 (LADR 4e)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Axler, S. (2024). Linear Algebra Done Right (4.a ed.). Cham: Springer Nature Switzerland AG, serie Undergraduate Texts in Mathematics.",
+    "titulo": "Linear Algebra Done Right",
+    "autores": [
+      "Sheldon Axler"
+    ],
+    "editorial": "Springer Nature Switzerland AG",
+    "anio": 2024,
+    "edicion": "4.a edicion (2024), Open Access CC BY-NC 4.0 en SpringerLink",
+    "doi": "10.1007/978-3-031-41026-0",
+    "url": "https://link.springer.com/content/pdf/10.1007/978-3-031-41026-0.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Manual principal de esquema y definiciones para el capitulo de Algebra lineal (espacios vectoriales, aplicaciones lineales, matrices, autovalores, producto interno, teorema espectral, QR, Cholesky, SVD, formas bilineales, determinantes y tensores).",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado directamente en link.springer.com (dominio admitido), edicion publicada oficial Open Access."
+  },
+  {
+    "id": "SRC:halko-2011-randomness",
+    "etiqueta": "Halko, Martinsson y Tropp 2011",
+    "nivel": "B",
+    "tipo": "survey revisado por pares (version de autor)",
+    "cita": "Halko, N., Martinsson, P.-G., y Tropp, J. A. (2011). Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix Decompositions. SIAM Review, 53(2), 217-288. Copia leida: arXiv:0909.4061v2.",
+    "titulo": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix Decompositions",
+    "autores": [
+      "Nathan Halko",
+      "Per-Gunnar Martinsson",
+      "Joel A. Tropp"
+    ],
+    "editorial": "SIAM (SIAM Review); version de autor en arXiv",
+    "anio": 2011,
+    "edicion": "Version de autor arXiv:0909.4061v2 (14 de diciembre de 2010, 74 pp.); difiere en paginacion de SIAM Review (pp. 217-288)",
+    "doi": "10.1137/090771806",
+    "url": "https://arxiv.org/pdf/0909.4061.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Segunda fuente para factorizaciones matriciales (QR pivoteada, SVD truncada, matrices semidefinidas positivas, proyectores ortogonales y costes computacionales).",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org (dominio admitido). Survey revisado por pares publicado en SIAM Review (nota: SIAM no figura en la lista de 12 dominios, por lo que se documenta su estatus de version de autor en arXiv)."
+  },
+  {
+    "id": "SRC:bishop-2006-prml",
+    "etiqueta": "Bishop 2006 (PRML)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Bishop, C. M. (2006). Pattern Recognition and Machine Learning. Springer Science+Business Media, LLC, New York.",
+    "titulo": "Pattern Recognition and Machine Learning",
+    "autores": [
+      "Christopher M. Bishop"
+    ],
+    "editorial": "Springer",
+    "anio": 2006,
+    "edicion": "Edicion publicada por Springer (2006), copia electronica oficial del autor en Microsoft Research; numeracion impresa i-xx y 1-738 (pagina PDF = impresa + 20)",
+    "isbn": "978-0387-31073-2",
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Fuente de nivel A para probabilidad, distribuciones y familia exponencial (Cap. 1.2, Cap. 2), metodos de muestreo y MCMC/Gibbs (Cap. 11), propiedades de matrices (Apendice C) y multiplicadores de Lagrange (Apendice E).",
+    "admision": "Excepcion de copias legales (PROTOCOLO.md §2): version publicada por Springer alojada gratuitamente en la pagina oficial del autor en Microsoft Research."
+  }
+]

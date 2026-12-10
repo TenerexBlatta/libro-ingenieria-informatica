@@ -1,0 +1,23 @@
+[
+  {
+    "id": "SRC:marsden-1985-calculo-2",
+    "etiqueta": "Marsden y Weinstein 1985 (Calculus II)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Marsden, J. E., y Weinstein, A. (1985). Calculus II (2.a ed.). Springer-Verlag, New York, serie Undergraduate Texts in Mathematics.",
+    "titulo": "Calculus II",
+    "autores": [
+      "Jerrold E. Marsden",
+      "Alan J. Weinstein"
+    ],
+    "editorial": "Springer-Verlag",
+    "anio": 1985,
+    "edicion": "2.a edicion (version publicada, copia en CaltechAUTHORS)",
+    "isbn": "0387909753",
+    "url": "https://authors.library.caltech.edu/records/hb74n-f9x09",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Manual de esquema para tecnicas de integracion, ecuaciones diferenciales, aplicaciones de la integral, sucesiones, series y polinomios de Taylor (Caps. 7-12).",
+    "admision": "Excepcion documentada en PROTOCOLO.md §2 (autorizada el 2026-12-09): libro publicado por Springer-Verlag alojado en el repositorio institucional CaltechAUTHORS con permiso del editor, mismo caso que Calculus I."
+  }
+]

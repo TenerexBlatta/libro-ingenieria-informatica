@@ -1,0 +1,43 @@
+[
+  {
+    "id": "SRC:marsden-1985-calculo-2",
+    "etiqueta": "Marsden y Weinstein 1985 (Calculus II)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Marsden, J. E., y Weinstein, A. (1985). Calculus II (2.a ed.). Springer-Verlag, New York, serie Undergraduate Texts in Mathematics.",
+    "titulo": "Calculus II",
+    "autores": [
+      "Jerrold E. Marsden",
+      "Alan J. Weinstein"
+    ],
+    "editorial": "Springer-Verlag",
+    "anio": 1985,
+    "edicion": "2.a edicion (version publicada, copia en CaltechAUTHORS)",
+    "isbn": "0387909753",
+    "url": "https://authors.library.caltech.edu/records/hb74n-f9x09",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Manual de esquema para tecnicas de integracion, ecuaciones diferenciales, aplicaciones de la integral, sucesiones, series y polinomios de Taylor (Caps. 7-12).",
+    "admision": "Excepcion documentada en PROTOCOLO.md §2 (autorizada el 2026-12-09): libro publicado por Springer-Verlag alojado en el repositorio institucional CaltechAUTHORS con permiso del editor, mismo caso que Calculus I."
+  },
+  {
+    "id": "SRC:axler-2020-mira",
+    "etiqueta": "Axler 2020 (MIRA)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Axler, S. (2020). Measure, Integration & Real Analysis. Cham: Springer Nature Switzerland AG, serie Graduate Texts in Mathematics, vol. 282.",
+    "titulo": "Measure, Integration & Real Analysis",
+    "autores": [
+      "Sheldon Axler"
+    ],
+    "editorial": "Springer Nature Switzerland AG",
+    "anio": 2020,
+    "edicion": "Edicion publicada (2020), Open Access CC BY-NC 4.0 en SpringerLink",
+    "doi": "10.1007/978-3-030-33143-6",
+    "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-33143-6.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Fuente de nivel A para integracion de Riemann y Lebesgue (Cap. 1-5), espacios de Hilbert y operadores (Cap. 6, 8, 10) y medidas de probabilidad y teoremas limite (Cap. 12).",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado directamente en link.springer.com (dominio admitido), edicion publicada oficial Open Access."
+  }
+]

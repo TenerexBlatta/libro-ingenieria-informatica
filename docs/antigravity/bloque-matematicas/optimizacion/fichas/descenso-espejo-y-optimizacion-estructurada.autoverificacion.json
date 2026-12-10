@@ -1,0 +1,154 @@
+[
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bubeck (pp. 296-297) motiva el descenso espejo exactamente por la perdida de tasas independientes de la dimension en normas no euclideas y por la dualidad B/B* en espacios de Banach.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bubeck (pp. 297-298, secc. 4.1) define la divergencia de Bregman, las tres propiedades del mapa espejo y la existencia y unicidad de la proyeccion de Bregman.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Coincide con el Teorema 4.2 (pp. 299-300) y la reescritura proximal en la ec. (4.5) (p. 301) de Bubeck.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bubeck (secc. 4.3, pp. 301-302) presenta las configuraciones de bola y simplex con las formulas de divergencia de Bregman, proyeccion y tasas sqrt(log n / t) frente a sqrt(n / t).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Coincide fielmente con la definicion de descenso espejo perezoso / dual averaging (ec. 4.6) y el Teorema 4.3 (pp. 303-304) de Bubeck.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Respaldado por el Teorema 4.4 (secc. 4.5, pp. 305-307) y la generalizacion a campos vectoriales beta-Lipschitz en la ec. (4.11) (secc. 4.6, p. 308) de Bubeck.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bubeck (cap. 5, pp. 309-310) contrasta el deterioro de 1/t^2 a 1/sqrt(t) en el modelo de caja negra con la explotacion de estructura en LASSO.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Tanto Bubeck (pp. 310-311, ec. 5.1) como Bottou, Curtis y Nocedal (pp. 75-76, ec. 8.3) respaldan por separado la formulacion proximal de primer orden, su equivalencia con el operador proximal tras un paso de gradiente y su utilidad para terminos separables como la norma l1.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Tanto Bubeck (p. 311) como Bottou, Curtis y Nocedal (p. 77, ecs. 8.7-8.9) derivan por separado la solucion analitica coordenada a coordenada mediante el operador de contraccion / umbralizacion suave que define ISTA.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bubeck (secc. 5.1, pp. 310-311) establece exactamente ambas cotas de convergencia para ISTA y FISTA.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bottou, Curtis y Nocedal demuestran la tasa lineal en el Teorema 8.1 (pp. 75-76) y explican la induccion de dispersion de ISTA tras la ec. (8.8) (p. 77).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Sintetiza fielmente las subsecciones 8.2.1 (Newton proximal, descenso por coordenadas y criterio de parada basado en ISTA) y 8.2.2 (metodos basados en ortantes, ecs. 8.14-8.18) en Bottou, Curtis y Nocedal (pp. 78-81).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Coincide con la exposicion del teorema minimax de Sion, la brecha de dualidad y la cota mediante el campo vectorial g(z) en la ec. (5.3) de Bubeck (pp. 312-313).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Coincide con los Teoremas 5.1 y 5.2 de Bubeck (seccs. 5.2.2-5.2.3, pp. 314-316) sobre SP-MD y SP-MP.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bubeck (secc. 5.2.4, pp. 316-318) deriva la complejidad para el maximo de m funciones suaves frente a Omega(1/epsilon^2) y presenta las aplicaciones a juegos matriciales de suma cero y clasificacion lineal de margen maximo (ec. 5.4).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Coincide con el planteamiento de los metodos de punto interior, la reduccion al epigrafo, la definicion de barrera y el camino central en Bubeck (seccs. 5.3-5.3.1, pp. 318-319).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Respaldado por Bubeck (seccs. 5.3.2-5.3.3, pp. 320-324): Teorema 5.3, invarianza afin, Definiciones 5.1 y 5.2 y Teorema 5.4.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Respaldado por Bubeck (seccs. 5.3.4-5.3.6, pp. 324-328): ec. (5.9), Definicion 5.3, Teorema 5.6 y ejemplos de barreras logaritmicas para LP y SDP en p. 328. Nota menor: el localizador menciona el Teorema 5.5 aunque la afirmacion no enuncia el resultado general de existencia de barreras O(n)-autoconcordantes.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-espejo-y-optimizacion-estructurada#a19",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bottou, Curtis y Nocedal (secc. 8.2, p. 79) senalan explicitamente esa desventaja de los metodos de punto interior frente a los metodos de conjunto activo para regularizacion l1.",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]
