@@ -1,0 +1,146 @@
+[
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler pp. 380-381 (def. 12.1): 'A probability measure on (Omega, F) is a measure P on (Omega, F) such that P(Omega) = 1... triple (Omega, F, P) is called a probability space.'",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler p. 380: 'probability theory is not simply the special case of measure theory... independent sets and independent random variables... coming together in the first half of the twentieth century.'",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler pp. 381-382 (ej. 12.2): recoge exactamente los tres ejemplos (medida de conteo dividida entre n, Lebesgue en [0, 1] y h dlambda gaussiana en R).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler p. 382 (def. 12.4 y ej. 12.5): 'An event A is said to happen almost surely if the probability of A is 1... does not mean that the event definitely happens.'",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler p. 383 (lema 12.6): enuncia y demuestra el lema de Borel-Cantelli con sum P(A_n) < infinity implicando probabilidad 0 de ocurrencia infinita.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler pp. 383-384 (def. 12.7 y ej. 12.8): define independencia de dos eventos y de familias, e ilustra con moneda justa ('do not depend upon previous results').",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Axler p. 385 (prop. 12.10): enuncia y demuestra 'relative of Borel-Cantelli Lemma' para familias independientes con serie divergente, dando probabilidad 1.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop pp. 12-13 (secc. 1.2): 'consistent framework for the quantification and manipulation of uncertainty... fraction of times... in the limit... lie in the interval [0, 1]... sum to one.'",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop pp. 13-14 (ecs. 1.5-1.10): deriva la regla de la suma y define p(X = x_i) como probabilidad marginal obtenida al sumar sobre todos los valores de Y.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop pp. 14-15 (ecs. 1.8-1.11): define probabilidad condicional, deriva la regla del producto y senala que ambas reglas forman la base de toda la maquinaria probabilistica.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop p. 17 (secc. 1.2): 'if the joint distribution of two variables factorizes into the product of the marginals... X and Y are said to be independent... p(Y|X) = p(Y).'",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Herzog et al. p. 4 (secc. 1.1.1): 'A conditional probability P(A|B) takes information of an event B into account' (baraja de 52 cartas) y 'Events are independent when... P(A|B) = P(A)'.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop p. 15 (ecs. 1.12-1.13): deriva el teorema de Bayes a partir de la regla del producto y simetria, e interpreta el denominador como constante de normalizacion.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bishop p. 17 (secc. 1.2): define prior p(B) y posterior p(B|F) y muestra que 'the evidence is sufficiently strong that it outweighs the prior'.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Herzog et al. p. 4 (secc. 1.1.1): lista las cuatro definiciones exactas (Sensitivity, Specificity, False Positive Rate, Miss Rate).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Herzog et al. pp. 5-7 (secc. 1.1.1): calcula P(HIV|T+) = 0.5 para incidencia 0.0001 y 1/11 aprox 0.1 para 1/100,000; 'If any of these terms is missing, then conclusions are void.'",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Herzog et al. pp. 7-8 (secc. 1.1.2): calcula P(HIV|T2+) = 0.9999 bajo independencia (nota 2) y explica en Comment 1 por que en realidad es menor.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-espacios-de-probabilidad-y-bayes#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Herzog et al. pp. 9-11 (secc. 1.2.1-1.2.2): define OR = (a/c)/(b/d) = (a*d)/(b*c), OR = 1 sin efecto, independencia de la tasa de incidencia e informacion parcial.",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

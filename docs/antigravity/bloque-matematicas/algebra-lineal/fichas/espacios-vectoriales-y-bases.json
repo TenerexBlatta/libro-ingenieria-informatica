@@ -1,0 +1,338 @@
+{
+  "id": "ATL:AL-espacios-vectoriales-y-bases",
+  "estado": "fuente-unica",
+  "actualizado": "2026-12-10",
+  "resumen": "Un espacio vectorial sobre ℝ o ℂ generaliza la aritmética coordenada a coordenada de ℝⁿ y ℂⁿ mediante axiomas de suma y multiplicación escalar. A partir de subespacios, sumas directas, generado e independencia lineal se definen las bases y la dimensión, invariante que clasifica los espacios de dimensión finita.",
+  "afirmaciones": [
+    {
+      "id": "a1",
+      "texto": "En la presentación de Axler, 𝐅 denota el cuerpo de los números reales ℝ o el de los números complejos ℂ, y sus elementos se llaman escalares; un cuerpo es un conjunto con al menos dos elementos distintos, 0 y 1, dotado de suma y multiplicación que satisfacen conmutatividad, asociatividad, identidades, inversos aditivos, inversos multiplicativos para elementos no nulos y distributividad.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 1, secc. 1A, pp. 3-4 y 10 (1.3, 1.6 y Digression on Fields)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a2",
+      "texto": "Para un entero positivo n, 𝐅ⁿ es el conjunto de todas las listas ordenadas de longitud n de elementos de 𝐅 (donde el orden importa y las repeticiones tienen significado, a diferencia de los conjuntos); la suma (x₁, …, xₙ) + (y₁, …, yₙ) = (x₁ + y₁, …, xₙ + yₙ) y la multiplicación escalar λ(x₁, …, xₙ) = (λx₁, …, λxₙ) se definen coordenada a coordenada.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 1, secc. 1A, pp. 5-6 y 9 (1.8, 1.11, 1.13 y 1.18)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a3",
+      "texto": "Un espacio vectorial sobre 𝐅 es un conjunto V provisto de una suma que asigna u + v ∈ V a cada par u, v ∈ V y una multiplicación escalar que asigna λv ∈ V a cada λ ∈ 𝐅 y v ∈ V, tales que se cumplen la conmutatividad y asociatividad de la suma, la asociatividad escalar (ab)v = a(bv), la existencia de identidad aditiva 0 ∈ V, la existencia de inverso aditivo para cada vector, la identidad multiplicativa 1v = v y ambas propiedades distributivas a(u + v) = au + av y (a + b)v = av + bv.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 1, secc. 1B, pp. 12-13 (1.19, 1.20 y 1.22)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a4",
+      "texto": "Además de 𝐅ⁿ (para cada entero positivo n) y el espacio trivial {0}, son espacios vectoriales sobre 𝐅 el conjunto 𝐅∞ de sucesiones de elementos de 𝐅 y el conjunto 𝐅^S de funciones de cualquier conjunto no vacío S en 𝐅 con suma y multiplicación escalar definidas punto a punto; de hecho, 𝐅ⁿ puede pensarse como el caso particular 𝐅^{1, 2, …, n}.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 1, secc. 1B, pp. 13-14 (1.23, 1.24 y 1.25)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a5",
+      "texto": "En todo espacio vectorial V sobre 𝐅, la identidad aditiva 0 es única y cada elemento v ∈ V posee un único inverso aditivo −v; además, 0v = 0 para todo v ∈ V, a0 = 0 para todo a ∈ 𝐅 y (−1)v = −v para todo v ∈ V.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 1, secc. 1B, pp. 14-16 (1.26, 1.27, 1.30, 1.31 y 1.32)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a6",
+      "texto": "Un subconjunto U de un espacio vectorial V es un subespacio de V (es decir, un espacio vectorial con la misma identidad aditiva, suma y multiplicación escalar que V) si y solo si 0 ∈ U, U es cerrado bajo la suma (u, w ∈ U implica u + w ∈ U) y U es cerrado bajo la multiplicación escalar (a ∈ 𝐅 y u ∈ U implica au ∈ U).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 1, secc. 1C, p. 18 (1.33 y 1.34)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a7",
+      "texto": "La suma V₁ + ⋯ + Vₘ = {v₁ + ⋯ + vₘ : v₁ ∈ V₁, …, vₘ ∈ Vₘ} de subespacios V₁, …, Vₘ de V es el menor subespacio de V que contiene a V₁, …, Vₘ; por el contrario, la unión de subespacios rara vez es un subespacio.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 1, secc. 1C, pp. 19 y 21 (1.36 y 1.40)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a8",
+      "texto": "La suma V₁ + ⋯ + Vₘ de subespacios de V se llama suma directa y se denota V₁ ⊕ ⋯ ⊕ Vₘ cuando cada elemento de V₁ + ⋯ + Vₘ puede escribirse de una única manera como v₁ + ⋯ + vₘ con vₖ ∈ Vₖ; esto ocurre si y solo si la única forma de escribir 0 como v₁ + ⋯ + vₘ con vₖ ∈ Vₖ es tomando cada vₖ igual a 0.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 1, secc. 1C, pp. 21 y 23 (1.41 y 1.45)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a9",
+      "texto": "Para dos subespacios U y W de V, U + W es suma directa si y solo si U ∩ W = {0}; sin embargo, cuando hay más de dos subespacios no basta comprobar que las intersecciones dos a dos sean {0}, como ilustra un ejemplo de tres subespacios en 𝐅³ con intersecciones por pares iguales a {0} cuya suma no es directa.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 1, secc. 1C, pp. 22-24 (1.44 y 1.46)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a10",
+      "texto": "El generado (span) de una lista finita v₁, …, vₘ de vectores en V es el conjunto de todas sus combinaciones lineales a₁v₁ + ⋯ + aₘvₘ con a₁, …, aₘ ∈ 𝐅 (con span( ) = {0} para la lista vacía), y es el menor subespacio de V que contiene a todos los vectores de la lista.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 2, secc. 2A, pp. 28-29 (2.2, 2.4 y 2.6)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a11",
+      "texto": "Un espacio vectorial es de dimensión finita si alguna lista finita de vectores en él genera el espacio, y de dimensión infinita si no es de dimensión finita; por ejemplo, 𝐅ⁿ y el espacio 𝒫ₘ(𝐅) de polinomios con coeficientes en 𝐅 de grado a lo sumo m son de dimensión finita, mientras que el espacio 𝒫(𝐅) de todos los polinomios con coeficientes en 𝐅 es de dimensión infinita.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 2, secc. 2A, pp. 29-31 (2.7, 2.8, 2.9, 2.12, 2.13 y 2.14)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a12",
+      "texto": "Una lista v₁, …, vₘ de vectores en V es linealmente independiente si la única elección de escalares a₁, …, aₘ ∈ 𝐅 tal que a₁v₁ + ⋯ + aₘvₘ = 0 es a₁ = ⋯ = aₘ = 0 (y la lista vacía se declara linealmente independiente); equivalentemente, cada vector en span(v₁, …, vₘ) admite una única representación como combinación lineal de la lista. Si no es linealmente independiente, se llama linealmente dependiente.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 2, secc. 2A, pp. 32-33 (2.15 y 2.17)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a13",
+      "texto": "Según el lema de dependencia lineal, si v₁, …, vₘ es una lista linealmente dependiente en V, existe k ∈ {1, …, m} tal que vₖ ∈ span(v₁, …, vₖ₋₁); además, si se elimina ese k-ésimo término de la lista, el generado de la lista restante sigue siendo igual a span(v₁, …, vₘ).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 2, secc. 2A, pp. 33-34 (2.19)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a14",
+      "texto": "En un espacio vectorial de dimensión finita, la longitud de toda lista linealmente independiente de vectores es menor o igual que la longitud de toda lista generadora; como consecuencia, todo subespacio de un espacio vectorial de dimensión finita es también de dimensión finita.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 2, secc. 2A, pp. 35-36 (2.22 y 2.25)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a15",
+      "texto": "Una base de V es una lista de vectores en V que es linealmente independiente y genera V; equivalentemente, una lista v₁, …, vₙ en V es una base de V si y solo si cada vector v ∈ V puede escribirse de manera única en la forma v = a₁v₁ + ⋯ + aₙvₙ con a₁, …, aₙ ∈ 𝐅.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 2, secc. 2B, pp. 39-40 (2.26 y 2.28)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a16",
+      "texto": "Toda lista generadora de un espacio vectorial puede reducirse a una base (por lo que todo espacio vectorial de dimensión finita posee al menos una base), y toda lista linealmente independiente en un espacio de dimensión finita puede extenderse a una base; de aquí se sigue que para todo subespacio U de un espacio de dimensión finita V existe un subespacio W de V tal que V = U ⊕ W.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 2, secc. 2B, pp. 40-42 (2.30, 2.31, 2.32 y 2.33)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a17",
+      "texto": "Dos bases cualesquiera de un espacio vectorial de dimensión finita tienen la misma longitud, lo que permite definir la dimensión dim V como la longitud de cualquier base de V (así dim 𝐅ⁿ = n y dim 𝒫ₘ(𝐅) = m + 1); además, la dimensión depende del cuerpo de escalares 𝐅, pues ℝ² sobre ℝ tiene dimensión 2 mientras que ℂ sobre ℂ tiene dimensión 1.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 2, secc. 2C, pp. 44-45 (2.34, 2.35, 2.36 y nota al margen p. 45)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a18",
+      "texto": "Si V es de dimensión finita y U es un subespacio de V, entonces dim U ≤ dim V, y si dim U = dim V entonces U = V; asimismo, en un espacio de dimensión finita V, toda lista linealmente independiente de longitud dim V y toda lista generadora de longitud dim V son bases de V.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 2, secc. 2C, pp. 45-46 (2.37, 2.38, 2.39 y 2.42)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a19",
+      "texto": "Si V₁ y V₂ son subespacios de un espacio vectorial de dimensión finita, la dimensión de su suma cumple dim(V₁ + V₂) = dim V₁ + dim V₂ − dim(V₁ ∩ V₂).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2024-ladr",
+          "loc": "cap. 2, secc. 2C, p. 47 (2.43)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    }
+  ],
+  "adaptacion": {
+    "texto": "Una base de un espacio vectorial de dimensión finita se parece a un juego mínimo de coordenadas o ingredientes independientes que permiten reconstruir cualquier elemento del espacio sin ambigüedad: quitar un vector deja elementos inalcanzables y añadir uno más crea redundancia.",
+    "donde_falla": "En la vida cotidiana suele haber un único conjunto natural de ingredientes o ejes, mientras que un espacio vectorial distinto de {0} admite múltiples bases diferentes, todas con la misma longitud, y además sus vectores no tienen por qué ser flechas geométricas: pueden ser funciones, sucesiones o polinomios."
+  },
+  "para_pensar": [
+    "Si ℂ y ℝ² tienen los mismos elementos como conjuntos y la misma suma, ¿por qué su dimensión cambia al cambiar el cuerpo de escalares de ℝ a ℂ?",
+    "Si tres subespacios V₁, V₂ y V₃ de 𝐅³ se intersecan dos a dos únicamente en {0}, ¿por qué eso no basta para garantizar que V₁ + V₂ + V₃ sea una suma directa?"
+  ],
+  "mirada_critica": "Interpretación: la exposición de Axler restringe deliberadamente los escalares a ℝ y ℂ y define las bases como listas finitas en lugar de conjuntos arbitrarios. Esa decisión simplifica las demostraciones de dimensión finita y prepara el terreno para espacios con producto interno, pero deja fuera cuestiones como las bases de Hamel en espacios de dimensión infinita o el álgebra lineal sobre cuerpos finitos.",
+  "vacios": [
+    "Sección en estado fuente-unica: todas las afirmaciones se apoyan exclusivamente en SRC:axler-2024-ladr (Caps. 1 y 2); queda pendiente contrastar con una segunda fuente independiente de nivel A o B.",
+    "No se tratan bases ni existencia de complementos directos en espacios de dimensión infinita (que requieren herramientas más avanzadas como el lema de Zorn).",
+    "No se desarrolla el álgebra lineal sobre cuerpos finitos o cuerpos de característica 2, donde Axler señala que algunos enunciados requieren la hipótesis adicional 1 + 1 ≠ 0."
+  ],
+  "siguiente_lectura": [
+    {
+      "ref": "SRC:axler-2024-ladr",
+      "loc": "cap. 3, secc. 3A y 3B, pp. 51-65 (aplicaciones lineales, núcleo, imagen y teorema fundamental)"
+    }
+  ],
+  "historial": [
+    {
+      "fecha": "2026-12-10",
+      "cambio": "Ficha creada en estado fuente-unica a partir de SRC:axler-2024-ladr (Caps. 1-2, pp. 1-50). 19 afirmaciones pendientes de verificación independiente."
+    }
+  ]
+}

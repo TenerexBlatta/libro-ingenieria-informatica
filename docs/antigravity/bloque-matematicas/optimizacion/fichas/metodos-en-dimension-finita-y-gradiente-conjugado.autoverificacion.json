@@ -1,0 +1,146 @@
+[
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "these algorithms have an oracle complexity which is linear (or quadratic) in the dimension... they only need a separation oracle... cutting plane methods.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "let S1 = X, and for t>=1... Compute ct = (1/vol(St)) integral... St+1 = St intersect {x: (x-ct)^T wt <= 0}... Levin [1965] and Newman [1965].",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 2.1. The center of gravity method satisfies f(xt) - min f(x) <= 2B(1 - 1/e)^(t/n)... requires O(n log(2B/epsilon)) queries... Omega(n log(1/epsilon)) calls",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Lemma 2.2 (Grunbaum [1960]). Let K be a centered convex set... Vol(K intersect {x: x^T w >= 0}) >= (1/e) Vol(K)... vol(St+1) <= (1-1/e)^t vol(X).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "finding the center of gravity ct is a very difficult problem by itself, and we do not have computationally efficient procedure... In Section 6.7",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "an ellipsoid is a convex set of the form E = {x in R^n: (x-c)^T H^-1 (x-c) <= 1}... semi-axes of E are given by the eigenvectors of H",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Lemma 2.3... vol(E) <= exp(-1/(2n)) vol(E0). Furthermore for n>=2 one can take... the unique ellipsoid of minimal volume that satisfy (2.3).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Let E0 be the Euclidean ball of radius R that contains X... H0 = R^2 In... If ct not in X then call the separation oracle... otherwise call the first order oracle",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 2.4. For t >= 2n^2 log(R/r) the ellipsoid method satisfies {c1,...,ct} intersect X != empty and f(xt) - min f(x) <= (2BR/r) exp(-t/(2n^2)).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "overall complexity of O(max(m,n)n^3 log(1/epsilon)) for LPs and O(max(m,n^2)n^6 log(1/epsilon)) for SDPs... almost never used in practice... too rigid",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "algorithm of Vaidya [1989, 1996] which has oracle complexity O(n log(n)) and computational complexity O(n^4)... Lee et al. [2015]... brought down to O(n^3).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "logarithmic barrier F(x)... volumetric barrier v(x) = (1/2) log det(nabla^2 F(x))... leverage score sigma_i(x)... nabla v(x)... nabla^2 v(x) >= Q(x).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "We fix epsilon <= 0.006... initial polytope... is a simplex (m0 = n+1)... removing the ith row... adding... one step of Newton's method on vt initialized at xt-1",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "vt+1(xt+1) - vt(xt) >= -epsilon... >= (1/20) sqrt(epsilon)... Vaidya's method stops after O(n log(nR/r)) steps... included in the Dikin ellipsoid E(z, 2m)",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "unconstrained optimization of a convex quadratic function f(x) = (1/2)x^T Ax - b^T x... equivalent to solving the linear system Ax = b... exact optimum x* in at most n steps.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "xt+1 is the minimizer of f on x0 + span{p0,...,pt}... xn = x*... minimizer of f on x0 + span{nabla f(x0),...,nabla f(xt)}... rewriting of the (linear) conjugate gradient",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "non-linear conjugate gradient... known as the Fletcher-Reeves method. Another popular version in practice is the Polak-Ribiere method",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "denoting kappa for the condition number of A... linear conjugate gradient attains an epsilon optimal point in a number of iterations of order sqrt(kappa) log(1/epsilon)... optimal rate",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

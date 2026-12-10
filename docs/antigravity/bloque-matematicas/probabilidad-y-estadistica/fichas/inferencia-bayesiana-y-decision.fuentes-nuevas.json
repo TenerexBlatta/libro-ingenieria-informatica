@@ -1,0 +1,64 @@
+[
+  {
+    "id": "SRC:bishop-2006-prml",
+    "etiqueta": "Bishop 2006 (PRML)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Bishop, C. M. (2006). Pattern Recognition and Machine Learning. Springer Science+Business Media, LLC, New York.",
+    "titulo": "Pattern Recognition and Machine Learning",
+    "autores": [
+      "Christopher M. Bishop"
+    ],
+    "editorial": "Springer",
+    "anio": 2006,
+    "edicion": "Edicion publicada por Springer (2006), copia electronica oficial del autor en Microsoft Research; numeracion impresa i-xx y 1-738 (pagina PDF = impresa + 20)",
+    "isbn": "978-0387-31073-2",
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Fuente de nivel A para probabilidad, distribuciones y familia exponencial (Cap. 1.2, Cap. 2), metodos de muestreo y MCMC/Gibbs (Cap. 11), propiedades de matrices (Apendice C) y multiplicadores de Lagrange (Apendice E).",
+    "admision": "Excepcion de copias legales (PROTOCOLO.md §2): version publicada por Springer alojada gratuitamente en la pagina oficial del autor en Microsoft Research."
+  },
+  {
+    "id": "SRC:herzog-2019-stats",
+    "etiqueta": "Herzog, Francis y Clarke 2019",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Herzog, M. H., Francis, G., y Clarke, A. (2019). Understanding Statistics and Experimental Design: How to Not Lie with Statistics. Cham: Springer Nature Switzerland AG.",
+    "titulo": "Understanding Statistics and Experimental Design: How to Not Lie with Statistics",
+    "autores": [
+      "Michael H. Herzog",
+      "Gregory Francis",
+      "Aaron Clarke"
+    ],
+    "editorial": "Springer Nature Switzerland AG",
+    "anio": 2019,
+    "edicion": "Edicion publicada (2019), Open Access CC BY-NC 4.0 en SpringerLink",
+    "doi": "10.1007/978-3-030-03499-3",
+    "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-03499-3.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Manual universitario de nivel A para probabilidad basica, inferencia frecuentista, pruebas de hipotesis, p-valores, errores tipo I y II, potencia, pruebas multiples, correlacion, regresion y replicabilidad.",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado directamente en link.springer.com (dominio admitido), edicion publicada oficial Open Access."
+  },
+  {
+    "id": "SRC:mana-2017-prob",
+    "etiqueta": "Mana 2017 (preprint, sin revision)",
+    "nivel": "D",
+    "tipo": "notas de curso (preprint sin revision)",
+    "cita": "Mana, C. (2017). Three Lectures on Probability and Statistics. arXiv:1610.05590v3 [physics.data-an].",
+    "titulo": "Three Lectures on Probability and Statistics",
+    "autores": [
+      "Carlos Mana"
+    ],
+    "editorial": "arXiv (CIEMAT, Madrid)",
+    "anio": 2017,
+    "edicion": "v3, 10 de enero de 2017 (171 pp. PDF; paginacion impresa 1-165)",
+    "doi": null,
+    "url": "https://arxiv.org/pdf/1610.05590.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Complemento de nivel D (siempre rotulado como preprint) para inferencia bayesiana (Lecture 2) y metodos Monte Carlo (Lecture 3).",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org. Nivel D: notas de curso sin revision por pares ni publicacion editorial confirmada; solo complementa."
+  }
+]

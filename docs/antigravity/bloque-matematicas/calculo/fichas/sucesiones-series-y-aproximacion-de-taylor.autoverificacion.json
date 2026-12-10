@@ -1,0 +1,162 @@
+[
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If l'Hopital's rule is used when the limit is determinate, incorrect answers can result.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Suppose that f and g are continuous on [a, b] and differentiable on (a, b) and g(a) != g(b)... [f(b)-f(a)]/[g(b)-g(a)] = f'(c)/g'(c).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "we define integrals over unbounded intervals as limits of integrals over finite intervals... integral_1^infinity x^r dx is convergent just for r < -1.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "lim a_n = l if, for every epsilon>0, there is an N such that |a_n - l| < epsilon for all n>N.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Do not confuse a sequence with a series... If the sequence S1, S2, ... of partial sums approaches a limit S... the series converges.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If |r|<1 and a is any number, Sum a r^i converges and the sum is a/(1-r). If |r|>=1 and a!=0, it diverges.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The sum rule implies that we may change (or remove) finitely many terms of a series without affecting its convergence... Therefore, the harmonic series diverges.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If a_n is increasing and bounded above, then a_n converges... If |a_i| <= b_i and Sum b_i converges, then so does Sum a_i.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If the a_i alternate in sign, are decreasing in absolute value, and tend to zero, then it converges... error is not greater than |a_{n+1}|.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "A series Sum a_i is called absolutely convergent if Sum |a_i| is convergent. Every absolutely convergent series converges... conditionally convergent.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "L^1(mu) is often denoted by l^1... l^1 is the set of all sequences x1, x2, ... of real numbers such that Sum |x_k| < infinity.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If integral_1^infinity f(x) dx converges, so does Sum a_i. If integral_1^infinity f(x) dx diverges, so does Sum a_i... error <= 1/[(p - 1) N^{p-1}].",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "if |a_n/a_{n-1}| <= r < 1 for n > N, then the error... is no greater than |a_N| r / (1 - r).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "R is called the radius of convergence... If |x|<R, the power series converges absolutely... at x=+-R, either convergence or divergence can occur.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "To differentiate or integrate a power series within its radius of convergence R, differentiate or integrate it term by term... f is infinitely differentiable.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "addition and multiplication by a constant may be performed term by term on power series, just as on polynomials... T is the smaller.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If f(x) = Sum a_i(x-x0)^i is a convergent power series on an open interval I centered at x0, then f is infinitely differentiable.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Taylor's formula with remainder in integral form... Taylor's formula with remainder in derivative form, reduces to the mean value theorem when n = 0.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a19",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "To prove that f(x) equals its Taylor series... |f^(n)(x)| <= C M^n... Functions which satisfy R_n(x) -> 0... are called analytic.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor#a20",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "as n increases, the interval on which the nth Taylor polynomial is a good approximation to sin x becomes larger... sometimes more efficient than l'Hopital's.",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

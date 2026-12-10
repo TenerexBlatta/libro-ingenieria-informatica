@@ -1,0 +1,366 @@
+{
+ "id": "ATL:AL-formas-bilineales-determinantes-y-tensores",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-10",
+ "resumen": "Las formas bilineales y cuadráticas generalizan el producto escalar y admiten diagonalización cuando son simétricas; las formas multilineales alternantes permiten definir el determinante de un operador sin elegir bases y demostrar sus propiedades algebraicas y geométricas; por último, el producto tensorial convierte aplicaciones multilineales en aplicaciones lineales y fundamenta los arreglos multiíndice.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Sobre un espacio vectorial V de dimensión finita no nulo sobre 𝐅 (ℝ o ℂ), una forma bilineal es una función β: V × V → 𝐅 que es un funcional lineal en cada argumento por separado cuando el otro se mantiene fijo; el conjunto V⁽²⁾ de formas bilineales sobre V es un espacio vectorial. Sobre ℝ, un producto interno es un caso particular que añade simetría y positividad definida, mientras que sobre ℂ un producto interno no es una forma bilineal porque no es lineal en el segundo argumento.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9A, def. 9.1 y 9.3, pp. 332-334"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Dada una base e₁, …, eₙ de V, la matriz ℳ(β) de una forma bilineal β tiene en la fila j y columna k la entrada β(eⱼ, eₖ); la correspondencia β ↦ ℳ(β) es un isomorfismo de V⁽²⁾ sobre 𝐅ⁿ˒ⁿ, por lo que dim V⁽²⁾ = (dim V)², y al cambiar a otra base f₁, …, fₙ con matriz de cambio de base C = ℳ(I, (e₁, …, eₙ), (f₁, …, fₙ)), las matrices A y B de β en ambas bases satisfacen A = CᵗBC (con la transpuesta Cᵗ en lugar de la inversa C⁻¹ que aparece para operadores).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9A, def. 9.4, teoremas 9.5 y 9.7, pp. 334-336"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Una forma bilineal ρ sobre V es simétrica si ρ(u, w) = ρ(w, u) para todos u, w ∈ V, y una forma bilineal α es alternante si α(v, v) = 0 para todo v ∈ V (condición equivalente a α(u, w) = −α(w, u) para todos u, w ∈ V); los subespacios de formas simétricas y alternantes descomponen V⁽²⁾ como suma directa V⁽²⁾ = V⁽²⁾_sym ⊕ V⁽²⁾_alt.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9A, def. 9.9 y 9.14, teoremas 9.16 y 9.17, pp. 337, 339-340"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Para una forma bilineal ρ sobre V, son equivalentes que ρ sea simétrica, que su matriz sea simétrica respecto de toda base de V, que su matriz sea simétrica respecto de alguna base y que su matriz sea diagonal respecto de alguna base; además, si V es un espacio real con producto interno, toda forma bilineal simétrica sobre V tiene matriz diagonal respecto de alguna base ortonormal de V.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9A, teoremas 9.12 y 9.13, pp. 337-339"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Una forma cuadrática sobre V es una función q: V → 𝐅 de la forma q(v) = β(v, v) para alguna forma bilineal β, y existe una única forma bilineal simétrica ρ sobre V tal que q = q_ρ; además, existen una base e₁, …, eₙ de V y escalares λ₁, …, λₙ ∈ 𝐅 (base que puede elegirse ortonormal si 𝐅 = ℝ y V es un espacio con producto interno) tales que q(x₁e₁ + ⋯ + xₙeₙ) = λ₁x₁² + ⋯ + λₙxₙ², sin términos cruzados.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9A, def. 9.18, teoremas 9.21 y 9.23, pp. 341-343"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "En la presentación matricial de Bishop para matrices cuadradas reales simétricas A (que aparecen como matrices de covarianza, de kernel o hessianas), los autovalores λᵢ son reales, existe una matriz ortogonal U tal que UᵀAU = Λ, y se cumplen |A| = ∏ λᵢ y Tr(A) = ∑ λᵢ; además, A se denomina definida positiva (A ≻ 0) si wᵀAw > 0 (equivalente a λᵢ > 0 para todos sus autovalores) y semidefinida positiva (A ≽ 0) si wᵀAw ≥ 0 (equivalente a λᵢ ≥ 0), lo cual no equivale a que todas las entradas de A sean positivas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "apéndice C, ec. (C.42), (C.47)-(C.49), pp. 699-701"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Para un entero positivo m, una forma m-lineal sobre V es una función β: Vᵐ → 𝐅 lineal en cada argumento cuando los demás se mantienen fijos, y se llama alternante si se anula siempre que dos argumentos sean iguales; toda forma m-lineal alternante se anula sobre cualquier lista linealmente dependiente en V, por lo que si m > dim V, la única forma m-lineal alternante sobre V es la función idénticamente nula.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9B, def. 9.25 y 9.27, teoremas 9.28 y 9.29, pp. 346-347"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Intercambiar dos argumentos en una forma m-lineal alternante α multiplica su valor por −1; definiendo el signo de una permutación (j₁, …, jₘ) de (1, …, m) como (−1)ᴺ, donde N es el número de pares (k, ℓ) con 1 ≤ k < ℓ ≤ m tales que k aparece después de ℓ, intercambiar dos entradas de una permutación multiplica su signo por −1 y se cumple α(v_{j₁}, …, v_{jₘ}) = sign(j₁, …, jₘ) α(v₁, …, vₘ).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9B, def. 9.31 y 9.32, teoremas 9.30, 9.34 y 9.35, pp. 348-350"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Para un espacio vectorial V de dimensión finita n, el espacio vectorial V⁽ⁿ⁾_alt de las formas n-lineales alternantes sobre V tiene dimensión igual a uno; además, dada cualquier forma n-lineal alternante no nula α sobre V, se cumple α(e₁, …, eₙ) ≠ 0 si y solo si la lista e₁, …, eₙ es linealmente independiente.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9B, teoremas 9.36, 9.37 y 9.39, pp. 350-352"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En la construcción libre de bases de Axler, para un operador T ∈ ℒ(V) la aplicación lineal α ↦ α_T sobre el espacio unidimensional V⁽ⁿ⁾_alt, definida por α_T(v₁, …, vₙ) = α(Tv₁, …, Tvₙ), actúa como multiplicación por un único escalar det T ∈ 𝐅 tal que α_T = (det T)α para toda α ∈ V⁽ⁿ⁾_alt; el determinante de una matriz cuadrada A de orden n se define como el determinante del operador en ℒ(𝐅ⁿ) cuya matriz respecto de la base estándar es A.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9C, def. 9.40, 9.41 y 9.43, pp. 354-355"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "El determinante de una matriz cuadrada A de tamaño n × n se expresa como la suma sobre todas las permutaciones de productos con exactamente una entrada de cada fila y una de cada columna, ponderado cada término por el signo +1 o −1 según la permutación sea par o impar; en particular, det I = 1 y para una matriz 2 × 2 se cumple det A = a₁₁a₂₂ − a₁₂a₂₁.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9C, ej. 9.44, teorema 9.46 y ej. 9.47, pp. 355-356"
+    },
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "apéndice C, ec. (C.10)-(C.11), pp. 696-697"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Para matrices cuadradas A y B del mismo tamaño, el determinante es multiplicativo, det(AB) = (det A)(det B), y cuando A es invertible satisface det(A⁻¹) = 1 / det A.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9C, teoremas 9.49 y 9.50, pp. 357-358"
+    },
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "apéndice C, ec. (C.12)-(C.13), pp. 695, 697"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Un operador T ∈ ℒ(V) (o una matriz cuadrada A) es invertible si y solo si su determinante es distinto de cero; además, el determinante es invariante por semejanza (det(S⁻¹TS) = det T para toda aplicación lineal invertible S: W → V), coincide con el determinante de la matriz de T respecto de cualquier base de V, y satisface det(Aᵗ) = det A, det(T′) = det T y, en un espacio con producto interno, que det(T*) es el conjugado complejo de det T.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9C, teoremas 9.50, 9.52, 9.53 y 9.56, pp. 357-360"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "La suma explícita sobre permutaciones tiene n! términos y no es un método viable para calcular determinantes incluso para valores moderados de n; en cambio, el determinante de una matriz triangular superior es el producto de su diagonal y, dado que intercambiar dos filas o columnas cambia el signo, multiplicar una por un escalar multiplica el determinante por ese escalar y sumar un múltiplo de una a otra no altera el determinante, la eliminación gaussiana permite evaluar determinantes de matrices con entradas numéricas concretas mucho más rápido.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9C, teorema 9.48, teorema 9.57 y comentarios, pp. 356, 360-361"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Un escalar λ ∈ 𝐅 es autovalor de T ∈ ℒ(V) si y solo si det(λI − T) = 0; el polinomio característico z ↦ det(zI − T) es un polinomio mónico de grado n = dim V de la forma zⁿ − (tr T)zⁿ⁻¹ + ⋯ + (−1)ⁿ det T que satisface q(T) = 0 (teorema de Cayley-Hamilton, tanto en espacios reales como complejos), y cuando 𝐅 = ℂ, det T iguala el producto de los autovalores de T contados con su multiplicidad.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9C, teoremas 9.51, 9.55, 9.64 y 9.65, def. 9.63, pp. 358-359, 363-364"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En un espacio con producto interno, todo operador unitario cumple |det S| = 1, todo operador positivo cumple det T ≥ 0, y para cualquier operador T se cumple |det T| = √(det(T*T)), que iguala el producto de sus valores singulares; sobre ℝⁿ, T escala volúmenes por un factor |det T|, y la desigualdad de Hadamard establece que |det A| ≤ ∏_{k=1}ⁿ ‖vₖ‖ para toda matriz cuadrada A con columnas v₁, …, vₙ (geométricamente en ℝⁿ, entre los paralelepípedos con longitudes de arista fijas, los de volumen máximo tienen aristas ortogonales).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9C, teoremas 9.58, 9.59, 9.60, 9.61 y 9.66, pp. 362-363, 365"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Para espacios vectoriales de dimensión finita no nulos V y W, Axler define el producto tensorial V ⊗ W de manera libre de bases como el espacio ℬ(V′, W′) de funcionales bilineales sobre el producto de sus espacios duales, y asigna a cada v ∈ V y w ∈ W el elemento v ⊗ w dado por (v ⊗ w)(φ, τ) = φ(v)τ(w); este espacio satisface dim(V ⊗ W) = (dim V)(dim W) (a diferencia de dim(V × W) = dim V + dim W) y la operación v ⊗ w es bilineal.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9D, def. 9.68 y 9.71, teoremas 9.72 y 9.73, pp. 370-372"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Si e₁, …, eₘ es una base de V y f₁, …, fₙ es una base de W, entonces la lista {eⱼ ⊗ fₖ} es una base de V ⊗ W, por lo que todo elemento de V ⊗ W es una suma finita de productos elementales v ⊗ w; sin embargo, cuando dim V > 1 y dim W > 1, el conjunto de productos elementales {v ⊗ w} no coincide con todo V ⊗ W, y para v ∈ 𝐅ᵐ y w ∈ 𝐅ⁿ el producto v ⊗ w puede identificarse con la matriz m × n de entradas vⱼwₖ.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9D, teorema 9.74 y ej. 9.76, pp. 373-374"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Por la propiedad universal del producto tensorial, existe una correspondencia biunívoca entre aplicaciones bilineales Γ: V × W → U y aplicaciones lineales Γ̂: V ⊗ W → U caracterizada por Γ̂(v ⊗ w) = Γ(v, w); además, si V y W son espacios con producto interno, existe un único producto interno en V ⊗ W tal que ⟨v ⊗ w, u ⊗ x⟩ = ⟨v, u⟩⟨w, x⟩, lo que implica ‖v ⊗ w‖ = ‖v‖‖w‖ y que los productos tensoriales de dos bases ortonormales forman una base ortonormal de V ⊗ W.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9D, def. 9.77 y 9.82, teoremas 9.79, 9.80 y 9.83, pp. 374-377"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "La construcción se extiende a m > 1 espacios vectoriales de dimensión finita V₁, …, Vₘ definiendo V₁ ⊗ ⋯ ⊗ Vₘ = ℬ(V₁′, …, Vₘ′), cuya dimensión es (dim V₁)⋯(dim Vₘ) y cuya base se obtiene tensorizando bases de cada factor; su propiedad universal convierte aplicaciones m-lineales en aplicaciones lineales sobre el producto tensorial, y respecto de esa base, los coeficientes de un elemento arbitrario cuando m > 2 se representan mediante un arreglo especificado por m índices.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 9, secc. 9D, def. 9.88, teoremas 9.89, 9.90 y 9.92, pp. 378-380"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "El determinante de un operador en ℝⁿ funciona como un factor de escala de volumen con signo: si transformas un cubo unitario mediante un operador lineal, el volumen del paralelepípedo resultante queda multiplicado por |det T|, y se colapsa a cero exactamente cuando el operador aplasta el espacio y deja de ser invertible. El producto tensorial, a su vez, funciona como un catálogo completo de combinaciones de pares (o tuplas) de coordenadas de dos o más espacios, que permite linealizar interacciones bilineales o multilineales.",
+  "donde_falla": "La imagen del volumen solo aplica directamente en ℝⁿ y omite el signo (que refleja orientación y paridad de permutaciones) y el caso complejo, donde el determinante es un número complejo. Por su parte, pensar un producto tensorial solo como un arreglo multidimensional de números depende de elegir bases y oculta tanto su definición libre de bases como el hecho de que la mayoría de los tensores en dimensiones mayores que uno no se factorizan como un único producto v ⊗ w."
+ },
+ "para_pensar": [
+  "¿Por qué la matriz de una forma bilineal cambia por congruencia (CᵗBC) al cambiar de base, mientras que la matriz de un operador lineal cambia por semejanza (C⁻¹BC), y qué consecuencia tiene esto sobre si la simetría de una matriz depende o no de la base elegida?",
+  "Si tienes dos espacios V y W de dimensión 2, ¿por qué dim(V ⊗ W) = 4 mientras que dim(V × W) = 4 también, pero en dimensión 3 resulta dim(V ⊗ W) = 9 frente a dim(V × W) = 6, y qué tipo de operaciones permite linealizar V ⊗ W que V × W no puede?"
+ ],
+ "mirada_critica": "Interpretación: Axler y Bishop abordan el determinante desde dos objetivos distintos. Axler pospone el determinante hasta el último capítulo y lo define sin bases a partir del espacio unidimensional de formas n-lineales alternantes, lo que vuelve casi inmediatas demostraciones como la multiplicatividad y la invariancia por semejanza, pero advierte explícitamente contra usar det(λI − A) = 0 como método práctico para calcular autovalores en dimensión mayor que dos. Bishop, en cambio, parte directamente de la fórmula matricial de permutaciones y de matrices reales simétricas porque en aprendizaje automático las matrices de covarianza, de kernel y hessianas son el caso de trabajo habitual.",
+ "vacios": [
+  "La ley de inercia de Sylvester (invariancia del número de signos positivos, negativos y ceros en la diagonalización de formas cuadráticas reales) no figura en el capítulo 9 de Axler (2024) ni en el apéndice C de Bishop (2006), por lo que queda fuera de esta sección hasta incorporar una fuente adicional.",
+  "Las demostraciones de formas bilineales, formas multilineales alternantes y productos tensoriales se apoyan en Axler (2024) como fuente única; Bishop (2006) solo ofrece segunda fuente para la fórmula de permutaciones, la multiplicatividad y la inversa del determinante, además del caso de matrices reales simétricas y definidas positivas.",
+  "No se tratan el producto exterior general (álgebra exterior), la contracción de tensores ni las descomposiciones tensoriales numéricas (como CP o Tucker)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:axler-2024-ladr",
+   "loc": "cap. 9, secc. 9C (determinante de Vandermonde 9.67, p. 366) y secc. 9D (ejercicios 9-11 sobre producto tensorial de operadores, p. 381)"
+  },
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "apéndice C, ec. (C.14)-(C.15) y (C.22)-(C.28), pp. 697-698 (identidades de determinantes de rango bajo y derivadas del log-determinante)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada a partir de Axler 2024 (cap. 9, seccs. 9A-9D, pp. 332-380) y Bishop 2006 (apéndice C, pp. 695-701). Las 20 afirmaciones quedan pendientes de verificación independiente."
+  }
+ ]
+}

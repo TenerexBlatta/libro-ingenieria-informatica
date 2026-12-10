@@ -1,0 +1,358 @@
+{
+  "id": "ATL:CALC-sucesiones-series-y-aproximacion-de-taylor",
+  "estado": "fuente-unica",
+  "actualizado": "2026-12-10",
+  "resumen": "Esta sección reúne las herramientas clásicas del cálculo para evaluar formas indeterminadas mediante la regla de L'Hôpital, definir integrales impropias y límites de sucesiones, analizar la convergencia de series infinitas y series de potencias, y aproximar funciones mediante polinomios y series de Taylor con control explícito del resto.",
+  "afirmaciones": [
+    {
+      "id": "a1",
+      "texto": "La regla de L'Hôpital permite evaluar formas indeterminadas de tipo 0/0 o ∞/∞ sustituyendo el cociente f(x)/g(x) por el cociente de derivadas f'(x)/g'(x) cuando f y g son derivables en un intervalo abierto alrededor de x₀ (salvo quizá en x₀), se cumple la indeterminación correspondiente y el límite de f'(x)/g'(x) existe; la regla también vale para límites laterales y para x → ∞, puede aplicarse repetidamente mientras la forma siga siendo indeterminada, y puede producir resultados erróneos si se aplica cuando el límite ya es determinado.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 11, secc. 11.2, pp. 521-525"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a2",
+      "texto": "Otras formas indeterminadas, como ∞ · 0, 0⁰, 1^∞ o ∞ - ∞, pueden transformarse en formas 0/0 o ∞/∞ mediante manipulación algebraica o logaritmos para aplicar la regla de L'Hôpital. La demostración de la versión general de la regla se apoya en el teorema del valor medio de Cauchy: si f y g son continuas en [a, b], derivables en (a, b) y g(a) ≠ g(b), existe c ∈ (a, b) tal que [f(b) - f(a)] / [g(b) - g(a)] = f'(c) / g'(c).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 11, secc. 11.2, pp. 525-527"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a3",
+      "texto": "Las integrales impropias extienden la integral definida mediante límites a dos situaciones: intervalos no acotados, donde ∫ₐ^∞ f(x) dx = lim_{b→∞} ∫ₐᵇ f(x) dx (y de modo análogo para (-∞, b] o (-∞, ∞)), y funciones no acotadas con una asíntota vertical en un extremo del intervalo. Si el límite existe, la integral converge; por ejemplo, ∫₁^∞ xʳ dx converge exactamente cuando r < -1 y diverge si r ≥ -1.",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 11, secc. 11.3, pp. 528-529, 531"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a4",
+      "texto": "Una sucesión a₁, a₂, a₃, ... puede considerarse una función cuyo dominio son los números naturales (o los enteros a partir de cero). En términos precisos, lim_{n→∞} aₙ = l si, para todo ε > 0, existe un N tal que |aₙ - l| < ε para todo n > N. Además, si aₙ = f(n) para una función f definida en x > 0 y existe lim_{x→∞} f(x), entonces lim_{n→∞} aₙ existe y coincide con ese límite.",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 11, secc. 11.4, pp. 539-541"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a5",
+      "texto": "Una serie infinita ∑_{i=1}^∞ aᵢ no debe confundirse con la sucesión de sus términos: su comportamiento se define a través de la sucesión de sumas parciales Sₙ = a₁ + a₂ + ... + aₙ. Si lim_{n→∞} Sₙ = S existe, se dice que la serie converge y que S es su suma; si el límite no existe, la serie diverge y no tiene suma.",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.1, pp. 562-563"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a6",
+      "texto": "La serie geométrica a + ar + ar² + ... = ∑_{i=0}^∞ a rⁱ tiene sumas parciales Sₙ = a(1 - rⁿ⁺¹)/(1 - r) cuando r ≠ 1: si |r| < 1 y a es cualquier número, la serie converge y su suma es a/(1 - r); si |r| ≥ 1 y a ≠ 0, la serie diverge.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.1, p. 564"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a7",
+      "texto": "Las series convergentes cumplen las reglas de la suma y del múltiplo constante, lo que implica que cambiar o suprimir un número finito de términos no afecta a la convergencia (aunque sí a la suma). Por el criterio del término i-ésimo, si ∑_{i=1}^∞ aᵢ converge entonces lim_{i→∞} aᵢ = 0, de modo que si ese límite no es cero la serie diverge; sin embargo, que los términos tiendan a cero no basta para la convergencia, como demuestra la divergencia de la serie armónica ∑_{i=1}^∞ 1/i.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.1, pp. 565-567"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a8",
+      "texto": "Toda sucesión creciente y acotada superiormente converge a un límite (y análogamente una sucesión decreciente y acotada inferiormente). A partir de esta propiedad se establece el criterio de comparación: si |aᵢ| ≤ bᵢ para todo i (o lim_{i→∞} |aᵢ|/bᵢ < ∞ con bᵢ > 0) y ∑ bᵢ converge, entonces ∑ aᵢ converge; recíprocamente, si aᵢ ≥ bᵢ para todo i (o lim_{i→∞} aᵢ/bᵢ > 0) y ∑ bᵢ diverge, entonces ∑ aᵢ diverge.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.2, pp. 570-571, 575"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a9",
+      "texto": "Por el criterio de series alternadas, si los términos de ∑_{i=1}^∞ aᵢ alternan de signo, decrecen en valor absoluto (|a₁| ≥ |a₂| ≥ ...) y tienden a cero, entonces la serie converge. Además, la suma queda comprendida entre dos sumas parciales consecutivas y el error al aproximar la suma por Sₙ no supera |aₙ₊₁|, el valor absoluto del primer término omitido.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.2, pp. 573, 576-577"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a10",
+      "texto": "Una serie ∑_{i=1}^∞ aᵢ se llama absolutamente convergente si la serie de valores absolutos ∑_{i=1}^∞ |aᵢ| converge; toda serie absolutamente convergente converge y satisface |∑_{i=1}^∞ aᵢ| ≤ ∑_{i=1}^∞ |aᵢ|. Una serie que converge sin ser absolutamente convergente, como la serie armónica alternada 1 - 1/2 + 1/3 - 1/4 + ..., se denomina condicionalmente convergente.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.2, pp. 574, 576"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a11",
+      "texto": "En el marco de la teoría de la medida expuesto por Axler, si μ es la medida de conteo sobre ℤ⁺ y una sucesión real x = (x₁, x₂, ...) se ve como una función sobre ℤ⁺, su norma es ‖x‖₁ = ∑_{k=1}^∞ |xₖ| y el espacio L¹(μ) se denota ℓ¹: es precisamente el conjunto de todas las sucesiones reales cuya serie converge absolutamente.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:axler-2020-mira",
+          "loc": "cap. 3, secc. 3B, p. 96, ejemplo 3.42"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a12",
+      "texto": "Según el criterio de la integral, dada una serie ∑_{i=1}^∞ aᵢ de términos positivos decrecientes y una función f(x) positiva y decreciente en [1, ∞) tal que f(i) = aᵢ, la serie converge si y solo si converge la integral impropia ∫₁^∞ f(x) dx. En particular, la p-serie ∑_{i=1}^∞ 1/iᵖ converge si p > 1 y diverge si p ≤ 1, y el error al aproximarla por sus primeros N términos no excede 1 / [(p - 1) N^{p-1}].",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.3, pp. 579-582"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a13",
+      "texto": "Tanto el criterio de la razón como el criterio de la raíz se demuestran por comparación con una serie geométrica: si l = lim_{i→∞} |aᵢ/aᵢ₋₁| (o l = lim_{n→∞} |aₙ|^{1/n}) existe, la serie converge absolutamente si l < 1, diverge si l > 1 y el criterio no concluye si l = 1 (como ocurre para todas las p-series). Además, si |aₙ/aₙ₋₁| ≤ r < 1 para todo n > N, el error de truncar la serie en N términos no supera |a_N| r / (1 - r).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.3, pp. 582-584"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a14",
+      "texto": "Una serie de potencias ∑_{i=0}^∞ aᵢ(x - x₀)ⁱ define una función en el conjunto de valores de x donde converge y posee un radio de convergencia R (que puede ser 0, un número real positivo o ∞): converge absolutamente si |x - x₀| < R, diverge si |x - x₀| > R y en los extremos x = x₀ ± R puede converger o divergir. Cuando existe l = lim_{i→∞} |aᵢ/aᵢ₋₁| o ρ = lim_{i→∞} |aᵢ|^{1/i}, se cumple R = 1/l o R = 1/ρ (tomando R = ∞ si el límite es 0 y R = 0 si es ∞).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.4, pp. 586-589"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a15",
+      "texto": "Dentro de su radio de convergencia (|x - x₀| < R), una serie de potencias puede derivarse e integrarse término a término y las series resultantes conservan el mismo radio de convergencia R. Como la derivada vuelve a ser una serie de potencias, la función definida por la serie es infinitamente derivable en ese intervalo.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.4, pp. 589-590, 593"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a16",
+      "texto": "Si dos funciones f(x) = ∑_{i=0}^∞ aᵢ xⁱ y g(x) = ∑_{i=0}^∞ bᵢ xⁱ tienen radios de convergencia R y S respectivamente, y T es el menor de R y S, entonces para |x| < T las operaciones de suma, resta, producto por escalar y producto de series de potencias pueden realizarse término a término de manera análoga a los polinomios.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.4, pp. 590-591"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a17",
+      "texto": "Si una función f(x) admite una representación como serie de potencias ∑_{i=0}^∞ aᵢ(x - x₀)ⁱ convergente en un intervalo abierto I centrado en x₀, entonces f es infinitamente derivable en I y sus coeficientes quedan determinados de forma única por aᵢ = f⁽ⁱ⁾(x₀)/i! (con f⁽⁰⁾ = f y 0! = 1). Para cualquier función infinitamente derivable cerca de x₀, la serie ∑_{i=0}^∞ [f⁽ⁱ⁾(x₀)/i!](x - x₀)ⁱ se llama serie de Taylor de f en x₀, y serie de Maclaurin cuando x₀ = 0.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.5, pp. 594-595, 597"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a18",
+      "texto": "Aplicando repetidamente la integración por partes a partir del teorema fundamental del cálculo se obtiene la fórmula de Taylor f(x) = ∑_{i=0}^n [f⁽ⁱ⁾(x₀)/i!](x - x₀)ⁱ + Rₙ(x), donde el resto en forma integral es Rₙ(x) = ∫_{x₀}^x [(x - t)ⁿ/n!] f⁽ⁿ⁺¹⁾(t) dt. Mediante el segundo teorema del valor medio del cálculo integral se deduce la forma de derivada del resto, Rₙ(x) = [f⁽ⁿ⁺¹⁾(c)/(n + 1)!](x - x₀)ⁿ⁺¹ para algún c entre x₀ y x, que en el caso n = 0 recupera el teorema del valor medio.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.5, pp. 596-597"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a19",
+      "texto": "Una función infinitamente derivable en un intervalo abierto I centrado en x₀ coincide con su serie de Taylor en I si Rₙ(x) → 0 cuando n → ∞, condición suficiente para la cual basta acotar |f⁽ⁿ⁾(x)| ≤ C Mⁿ en I (lo que prueba los desarrollos de eˣ y sin x en toda la recta real). Ser infinitamente derivable no garantiza la igualdad: 1/(1 + x²) solo coincide con su serie de Maclaurin para |x| < 1, y g(x) = e^{-1/x²} (con g(0) = 0) tiene todas sus derivadas nulas en 0, por lo que su serie de Maclaurin converge a 0 pero no a g; las funciones que sí coinciden con su serie de Taylor cerca de x₀ se denominan analíticas.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.5, pp. 597, 599-600"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a20",
+      "texto": "La suma parcial de grado n de la serie de Taylor constituye el n-ésimo polinomio de Taylor (o aproximación de orden n) de f en x₀; para n = 1 es la aproximación lineal, cuyo error controla f'' a través de R₁(x). Como ilustra el ejemplo de sin x, al aumentar n el intervalo en el que el polinomio de Maclaurin aproxima bien a sin x se hace cada vez mayor, aunque fuera de ese intervalo los polinomios de mayor grado divergen más rápido; además, los desarrollos de Taylor permiten aproximar integrales definidas (como ∫₀¹ e^{-x²} dx) añadiendo términos sucesivos para aumentar la precisión y evaluar límites indeterminados de forma a veces más eficiente que reiterar la regla de L'Hôpital.",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:marsden-1985-calculo-2",
+          "loc": "cap. 12, secc. 12.5, pp. 601-604"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    }
+  ],
+  "adaptacion": {
+    "texto": "Aproximar una función mediante su polinomio de Taylor se parece a predecir la trayectoria de un vehículo usando solo lo que se mide en un instante concreto: su posición (orden 0), su velocidad (orden 1), su aceleración (orden 2) y cambios de ritmo más finos (órdenes superiores). Cuantas más derivadas locales incorporamos, más tramo de carretera describimos con fidelidad antes de que la curva real se aparte del pronóstico.",
+    "donde_falla": "La analogía física sugiere que basta conocer todas las derivadas en un punto para reconstruir siempre toda la curva, pero el cálculo demuestra que eso puede fallar: incluso una función infinitamente derivable como g(x) = e^{-1/x²} (con g(0) = 0) tiene todas sus derivadas nulas en el origen y, sin embargo, no es constante fuera de cero. Además, para funciones analíticas como 1/(1 + x²), la convergencia puede quedar restringida a un radio finito |x| < 1 aunque la función no presente ninguna irregularidad en la recta real."
+  },
+  "para_pensar": [
+    "Si el término general de una serie tiende a cero (como en 1/n), ¿por qué no basta esa condición para asegurar la convergencia, y qué información adicional aporta comparar la serie con una integral impropia o con una serie geométrica?",
+    "¿En qué situaciones conviene aproximar una función con un polinomio de Taylor centrado en un punto cercano al valor de interés en lugar de usar un polinomio de Maclaurin de grado mucho mayor centrado en cero?"
+  ],
+  "mirada_critica": "Interpretación: un hilo conductor une todos los resultados de esta sección, a saber, el paso controlado de lo finito a lo infinito mediante límites y cotas explícitas del error. La regla de L'Hôpital compara tasas de cambio locales para resolver cocientes indeterminados, las integrales impropias y las series infinitas convierten sumas o áreas no acotadas en límites de aproximaciones finitas, y la fórmula de Taylor muestra que aproximar con polinomios solo es fiable si se controla el resto Rₙ(x). La distinción entre ser infinitamente derivable y ser analítica recuerda que el comportamiento local en un punto no determina automáticamente el comportamiento global sin una hipótesis adicional sobre el resto.",
+  "vacios": [
+    "El núcleo clásico de la sección (L'Hôpital, integrales impropias, sucesiones, series y fórmula de Taylor) se apoya en una sola fuente principal (Marsden y Weinstein 1985, Calculus II); Axler 2020 (MIRA) solo aporta el puente hacia el espacio ℓ¹.",
+    "No se tratan en esta sección el reordenamiento de series condicionalmente convergentes (teorema de Riemann), la convergencia uniforme general de series de funciones ni la fórmula de Taylor en varias variables.",
+    "Las demostraciones completas de la derivación e integración término a término de series de potencias quedan en los ejercicios avanzados de Marsden y Weinstein (secc. 12.4, ejercicios 41-45)."
+  ],
+  "siguiente_lectura": [
+    {
+      "ref": "SRC:marsden-1985-calculo-2",
+      "loc": "cap. 12, secc. 12.6 (números complejos y fórmula de Euler) y secc. 12.8 (soluciones en serie de ecuaciones diferenciales)"
+    },
+    {
+      "ref": "SRC:axler-2020-mira",
+      "loc": "cap. 11, secc. 11A, pp. 340-343 (series de Fourier y su relación con series de Taylor en el disco unidad)"
+    }
+  ],
+  "historial": [
+    {
+      "fecha": "2026-12-10",
+      "cambio": "Ficha creada a partir de Marsden y Weinstein 1985 (Calculus II, caps. 11 y 12) y Axler 2020 (MIRA, cap. 3, secc. 3B, ejemplo 3.42). 20 afirmaciones atómicas pendientes de verificación independiente."
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "They involve repeatedly drawing samples from a training set and refitting a model of interest on each sample in order to obtain additional information about the fitted model.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the validation estimate of the test error rate can be highly variable... the validation set error rate may tend to overestimate the test error rate for the model fit on the entire data set.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "With least squares linear or polynomial regression, an amazing shortcut makes the cost of LOOCV the same as that of a single model fit!",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "This approach involves randomly dividing the set of observations into k groups, or folds, of approximately equal size... LOOCV is a special case of k-fold CV in which k is set to equal n.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "one performs k-fold cross-validation using k = 5 or k = 10, as these values have been shown empirically to yield test error rate estimates that suffer neither from excessively high bias nor from very high variance.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The sampling is performed with replacement, which means that the same observation can occur more than once in the bootstrap data set.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the accuracy of the estimator therefore does not depend on the dimensionality of z... the samples {z(l)} might not be independent, and so the effective sample size might be much smaller",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the transformation technique depends for its success on the ability to calculate and then invert the indefinite integral of the required distribution.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The most popular (and essentially the best) algorithms are based on congruential relations... together with binary and/or shuffling operations",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "we introduce a constant k whose value is chosen such that kq(z) >= p_tilde(z) for all values of z... p(accept) = (1/k) int p_tilde(z) dz.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "In D-dimensions the optimum value of k is given by k = (sigma_q/sigma_p)^D... Thus the acceptance rate diminishes exponentially with dimensionality.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "a major drawback of the importance sampling method is the potential to produce results that are arbitrarily in error and with no diagnostic indication.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The resulting L samples are only approximately distributed according to p(z), but the distribution becomes correct in the limit L -> infinity.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "A sufficient (but not necessary) condition for ensuring that the required distribution p(z) is invariant is to choose the transition probabilities to satisfy the property of detailed balance",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "For a symmetric proposal distribution the Metropolis-Hastings criterion (11.44) reduces to the standard Metropolis criterion given by (11.33).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "for a multivariate Gaussian the number of steps required to obtain independent samples scales like (sigma_max/sigma_2)^2 where sigma_2 is the second-smallest standard deviation",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "A sufficient condition for ergodicity is that none of the conditional distributions be anywhere zero... Thus the Metropolis-Hastings steps are always accepted.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the number of steps needed to obtain independent samples from the distribution will be of order (L/l)^2... conditional distributions for individual nodes depend only on the variables in the corresponding Markov blankets",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a19",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Hybrid Monte Carlo combines Hamiltonian dynamics with the Metropolis algorithm and thereby removes any bias associated with the discretization.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-remuestreo-y-metodos-monte-carlo#a20",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "probability mass, pi(q) dq, and hence the dominant contributions to expectations, concentrates in a neighborhood called the typical set... Hamiltonian Monte Carlo... exploiting the differential structure of the target probability density.",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

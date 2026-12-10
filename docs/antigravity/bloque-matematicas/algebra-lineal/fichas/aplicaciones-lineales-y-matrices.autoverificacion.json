@@ -1,0 +1,162 @@
+[
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a1",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A linear map from V to W is a function with additivity and homogeneity... L(V, W) is a vector space... T(0) = 0.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a2",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "If v1, ..., vn is a basis of V and w1, ..., wn in W, there is a unique linear map T with Tvk =",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a3",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "(ST)(u) = S(Tu)... associativity, identity TI = IT = T, distributive properties... Multiplication of linear maps is not commutative.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a4",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "null T is a subspace of V; injective iff null T = {0}; range T is a subspace of W; surjective iff range T =",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a5",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Suppose V is finite-dimensional and T in L(V, W). Then range T is finite-dimensional and dim V = dim null T + dim range T.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a6",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "dim V \u003e dim W: not injective; dim V \u003c dim W: not surjective; homogeneous system with more variables than equations has nonzero solutions.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a7",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Tvk = A_{1,k}w1 + ... + A_{m,k}wm... (AB)_{j,k} = sum_r A_{j,r}B_{r,k}... M(ST) = M(S)M(T).",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a8",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "The transpose is obtained by interchanging rows and columns... (AC)^t = C^t A^t; Bishop: (A^T)_{ij} = A_{ji}... (AB)^T = B^T A^T.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a9",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "An m-by-n matrix A with column rank c \u003e= 1 has an m-by-c matrix C and c-by-n matrix R with A = CR.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a10",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "column rank is dimension of span of columns in F^{m,1}; row rank in F^{1,n}; column rank equals row rank; defined as rank.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a11",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A linear map is invertible iff it is injective and surjective... if dim V = dim W \u003c inf, invertible iff injective iff surjective.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a12",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Two finite-dimensional vector spaces are isomorphic iff they have the same dimension... M is an isomorphism... dim L(V, W) = (dim V)(dim W).",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a13",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "M(Tv) = M(T)M(v)... dim range T equals the column rank of M(T)... A = C^{-1}BC... M(T^{-1}) = (M(T))^{-1}.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a14",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A square matrix A is invertible if AB = BA = I for unique square B of same size; (AC)^{-1} = C^{-1}A^{-1}.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a15",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "(A^T)^{-1} = (A^{-1})^T... (A + BD^{-1}C)^{-1} = A^{-1} - A^{-1}B(D + CA^{-1}B)^{-1}CA^{-1}, known as the Woodbury identity",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a16",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "dim(V1 x ... x Vm) = sum dim Vk; dim V/U = dim V - dim U; V/(null T) and range T are isomorphic.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a17",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "dim V\u0027 = dim V; v = sum phik(v)vk; dual basis is a basis of V\u0027; T\u0027(phi) = phi o T.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a18",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "dim U^0 = dim V - dim U... null T\u0027 = (range T)^0... range T\u0027 = (null T)^0... M(T\u0027) = (M(T))^t.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a19",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "||A|| = max_{x!=0} ||Ax||/||x||... ||A||_F = (sum |a_{jk}|^2)^{1/2}... ||A||^2 = ||A*A|| = ||AA*||... Both are unitarily invariant.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-aplicaciones-lineales-y-matrices#a20",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "The rank of a matrix is the maximum number of linearly independent rows (or equivalently the maximum number of linearly independent columns).",
+        "localizador_correcto":  null,
+        "problema":  null
+    }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "SRC:axler-2024-ladr",
+    "etiqueta": "Axler 2024 (LADR 4e)",
+    "nivel": "A",
+    "tipo": "libro de texto universitario",
+    "cita": "Axler, S. (2024). Linear Algebra Done Right (4.a ed.). Cham: Springer Nature Switzerland AG, serie Undergraduate Texts in Mathematics.",
+    "titulo": "Linear Algebra Done Right",
+    "autores": [
+      "Sheldon Axler"
+    ],
+    "editorial": "Springer Nature Switzerland AG",
+    "anio": 2024,
+    "edicion": "4.a edicion (2024), Open Access CC BY-NC 4.0 en SpringerLink",
+    "doi": "10.1007/978-3-031-41026-0",
+    "url": "https://link.springer.com/content/pdf/10.1007/978-3-031-41026-0.pdf",
+    "consultada": "2026-12-10",
+    "idioma": "en",
+    "uso": "Manual principal de esquema y definiciones para el capitulo de Algebra lineal (espacios vectoriales, aplicaciones lineales, matrices, autovalores, producto interno, teorema espectral, QR, Cholesky, SVD, formas bilineales, determinantes y tensores).",
+    "admision": "Capa 1 de PROTOCOLO.md §2: alojado directamente en link.springer.com (dominio admitido), edicion publicada oficial Open Access."
+  }
+]

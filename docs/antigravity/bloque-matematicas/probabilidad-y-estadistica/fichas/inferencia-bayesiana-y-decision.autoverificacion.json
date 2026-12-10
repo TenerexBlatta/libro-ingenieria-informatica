@@ -1,0 +1,154 @@
+[
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Now we turn to the more general Bayesian view, in which probabilities provide a quantification of uncertainty.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Note that the likelihood is not a probability distribution over w, and its integral with respect to w does not (necessarily) equal one.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "from the Bayesian viewpoint there is only a single data set D (namely the one that is actually observed), and the uncertainty in the parameters is expressed through a probability distribution over w.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the probability P(HIV|T+) depends on the sensitivity, specificity, and the incidence rate... P(HIV|T2+) = 0.9999",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "A classical maximum likelihood estimate of the probability of landing heads would give 1... a Bayesian approach with any reasonable prior will lead to a much less extreme conclusion.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "maximizing the posterior distribution is equivalent to minimizing the regularized sum-of-squares error function... with a regularization parameter given by lambda = alpha/beta.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The first term in (1.71) represents the uncertainty in the predicted value of t due to the noise on the target variables... the second term arises from the uncertainty in the parameters w",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the posterior distribution... will have the same functional form as the prior. This property is called conjugacy",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "this result shows that, on average, the posterior variance of theta is smaller than the prior variance... for a particular observed data set it is possible for the posterior variance to be larger",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "p(sigma) propto 1/sigma. Note that again this is an improper prior... p(ln sigma) = const.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "we see that each x should be assigned to the class having the largest posterior probability p(Ck|x).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the decision rule that minimizes the expected loss is the one that assigns each new x to the class j for which the quantity sum_k L_kj p(Ck|x) is a minimum.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "setting theta = 1 will ensure that all examples are rejected, whereas if there are K classes then setting theta < 1/K will ensure that no examples are rejected.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "we can identify three distinct approaches to solving decision problems... given, in decreasing order of complexity, by: (a)... generative models... (b)... discriminative models... (c)... discriminant function",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the optimal least squares predictor is given by the conditional mean... Because it is independent of y(x), it represents the irreducible minimum value of the loss function.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Note that the Delta AIC, Delta BIC, and BF approaches have an option to accept the null hypothesis. Standard null hypothesis testing never accepts the null",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The ratio of likelihoods Bij = P(data|Hi)/P(data|Hj) is called Bayes Factor... when we have composite hypothesis, we average the likelihood with a prior and if it is an improper function they are not well defined.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "A credible region with probability content 1 - alpha is a region of V_alpha subseteq Theta of the parametric space such that P(theta in V_alpha) = int_{V_alpha} p(theta|x) dtheta = 1 - alpha",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:PROB-inferencia-bayesiana-y-decision#a19",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Bayesian methods based on poor choices of prior can give poor results with high confidence... sampling methods, such as Markov chain Monte Carlo... deterministic approximation schemes such as variational Bayes and expectation propagation",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

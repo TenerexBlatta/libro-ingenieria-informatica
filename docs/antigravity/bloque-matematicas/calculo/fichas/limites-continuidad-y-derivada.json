@@ -1,0 +1,330 @@
+{
+ "id": "ATL:CALC-limites-continuidad-y-derivada",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-10",
+ "resumen": "El cálculo diferencial estudia las tasas de cambio mediante límites, continuidad y derivadas. A partir del cociente de diferencias y su límite cuando el incremento tiende a cero se define la derivada, que implica continuidad (aunque no a la inversa), se calcula mediante reglas algebraicas para polinomios, productos y cocientes, y proporciona la recta tangente y la aproximación lineal local de una función.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "El cálculo diferencial describe y analiza el cambio mediante la operación de derivación, que unifica problemas como el cálculo de la velocidad instantánea de un objeto en movimiento y el de la pendiente de la recta tangente a la gráfica de una función: en ambos casos se parte del cociente de diferencias Δy/Δx = [f(x₀ + Δx) - f(x₀)] / Δx, con Δx ≠ 0, que representa una velocidad media o la pendiente de una recta secante, y se busca el número f'(x₀) al que se aproxima cuando Δx es pequeño.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.1, pp. 49-53"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Se dice que f(x) tiende al límite l cuando x tiende a x₀, escrito lim_{x→x₀} f(x) = l, si el valor de f(x) se aproxima al número l para valores de x cercanos a x₀; este límite depende solo de los valores de f(x) en ambos lados de x₀ y cerca de él, y no de si f(x₀) está definida ni de cuál sea su valor en x₀.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.2, pp. 58-59"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Un límite lim_{x→x₀} f(x) puede no existir si los valores de f(x) no se aproximan a un único número fijo cuando x se acerca a x₀, por ejemplo cuando la función crece sin acercarse a ningún valor o cuando sus límites laterales por la izquierda y por la derecha difieren, como ocurre con f(x) = |x|/x en x₀ = 0, que vale -1 para x < 0 y 1 para x > 0.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.2, pp. 59, 65"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Cuando existen lim_{x→x₀} f(x) y lim_{x→x₀} g(x), el cálculo de límites cumple reglas básicas y derivadas para sumas, productos, múltiplos constantes, potencias enteras y cocientes (cuando el límite del denominador es distinto de cero), además de la regla de reemplazo: si f y g coinciden para todos los x cercanos a x₀, salvo posiblemente en x = x₀, entonces tienen el mismo límite en x₀.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.2, pp. 60-63"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Una función f es continua en un punto x₀ si lim_{x→x₀} f(x) = f(x₀), lo que exige que el límite exista y coincida con el valor de la función en x₀; se dice que f es continua en un intervalo si lo es en cada punto de ese intervalo, y continua a secas si lo es en toda la recta real.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.2, p. 63; cap. 3, secc. 3.1, p. 139"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Todo polinomio y toda función racional (cociente de dos polinomios) es continua en cualquier punto x₀ donde esté definida, es decir, donde su denominador no se anule, por lo que en esos puntos su límite se obtiene por sustitución directa.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.2, pp. 63-64; cap. 3, secc. 3.1, p. 140"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Toda función real continua definida en un intervalo cerrado y acotado [a, b] es acotada, es uniformemente continua (para todo ε > 0 existe δ > 0 tal que |f(s) - f(t)| < ε siempre que s, t ∈ [a, b] y |s - t| < δ) y, en consecuencia, es integrable según Riemann en [a, b].",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 1, secc. 1A, p. 6 (resultado 1.11)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según el teorema del valor intermedio, si f es continua en un intervalo cerrado [a, b] y c es un número comprendido entre f(a) y f(b) (ya sea f(a) < c < f(b) o f(a) > c > f(b)), entonces existe al menos un punto x₀ en (a, b) tal que f(x₀) = c; de forma equivalente (contrapositiva), si f nunca toma el valor c en [a, b], entonces f(a) y f(b) permanecen al mismo lado de c.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.1, pp. 141-143"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Aunque el teorema del valor intermedio solo garantiza la existencia de al menos una solución x₀ de f(x₀) = c y no indica cómo hallarla directamente, sirve de base al método de bisección, que aproxima la solución con la precisión deseada dividiendo repetidamente el intervalo por la mitad y evaluando f en los puntos de división.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.1, p. 142"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Sea f una función real definida en un dominio que contiene un intervalo abierto alrededor de un punto x₀. Se dice que f es diferenciable en x₀ si existe el límite f'(x₀) = lim_{h→0} [f(x₀ + h) - f(x₀)] / h (con incremento h ≠ 0), en cuyo caso dicho límite se llama la derivada de f en x₀.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.3, p. 70"
+    },
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 4, secc. 4B, p. 110 (def. 4.16)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Si una función f es diferenciable en x₀, entonces f es continua en x₀; sin embargo, el recíproco es falso, como muestra f(x) = |x|, que es continua en x₀ = 0 pero no diferenciable allí porque su cociente de diferencias |Δx|/Δx carece de límite cuando Δx → 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.3, pp. 72-73"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En la notación de Leibniz, la derivada f'(x) de y = f(x) se escribe dy/dx (o (d/dx) f(x), donde d/dx denota la operación de derivación); aunque históricamente surgió de considerar incrementos infinitesimales, en el enfoque estándar basado en límites dy/dx es un sinónimo notacional de f'(x) y no representa una división.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.3, pp. 73-74"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "La regla de la potencia establece que (d/dx)(xⁿ) = n xⁿ⁻¹ para todo entero n (positivo, negativo o cero, obteniéndose el caso negativo al combinar la regla del recíproco con las potencias positivas para x ≠ 0), y combinada con las reglas de la suma ((f + g)' = f' + g') y del múltiplo constante ((kf)' = k f') permite derivar término a término cualquier polinomio.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.4, pp. 76-79; secc. 1.5, p. 87"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "La derivada del producto de dos funciones diferenciables f y g no es el producto de sus derivadas, sino que obedece la regla del producto: (fg)'(x) = f(x) g'(x) + f'(x) g(x), cuya demostración a partir del límite del cociente de diferencias utiliza la continuidad de g en el punto considerado.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.5, pp. 82-84"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Para funciones diferenciables f y g con g(x) ≠ 0, la regla del cociente establece que (f/g)'(x) = [f'(x) g(x) - f(x) g'(x)] / [g(x)]²; como caso particular con f(x) = 1, la regla del recíproco da (1/g)'(x) = -g'(x) / [g(x)]².",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.5, pp. 84-87"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "La recta tangente a la gráfica de una función diferenciable y = f(x) en el punto (x₀, f(x₀)) tiene ecuación y = f(x₀) + f'(x₀)(x - x₀); esta función lineal se denomina aproximación lineal (o de primer orden) de f en x₀.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.6, pp. 90-92"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Para valores de x = x₀ + Δx cercanos a x₀, la aproximación lineal f(x₀ + Δx) ≈ f(x₀) + f'(x₀) Δx (equivalente a Δy ≈ f'(x₀) Δx) comete un error que se hace arbitrariamente pequeño incluso en comparación con Δx cuando Δx → 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 1, secc. 1.6, pp. 91-92"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En el teorema fundamental del cálculo presentado por Axler para funciones integrables f ∈ L¹(ℝ), si se define g(x) = ∫_{-∞}^{x} f y f es continua en un punto b ∈ ℝ, entonces g es diferenciable en b y se cumple g'(b) = f(b), lo que muestra que la derivación y la integración actúan como operaciones inversas.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 4, secc. 4B, p. 110 (resultado 4.17)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "La relación entre velocidad media y velocidad instantánea se parece a comparar el tiempo total de un viaje por carretera con lo que marca el velocímetro en un instante concreto: cuanto más corto es el tramo en que mides distancia dividida por tiempo, más se acerca el promedio a la lectura instantánea del tablero, igual que una recta secante se acerca a la recta tangente.",
+  "donde_falla": "Un velocímetro físico mide promedios sobre intervalos finitos de tiempo impuestos por sus sensores y su resolución, mientras que la derivada matemática exige el límite exacto cuando el incremento tiende a cero (sin llegar a ser cero) y puede no existir en puntos donde la función cambia bruscamente de pendiente, como en |x| en x = 0."
+ },
+ "para_pensar": [
+  "Si una función es continua en un punto x₀, ¿por qué eso no basta para garantizar que exista su derivada en x₀, mientras que la diferenciabilidad en x₀ sí obliga a que la función sea continua allí?",
+  "En el teorema del valor intermedio, ¿qué parte de la hipótesis falla si intentas aplicarlo a una función con un salto o una división por cero dentro del intervalo [a, b]?"
+ ],
+ "mirada_critica": "Interpretación: Marsden y Weinstein (1985) introducen los límites de manera intuitiva en el capítulo 1 y remiten la definición rigurosa épsilon-delta y sus demostraciones al capítulo 11, priorizando la conexión con velocidades, pendientes y técnicas de cálculo; Axler (2020), en cambio, presupone el cálculo básico y trabaja directamente con definiciones formales de continuidad uniforme en intervalos cerrados y de derivada en el contexto de la teoría de integración. Combinar ambas perspectivas muestra cómo una misma definición de derivada sirve tanto para aproximar funciones localmente como para enlazar derivación e integración en análisis real.",
+ "vacios": [
+  "La definición rigurosa épsilon-delta del límite y la demostración del teorema del valor intermedio quedan fuera del capítulo 1 y la sección 3.1 de Marsden y Weinstein (1985), que las difieren a secciones posteriores o a referencias de análisis real.",
+  "No se cubre aquí la regla de la cadena ni la derivación de funciones trigonométricas, exponenciales y logarítmicas, que corresponden a secciones posteriores del capítulo de cálculo.",
+  "Salvo la definición formal de derivada (respaldada por Marsden y Axler), la mayoría de las reglas algebraicas de límites y derivación y el teorema del valor intermedio se apoyan en esta ficha en una sola fuente (Marsden y Weinstein 1985)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:marsden-1985-calculo",
+   "loc": "cap. 2 (regla de la cadena y tasas de cambio) y cap. 3, secc. 3.6 (teorema del valor medio)"
+  },
+  {
+   "ref": "SRC:axler-2020-mira",
+   "loc": "cap. 4, secc. 4B, pp. 107-113 (teorema de diferenciación de Lebesgue y densidad)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada con Marsden y Weinstein 1985 (Calculus I, cap. 1 y secc. 3.1) y Axler 2020 (MIRA, secc. 1A y secc. 4B). Afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}

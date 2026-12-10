@@ -1,0 +1,146 @@
+[
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Differential calculus describes and analyzes change... instead of calling Ay/Ax an average velocity or slope of a secant, we call it a difference quotient.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "lim f(x) depends upon the values of f(x) for x near x0, but not for x equal to x0... consider values on both sides.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the values of f(x) might not approach any fixed number... Since the one-sided limits are different, the limit per se does not exist.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Replacement rule: If f and g have the same values for all x near x0, not necessarily including x0, then lim f(x) = lim g(x).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "A function f(x) is continuous at x0 if lim f(x) = f(x0)... continuous on an interval if continuous at every point.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If f(x) is a polynomial or a ratio of polynomials and f(x0) is defined, then lim f(x) = f(x0).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Every continuous real-valued function on each closed bounded interval is Riemann integrable... f is bounded and is uniformly continuous.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Let f be continuous on [a,b] with c between f(a) and f(b). Then there is some x0 in (a,b) such that f(x0) = c.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the intermediate value theorem does not tell us how to find x0, merely that it exists... This method of bisection.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Let f(x) be a function whose domain contains an open interval about x0. We say f is differentiable at x0 when the limit exists.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The converse theorem is not true... Show that f(x) = |x| has no derivative at x0 = 0, yet is continuous.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The notation dy/dx has proved convenient, not as a ratio of infinitesimal quantities but as a synonym for f'(x)... does not represent division.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "If n is any (positive, negative or zero) integer, (d/dx)x^n = n x^(n-1)... Now we can differentiate any polynomial.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "the derivative of the product is not the product of their derivatives... (fg)'(x) = f(x)g'(x) + f'(x)g(x)... we use continuity of g.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "To differentiate a quotient f(x)/g(x) (where g(x) != 0)... If f(x) = 1, then h(x) = 1/g(x) and we get the reciprocal rule.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "equation of the line tangent at (x0, f(x0)) is y = f(x0) + f'(x0)(x - x0)... called the linear approximation... also first-order approximation.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "As Ax approaches zero, the difference between f(x) and f(x0) + f'(x0)(x - x0) becomes arbitrarily small compared to Ax.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:CALC-limites-continuidad-y-derivada#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Suppose f in L^1(R). Define g(x) = integral_{-inf}^x f. If f is continuous at b, then g is differentiable at b and g'(b) = f(b).",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

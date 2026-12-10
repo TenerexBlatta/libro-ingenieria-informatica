@@ -1,0 +1,326 @@
+{
+ "id": "ATL:OPT-convexidad-y-modelos-de-oraculo",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-10",
+ "resumen": "La optimización convexa garantiza que toda información local de primer orden acota globalmente la función y que cualquier mínimo local es global. Cuando hay restricciones explícitas, los multiplicadores de Lagrange y las condiciones KKT caracterizan los puntos estacionarios; al diseñar algoritmos, el modelo de oráculo frente a la optimización estructurada y el paso del riesgo esperado al riesgo empírico fijan las reglas del juego.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Un conjunto X ⊂ ℝⁿ es convexo si contiene todos sus segmentos, es decir, si para cualesquiera x, y ∈ X y γ ∈ [0, 1] se cumple (1 − γ)x + γy ∈ X; una función f : X → ℝ es convexa si queda siempre por debajo de sus cuerdas, esto es, f((1 − γ)x + γy) ≤ (1 − γ)f(x) + γf(y) para todos x, y ∈ X y γ ∈ [0, 1].",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 1, Def. 1.1, p. 232 [PDF p. 5]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Muchos problemas fundamentales de optimización convexa en aprendizaje automático tienen la forma min_{x ∈ ℝⁿ} ∑_{i=1}^m f_i(x) + λR(x) con f_1, ..., f_m, R convexas y λ ≥ 0 fijo, donde f_i(x) representa el coste de usar x en el i-ésimo elemento del conjunto de datos (w_i, y_i) y R(x) es un término de regularización que impone cierta simplicidad en x; entre los casos concretos que adoptan esta forma figuran las SVM (pérdida hinge max(0, 1 − y_i xᵀ w_i) con R(x) = ‖x‖₂²), la regresión logística regularizada (pérdida logística log(1 + exp(−y_i xᵀ w_i)) con R(x) = ‖x‖₂²), los mínimos cuadrados ordinarios (f_i(x) = (xᵀ w_i − y_i)² con R(x) = 0), la regresión ridge (con R(x) = ‖x‖₂²) y LASSO (con R(x) = ‖x‖₁).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 1, secc. 1.1, p. 233 [PDF p. 6]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Si X ⊂ ℝⁿ es un conjunto convexo cerrado y x₀ ∈ ℝⁿ \\ X, el teorema de separación garantiza que existen w ∈ ℝⁿ y t ∈ ℝ tales que wᵀx₀ < t y wᵀx ≥ t para todo x ∈ X (si X no es cerrado, solo se garantiza wᵀx₀ ≤ wᵀx para todo x ∈ X con w ≠ 0); de este resultado se desprende el teorema del hiperplano de apoyo: para cualquier conjunto convexo X ⊂ ℝⁿ y cualquier punto x₀ ∈ ∂X de su frontera, existe w ∈ ℝⁿ, w ≠ 0, tal que wᵀx ≥ wᵀx₀ para todo x ∈ X.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 1, secc. 1.2, Teoremas 1.1 y 1.2, p. 234 [PDF p. 7]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Para X ⊂ ℝⁿ y f : X → ℝ, un vector g ∈ ℝⁿ es un subgradiente de f en x ∈ X (denotado g ∈ ∂f(x)) si f(x) − f(y) ≤ gᵀ(x − y) para todo y ∈ X, lo que equivale a que f quede por encima de la función lineal y ↦ f(x) + gᵀ(y − x); cuando X es convexo, si ∂f(x) ≠ ∅ para todo x ∈ X entonces f es convexa, y recíprocamente si f es convexa entonces ∂f(x) ≠ ∅ para todo x en el interior int(X), cumpliéndose además que ∇f(x) ∈ ∂f(x) si f es convexa y diferenciable en x.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 1, secc. 1.2, Def. 1.2 y Prop. 1.1, p. 235 [PDF p. 8]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Las funciones convexas exhiben un fenómeno local-a-global: si f es convexa, todo mínimo local x de f es un mínimo global de f, y esto ocurre si y solo si 0 ∈ ∂f(x).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 1, secc. 1.3, Prop. 1.2, p. 237 [PDF p. 10]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Si f es convexa y X es un conjunto convexo cerrado sobre el cual f es diferenciable, la condición de optimalidad de primer orden establece que x* ∈ argmin_{x ∈ X} f(x) si y solo si ∇f(x*)ᵀ(x* − y) ≤ 0 para todo y ∈ X.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 1, secc. 1.3, Prop. 1.3, p. 238 [PDF p. 11]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En el modelo de caja negra (black-box model) se suponen recursos computacionales ilimitados, un conjunto de restricciones X conocido y una función objetivo desconocida f : X → ℝ a la que solo se accede consultando oráculos: un oráculo de orden cero recibe x ∈ X y devuelve f(x), mientras que un oráculo de primer orden recibe x ∈ X y devuelve un subgradiente de f en x; cuando el conjunto X también es desconocido, puede accederse mediante un oráculo de separación que, dado x ∈ ℝⁿ, indica si x ∈ X o, en caso contrario, devuelve un hiperplano que separa x de X.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 1, secc. 1.4, pp. 238-239 [PDF pp. 11-12]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En el modelo de caja negra el objetivo es determinar la complejidad de oráculo, es decir, cuántas consultas a los oráculos son necesarias y suficientes para hallar un mínimo ε-aproximado de una función convexa (las cotas superiores se obtienen proponiendo algoritmos y las inferiores mediante argumentos de teoría de la información); según Bubeck, este modelo permite establecer cotas superiores e inferiores ajustadas y ha recuperado popularidad porque admite algoritmos con complejidad de oráculo independiente de la dimensión (atractivo en muy alta dimensión) y porque muchos de sus algoritmos son robustos al ruido en la salida de los oráculos, algo especialmente relevante para la optimización estocástica en aprendizaje automático.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 1, secc. 1.4, pp. 238-239 [PDF pp. 11-12]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "La optimización estructurada busca aprovechar la estructura global conocida tanto de f como de X (por ejemplo, mediante métodos de punto interior, FISTA o Mirror Prox) en lugar de limitarse a consultas locales de oráculo; dos clases importantes donde esta estructura se explota con eficiencia son la programación lineal (LP), donde f(x) = cᵀx y X = {x ∈ ℝⁿ : Ax ≤ b}, y la programación semidefinida (SDP), donde la variable es una matriz simétrica X ∈ Sⁿ, el objetivo es ⟨X, C⟩ = Tr(XᵀC) y el conjunto factible es {X ∈ Sⁿ₊ : ⟨X, A_i⟩ ≤ b_i, i ∈ {1, ..., m}}, clase a la que pertenece la formulación convexa del problema de completado de matrices.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 1, secc. 1.5, p. 240 [PDF p. 13]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Para hallar los puntos estacionarios de una función f(x) de D variables sujeta a una restricción de igualdad g(x) = 0 (que representa una superficie de dimensión D − 1), el gradiente ∇g(x) es normal a la superficie de restricción en cualquier punto de ella, y en un máximo restringido x* el gradiente ∇f(x) también debe ser ortogonal a dicha superficie; en consecuencia, ∇f y ∇g son vectores paralelos o antiparalelos y existe un parámetro λ ≠ 0 (de cualquier signo), llamado multiplicador de Lagrange, tal que ∇f + λ∇g = 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "apéndice E, pp. 707-708 [PDF pp. 727-728]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Al definir la función lagrangiana L(x, λ) ≡ f(x) + λg(x), la condición de estacionariedad respecto a x (∇_x L = 0) produce ∇f + λ∇g = 0 y la condición ∂L/∂λ = 0 recupera la restricción g(x) = 0; para un vector x de dimensión D, buscar el punto estacionario de L(x, λ) respecto a x y λ proporciona D + 1 ecuaciones que determinan tanto x* como λ, aunque si solo interesa x* puede eliminarse λ sin calcular su valor.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "apéndice E, p. 708 [PDF p. 728]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Al maximizar f(x) sujeto a una restricción de desigualdad g(x) ≥ 0, se distinguen dos tipos de solución: si el punto estacionario cae en la región g(x) > 0, la restricción está inactiva y basta ∇f(x) = 0 (punto estacionario del lagrangiano con λ = 0); si cae sobre la frontera g(x) = 0, la restricción está activa y el máximo requiere que ∇f(x) esté orientado alejándose de la región g(x) > 0, de modo que ∇f(x) = −λ∇g(x) para algún λ > 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "apéndice E, p. 709 [PDF p. 729]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Tanto si la restricción de desigualdad g(x) ≥ 0 está activa como si está inactiva, se cumple λg(x) = 0, por lo que maximizar f(x) sujeto a g(x) ≥ 0 consiste en optimizar el lagrangiano L(x, λ) = f(x) + λg(x) respecto a x y λ bajo las condiciones de Karush-Kuhn-Tucker (KKT): g(x) ≥ 0, λ ≥ 0 y λg(x) = 0; si en lugar de maximizar se desea minimizar f(x) sujeto a g(x) ≥ 0, se minimiza L(x, λ) = f(x) − λg(x) respecto a x, manteniendo igualmente λ ≥ 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "apéndice E, pp. 709-710 [PDF pp. 729-730]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "La técnica de los multiplicadores de Lagrange se extiende a múltiples restricciones de igualdad g_j(x) = 0 (j = 1, ..., J) y de desigualdad h_k(x) ≥ 0 (k = 1, ..., K): para maximizar f(x) se introducen multiplicadores {λ_j} y {μ_k} y se optimiza el lagrangiano L(x, {λ_j}, {μ_k}) = f(x) + ∑_{j=1}^J λ_j g_j(x) + ∑_{k=1}^K μ_k h_k(x) sujeto a μ_k ≥ 0 y μ_k h_k(x) = 0 para k = 1, ..., K.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "apéndice E, p. 710 [PDF p. 730]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En la formalización de Bottou, Curtis y Nocedal para el aprendizaje supervisado, dada una familia paramétrica de funciones de predicción h(·; w) con w ∈ ℝᵈ y una función de pérdida ℓ(h(x; w), y), el objetivo ideal es minimizar el riesgo esperado R(w) = ∫ ℓ(h(x; w), y) dP(x, y) = E[ℓ(h(x; w), y)] respecto a la distribución real P(x, y); como en la práctica no se dispone de información completa sobre P, se minimiza una estimación llamada riesgo empírico, R_n(w) = (1/n) ∑_{i=1}^n ℓ(h(x_i; w), y_i), construida a partir de n muestras independientes {(x_i, y_i)}_{i=1}^n.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 3.1, pp. 13-14 [PDF pp. 13-14]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Al representar una muestra (o un conjunto de muestras) mediante una variable aleatoria ξ y denotar por f(w; ξ) la composición de la función de pérdida ℓ y la función de predicción h, el riesgo esperado se escribe R(w) = E[f(w; ξ)] y, dada una colección de n realizaciones {ξ_{[i]}}_{i=1}^n con f_i(w) := f(w; ξ_{[i]}), el riesgo empírico se escribe como el promedio de las pérdidas muestrales R_n(w) = (1/n) ∑_{i=1}^n f_i(w).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 3.1, pp. 14-15 [PDF pp. 14-15]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Los métodos de optimización para aprendizaje automático se agrupan en dos grandes categorías: los métodos estocásticos, cuyo prototipo es el método del gradiente estocástico (SG) w_{k+1} ← w_k − α_k ∇f_{i_k}(w_k) con i_k elegido aleatoriamente en {1, ..., n} (donde cada iteración es muy barata y la sucesión {w_k} es un proceso estocástico que puede guiarse hacia un minimizador de R_n si −∇f_{i_k}(w_k) es dirección de descenso en esperanza), y los métodos por lotes (batch), cuyo representante más simple es el descenso por gradiente completo w_{k+1} ← w_k − α_k ∇R_n(w_k) = w_k − (α_k/n) ∑_{i=1}^n ∇f_i(w_k), más costoso por iteración pero calculado con todas las muestras; ambos enfoques corresponden respectivamente a la aproximación estocástica (SA) y a la aproximación por promedio muestral (SAA).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 3.2, pp. 15-16 [PDF pp. 15-16]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En el manual técnico preliminar de Garrigos y Gower (preprint sin revisión por pares), se recuerda que la propiedad de que todo punto estacionario sea un mínimo global también aparece fuera de la convexidad bajo la condición de Polyak-Lojasiewicz (PL): una función diferenciable f : ℝᵈ → ℝ acotada inferiormente es μ-Polyak-Lojasiewicz (μ > 0) si f(x) − inf f ≤ (1 / (2μ)) ‖∇f(x)‖² para todo x ∈ ℝᵈ, propiedad más débil que la convexidad fuerte (que puede cumplirse en funciones no convexas) y que garantiza que x* ∈ argmin f si y solo si ∇f(x*) = 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:garrigos-2024-handbook",
+     "loc": "secc. 2.4, Def. 2.17, Lema 2.18 y Lema 2.22, pp. 9-11 [PDF pp. 9-11]"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Buscar el mínimo de una función convexa es como caminar en la niebla dentro de un único cuenco liso: cada paso cuesta abajo reduce la altura hacia el mismo fondo, sin hoyos falsos donde quedarse atrapado. Si además el terreno está delimitado por vallas (restricciones), al tocar una valla en el punto más bajo la pendiente del suelo apunta perpendicularmente contra la valla (multiplicadores de Lagrange). Consultar un oráculo de primer orden equivale a llevar solo una brújula de pendiente local sin ver el mapa completo del terreno, mientras que la optimización estructurada equivale a tener el plano topográfico entero antes de empezar a andar.",
+  "donde_falla": "Un cuenco físico vive en dos dimensiones horizontales y tiene superficie lisa, mientras que los problemas convexos de aprendizaje automático viven en ℝⁿ con dimensiones muy altas, pueden tener aristas no diferenciables (como la norma ‖x‖₁ de LASSO o la pérdida hinge de SVM) que requieren subgradientes en lugar de gradientes, y cuando se minimiza el riesgo empírico sobre muestras aleatorias el «terreno» real es el riesgo esperado R(w) y no la superficie empírica R_n(w) que observamos."
+ },
+ "para_pensar": [
+  "En un problema de minimización convexa con restricción de desigualdad g(x) ≥ 0, ¿qué significa geométricamente que el multiplicador de Lagrange sea λ = 0 frente a que sea λ > 0?",
+  "Si ya conocemos explícitamente la fórmula completa de un objetivo como LASSO, ¿por qué sigue siendo útil analizarlo bajo el modelo de caja negra con un oráculo de primer orden?"
+ ],
+ "mirada_critica": "Interpretación: las fuentes aquí reunidas abordan el problema de optimización desde tres ángulos complementarios que conviene no confundir. Bubeck separa los modelos de información (oráculo de caja negra frente a estructura global) y muestra por qué la convexidad convierte información local en garantías globales; Bishop presenta el cálculo de multiplicadores de Lagrange y condiciones KKT como herramienta geométrica de estacionariedad bajo restricciones suaves (sin requerir convexidad para las condiciones necesarias, pero sin garantizar optimalidad global por sí solas); y Bottou, Curtis y Nocedal recuerdan que en aprendizaje automático el objetivo real (riesgo esperado) no coincide con el objetivo finito que optimizamos en la práctica (riesgo empírico). La condición de Polyak-Lojasiewicz (recogida en el preprint sin revisión de Garrigos y Gower) matiza además que la ausencia de mínimos locales espurios no es monopolio exclusivo de las funciones convexas.",
+ "vacios": [
+  "No se desarrollan aquí la dualidad lagrangiana fuerte ni las condiciones de calificación de restricciones (como la condición de Slater), que Bubeck excluye explícitamente en su prefacio y Bishop no desarrolla en el Apéndice E.",
+  "No se detallan las tasas de convergencia concretas de los métodos de corte, gradiente, aceleración o punto interior resumidos en la Tabla 1.1 de Bubeck; se tratarán en las secciones siguientes del capítulo.",
+  "La condición de Polyak-Lojasiewicz se apoya únicamente en un preprint sin revisión por pares (Nivel D, Garrigos y Gower 2024) y conviene contrastarla más adelante con una fuente revisada."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bubeck-2015-convex",
+   "loc": "cap. 1, secc. 1.6 y Tabla 1.1, pp. 240-243 [PDF pp. 13-16] (mapa general de algoritmos y complejidades)"
+  },
+  {
+   "ref": "SRC:bottou-2018-optimization",
+   "loc": "secc. 3.3, pp. 16-20 [PDF pp. 16-20] (motivación intuitiva, práctica y teórica de los métodos estocásticos)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada a partir de Bubeck 2015 (Cap. 1), Bishop 2006 (Apéndice E), Bottou, Curtis y Nocedal 2018 (Sec. 3.1-3.2) y complemento de Nivel D de Garrigos y Gower 2024 (Sec. 2.4). 18 afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}

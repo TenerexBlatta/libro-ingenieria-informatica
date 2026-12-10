@@ -1,0 +1,162 @@
+[
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a1",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A bilinear form on V is a function beta: V x V -\u003e F that is linear in each slot separately.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a2",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "the map beta -\u003e M(beta) is an isomorphism of V^(2) onto F^{n,n}. Furthermore, dim V^(2) = (dim V)^2. ... Then A = C^t B C.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a3",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A bilinear form alpha on V is alternating if and only if alpha(u, w) = -alpha(w, u) ... Furthermore, V^(2) = V^(2)_sym + V^(2)_alt.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a4",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "rho is a symmetric bilinear form ... M(rho) is a diagonal matrix for some basis ... some orthonormal basis of V.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a5",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "There exists a unique symmetric bilinear form rho such that q = q_rho. ... q(x_1 e_1 + ... + x_n e_n) =...",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a6",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "U^T A U = Lambda ... |A| = prod lambda_i ... Tr(A) = sum lambda_i ... not the same as all the elements being positive.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a7",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "If v_1, ..., v_m is a linearly dependent list in V, then alpha(v_1, ..., v_m) = 0. ... 0 is the only alternating m-linear form",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a8",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Swapping two entries in a permutation multiplies the sign of the permutation by -1. ... alpha(v_{j_1}, ..., v_{j_m}) = (sign(j_1, ..., j_m)) alpha(v_1, ..., v_m)",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a9",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "The vector space V^(dim V)_alt has dimension one. ... alpha(e_1, ..., e_n) != 0 if and only if e_1, ..., e_n is linearly independent.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a10",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "The determinant of T, denoted by det T, is defined to be the unique number in F such that alpha_T = (det T) alpha",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a11",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "sum is taken over all products consisting of precisely one element from each row and one element from each column ... |I| = 1",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a12",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "det(AB) = (det A)(det B) ... det(T^{-1}) = 1 / det T ... |AB| = |A||B| ... |A^{-1}| = 1 / |A|",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a13",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "An operator T is invertible if and only if det T != 0. ... det(S^{-1}TS) = det T. ... det A^t = det A.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a14",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "formula in 9.46 contains n! terms. ... not a viable method ... apply the Gaussian elimination procedure ... to produce an upper-triangular matrix",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a15",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "lambda is an eigenvalue of T iff det(lambda I - T) = 0. ... q(T) = 0. ... z^n - (tr T) z^{n-1} + ...",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a16",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "|det S| = 1 ... det T \u003e= 0 ... |det T| = product of singular values ... volume T(Omega) = |det T|(volume Omega).",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a17",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "tensor product V otimes W is defined to be B(V\u0027, W\u0027). ... dim(V otimes W) = (dim V)(dim W).",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a18",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "{e_j otimes f_k} is a basis of V otimes W. ... {v otimes w} != V otimes W ... identify with m-by-n matrix.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a19",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "unique linear map Gamma_hat: V otimes W -\u003e U such that Gamma_hat(v otimes w) = Gamma(v, w) ... \u003cv otimes w, u...",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-formas-bilineales-determinantes-y-tensores#a20",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "The tensor product V_1 otimes ... otimes V_m is defined to be B(V_1\u0027, ..., V_m\u0027). ... we need an array specified by m indices",
+        "localizador_correcto":  null,
+        "problema":  null
+    }
+]

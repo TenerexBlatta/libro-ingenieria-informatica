@@ -1,0 +1,186 @@
+[
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a1",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "The adjoint of T is the function T*: W -\u003e V such that \u003cTv, w\u003e = \u003cv, T*w\u003e ... T* in L(W, V).",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a2",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "null T* = (range T)^perp; range T* = (null T)^perp ... M(T*) = (M(T))* ... With respect to nonorthonormal bases ... does not necessarily equal",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a3",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "An operator T in L(V) is called self-adjoint if T = T*. ... Every eigenvalue of a self-adjoint operator is real.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a4",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "for symmetric matrices the eigenvalues lambda_i are real. ... U^T U = I ... A = U Lambda U^T ... length ... angle ... preserved",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a5",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "T in L(V) is normal if TT* = T*T. Every self-adjoint operator is normal ... eigenvectors of T corresponding to distinct eigenvalues are orthogonal.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a6",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Suppose F = R and T in L(V). ... (a) T is self-adjoint. (b) T has a diagonal matrix with respect to some orthonormal basis",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a7",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Suppose F = C and T in L(V). ... (a) T is normal. (b) T has a diagonal matrix with respect to some orthonormal basis",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a8",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "An operator T in L(V) is called positive if T is self-adjoint and \u003cTv, v\u003e \u003e= 0 ... positive semidefinite operator",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a9",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Every positive operator on V has a unique positive square root. A positive operator can have infinitely many square roots",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a10",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "An Hermitian matrix M is positive semidefinite (briefly, psd) when u*Mu \u003e= 0 for all u != 0. ... A*MA \u003e= 0.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a11",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A linear map S in L(V, W) is called an isometry if ||Sv|| = ||v|| ... every isometry is injective. ... S*S = I.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a12",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "An operator S in L(V) is called unitary if S is an invertible isometry. ... S*S = SS* = I.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a13",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "a matrix U is orthonormal if its columns form an orthonormal set ... Both the operator norm and the Frobenius norm are unitarily invariant",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a14",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Suppose A is a square matrix with linearly independent columns. Then there exist unique matrices Q and R ... A = QR.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a15",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "B in F^{n,n} is called positive definite if B* = B and \u003cBx, x\u003e \u003e 0 ... unique upper-triangular matrix R ... B = R*R.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a16",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "T*T is a positive operator ... singular values of T are the nonnegative square roots of the eigenvalues of T*T.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a17",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Tv = s_1\u003cv, e_1\u003ef_1 + ... + s_m\u003cv, e_m\u003ef_m ... T*w = s_1\u003cw, f_1\u003ee_1 + ... ... T^dagger w = (\u003cw, f_1\u003e/s_1)e_1 + ...",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a18",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Each m x n matrix A of rank k admits a factorization A = U Sigma V*, where U is m x k orthonormal.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a19",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "||T|| = max{||Tv|| : v in V, ||v|| \u003c= 1}. ... min{||T - S|| : dim range S \u003c= k} = s_{k+1}.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a20",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "polar decomposition ... valid on both real and complex inner product spaces ... unitary operator S in L(V) such that T = S sqrt(T*T).",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a21",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Truncated versions of these factorizations are often used to express a low-rank approximation ... rank k admits a decomposition A = QR",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a22",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "The cost of the Gu-Eisenstat algorithm is typically O(kmn), but it can be slightly higher in rare cases. ... require extensive random access",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-operadores-y-descomposiciones#a23",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "1 Draw a random n x (k + p) test matrix Omega. 2 Form Y = A Omega. 3 Construct Q ... orthonormal basis",
+        "localizador_correcto":  null,
+        "problema":  null
+    }
+]

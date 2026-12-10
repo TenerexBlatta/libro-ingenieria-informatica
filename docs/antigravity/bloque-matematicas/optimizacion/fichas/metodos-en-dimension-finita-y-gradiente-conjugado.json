@@ -1,0 +1,322 @@
+{
+  "id": "ATL:OPT-metodos-en-dimension-finita-y-gradiente-conjugado",
+  "estado": "fuente-unica",
+  "actualizado": "2026-12-10",
+  "resumen": "Los métodos de planos de corte en dimensión finita minimizan funciones convexas o resuelven problemas de factibilidad recortando iterativamente una región que contiene al óptimo mediante oráculos de separación y primer orden, con una complejidad de oráculo dependiente de la dimensión n y logarítmica en 1/ε. La sección recorre el método del centro de gravedad, el método del elipsoide y el método de Vaidya, y concluye con el gradiente conjugado para funciones cuadráticas convexas (y sus extensiones no lineales), que alcanza la solución exacta en a lo sumo n pasos y una precisión ε en orden √κ log(1/ε).",
+  "afirmaciones": [
+    {
+      "id": "a1",
+      "texto": "En el planteamiento de optimización convexa en dimensión finita de Bubeck, se considera un cuerpo convexo X ⊂ ℝⁿ (un conjunto convexo compacto con interior no vacío) contenido en una bola euclídea de radio R y que contiene una bola euclídea de radio r (r, R > 0), junto con una función continua y convexa f : X → [−B, B]. Los algoritmos de caja negra de este marco tienen una complejidad de oráculo lineal o cuadrática en la dimensión n, requieren únicamente un oráculo de separación para el conjunto de restricciones X y suelen denominarse métodos de planos de corte; en particular, permiten resolver el problema de factibilidad (encontrar un punto x ∈ X dado solo un oráculo de separación para X).",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, p. 244 (PDF p. 17)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a2",
+      "texto": "El método del centro de gravedad, descubierto independientemente por Levin (1965) y Newman (1965), parte de S₁ = X y, en cada iteración t ≥ 1, calcula el centro de gravedad cₜ = (1 / vol(Sₜ)) ∫_{x ∈ Sₜ} x dx, consulta el oráculo de primer orden en cₜ para obtener un subgradiente wₜ ∈ ∂f(cₜ) y actualiza Sₜ₊₁ = Sₜ ∩ {x ∈ ℝⁿ : (x − cₜ)⊤wₜ ≤ 0}; tras t consultas al oráculo de primer orden, emplea t consultas a un oráculo de orden cero para devolver xₜ ∈ argmin_{1 ≤ r ≤ t} f(cᵣ).",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.1, p. 245 (PDF p. 18)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a3",
+      "texto": "Por el teorema 2.1 de Bubeck, el método del centro de gravedad satisface f(xₜ) − min_{x ∈ X} f(x) ≤ 2B (1 − 1/e)^(t/n), de modo que alcanza un punto ε-óptimo con O(n log(2B/ε)) consultas a los oráculos de primer y orden cero. Esta tasa exponencialmente rápida se denomina tasa lineal en la literatura de optimización, y la complejidad de oráculo O(n log(1/ε)) es la mejor posible para ε suficientemente pequeño, ya que Nemirovski y Yudin (1983) probaron que se requieren Ω(n log(1/ε)) llamadas al oráculo.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.1, p. 245 (teorema 2.1; PDF p. 18)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a4",
+      "texto": "La demostración de convergencia del método del centro de gravedad se basa en que el corte por subgradiente nunca descarta el mínimo óptimo x* (es decir, x* ∈ Sₜ para todo t) y en el lema de Grünbaum (1960): si K es un conjunto convexo centrado (∫_{x ∈ K} x dx = 0), entonces para todo w ∈ ℝⁿ con w ≠ 0 se cumple vol(K ∩ {x ∈ ℝⁿ : x⊤w ≥ 0}) ≥ (1/e) vol(K), lo que garantiza que el volumen decrece como vol(Sₜ₊₁) ≤ (1 − 1/e)^t vol(X).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.1, pp. 246-247 (lema 2.2 y demostración del teorema 2.1; PDF pp. 19-20)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a5",
+      "texto": "Pese a su complejidad de oráculo óptima, el método del centro de gravedad no dispone en general de un procedimiento computacionalmente eficiente, porque calcular el centro de gravedad cₜ de un conjunto convexo es un problema muy difícil por sí mismo; en la sección 6.7 de Bubeck se discute un algoritmo aleatorizado más reciente que aproxima dicho centro.",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.1, p. 246 (PDF p. 19)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a6",
+      "texto": "Un elipsoide en ℝⁿ es un conjunto convexo de la forma E = {x ∈ ℝⁿ : (x − c)⊤ H⁻¹ (x − c) ≤ 1}, donde c ∈ ℝⁿ es su centro y H es una matriz simétrica definida positiva cuyos autovectores indican las direcciones de los semiejes de E y las raíces cuadradas de los autovalores correspondientes dan sus longitudes.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.2, p. 247 (PDF p. 20)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a7",
+      "texto": "Por el lema 2.3 de Bubeck, dado un elipsoide E₀ = {x ∈ ℝⁿ : (x − c₀)⊤ H₀⁻¹ (x − c₀) ≤ 1} y cualquier vector no nulo w ∈ ℝⁿ, existe un elipsoide E que contiene a {x ∈ E₀ : w⊤(x − c₀) ≤ 0} con volumen vol(E) ≤ exp(−1/(2n)) vol(E₀). Para n ≥ 2, el único elipsoide de volumen mínimo que cumple esta inclusión tiene centro c = c₀ − (1/(n + 1)) (H₀w / √(w⊤H₀w)) y matriz H = (n²/(n² − 1)) (H₀ − (2/(n + 1)) (H₀ww⊤H₀ / (w⊤H₀w))).",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.2, pp. 247-249 (lema 2.3 y demostración; PDF pp. 20-22)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a8",
+      "texto": "El método del elipsoide parte de la bola euclídea E₀ de centro c₀ y radio R que contiene a X (con H₀ = R² Iₙ) y, en cada iteración t ≥ 0, consulta el oráculo de separación si cₜ ∉ X para obtener un hiperplano separador wₜ con X ⊂ {x : (x − cₜ)⊤wₜ ≤ 0}, o bien el oráculo de primer orden si cₜ ∈ X para obtener wₜ ∈ ∂f(cₜ); después construye Eₜ₊₁ como el elipsoide del lema 2.3 que contiene a {x ∈ Eₜ : (x − cₜ)⊤wₜ ≤ 0}. Si tras t pasos {c₁, ..., cₜ} ∩ X ≠ ∅, usa el oráculo de orden cero para devolver el punto factible de esa lista que minimiza f.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.2, pp. 249-250 (PDF pp. 22-23)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a9",
+      "texto": "Por el teorema 2.4 de Bubeck, para t ≥ 2n² log(R/r) el método del elipsoide garantiza que {c₁, ..., cₜ} ∩ X ≠ ∅ y que f(xₜ) − min_{x ∈ X} f(x) ≤ (2BR/r) exp(−t/(2n²)). En consecuencia, su complejidad de oráculo es O(n² log(1/ε)) llamadas, claramente peor que las O(n log(1/ε)) del método del centro de gravedad.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.2, p. 250 (teorema 2.4; PDF p. 23)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a10",
+      "texto": "Computacionalmente, el método del elipsoide es mucho más tratable que el del centro de gravedad cuando existe un oráculo de separación eficiente: con la notación de la sección 1.5 de Bubeck, el oráculo de separación cuesta O(mn) para programas lineales (LP) y O(max(m, n) n²) para programas semidefinidos (SDP, usando descomposición espectral en O(n³)), lo que produce complejidades totales de O(max(m, n) n³ log(1/ε)) para LP y O(max(m, n²) n⁶ log(1/ε)) para SDP. No obstante, Bubeck observa que casi nunca se usa en la práctica porque es demasiado rígido para aprovechar la facilidad potencial de problemas reales, dado que la reducción de volumen exp(−1/(2n)) suele ser esencialmente ajustada.",
+      "estatus": "Consenso de manuales",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.2, p. 250 (PDF p. 23)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a11",
+      "texto": "En el problema de factibilidad, el método de planos de corte de Vaidya (1989, 1996) combina las ventajas del centro de gravedad y del elipsoide: alcanza una complejidad de oráculo de O(n log n) y una complejidad computacional de O(n⁴), frente a O(n²) de oráculo y O(n⁴) computacional del elipsoide, y O(n) de oráculo con complejidad computacional no clara del centro de gravedad. Bubeck señala además que el avance de Lee et al. (2015) permite reducir esa complejidad computacional esencialmente hasta O(n³) salvo factores logarítmicos.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.3, pp. 250-251 (PDF pp. 23-24)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a12",
+      "texto": "Para un politopo {x ∈ ℝⁿ : Ax > b} con A ∈ ℝ^{m×n} (de filas aᵢ ∈ ℝⁿ) y b ∈ ℝᵐ, el método de Vaidya utiliza la barrera logarítmica F(x) = −∑_{i=1}^m log(aᵢ⊤x − bᵢ) y la barrera volumétrica v(x) = (1/2) log det(∇²F(x)), cuyo valor es el logaritmo del inverso del volumen del elipsoide de Dikin asociado a F en x. Mediante las puntuaciones de apalancamiento (leverage scores) σᵢ(x) = (∇²F(x))⁻¹[aᵢ, aᵢ] / (aᵢ⊤x − bᵢ)², se obtienen la expresión del gradiente ∇v(x) = −∑_{i=1}^m σᵢ(x) aᵢ / (aᵢ⊤x − bᵢ) y la cota matricial ∇²v(x) ≽ ∑_{i=1}^m σᵢ(x) aᵢaᵢ⊤ / (aᵢ⊤x − bᵢ)².",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.3.1, pp. 251-252 (ec. 2.9-2.10; PDF pp. 24-25)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a13",
+      "texto": "El algoritmo de Vaidya fija una constante pequeña ε ≤ 0.006, parte de un símplice inicial (m₀ = n + 1) que contiene al conjunto convexo objetivo y mantiene en cada iteración t el minimizador xₜ de la barrera volumétrica vₜ: si alguna restricción tiene puntuación de apalancamiento mínima σᵢ^(t) < ε, la elimina del politopo; de lo contrario, consulta el oráculo de separación en xₜ para obtener c^(t) y añade la fila (c^(t), β^(t)) eligiendo β^(t) tal que (∇²Fₜ(xₜ))⁻¹[c^(t), c^(t)] / (xₜ⊤c^(t) − β^(t))² = (1/5)√ε. Como la barrera volumétrica es autoconcordante, se puede minimizar eficientemente con el método de Newton, y de hecho basta un paso de Newton sobre vₜ inicializado en xₜ₋₁.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.3.2, p. 252 (PDF p. 25)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a14",
+      "texto": "El análisis del método de Vaidya (teorema 2.7 y sección 2.3.3 de Bubeck) establece dos cotas clave sobre el cambio de la barrera volumétrica: eliminar una restricción verifica vₜ₊₁(xₜ₊₁) − vₜ(xₜ) ≥ −ε, mientras que añadir una restricción verifica vₜ₊₁(xₜ₊₁) − vₜ(xₜ) ≥ (1/20)√ε. Como tras 2t iteraciones la adición debe ocurrir al menos t − 1 veces y el volumen del politopo está acotado superiormente por el del elipsoide de Dikin E(z, 2m) de la barrera logarítmica m-autoconcordante, el método termina necesariamente tras O(n log(nR/r)) pasos.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.3.3-2.3.4, pp. 252-255 (ec. 2.11-2.12 y teorema 2.7; PDF pp. 25-28)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a15",
+      "texto": "En el caso especial sin restricciones de minimizar una función cuadrática convexa f(x) = (1/2)x⊤Ax − b⊤x, donde A ∈ ℝ^{n×n} es una matriz definida positiva y b ∈ ℝⁿ (problema equivalente a resolver el sistema lineal Ax = b), el método del gradiente conjugado es un algoritmo de caja negra de primer orden que alcanza el óptimo exacto x* = A⁻¹b en a lo sumo n pasos.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.4, pp. 258-259 (PDF pp. 31-32)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a16",
+      "texto": "Dado un conjunto {p₀, ..., pₙ₋₁} ortogonal respecto al producto interno ⟨x, y⟩_A = x⊤Ay, minimizar f secuencialmente a lo largo de cada dirección mediante xₜ₊₁ = argmin_{x ∈ {xₜ + λpₜ, λ ∈ ℝ}} f(x) = xₜ − (⟨∇f(xₜ), pₜ⟩ / ‖pₜ‖²_A) pₜ hace que xₜ₊₁ minimice f sobre x₀ + span{p₀, ..., pₜ} (equivalentemente, ⟨∇f(xₜ₊₁), pᵢ⟩ = 0 para todo 0 ≤ i ≤ t) y garantiza xₙ = x*. Construyendo p₀ = ∇f(x₀) y pₜ = ∇f(xₜ) − (⟨∇f(xₜ), pₜ₋₁⟩_A / ‖pₜ₋₁‖²_A) pₜ₋₁, el gradiente conjugado lineal se reescribe usando solo evaluaciones del gradiente como xₜ₊₁ = argmin_{x ∈ {xₜ + λpₜ, λ ∈ ℝ}} f(x) y pₜ₊₁ = ∇f(xₜ₊₁) + (⟨∇f(xₜ₊₁), ∇f(xₜ₊₁)⟩ / ⟨∇f(xₜ), ∇f(xₜ)⟩) pₜ, de manera que xₜ₊₁ minimiza f sobre el subespacio afín x₀ + span{∇f(x₀), ..., ∇f(xₜ)}.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.4, pp. 258-260 (ec. 2.18-2.24; PDF pp. 31-33)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a17",
+      "texto": "La formulación del gradiente conjugado basada únicamente en gradientes tiene sentido para una función convexa arbitraria y da lugar al gradiente conjugado no lineal: la variante con numerador ⟨∇f(xₜ₊₁), ∇f(xₜ₊₁)⟩ se denomina método de Fletcher-Reeves, mientras que el método de Polak-Ribière (otra versión popular en la práctica) sustituye el numerador por ⟨∇f(xₜ₊₁) − ∇f(xₜ), ∇f(xₜ₊₁)⟩ porque en el caso general no cuadrático no se cumple necesariamente ⟨∇f(xₜ₊₁), ∇f(xₜ)⟩ = 0.",
+      "estatus": "Convención o estándar",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.4, p. 260 (PDF p. 33)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    },
+    {
+      "id": "a18",
+      "texto": "El método del gradiente conjugado lineal suele obtener una solución aproximada en muchas menos de n iteraciones: si κ denota el número de condición de A (el cociente entre su mayor y su menor autovalor), alcanza un punto ε-óptimo en un número de iteraciones de orden √κ log(1/ε), que Bubeck identifica como la tasa óptima entre los métodos de primer orden.",
+      "estatus": "Demostrado",
+      "fuentes": [
+        {
+          "ref": "SRC:bubeck-2015-convex",
+          "loc": "cap. 2, secc. 2.4, pp. 260-261 (PDF pp. 33-34)"
+        }
+      ],
+      "verificacion": {
+        "veredicto": "pendiente",
+        "fecha": null,
+        "metodo": null
+      }
+    }
+  ],
+  "adaptacion": {
+    "texto": "Un método de planos de corte se parece a buscar un tesoro escondido en una isla preguntando a un guía en un punto elegido: cada respuesta traza una línea recta por ese punto y descarta de golpe todo un lado de la isla. El centro de gravedad elige el punto de equilibrio exacto de la zona restante para descartar siempre una fracción grande; el elipsoide envuelve lo que queda en un óvalo sencillo de actualizar; y Vaidya mantiene un polígono recortado eliminando fronteras que ya no aportan información.",
+    "donde_falla": "En la isla de dos dimensiones es fácil imaginar el punto de equilibrio y dibujar polígonos a mano. En ℝⁿ con n grande, calcular el centro de gravedad es computacionalmente intratable, la contracción de volumen del elipsoide empeora con la dimensión como exp(−1/(2n)) y el método de Vaidya depende de barreras volumétricas y puntuaciones de apalancamiento que no tienen una lectura geométrica elemental en el plano. Además, el gradiente conjugado no recorta regiones: avanza por direcciones conjugadas en un problema cuadrático sin restricciones."
+  },
+  "para_pensar": [
+    "¿Por qué el método del elipsoide se considera un hito teórico frente al método del centro de gravedad si necesita O(n² log(1/ε)) consultas al oráculo en lugar de O(n log(1/ε))?",
+    "En el gradiente conjugado lineal, la terminación exacta ocurre en a lo sumo n pasos, pero en la práctica suele bastar un número de iteraciones de orden √κ log(1/ε). ¿Cuándo resulta decisiva la dependencia en √κ frente a la cota exacta de n pasos?"
+  ],
+  "mirada_critica": "Interpretación: el capítulo 2 de Bubeck muestra con nitidez que la optimalidad en número de consultas al oráculo no implica eficiencia práctica. El método del centro de gravedad alcanza la cota inferior de información Ω(n log(1/ε)), pero el cálculo del centro de gravedad lo vuelve intratable en general; el método del elipsoide logra tiempo polinomial con oráculos de separación eficientes, pero su rigidez geométrica hace que la reducción de volumen sea casi siempre la del peor caso y rara vez se utilice en la práctica; Vaidya acerca ambas fronteras a costa de una maquinaria de barreras volumétricas y pasos de Newton. En contraste, el gradiente conjugado muestra cómo aprovechar una estructura concreta (una función cuadrática definida positiva) permite no solo terminar en n pasos, sino converger según √κ log(1/ε) usando solo evaluaciones de gradiente.",
+  "vacios": [
+    "La sección queda en estado fuente-unica porque se apoya exclusivamente en SRC:bubeck-2015-convex (Nivel B, cap. 2, pp. 244-261); falta una segunda fuente independiente de nivel A o B admitida en el repositorio para contrastar planos de corte y gradiente conjugado (por ejemplo, Nocedal y Wright 2006 para gradiente conjugado o Nemirovski y Yudin 1983 para cotas inferiores de oráculo, que no cuentan con copia abierta admitida).",
+    "No se desarrollan en esta ficha las demostraciones técnicas completas de la autoconcordancia de la barrera volumétrica (remitidas por Bubeck a la sección 5.3 y a Nesterov 2004a) ni el método aleatorizado del centro de gravedad mediante paseos aleatorios (sección 6.7 de Bubeck).",
+    "No se tratan criterios prácticos de búsqueda lineal ni reinicios numéricos en gradiente conjugado no lineal (remitidos por Bubeck a Nocedal y Wright 2006)."
+  ],
+  "siguiente_lectura": [
+    {
+      "ref": "SRC:bubeck-2015-convex",
+      "loc": "cap. 3 (pp. 262-295, optimización convexa independiente de la dimensión) y cap. 6, secc. 6.7 (pp. 347-348, métodos basados en paseos aleatorios para aproximar el centro de gravedad)"
+    }
+  ],
+  "historial": [
+    {
+      "fecha": "2026-12-10",
+      "cambio": "Ficha creada a partir de SRC:bubeck-2015-convex (cap. 2, pp. 244-261). Queda en fuente-unica con 18 afirmaciones pendientes de verificación independiente."
+    }
+  ]
+}

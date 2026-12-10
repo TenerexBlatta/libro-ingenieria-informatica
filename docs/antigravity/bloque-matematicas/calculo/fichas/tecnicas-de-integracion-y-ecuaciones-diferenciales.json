@@ -1,0 +1,326 @@
+{
+ "id": "ATL:CALC-tecnicas-de-integracion-y-ecuaciones-diferenciales",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-10",
+ "resumen": "Las técnicas de sustitución e integración por partes invierten las reglas de la cadena y del producto para evaluar integrales. Estas herramientas permiten resolver ecuaciones diferenciales elementales (oscilaciones, crecimiento exponencial, separables y lineales de primer orden) y expresar magnitudes geométricas y físicas como volúmenes, promedios, energía y trabajo.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "La integración por sustitución se basa en la regla de la cadena: si F y g son funciones diferenciables y F'(u) = f(u), entonces F(g(x)) es una antiderivada de f(g(x))g'(x), lo que da la fórmula ∫ f(g(x))g'(x) dx = ∫ f(u) du con u = g(x); aplicarla exige identificar en el integrando una expresión u = g(x) cuya derivada du/dx = g'(x) también aparezca en él.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 7, secc. 7.2, p. 347"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Aunque du/dx no es realmente una fracción, la notación diferencial justifica despejar dx = du/g'(x) en la integración por sustitución: si al reemplazar dx en ∫ h(x) dx el cociente h(x)/g'(x) puede expresarse como una función f(u) de u = g(x), entonces h(x) = f(g(x))g'(x) y se recupera la fórmula de sustitución.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 7, secc. 7.2, pp. 351-352"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Al cambiar de variable u = g(x) en una integral definida ∫_a^b f(g(x))g'(x) dx, puede evaluarse directamente en la variable u siempre que se cambien los extremos de integración a g(a) y g(b), obteniendo ∫_a^b f(g(x))g'(x) dx = ∫_{g(a)}^{g(b)} f(u) du.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 7, secc. 7.3, pp. 354-355"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "En general, integrar es un proceso de ensayo y error que implica conjetura informada y una sustitución puede no conducir a una integral evaluable; además, las antiderivadas de ciertas funciones de aspecto sencillo no pueden expresarse en modo alguno mediante combinaciones algebraicas y composiciones de polinomios, funciones trigonométricas o exponenciales, un hecho no elemental perteneciente al álgebra diferencial.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 7, secc. 7.3, p. 356"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "La integración por partes proviene de integrar la regla del producto (FG)'(x) = F'(x)G(x) + F(x)G'(x) y conduce a la fórmula ∫ F(x)G'(x) dx = F(x)G(x) - ∫ F'(x)G(x) dx, o en notación diferencial con u = F(x) y v = G(x), ∫ u dv = uv - ∫ v du, donde se busca elegir u y dv de modo que la antiderivada v sea conocida y ∫ v du resulte más simple que la integral original.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 7, secc. 7.4, pp. 358-360"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Mediante integración por partes y cambio de variable, si f es diferenciable con función inversa g y G(y) es una antiderivada de g(y), entonces F(x) = x f(x) - G(f(x)) es una antiderivada de f, lo que permite integrar f siempre que se sepa integrar su inversa.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 7, secc. 7.4, pp. 362-363"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Una ecuación diferencial en x es una ecuación que involucra a x y sus derivadas respecto a t; se denomina de segundo orden si aparece la segunda derivada y de primer orden si aparece solo la primera, y una solución es una función x = f(t) que satisface la ecuación para todo t al sustituirla por x.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 8, secc. 8.1, p. 369"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Toda solución de la ecuación del resorte d²x/dt² = -ω²x tiene la forma x = A cos(ωt) + B sin(ωt), periódica de periodo 2π/ω, o equivalentemente x = a cos(ωt - θ) donde (a, θ) son las coordenadas polares de (A, B); si se fijan x = x₀ y dx/dt = v₀ en t = 0, la única solución es x = x₀ cos(ωt) + (v₀/ω) sin(ωt), cuya unicidad se prueba mostrando que la energía E = (1/2)([h'(t)]² + [ωh(t)]²) de cualquier solución h es constante en el tiempo.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 8, secc. 8.1, pp. 371-373"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Dado el valor inicial f(0), existe una única solución de la ecuación diferencial f'(t) = γ f(t), a saber f(t) = f(0) e^(γt), que describe crecimiento natural cuando γ > 0 y decaimiento natural cuando γ < 0; esta ley equivale al crecimiento o decaimiento uniforme (mismo cambio porcentual en intervalos de igual longitud), y cuando f'(t) = -κ f(t) con κ > 0 la vida media es t_(1/2) = (1/κ) ln 2.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 8, secc. 8.2, pp. 379-381"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "El seno y el coseno hiperbólicos se definen por sinh t = (e^t - e^(-t))/2 y cosh t = (e^t + e^(-t))/2; parametrizan una rama de la hipérbola x² - y² = 1 mediante la identidad cosh²t - sinh²t = 1, cumplen (d/dx) sinh x = cosh x y (d/dx) cosh x = sinh x, y permiten escribir la solución única de d²x/dt² - ω²x = 0 con x(0) = x₀ y x'(0) = v₀ como x = x₀ cosh(ωt) + (v₀/ω) sinh(ωt).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 8, secc. 8.3, pp. 384-386, 388"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Una ecuación diferencial de primer orden de la forma dy/dx = g(x)h(y) se llama separable y, suponiendo h(y) ≠ 0, se resuelve separando variables e integrando ∫ (1/h(y)) dy = ∫ g(x) dx + C, donde C se determina a partir de una condición inicial; el resultado puede definir y solo de forma implícita y la solución puede dejar de estar definida en un punto donde explota con asíntota vertical.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 8, secc. 8.5, pp. 398-399"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Para una ecuación general de primer orden dy/dx = F(x, y), rara vez resoluble explícitamente salvo casos especiales como el separable, F(x, y) determina la pendiente en cada punto formando un campo de direcciones al que las curvas solución son tangentes; el método de Euler aproxima numéricamente la solución mediante una línea poligonal que avanza recursivamente desde (x₀, y₀) en n pasos sobre [x₀, x₀ + a].",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 8, secc. 8.5, pp. 403-405"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Toda ecuación diferencial lineal de primer orden dy/dx = P(x)y + Q(x) puede resolverse explícitamente trasponiendo P(x)y y multiplicando por el factor integrante exp(-∫ P(x) dx), que transforma el miembro izquierdo en (d/dx)[y exp(-∫ P(x) dx)] y lleva a la solución general y = exp(∫ P(x) dx)(∫ Q(x) exp(-∫ P(x) dx) dx + C).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 8, secc. 8.6, pp. 408-409"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Por el método de rebanadas, si un sólido S está situado entre dos planos paralelos P_a y P_b y la sección cortada por cada plano paralelo P_x tiene área A(x), entonces su volumen es ∫_a^b A(x) dx; en particular, al girar alrededor del eje x la región bajo la gráfica de una función no negativa f(x) en [a, b], cada rebanada es un disco de área π[f(x)]² y el volumen resulta ∫_a^b π[f(x)]² dx.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 9, secc. 9.1, pp. 420, 423"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Por el método de cascarones cilíndricos, el volumen del sólido de revolución obtenido al girar alrededor del eje y la región bajo la gráfica de una función no negativa f(x) en [a, b] (con 0 ≤ a < b) es ∫_a^b 2πx f(x) dx; si se gira la región entre las gráficas de f(x) y g(x) con f(x) ≤ g(x) en [a, b], el volumen es 2π ∫_a^b x[g(x) - f(x)] dx.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 9, secc. 9.2, pp. 428-429"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Generalizando el promedio ponderado por longitudes de subintervalo de una función escalonada, el valor promedio de cualquier función integrable f en [a, b] se define como (1/(b - a)) ∫_a^b f(x) dx; geométricamente, corresponde a la altura del rectángulo de base [a, b] cuya área iguala la de la región bajo la gráfica de f.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 9, secc. 9.3, pp. 433-435"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "El teorema del valor medio para integrales establece que si f es continua en [a, b], existe al menos un punto x₀ en (a, b) donde f(x₀) = (1/(b - a)) ∫_a^b f(x) dx; Marsden y Weinstein lo prueban tanto a partir de los teoremas del valor extremo y del valor intermedio como aplicando el teorema fundamental del cálculo y el teorema del valor medio para derivadas.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 9, secc. 9.3, pp. 435-436"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En aplicaciones físicas, la potencia es la tasa de cambio temporal de la energía y la energía total transformada entre los instantes a y b es ∫_a^b P dt; análogamente, el trabajo realizado por una fuerza F sobre un objeto que se desplaza de a a b se define como W = ∫_a^b F dx (reduciéndose a fuerza por desplazamiento si F es constante), y el cambio total de energía cinética ΔK iguala la suma de los trabajos de las fuerzas individuales.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo-2",
+     "loc": "cap. 9, secc. 9.5, pp. 445-447"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Si derivar se parece a desmontar un mecanismo siguiendo un manual paso a paso, integrar se parece a reconstruirlo a partir de las piezas sueltas: la sustitución y la integración por partes son llaves que deshacen los dos ensamblajes más comunes (composición y producto), y las ecuaciones diferenciales son el plano de cómo cambia el mecanismo en cada instante para deducir su trayectoria completa.",
+  "donde_falla": "Un mecanismo físico siempre puede volver a montarse con las mismas piezas, mientras que en cálculo existen funciones elementales cuya antiderivada no puede expresarse con combinaciones finitas de funciones elementales, y muchas ecuaciones diferenciales carecen de solución explícita y exigen métodos numéricos como el de Euler."
+ },
+ "para_pensar": [
+  "¿Por qué al aplicar una sustitución u = g(x) en una integral definida conviene actualizar los extremos a g(a) y g(b) en lugar de evaluar con a y b antes de volver a x?",
+  "¿Qué diferencia práctica existe entre conocer una solución explícita de una ecuación diferencial separable o lineal y seguir su campo de direcciones mediante pasos discretos con el método de Euler?"
+ ],
+ "mirada_critica": "Interpretación: reunir en una misma sección técnicas de integración, ecuaciones diferenciales elementales y aplicaciones físicas o geométricas muestra por qué la integración no es un fin puramente algebraico. En Marsden y Weinstein, saber invertir la regla de la cadena y la del producto sirve directamente para pasar de leyes locales (tasas de cambio, campos de direcciones, áreas transversales o fuerzas puntuales) a magnitudes globales (trayectorias, volúmenes, promedios y trabajo), pero el propio texto deja claro el límite del enfoque simbólico: muchas integrales y ecuaciones diferenciales requieren aproximación numérica.",
+ "vacios": [
+  "Toda la sección queda en estado fuente-unica, respaldada únicamente por Marsden y Weinstein 1985 (Calculus II, SRC:marsden-1985-calculo-2); conviene contrastar en el futuro con una segunda fuente de nivel A sobre técnicas de integración y ecuaciones diferenciales ordinarias.",
+  "No se cubrieron técnicas de integración del capítulo 10 (fracciones parciales, sustituciones trigonométricas e integrales impropias) ni el cálculo de centros de masa de la sección 9.4.",
+  "En ecuaciones diferenciales no se abordaron teoremas generales de existencia y unicidad para ecuaciones no lineales ni métodos numéricos de orden superior al método de Euler."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:marsden-1985-calculo-2",
+   "loc": "cap. 8, secc. 8.4 (funciones hiperbólicas inversas) y cap. 9, secc. 9.4 (centro de masa)"
+  },
+  {
+   "ref": "SRC:marsden-1985-calculo-2",
+   "loc": "cap. 10 (técnicas adicionales de integración e integrales impropias)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada en estado fuente-unica con 18 afirmaciones a partir de Marsden y Weinstein 1985 (Calculus II, caps. 7, 8 y 9). Todas las afirmaciones quedan pendientes de verificación independiente."
+  }
+ ]
+}

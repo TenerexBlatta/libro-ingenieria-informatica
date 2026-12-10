@@ -1,0 +1,154 @@
+[
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a1",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Starting at some initial point x1... xt+1 = xt - eta nabla f(xt)... steepest descent direction; w^(tau+1) = w^(tau) - eta nabla E(w^(tau))... gradient descent or steepest descent.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a2",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Techniques that use the whole data set at once are called batch methods... On-line gradient descent, also known as sequential... or stochastic... based on one data point at a time",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a3",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "obtain an oracle complexity independent of the dimension... attractive for optimization in very high dimension... computational complexity remains at least linear in the dimension",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a4",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 3.2. The projected subgradient descent method with eta = R/(L sqrt(t)) satisfies f((1/t) sum xs) - f(x*) <= RL/sqrt(t)... Theta(1/epsilon^2)... not a descent method.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a5",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "The computational bottleneck... is often the projection step... convex optimization problem by itself... time-varying step size of the form eta_s = R/(L sqrt(s))... up to a log t factor.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a6",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "continuously differentiable function f is beta-smooth if the gradient nabla f is beta-Lipschitz... Lemma 3.4... f is convex and beta-smooth if and only if (3.4) holds true.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a7",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 3.3... f(xt) - f(x*) <= 2 beta ||x1 - x*||^2 / (t-1)... f(x - (1/beta)nabla f(x)) - f(x) <= -(1/(2beta))||nabla f(x)||^2... Theorem 3.7",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a8",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "conditional gradient descent, introduced in Frank and Wolfe [1956]... replaces the projection step... by a linear optimization over X... Theorem 3.8... f(xt) - f(x*) <= 2 beta R^2 / (t+1).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a9",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "f is alpha-strongly convex if... f(x) - f(y) <= nabla f(x)^T (x-y) - (alpha/2)||x-y||^2... does not require differentiability... quadratic lower bound... always has beta >= alpha.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a10",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "improve the oracle complexity from O(1/epsilon^2) to O(1/(alpha epsilon))... Theorem 3.9... projected subgradient descent with eta_s = 2/(alpha(s+1)) satisfies... <= 2 L^2 / (alpha(t+1)).",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a11",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 3.10... ||xt+1 - x*||^2 <= exp(-t/kappa)||x1 - x*||^2... Theorem 3.12... gradient descent with eta = 2/(alpha+beta) satisfies f(xt+1) - f(x*) <= (beta/2)exp(-4t/(kappa+1))||x1 - x*||^2.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a12",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 3.13. Let t <= n... min f(xs) - min f(x) >= RL / (2(1+sqrt(t)))... >= L^2 / (8 alpha t)... restricted to a number of iterations smaller than the dimension",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a13",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 3.14. Let t <= (n-1)/2... >= (3 beta / 32) ||x1-x*||^2 / (t+1)^2... Theorem 3.15. Let kappa > 1... l2 -> R... >= (alpha/2)((sqrt(kappa)-1)/(sqrt(kappa)+1))^(2(t-1))||x1-x*||^2.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a14",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "wk+1 <- wk - alpha_k nabla F(wk) + beta_k(wk - wk-1)... discretization of a certain second-order ordinary differential equation with friction... heavy ball method... exponentially decaying average of past gradients",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a15",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "strictly convex quadratic... contraction constants respectively given by (kappa-1)/(kappa+1) and (sqrt(kappa)-1)/(sqrt(kappa)+1)... requires knowledge of (c,L)... if (alpha_k, beta_k) is chosen optimally... exactly the linear conjugate gradient",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a16",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "accelerated gradient method proposed by Nesterov... reversal in the order of computation... converges with a rate O(1/k^2)... no intuitive explanation... has been widely accepted.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a17",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "Theorem 3.18... f(yt) - f(x*) <= ((alpha+beta)/2)||x1-x*||^2 exp(-(t-1)/sqrt(kappa))... Theorem 3.19... f(yt) - f(x*) <= 2 beta ||x1-x*||^2 / t^2.",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a18",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "popular in the community working on training deep neural networks... Theoretical guarantees about the inclusion of momentum in stochastic settings are elusive... only hope that acceleration might improve the constants",
+    "localizador_correcto": null,
+    "problema": null
+  },
+  {
+    "clave": "ATL:OPT-descenso-por-gradiente-y-aceleracion#a19",
+    "veredicto": "respaldada",
+    "estatus": "ok",
+    "cita": "turns out to be a poor algorithm... conjugate gradients and quasi-Newton methods, which are much more robust and much faster... run a gradient-based algorithm multiple times... independent validation set.",
+    "localizador_correcto": null,
+    "problema": null
+  }
+]

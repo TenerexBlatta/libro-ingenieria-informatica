@@ -1,0 +1,154 @@
+[
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a1",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "F stands for either R or C... Elements of F are called scalars... A field is a set containing at least two distinct elements",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a2",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "F^n is the set of all lists of length n of elements of F... Addition in F^n is defined by adding corresponding coordinates",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a3",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A vector space is a set V along with an addition on V and a scalar multiplication on V such that the following properties hold.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a4",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "If S is a nonempty set, then F^S is a vector space over F... we can think of F^n as F^{1, 2, ..., n}.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a5",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A vector space has a unique additive identity. Every element has a unique additive inverse. 0v = 0, a0 = 0, (-1)v = -v.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a6",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A subset U of V is a subspace of V if and only if 0 in U, closed under addition, closed under scalar multiplication.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a7",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "V1 + ... + Vm is the smallest subspace of V containing V1, ..., Vm... The union of subspaces is rarely a subspace",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a8",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "V1 + ... + Vm is a direct sum iff the only way to write 0 is taking each vk equal to 0.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a9",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "U + W is a direct sum iff U cap W = {0}... with more than two subspaces, pairwise intersection {0} is not enough.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a10",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "The span of the empty list is {0}. The span of a list of vectors in V is the smallest containing subspace.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a11",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A vector space is called finite-dimensional if some list of vectors in it spans the space... P(F) is infinite-dimensional.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a12",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "v1, ..., vm is linearly independent iff each vector in span(v1, ..., vm) has only one representation as a linear combination.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a13",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "there exists k in {1, ..., m} such that vk in span(v1, ..., v_{k-1})... the span of the remaining list equals span(v1, ..., vm).",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a14",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "the length of every linearly independent list of vectors is less than or equal to the length of every spanning list",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a15",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "A list v1, ..., vn is a basis of V iff every v in V can be written uniquely as a1v1 + ... + anvn.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a16",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Every spanning list can be reduced to a basis... Every linearly independent list extends to a basis... V = U oplus W.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a17",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "Any two bases of a finite-dimensional vector space have the same length... R^2 has dimension two; C has dimension one.",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a18",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "dim U \u003c= dim V; dim U = dim V implies U = V; linearly independent or spanning list of length dim V is a",
+        "localizador_correcto":  null,
+        "problema":  null
+    },
+    {
+        "clave":  "ATL:AL-espacios-vectoriales-y-bases#a19",
+        "veredicto":  "respaldada",
+        "estatus":  "ok",
+        "cita":  "If V1 and V2 are subspaces of a finite-dimensional vector space, then dim(V1 + V2) = dim V1 + dim V2 - dim(V1 cap V2).",
+        "localizador_correcto":  null,
+        "problema":  null
+    }
+]
