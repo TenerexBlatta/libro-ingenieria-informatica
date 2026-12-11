@@ -4,7 +4,7 @@ titulo: Optimización
 entradilla: Cómo se busca el mejor valor de una función: convexidad, descenso por gradiente y los métodos que escalan a muchos datos.
 ---
 
-## Convexidad, multiplicadores de Lagrange y modelos de oráculo {#convexidad-y-modelos-de-oraculo .publicada .atl-00766}
+## Convexidad, multiplicadores de Lagrange y modelos de oráculo {#convexidad-y-modelos-de-oraculo .atl-00766}
 
 En optimización matemática, los objetos centrales de la teoría convexa son los conjuntos y las funciones convexas en ℝⁿ: un conjunto X ⊂ ℝⁿ es convexo si contiene todos sus segmentos, es decir, si (1 − γ)x + γy ∈ X para cualesquiera x, y ∈ X y γ ∈ [0, 1], mientras que una función f : X → ℝ es convexa si queda siempre por debajo de sus cuerdas, esto es, f((1 − γ)x + γy) ≤ (1 − γ)f(x) + γf(y) para todos x, y ∈ X y γ ∈ [0, 1][^ATL:00766#a1]. Esta estructura aparece de forma directa en numerosos problemas fundamentales de aprendizaje automático, que adoptan la forma min_{x ∈ ℝⁿ} ∑_{i=1}^m f_i(x) + λR(x) con f_1, ..., f_m, R convexas y λ ≥ 0 fijo: f_i(x) mide el coste sobre el i-ésimo dato (w_i, y_i) y R(x) impone cierta simplicidad mediante regularización, abarcando casos como las SVM (pérdida hinge con R(x) = ‖x‖₂²), la regresión logística regularizada (pérdida logística con R(x) = ‖x‖₂²), los mínimos cuadrados ordinarios (R(x) = 0), la regresión ridge (R(x) = ‖x‖₂²) y LASSO (R(x) = ‖x‖₁)[^ATL:00766#a2].
 
@@ -37,7 +37,7 @@ Buscar el mínimo de una función convexa es como caminar en la niebla dentro de
 - Si ya conocemos explícitamente la fórmula completa de un objetivo como LASSO, ¿por qué sigue siendo útil analizarlo bajo el modelo de caja negra con un oráculo de primer orden?
 :::
 
-## Métodos en dimensión finita, planos de corte y gradiente conjugado {#metodos-en-dimension-finita-y-gradiente-conjugado .publicada .atl-00767}
+## Métodos en dimensión finita, planos de corte y gradiente conjugado {#metodos-en-dimension-finita-y-gradiente-conjugado .atl-00767}
 
 En el planteamiento de optimización convexa en dimensión finita de Bubeck, se considera un cuerpo convexo X ⊂ ℝⁿ (un conjunto convexo compacto con interior no vacío) contenido en una bola euclídea de radio R y que contiene a su vez una bola euclídea de radio r (con r, R > 0), junto con una función continua y convexa f : X → [−B, B]; los algoritmos de caja negra de esta familia presentan una complejidad de oráculo lineal o cuadrática en la dimensión n, solo necesitan un oráculo de separación para el conjunto de restricciones X y suelen denominarse métodos de planos de corte, lo que en particular permite resolver el problema de factibilidad de encontrar un punto x ∈ X dado únicamente dicho oráculo de separación[^ATL:00767#a1].
 
@@ -64,7 +64,7 @@ Un método de planos de corte se parece a buscar un tesoro escondido en una isla
 - En el gradiente conjugado lineal, el óptimo exacto se alcanza en a lo sumo n pasos, y además suele obtenerse una solución aproximada en muchas menos de n iteraciones, con un número de iteraciones de orden √κ log(1/ε) para un punto ε-óptimo. ¿Cuándo sería más informativa la dependencia en √κ que la cota exacta de n pasos?
 :::
 
-## Descenso por gradiente, suavidad, convexidad fuerte y aceleración {#descenso-por-gradiente-y-aceleracion .publicada .atl-00768}
+## Descenso por gradiente, suavidad, convexidad fuerte y aceleración {#descenso-por-gradiente-y-aceleracion .atl-00768}
 
 El descenso por gradiente (también llamado descenso más pronunciado) es un esquema iterativo para minimizar una función diferenciable que, a partir de un punto inicial, actualiza el vector de parámetros dando un paso de tamaño η > 0 en la dirección del gradiente negativo (x_{t+1} = x_t − η∇f(x_t)), que corresponde localmente a la dirección de máximo descenso[^ATL:00768#a1]. Cuando la función de error es una suma de contribuciones sobre un conjunto de datos de entrenamiento, el descenso por gradiente por lotes (batch) procesa todo el conjunto de entrenamiento en cada iteración para evaluar el gradiente, mientras que el descenso por gradiente en línea (también llamado secuencial o estocástico) actualiza los parámetros utilizando un solo punto de datos cada vez[^ATL:00768#a2]. Una propiedad central de los métodos basados en el esquema de gradiente es que pueden alcanzar una complejidad de oráculo independiente de la dimensión n del espacio ambiente, lo que los vuelve especialmente atractivos en dimensiones muy altas, aunque su complejidad computacional sigue siendo al menos lineal en n porque exigen manipular gradientes[^ATL:00768#a3].
 
@@ -97,7 +97,7 @@ Optimizar una función con descenso por gradiente y momento se parece a bajar un
 - ¿Por qué sustituir la proyección sobre un conjunto convexo X por una optimización lineal en cada paso (Frank-Wolfe) puede ser preferible en ciertos problemas de alta dimensión aunque la tasa siga siendo O(1/t)?
 :::
 
-## Descenso espejo, métodos proximales, puntos de silla y punto interior {#descenso-espejo-y-optimizacion-estructurada .publicada .atl-00769}
+## Descenso espejo, métodos proximales, puntos de silla y punto interior {#descenso-espejo-y-optimizacion-estructurada .atl-00769}
 
 Cuando la función objetivo convexa f y el conjunto de restricciones X ⊂ ℝⁿ no se comportan bien respecto a la norma euclídea, el descenso por gradiente proyectado puede perder sus tasas independientes de la dimensión; en un espacio de Banach general B, el gradiente ∇f(x) vive en el espacio dual B* y la resta x − η∇f(x) carece de sentido directo, por lo que el descenso espejo de Nemirovski y Yudin lleva el punto al espacio dual, ejecuta allí la actualización, regresa al espacio primal y proyecta de nuevo sobre X[^ATL:00769#a1]. En la formulación de Bubeck, dado un conjunto convexo abierto D ⊂ ℝⁿ cuya clausura contiene a X con X ∩ D ≠ ∅, un mapa espejo es una función Φ : D → ℝ estrictamente convexa y diferenciable cuyo gradiente cubre todo ℝⁿ (∇Φ(D) = ℝⁿ) y diverge en norma hacia la frontera ∂D; su divergencia de Bregman asociada, D_Φ(x, y) = Φ(x) − Φ(y) − ∇Φ(y)ᵀ(x − y), define una proyección única Π_X^Φ(y) = argmin_{x ∈ X ∩ D} D_Φ(x, y)[^ATL:00769#a2].
 
@@ -134,7 +134,7 @@ Optimizar con estos métodos se parece a elegir el vehículo y el mapa adecuados
 - En un problema de aprendizaje automático con regularización ℓ₁ donde buscas una solución dispersa, ¿qué ventaja práctica ofrecen ISTA o un método de Newton proximal frente a aplicar un método de punto interior a la reformulación con restricciones de cota?
 :::
 
-## Optimización estocástica, reducción de varianza y métodos de segundo orden {#optimizacion-estocastica-y-segundo-orden .publicada .atl-00770}
+## Optimización estocástica, reducción de varianza y métodos de segundo orden {#optimizacion-estocastica-y-segundo-orden .atl-00770}
 
 Un oráculo estocástico de primer orden, dada una función convexa f : X → ℝ y un punto x ∈ X, devuelve una variable aleatoria g̃(x) cuya esperanza condicional pertenece al subdiferencial, 𝔼[g̃(x) | x] ∈ ∂f(x) [^ATL:00770#a1]. En aprendizaje automático este modelo adopta dos formas canónicas: minimizar la pérdida esperada f(x) = 𝔼_ξ[ℓ(x, ξ)], donde m muestras i.i.d. permiten a lo sumo una pasada sobre los datos si se quiere preservar la esperanza condicional, o minimizar la pérdida empírica f(x) = (1/m) ∑_{i=1}^m f_i(x) muestreando un índice I uniformemente al azar, lo que autoriza tantas pasadas como se desee [^ATL:00770#a1].
 

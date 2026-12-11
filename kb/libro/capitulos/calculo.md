@@ -4,7 +4,7 @@ titulo: Cálculo diferencial e integral
 entradilla: Límites, derivadas, integrales y series: cómo se describe y se aproxima el cambio continuo.
 ---
 
-## Límites, continuidad y derivada {#limites-continuidad-y-derivada .publicada .atl-00753}
+## Límites, continuidad y derivada {#limites-continuidad-y-derivada .atl-00753}
 
 El cálculo diferencial estudia y cuantifica el cambio mediante la derivación, una operación que unifica problemas en apariencia distintos como la velocidad instantánea de un móvil y la pendiente de la recta tangente a una curva: en ambos casos se construye el cociente de diferencias Δy/Δx = [f(x₀ + Δx) - f(x₀)] / Δx, con Δx ≠ 0, que mide una velocidad media o la pendiente de una recta secante, y se busca el número f'(x₀) al que se aproxima ese cociente cuando Δx es pequeño.[^ATL:00753#a1]
 
@@ -35,7 +35,7 @@ La relación entre velocidad media y velocidad instantánea se parece a comparar
 - En el teorema del valor intermedio, ¿qué parte de la hipótesis falla si intentas aplicarlo a una función con un salto o una división por cero dentro del intervalo [a, b]?
 :::
 
-## Reglas de derivación, funciones trascendentes y diferenciación automática {#reglas-de-derivacion-y-diferenciacion-automatica .publicada .atl-00754}
+## Reglas de derivación, funciones trascendentes y diferenciación automática {#reglas-de-derivacion-y-diferenciacion-automatica .atl-00754}
 
 Cuando dos magnitudes se relacionan mediante y = f(x), el cociente de diferencias [f(x₀ + Δx) − f(x₀)] / Δx expresa la tasa de cambio media en el intervalo entre x₀ y x₀ + Δx, y su límite cuando Δx → 0 define la derivada f'(x₀) como tasa de cambio instantánea; volver a derivar produce la segunda derivada f''(x) (o d²y/dx²), que indica cómo varía la pendiente de la tangente al avanzar x y corresponde, en el movimiento rectilíneo, a la aceleración respecto al tiempo[^ATL:00754#a1]. Para derivar funciones compuestas (f ∘ g)(x) = f(g(x)), la regla de la cadena establece que (f ∘ g)'(x) = f'(g(x)) · g'(x), o en notación de Leibniz dy/dx = (dy/du)(du/dx) con u = g(x) y y = f(u)[^ATL:00754#a2]. Si x e y están ligadas por una ecuación que define implícitamente a y como función de x, la derivación implícita calcula dy/dx derivando ambos lados respecto a x mediante la regla de la cadena y despejando dy/dx; aplicada a yⁿ = x (suponiendo que la derivada existe), extiende la regla de la potencia (d/dx) xʳ = r xʳ⁻¹ a cualquier exponente racional r = p/q donde el miembro derecho tiene sentido[^ATL:00754#a3]. En el sentido inverso, una antiderivada de f es una función F tal que F'(x) = f(x): no es única porque F + C tiene la misma derivada para cualquier constante C, por lo que la familia completa se escribe como la integral indefinida ∫ f(x) dx = F(x) + C, con la regla de potencias ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C para todo n ≠ −1[^ATL:00754#a4].
 
@@ -64,7 +64,7 @@ La diferenciación automática puede verse como una cadena de montaje donde cada
 - ¿Por qué la diferenciación automática necesita conocer de antemano las derivadas analíticas de funciones trascendentes como sin x, eˣ y ln x, y qué ocurriría si en lugar de usar la regla exacta de eˣ se diferenciara automáticamente una aproximación numérica por tramos?
 :::
 
-## Monotonía, concavidad, extremos y teorema del valor medio {#extremos-concavidad-y-teorema-del-valor-medio .publicada .atl-00755}
+## Monotonía, concavidad, extremos y teorema del valor medio {#extremos-concavidad-y-teorema-del-valor-medio .atl-00755}
 
 Una función f es creciente en un punto x₀ si existe un intervalo (a, b) que contiene a x₀ tal que f(x) < f(x₀) para a < x < x₀ y f(x) > f(x₀) para x₀ < x < b, y es decreciente en x₀ si se cumplen las desigualdades inversas; en un intervalo I, f es creciente en I si f(x₁) < f(x₂) para todo x₁ < x₂ en I, y decreciente en I si f(x₁) > f(x₂) para todo x₁ < x₂ en I[^ATL:00755#a1]. El signo de la derivada ofrece un criterio local directo: si f'(x₀) > 0, f es creciente en x₀; si f'(x₀) < 0, f es decreciente en x₀; y si f'(x₀) = 0, el criterio no es concluyente, como muestran y = x³, y = −x³ e y = x² en x₀ = 0[^ATL:00755#a2].
 
@@ -93,7 +93,7 @@ Buscar el punto más bajo de una función diferenciable se parece a caminar por 
 - ¿En qué sentido cambia la utilidad de una condición local como ∇f(x) = 0 cuando sabemos que la función es convexa frente a cuando no lo es?
 :::
 
-## La integral definida y el teorema fundamental del cálculo {#integral-y-teorema-fundamental .publicada .atl-00756}
+## La integral definida y el teorema fundamental del cálculo {#integral-y-teorema-fundamental .atl-00756}
 
 Para definir la integral de una función en un intervalo cerrado y acotado `[a, b]` con `a < b`, se parte de una partición del intervalo: una lista finita `x₀, x₁, ..., xₙ` tal que `a = x₀ < x₁ < ... < xₙ = b`, que descompone `[a, b]` en la unión de subintervalos cerrados `[x₀, x₁] ∪ [x₁, x₂] ∪ ... ∪ [xₙ₋₁, xₙ]`[^ATL:00756#a1]. Para escribir las sumas asociadas a estas particiones de forma compacta se emplea la notación de sumatorio `∑_{i=m}ⁿ aᵢ`, donde `∑` es la letra griega sigma mayúscula, `i` es un índice mudo sustituible por cualquier otra letra y las constantes multiplicativas pueden extraerse fuera del sumatorio (`∑_{i=m}ⁿ c aᵢ = c ∑_{i=m}ⁿ aᵢ`)[^ATL:00756#a2].
 
@@ -122,7 +122,7 @@ Calcular una integral definida mediante sumas inferiores y superiores se parece 
 - ¿Por qué, si `F` es derivable en `[a, b]` y `F'` es integrable, el cálculo de un límite de sumas se reduce a una sola resta `F(b) − F(a)`, y qué falla cuando una función tiene muchas discontinuidades, como la que vale `1` en los racionales y `0` en los irracionales?
 :::
 
-## Técnicas de integración, aplicaciones y ecuaciones diferenciales {#tecnicas-de-integracion-y-ecuaciones-diferenciales .publicada .atl-00757}
+## Técnicas de integración, aplicaciones y ecuaciones diferenciales {#tecnicas-de-integracion-y-ecuaciones-diferenciales .atl-00757}
 
 La integración por sustitución se apoya en la regla de la cadena: si F y g son diferenciables y F'(u) = f(u), entonces F(g(x)) es una antiderivada de f(g(x))g'(x), lo que da ∫ f(g(x))g'(x) dx = ∫ f(u) du con u = g(x), siempre que en el integrando aparezca una expresión u = g(x) junto con su derivada du/dx = g'(x)[^ATL:00757#a1]. Aunque du/dx no es realmente una fracción, la notación diferencial justifica escribir dx = du/g'(x): si al sustituir dx en ∫ h(x) dx el cociente h(x)/g'(x) puede expresarse en términos de u como f(u), entonces h(x) = f(g(x))g'(x) y se recupera la misma regla[^ATL:00757#a2]. En una integral definida, este cambio de variable permite evaluar directamente en u actualizando los extremos de integración de a y b a g(a) y g(b), es decir, ∫_a^b f(g(x))g'(x) dx = ∫_{g(a)}^{g(b)} f(u) du[^ATL:00757#a3]. Conviene tener presente que integrar es en general un proceso de ensayo y error que implica conjetura informada, y una sustitución puede no conducir a una integral evaluable; además, existen funciones de aspecto sencillo cuyas antiderivadas no pueden expresarse de ningún modo mediante combinaciones algebraicas y composiciones de polinomios, funciones trigonométricas o exponenciales, un resultado no elemental del álgebra diferencial[^ATL:00757#a4].
 
@@ -149,7 +149,7 @@ Si derivar se parece a desmontar un mecanismo siguiendo un manual paso a paso, i
 - ¿Qué diferencia práctica existe entre conocer una solución explícita de una ecuación diferencial separable o lineal y seguir su campo de direcciones mediante pasos discretos con el método de Euler?
 :::
 
-## Polinomios de Taylor, regla de L'Hôpital y series infinitas {#sucesiones-series-y-aproximacion-de-taylor .publicada .atl-00758}
+## Polinomios de Taylor, regla de L'Hôpital y series infinitas {#sucesiones-series-y-aproximacion-de-taylor .atl-00758}
 
 La regla de L'Hôpital permite evaluar formas indeterminadas de tipo `0/0` o `∞/∞` sustituyendo `f(x)/g(x)` por el cociente de derivadas `f'(x)/g'(x)` cuando `f` y `g` son derivables en un intervalo abierto alrededor de `x₀` (salvo quizá en el propio `x₀`) y existe el límite del cociente de derivadas; el resultado se extiende a límites laterales y a `x → ∞`, puede reiterarse mientras persista la indeterminación y puede producir respuestas incorrectas si se aplica cuando el límite ya es determinado.[^ATL:00758#a1] Otras formas indeterminadas como `∞ · 0`, `0⁰`, `1^∞` o `∞ - ∞` se reducen a `0/0` o `∞/∞` mediante manipulación algebraica o logaritmos, mientras que la demostración de la regla general descansa en el teorema del valor medio de Cauchy: para funciones continuas en `[a, b]` y derivables en `(a, b)` con `g(a) ≠ g(b)`, existe un punto `c ∈ (a, b)` tal que `[f(b) - f(a)] / [g(b) - g(a)] = f'(c) / g'(c)`.[^ATL:00758#a2]
 

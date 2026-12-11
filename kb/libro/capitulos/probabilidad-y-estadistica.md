@@ -4,7 +4,7 @@ titulo: Probabilidad y estadística computacional
 entradilla: La probabilidad, la inferencia y la simulación: cómo se razona con datos inciertos y se mide lo que enseña un experimento.
 ---
 
-## Espacios de probabilidad, probabilidad condicional y teorema de Bayes {#espacios-de-probabilidad-y-bayes .publicada .atl-00760}
+## Espacios de probabilidad, probabilidad condicional y teorema de Bayes {#espacios-de-probabilidad-y-bayes .atl-00760}
 
 En la formulación moderna basada en la teoría de la medida, dada una σ-álgebra F sobre un conjunto Ω, una medida de probabilidad sobre (Ω, F) es una medida P tal que P(Ω) = 1; en esta terminología, Ω recibe el nombre de espacio muestral, cada elemento de F es un evento, P(A) es la probabilidad del evento A y la terna (Ω, F, P) constituye un espacio de probabilidad [^ATL:00760#a1]. Aunque formalmente se apoye en medidas normalizadas a 1, Axler subraya que la teoría de la probabilidad no es un mero caso particular de la teoría de la medida, ya que plantea problemas propios ausentes en esta (como la independencia de eventos y de variables aleatorias) y conserva una notación y un vocabulario específicos heredados de trayectorias históricas distintas que solo convergieron en la primera mitad del siglo XX [^ATL:00760#a2]. Como ejemplos básicos de medidas de probabilidad, Axler señala un conjunto finito Ω de n elementos dotado de la σ-álgebra de todos sus subconjuntos y la medida de conteo dividida entre n, el intervalo [0, 1] con la σ-álgebra de Borel B y la medida de Lebesgue λ, y la recta real ℝ con la σ-álgebra de Borel B y la medida h dλ definida por la densidad h(x) = (1 / √(2π)) e^(-x²/2) [^ATL:00760#a3].
 
@@ -31,7 +31,7 @@ Un espacio de probabilidad puede imaginarse como un presupuesto fijo de 1 unidad
 - Si se repite una prueba diagnóstica sobre el mismo paciente, ¿qué supuesto probabilístico permite pasar de P(VIH | T+) = 0,5 a P(VIH | T2+) = 0,9999, y por qué puede fallar ese supuesto en la práctica?
 :::
 
-## Variables aleatorias, distribuciones y teoremas límite {#variables-aleatorias-distribuciones-y-teoremas-limite .publicada .atl-00761}
+## Variables aleatorias, distribuciones y teoremas límite {#variables-aleatorias-distribuciones-y-teoremas-limite .atl-00761}
 
 En un espacio de probabilidad `(Ω, F, P)`, una variable aleatoria sobre `(Ω, F)` se define como una función medible de `Ω` en `ℝ`, y cuando `X ∈ L¹(P)` su esperanza (o valor esperado) es la integral `EX = ∫_Ω X dP`[^ATL:00761#a1]. Cada variable aleatoria `X` induce una medida de probabilidad `P_X(B) = P(X ∈ B)` sobre los conjuntos de Borel de `ℝ` y una función de distribución `X̃(s) = P(X ≤ s)`; de hecho, una función `H: ℝ → [0, 1]` es la función de distribución de alguna variable aleatoria en algún espacio de probabilidad si y solo si es creciente, continua por la derecha, tiende a `0` en `−∞` y tiende a `1` en `+∞`[^ATL:00761#a2]. En el marco de teoría de la medida de Axler, `h ∈ L¹(ℝ)` es la función de densidad de `X` si `X̃(s) = ∫_{-∞}^s h dλ` para todo `s ∈ ℝ`, lo que la hace única salvo conjuntos de medida de Lebesgue cero y no negativa casi en todas partes; a la inversa, cualquier `h ∈ L¹(ℝ)` no negativa casi en todas partes con integral `1` genera una medida de probabilidad `P(B) = ∫_B h dλ` cuya variable identidad tiene densidad `h`[^ATL:00761#a3]. Desde la perspectiva operacional de Bishop, una densidad continua `p(x)` cumple `p(x) ≥ 0`, integra a `1` sobre `ℝ` y da la probabilidad de un intervalo `(a, b)` mediante `∫_a^b p(x) dx`; al aplicar un cambio de variable no lineal `x = g(y)`, la densidad se transforma mediante el factor jacobiano como `p_y(y) = p_x(g(y)) |g'(y)|`, lo que hace que la ubicación de su máximo dependa de la variable elegida[^ATL:00761#a4].
 
@@ -60,7 +60,7 @@ Una distribución de probabilidad se parece a repartir exactamente un kilogramo 
 - ¿Qué diferencia práctica hay entre saber por la ley débil de los grandes números que el promedio muestral se concentra cerca de la media y saber por el teorema del límite central que la distribución de la suma se aproxima a una gaussiana?
 :::
 
-## Inferencia frecuentista, contraste de hipótesis y diseño experimental {#inferencia-frecuentista-y-diseno-experimental .publicada .atl-00762}
+## Inferencia frecuentista, contraste de hipótesis y diseño experimental {#inferencia-frecuentista-y-diseno-experimental .atl-00762}
 
 Cuando estimamos un parámetro poblacional a partir de una muestra aleatoria de tamaño n, la media muestral suele diferir de la media real de la población por efecto del error de muestreo; según el teorema central del límite, la distribución muestral de las medias se aproxima a una distribución gaussiana centrada en la media poblacional cuya desviación estándar, llamada error estándar de la media y estimada como s_x̄ = s / √n, se reduce conforme crece n [^ATL:00762#a1]. En el contraste de hipótesis nula (NHST), la hipótesis nula H0 representa el estado por defecto de ausencia de diferencia o efecto y la hipótesis alternativa Ha plantea que H0 no se cumple, con un tratamiento asimétrico en el que los datos buscan evidencia para rechazar H0 sin que no rechazarla permita concluir que H0 sea verdadera [^ATL:00762#a2]. Para contrastar si dos grupos comparten la misma media poblacional (H0: μ_t = μ_c) bajo el supuesto de varianzas iguales, se construye el estadístico t de dos muestras, T = (μ̂_t − μ̂_c) / (s · √(1/n_t + 1/n_c)), donde s estima la desviación estándar combinada de ambas muestras [^ATL:00762#a3].
 
@@ -91,7 +91,7 @@ Un contraste de hipótesis frecuentista funciona como un detector de humo calibr
 - Supón que diseñas un experimento con tamaño muestral insuficiente (potencia baja) y obtienes p = 0,09. ¿Por qué añadir participantes hasta cruzar p < 0,05 invalida el control del error tipo I, incluso si el tamaño muestral final parece razonable?
 :::
 
-## Inferencia bayesiana y teoría de la decisión {#inferencia-bayesiana-y-decision .publicada .atl-00763}
+## Inferencia bayesiana y teoría de la decisión {#inferencia-bayesiana-y-decision .atl-00763}
 
 En la interpretación clásica o frecuentista, la probabilidad se entiende en términos de frecuencias de eventos aleatorios repetibles; en la visión bayesiana, más general, las probabilidades cuantifican la incertidumbre y permiten revisarla ante nueva evidencia incluso en eventos no repetibles, y resultados axiomáticos como el de Cox (1946) muestran que manipular grados de creencia coherentes conduce de forma única a las reglas de suma y producto de la probabilidad.[^ATL:00763#a1] Cuando se infiere un vector de parámetros w, el conocimiento previo a los datos se expresa mediante una distribución a priori p(w), el efecto del conjunto de datos observado D mediante la función de verosimilitud p(D|w), y la incertidumbre tras observar D mediante la distribución a posteriori p(w|D) = p(D|w)p(w) / p(D), donde el denominador p(D) = ∫ p(D|w)p(w) dw normaliza el resultado; vista como función de w, la verosimilitud no es una distribución de probabilidad sobre w y su integral respecto de w no tiene por qué ser igual a uno.[^ATL:00763#a2]
 
@@ -124,7 +124,7 @@ La inferencia bayesiana seguida de teoría de la decisión funciona como la toma
 - ¿Por qué una estimación MAP con a priori gaussiana equivale a una regularización cuadrática y, sin embargo, sigue perdiendo parte de la información que conserva la distribución predictiva plenamente bayesiana?
 :::
 
-## Remuestreo y métodos de Monte Carlo {#remuestreo-y-metodos-monte-carlo .publicada .atl-00764}
+## Remuestreo y métodos de Monte Carlo {#remuestreo-y-metodos-monte-carlo .atl-00764}
 
 Los métodos de remuestreo extraen repetidamente muestras de un conjunto de entrenamiento y reajustan un modelo en cada una para obtener información que un único ajuste no proporciona: la validación cruzada se emplea tanto para evaluar el rendimiento de un modelo (*model assessment*) como para seleccionar su nivel adecuado de flexibilidad (*model selection*), mientras que el bootstrap se usa sobre todo para cuantificar la precisión de un estimador o método estadístico[^ATL:00764#a1].
 
