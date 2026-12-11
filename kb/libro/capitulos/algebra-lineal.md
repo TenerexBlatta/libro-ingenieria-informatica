@@ -4,7 +4,7 @@ titulo: Álgebra lineal
 entradilla: Los espacios vectoriales, las aplicaciones lineales y las descomposiciones de matrices: el lenguaje con el que se representan y transforman los datos.
 ---
 
-## Espacios vectoriales, bases y dimensión {#espacios-vectoriales-y-bases .publicada .atl-00746}
+## Espacios vectoriales, bases y dimensión {#espacios-vectoriales-y-bases .atl-00746}
 
 En la presentación de Axler, 𝐅 designa indistintamente al cuerpo de los números reales ℝ o al de los números complejos ℂ, y sus elementos se llaman escalares; un cuerpo es un conjunto con al menos dos elementos distintos, 0 y 1, dotado de suma y multiplicación que satisfacen conmutatividad, asociatividad, identidades, inversos aditivos, inversos multiplicativos para elementos no nulos y distributividad[^ATL:00746#a1]. Sobre ese cuerpo, para un entero positivo n, 𝐅ⁿ es el conjunto de todas las listas ordenadas de longitud n de elementos de 𝐅 (donde el orden importa y las repeticiones cuentan, a diferencia de los conjuntos), con suma y multiplicación escalar definidas coordenada a coordenada: (x₁, …, xₙ) + (y₁, …, yₙ) = (x₁ + y₁, …, xₙ + yₙ) y λ(x₁, …, xₙ) = (λx₁, …, λxₙ)[^ATL:00746#a2].
 
@@ -33,7 +33,7 @@ Una base de un espacio vectorial de dimensión finita se parece a un juego míni
 - Si tres subespacios V₁, V₂ y V₃ de 𝐅³ se intersecan dos a dos únicamente en {0}, ¿por qué eso no basta para garantizar que V₁ + V₂ + V₃ sea una suma directa?
 :::
 
-## Aplicaciones lineales, matrices y dualidad {#aplicaciones-lineales-y-matrices .publicada .atl-00747}
+## Aplicaciones lineales, matrices y dualidad {#aplicaciones-lineales-y-matrices .atl-00747}
 
 Una aplicación lineal de un espacio vectorial V en otro espacio vectorial W sobre el mismo cuerpo F es una función T: V → W que respeta la suma de vectores (T(u + v) = Tu + Tv para todos u, v ∈ V) y el producto por escalares (T(λv) = λ(Tv) para todo λ ∈ F y todo v ∈ V), lo que implica en particular que T(0) = 0; el conjunto ℒ(V, W) de todas estas aplicaciones constituye a su vez un espacio vectorial bajo la suma y el producto por escalar definidos punto a punto [^ATL:00747#a1]. Una propiedad central es el lema de la aplicación lineal: dada una base v₁, ..., vₙ de V y cualquier lista de vectores w₁, ..., wₙ en W, existe una única aplicación lineal T: V → W que envía cada vₖ en wₖ [^ATL:00747#a2]. Además, cuando el codominio de T ∈ ℒ(U, V) coincide con el dominio de S ∈ ℒ(V, W), su producto ST ∈ ℒ(U, W) se define mediante la composición (ST)(u) = S(Tu), operación que resulta asociativa, distributiva respecto de la suma y compatible con los operadores identidad (TI = IT = T), pero que en general no es conmutativa incluso cuando ambos órdenes tienen sentido [^ATL:00747#a3].
 
@@ -62,7 +62,7 @@ Una aplicación lineal puede pensarse como una receta de transformación de señ
 - ¿Por qué una misma aplicación lineal T ∈ ℒ(V) puede tener matrices muy distintas al cambiar de base, pero el rango de su matriz permanece inalterado?
 :::
 
-## Autovalores, diagonalización, traza y forma de Jordan {#valores-y-vectores-propios .publicada .atl-00748}
+## Autovalores, diagonalización, traza y forma de Jordan {#valores-y-vectores-propios .atl-00748}
 
 Cuando dominio y codominio coinciden, una aplicación lineal T de un espacio vectorial V (sobre 𝐅 = ℝ o ℂ) en sí mismo se llama operador (T ∈ ℒ(V)), y un subespacio U ⊆ V es invariante bajo T cuando Tu ∈ U para todo u ∈ U [^ATL:00748#a1]. Un escalar λ ∈ 𝐅 es un autovalor de T si existe un vector no nulo v ∈ V tal que Tv = λv, en cuyo caso v es un autovector correspondiente a λ; además, V tiene un subespacio invariante de dimensión 1 bajo T si y solo si T tiene un autovalor [^ATL:00748#a1]. En un espacio V de dimensión finita, ser autovalor de T equivale a que T − λI no sea inyectiva, a que no sea sobreyectiva y a que no sea invertible; además, para cualquier operador T ∈ ℒ(V), toda lista de autovectores asociados a autovalores distintos es linealmente independiente, lo que implica que en dimensión finita un operador tiene a lo sumo dim V autovalores distintos [^ATL:00748#a2].
 
@@ -93,7 +93,7 @@ Encontrar autovectores de un operador se parece a buscar los ejes propios de un 
 - Si dos matrices A y B representan al mismo operador en bases distintas, ¿por qué su traza coincide siempre aunque las entradas de sus diagonales cambien?
 :::
 
-## Espacios con producto interno, ortogonalidad y mínimos cuadrados {#espacios-con-producto-interno .publicada .atl-00749}
+## Espacios con producto interno, ortogonalidad y mínimos cuadrados {#espacios-con-producto-interno .atl-00749}
 
 Para incorporar nociones geométricas como longitud y perpendicularidad a un espacio vectorial V sobre F (donde F denota ℝ o ℂ), se introduce un producto interno: una función que asigna a cada par ordenado (u, v) de elementos de V un escalar ⟨u, v⟩ ∈ F con cinco propiedades, a saber, positividad (⟨v, v⟩ ≥ 0, es decir, real y no negativo), definición (⟨v, v⟩ = 0 si y solo si v = 0), aditividad y homogeneidad en la primera entrada (⟨u + v, w⟩ = ⟨u, w⟩ + ⟨v, w⟩ y ⟨λu, v⟩ = λ⟨u, v⟩) y simetría conjugada (⟨u, v⟩ igual al conjugado complejo de ⟨v, u⟩, que en espacios reales se reduce a ⟨u, v⟩ = ⟨v, u⟩); un espacio vectorial dotado de esta estructura se denomina espacio con producto interno[^ATL:00749#a1]. Todo producto interno induce una norma definida mediante ‖v‖ = √⟨v, v⟩, que en Fⁿ con el producto interno euclídeo estándar toma la forma ‖(z₁, ..., zₙ)‖ = √(|z₁|² + ... + |zₙ|²), y satisface que ‖v‖ = 0 si y solo si v = 0, así como ‖λv‖ = |λ|‖v‖ para todo escalar λ ∈ F y todo v ∈ V[^ATL:00749#a2].
 
@@ -126,7 +126,7 @@ La proyección ortogonal sobre un subespacio se parece a la sombra que proyecta 
 - En un espacio con producto interno complejo, ¿por qué la correspondencia v ↦ φᵥ del teorema de Riesz es lineal en el caso real pero no en el complejo?
 :::
 
-## Operadores en espacios con producto interno y descomposiciones matriciales {#operadores-y-descomposiciones .publicada .atl-00750}
+## Operadores en espacios con producto interno y descomposiciones matriciales {#operadores-y-descomposiciones .atl-00750}
 
 En espacios con producto interno de dimensión finita `V` y `W` sobre ℝ o ℂ, el estudio de las aplicaciones lineales se apoya en la noción de adjunto. Dada una aplicación lineal `T ∈ ℒ(V, W)`, su adjunto es la única aplicación lineal `T* ∈ ℒ(W, V)` que satisface `⟨Tv, w⟩ = ⟨v, T*w⟩` para todo `v ∈ V` y todo `w ∈ W`[^ATL:00750#a1]. El núcleo y la imagen de `T*` se relacionan ortogonalmente con los de `T` mediante las identidades `null T* = (range T)⟂` y `range T* = (null T)⟂`; además, con respecto a bases ortonormales de `V` y `W`, la matriz de `T*` coincide con la traspuesta conjugada `(ℳ(T))*` de la matriz de `T`, una igualdad que no se mantiene necesariamente si las bases no son ortonormales[^ATL:00750#a2].
 
@@ -161,7 +161,7 @@ La descomposición en valores singulares y la descomposición polar se parecen a
 - ¿En qué situaciones prácticas de almacenamiento o cómputo con matrices grandes conviene renunciar a una SVD exacta de coste `O(mn min{m, n})` y optar por una aproximación de rango bajo con sobremuestreo aleatorio?
 :::
 
-## Formas bilineales, determinantes y productos tensoriales {#formas-bilineales-determinantes-y-tensores .publicada .atl-00751}
+## Formas bilineales, determinantes y productos tensoriales {#formas-bilineales-determinantes-y-tensores .atl-00751}
 
 Sobre un espacio vectorial V de dimensión finita no nulo sobre 𝐅 (ℝ o ℂ), una forma bilineal es una función β: V × V → 𝐅 que actúa como un funcional lineal en cada argumento por separado cuando el otro se mantiene fijo; el conjunto V⁽²⁾ de todas las formas bilineales sobre V constituye un espacio vectorial, y sobre ℝ un producto interno es un caso particular que añade simetría y positividad definida, mientras que sobre ℂ un producto interno no es bilineal porque no es lineal en su segundo argumento [^ATL:00751#a1]. Fijada una base e₁, …, eₙ de V, cada forma bilineal β queda representada por la matriz ℳ(β) de entradas β(eⱼ, eₖ); esta correspondencia es un isomorfismo de V⁽²⁾ sobre 𝐅ⁿ˒ⁿ (de modo que dim V⁽²⁾ = (dim V)²), y al cambiar a otra base f₁, …, fₙ con matriz de cambio de base C, las matrices A y B de β en ambas bases se relacionan mediante A = CᵗBC, con la transpuesta Cᵗ en lugar de la inversa C⁻¹ propia de los operadores lineales [^ATL:00751#a2].
 
