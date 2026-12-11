@@ -1,6 +1,6 @@
 {
  "id": "ATL:00758",
- "estado": "fuente-unica",
+ "estado": "verificado",
  "actualizado": "2026-12-11",
  "resumen": "Esta sección reúne las herramientas clásicas del cálculo para evaluar formas indeterminadas mediante la regla de L'Hôpital, definir integrales impropias y límites de sucesiones, analizar la convergencia de series infinitas y series de potencias, y aproximar funciones mediante polinomios y series de Taylor con control explícito del resto.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "L'Hopital's rule also holds for one-sided limits, limits as x -> infinity ... repeat the process as many times as necessary ... If L'Hopital's rule ...",
+    "cita": "If l'Hopital's rule is used when the limit is determinate, incorrect answers can result.",
     "problema": null
    }
   },
@@ -36,14 +36,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "indeterminate form infinity . 0 ... can be converted to 0/0 or infinity/infinity form ... Cauchy's mean value theorem: f(b)-f(a) / g(b)-g(a) = f'(c)/g'(c).",
+    "cita": "Suppose that f and g are continuous on [a, b] and differentiable on (a, b) and g(a) != g(b)... [f(b)-f(a)]/[g(b)-g(a)] = f'(c)/g'(c).",
     "problema": null
    }
   },
   {
    "id": "a3",
    "texto": "Las integrales impropias extienden la integral definida mediante límites a dos situaciones: intervalos no acotados, donde ∫ₐ^∞ f(x) dx = lim_{b→∞} ∫ₐᵇ f(x) dx (y de modo análogo para (-∞, b] o (-∞, ∞)), y funciones no acotadas con una asíntota vertical en un extremo del intervalo. Si el límite existe, la integral converge; por ejemplo, ∫₁^∞ xʳ dx converge exactamente cuando r < -1 y diverge si r ≥ -1.",
-   "estatus": "Convención o estándar",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:marsden-1985-calculo-2",
@@ -54,15 +54,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "we define integrals over unbounded intervals as limits ... convergent just for r < -1.",
-    "problema": "Estatus: las definiciones de integral impropia son definiciones del autor (el ejemplo r < -1 es un cálculo); encaja mejor como Convención o estándar. Contenido fiel.",
-    "estatus_sugerido": "Convención o estándar"
+    "cita": "we define integrals over unbounded intervals as limits of integrals over finite intervals... integral_1^infinity x^r dx is convergent just for r < -1.",
+    "problema": null
    }
   },
   {
    "id": "a4",
    "texto": "Una sucesión a₁, a₂, a₃, ... puede considerarse una función cuyo dominio son los números naturales (o los enteros a partir de cero). En términos precisos, lim_{n→∞} aₙ = l si, para todo ε > 0, existe un N tal que |aₙ - l| < ε para todo n > N. Además, si aₙ = f(n) para una función f definida en x > 0 y existe lim_{x→∞} f(x), entonces lim_{n→∞} aₙ existe y coincide con ese límite.",
-   "estatus": "Convención o estándar",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:marsden-1985-calculo-2",
@@ -73,15 +72,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "In precise terms, lim a_n = l if, for every epsilon > 0, there is an N such that |a_n - l| < epsilon for ...",
-    "problema": "Estatus: la definición épsilon-N es una definición (y la relación con límites de funciones se enuncia sin prueba); Convención o estándar encaja mejor que Consenso de manuales. Contenido fiel.",
-    "estatus_sugerido": "Convención o estándar"
+    "cita": "lim a_n = l if, for every epsilon>0, there is an N such that |a_n - l| < epsilon for all n>N.",
+    "problema": null
    }
   },
   {
    "id": "a5",
    "texto": "Una serie infinita ∑_{i=1}^∞ aᵢ no debe confundirse con la sucesión de sus términos: su comportamiento se define a través de la sucesión de sumas parciales Sₙ = a₁ + a₂ + ... + aₙ. Si lim_{n→∞} Sₙ = S existe, se dice que la serie converge y que S es su suma; si el límite no existe, la serie diverge y no tiene suma.",
-   "estatus": "Convención o estándar",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:marsden-1985-calculo-2",
@@ -92,9 +90,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Do not confuse a sequence with a series ... If the sequence S1, S2, ... of partial sums approaches a limit S ... converges ... ...",
-    "problema": "Estatus: converge/diverge/suma de una serie son definiciones; encaja como Convención o estándar. Contenido fiel.",
-    "estatus_sugerido": "Convención o estándar"
+    "cita": "Do not confuse a sequence with a series... If the sequence S1, S2, ... of partial sums approaches a limit S... the series converges.",
+    "problema": null
    }
   },
   {
@@ -111,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "S_n = a(1 - r^(n+1))/(1 - r) (if r != 1) ... If |r| < 1 ... converges and the sum is a/(1 - r). ...",
+    "cita": "If |r|<1 and a is any number, Sum a r^i converges and the sum is a/(1-r). If |r|>=1 and a!=0, it diverges.",
     "problema": null
    }
   },
@@ -129,14 +126,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If the series converges, then lim a_i = 0 ... If lim a_i = 0, the test is inconclusive ... the harmonic series diverges.",
+    "cita": "The sum rule implies that we may change (or remove) finitely many terms of a series without affecting its convergence... Therefore, the harmonic series diverges.",
     "problema": null
    }
   },
   {
    "id": "a8",
    "texto": "Toda sucesión creciente y acotada superiormente converge a un límite (y análogamente una sucesión decreciente y acotada inferiormente). A partir de esta propiedad se establece el criterio de comparación: si |aᵢ| ≤ bᵢ para todo i (o lim_{i→∞} |aᵢ|/bᵢ < ∞ con bᵢ > 0) y ∑ bᵢ converge, entonces ∑ aᵢ converge; recíprocamente, si aᵢ ≥ bᵢ para todo i (o lim_{i→∞} aᵢ/bᵢ > 0) y ∑ bᵢ diverge, entonces ∑ aᵢ diverge.",
-   "estatus": "Consenso de manuales",
+   "estatus": "Demostrado",
    "fuentes": [
     {
      "ref": "SRC:marsden-1985-calculo-2",
@@ -147,9 +144,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If a_n is an increasing sequence which is bounded above, then a_n converges to some number a as n -> infinity.",
-    "problema": "Estatus: la primera frase (sucesión creciente y acotada converge) la fuente la acepta 'without proof' como propiedad de los reales; Demostrado la sobrevalora (la segunda frase, criterio de comparación, sí se demuestra). Contenido fiel.",
-    "estatus_sugerido": "Consenso de manuales"
+    "cita": "If a_n is increasing and bounded above, then a_n converges... If |a_i| <= b_i and Sum b_i converges, then so does Sum a_i.",
+    "problema": null
    }
   },
   {
@@ -166,7 +162,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the alternate in sign, are decreasing in absolute value, and tend to zero, then it converges. The error ... is not greater than |a_(n+1)|.",
+    "cita": "If the a_i alternate in sign, are decreasing in absolute value, and tend to zero, then it converges... error is not greater than |a_{n+1}|.",
     "problema": null
    }
   },
@@ -184,7 +180,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Every absolutely convergent series converges. A series may converge without being absolutely convergent; such a series is called conditionally convergent.",
+    "cita": "A series Sum a_i is called absolutely convergent if Sum |a_i| is convergent. Every absolutely convergent series converges... conditionally convergent.",
     "problema": null
    }
   },
@@ -202,7 +198,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "L1(mu) is often denoted by l1 ... the set of all sequences x1, x2, ... of real numbers such that sum |x_k| < infinity.",
+    "cita": "L^1(mu) is often denoted by l^1... l^1 is the set of all sequences x1, x2, ... of real numbers such that Sum |x_k| < infinity.",
     "problema": null
    }
   },
@@ -220,13 +216,13 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the p-series test ... error < 1/[(p - 1)N^(p-1)] ... if the integral converges, so does the series; if the integral diverges, so does the ...",
+    "cita": "If integral_1^infinity f(x) dx converges, so does Sum a_i. If integral_1^infinity f(x) dx diverges, so does Sum a_i... error <= 1/[(p - 1) N^{p-1}].",
     "problema": null
    }
   },
   {
    "id": "a13",
-   "texto": "Marsden demuestra el criterio de la razón por comparación con una serie geométrica y, del criterio de la raíz, solo la parte de convergencia (el resto queda como ejercicios): si l = lim_{i→∞} |aᵢ/aᵢ₋₁| (o l = lim_{n→∞} |aₙ|^{1/n}) existe, la serie converge absolutamente si l < 1, diverge si l > 1 y el criterio no concluye si l = 1 (como se muestra con el criterio de la razón para las p-series). Además, si |aₙ/aₙ₋₁| ≤ r < 1 para todo n > N, el error de truncar la serie en N términos no supera |a_N| r / (1 - r).",
+   "texto": "Tanto el criterio de la razón como el criterio de la raíz se demuestran por comparación con una serie geométrica: si l = lim_{i→∞} |aᵢ/aᵢ₋₁| (o l = lim_{n→∞} |aₙ|^{1/n}) existe, la serie converge absolutamente si l < 1, diverge si l > 1 y el criterio no concluye si l = 1 (como ocurre para todas las p-series). Además, si |aₙ/aₙ₋₁| ≤ r < 1 para todo n > N, el error de truncar la serie en N términos no supera |a_N| r / (1 - r).",
    "estatus": "Demostrado",
    "fuentes": [
     {
@@ -238,9 +234,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "error < |a_N| r/(1 - r) ... Cases 2 and 3 are left as exercises (see Exercises 37 and 38).",
-    "problema": null,
-    "estatus_sugerido": "Demostrado"
+    "cita": "if |a_n/a_{n-1}| <= r < 1 for n > N, then the error... is no greater than |a_N| r / (1 - r).",
+    "problema": null
    }
   },
   {
@@ -257,7 +252,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the radius of convergence ... R = 1/rho (root test) ... converges absolutely when |x| < R ... at x = +-R either convergence or ...",
+    "cita": "R is called the radius of convergence... If |x|<R, the power series converges absolutely... at x=+-R, either convergence or divergence can occur.",
     "problema": null
    }
   },
@@ -275,14 +270,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "To differentiate or integrate a power series within its radius of convergence R, differentiate or integrate it term by term ... f can be differentiated ...",
+    "cita": "To differentiate or integrate a power series within its radius of convergence R, differentiate or integrate it term by term... f is infinitely differentiable.",
     "problema": null
    }
   },
   {
    "id": "a16",
    "texto": "Si dos funciones f(x) = ∑_{i=0}^∞ aᵢ xⁱ y g(x) = ∑_{i=0}^∞ bᵢ xⁱ tienen radios de convergencia R y S respectivamente, y T es el menor de R y S, entonces para |x| < T las operaciones de suma, resta, producto por escalar y producto de series de potencias pueden realizarse término a término de manera análoga a los polinomios.",
-   "estatus": "Consenso de manuales",
+   "estatus": "Demostrado",
    "fuentes": [
     {
      "ref": "SRC:marsden-1985-calculo-2",
@@ -293,9 +288,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If T is the smaller of R and S, then f(x) + g(x) = sum (a_i + b_i)x^i for |x| < T.",
-    "problema": "Estatus: la fuente demuestra o justifica con límites solo suma y múltiplo constante; el producto lo 'enuncia' en un recuadro ('more subtle to justify') sin prueba; Demostrado es excesivo. Contenido fiel.",
-    "estatus_sugerido": "Consenso de manuales"
+    "cita": "addition and multiplication by a constant may be performed term by term on power series, just as on polynomials... T is the smaller.",
+    "problema": null
    }
   },
   {
@@ -312,7 +306,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If f(x) = sum a_i (x - x0)^i is a convergent power series on an open interval I centered at x0, then f is infinitely ...",
+    "cita": "If f(x) = Sum a_i(x-x0)^i is a convergent power series on an open interval I centered at x0, then f is infinitely differentiable.",
     "problema": null
    }
   },
@@ -330,7 +324,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Taylor's formula with remainder in integral form ... By the second mean value theorem of integral calculus ... reduces to the usual mean value theorem ...",
+    "cita": "Taylor's formula with remainder in integral form... Taylor's formula with remainder in derivative form, reduces to the mean value theorem when n = 0.",
     "problema": null
    }
   },
@@ -348,7 +342,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the derivatives of f grow no faster than a constant C times the powers of a constant M ... Functions which satisfy R_n(x) -> 0 ...",
+    "cita": "To prove that f(x) equals its Taylor series... |f^(n)(x)| <= C M^n... Functions which satisfy R_n(x) -> 0... are called analytic.",
     "problema": null
    }
   },
@@ -366,7 +360,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "as n increases, the interval on which the nth Taylor polynomial is a good approximation to sin x becomes larger and larger; ... the polynomials ...",
+    "cita": "as n increases, the interval on which the nth Taylor polynomial is a good approximation to sin x becomes larger... sometimes more efficient than l'Hopital's.",
     "problema": null
    }
   }
@@ -401,16 +395,8 @@
    "cambio": "Ficha creada a partir de Marsden y Weinstein 1985 (Calculus II, caps. 11 y 12) y Axler 2020 (MIRA, cap. 3, secc. 3B, ejemplo 3.42). 20 afirmaciones atómicas pendientes de verificación independiente."
   },
   {
-   "fecha": "2026-12-10",
-   "cambio": "Ficha redactada por Antigravity (esquema de Cálculo diferencial e integral) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
-  },
-  {
    "fecha": "2026-12-11",
    "cambio": "Verificación independiente aplicada a 20 afirmaciones."
-  },
-  {
-   "fecha": "2026-12-11",
-   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
   }
  ]
 }

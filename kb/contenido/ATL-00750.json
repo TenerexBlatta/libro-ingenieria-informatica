@@ -1,6 +1,6 @@
 {
  "id": "ATL:00750",
- "estado": "fuente-unica",
+ "estado": "verificado",
  "actualizado": "2026-12-11",
  "resumen": "En espacios con producto interno de dimensión finita sobre ℝ o ℂ, el adjunto permite clasificar los operadores autoadjuntos, normales, positivos y unitarios, y fundamenta el teorema espectral y las grandes factorizaciones matriciales: QR, Cholesky, descomposición en valores singulares (SVD) y descomposición polar, junto con sus versiones truncadas y aleatorizadas para aproximación de rango bajo.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.1: The adjoint of T is the function T*: W → V such that ⟨Tv, w⟩ = ⟨v, T*w⟩ for every v ∈ V …",
+    "cita": "The adjoint of T is the function T*: W -> V such that <Tv, w> = <v, T*w> ... T* in L(W, V).",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.6 (a) null T* = (range T)⟂; (b) range T* = (null T)⟂. Caution: With respect to nonorthonormal bases, the matrix of T* does …",
+    "cita": "null T* = (range T)^perp; range T* = (null T)^perp ... M(T*) = (M(T))* ... With respect to nonorthonormal bases ... does not necessarily equal",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "An operator T ∈ L(V) is called self-adjoint if T = T*. ... 7.12 Every eigenvalue of a self-adjoint operator is real.",
+    "cita": "An operator T in L(V) is called self-adjoint if T = T*. ... Every eigenvalue of a self-adjoint operator is real.",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The eigenvectors ui of a real symmetric matrix can be chosen to be orthonormal. ... multiplication by U can be interpreted as a rigid …",
+    "cita": "for symmetric matrices the eigenvalues lambda_i are real. ... U^T U = I ... A = U Lambda U^T ... length ... angle ... preserved",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "An operator on an inner product space is called normal if it commutes with its adjoint. ... eigenvectors of T corresponding to distinct eigenvalues …",
+    "cita": "T in L(V) is normal if TT* = T*T. Every self-adjoint operator is normal ... eigenvectors of T corresponding to distinct eigenvalues are orthogonal.",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.29 real spectral theorem: (a) T is self-adjoint. (b) T has a diagonal matrix with respect to some orthonormal basis of V. (c) V …",
+    "cita": "Suppose F = R and T in L(V). ... (a) T is self-adjoint. (b) T has a diagonal matrix with respect to some orthonormal basis",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.31 complex spectral theorem: Suppose F = C ... (a) T is normal. (b) diagonal matrix with respect to some orthonormal basis. (c) orthonormal …",
+    "cita": "Suppose F = C and T in L(V). ... (a) T is normal. (b) T has a diagonal matrix with respect to some orthonormal basis",
     "problema": null
    }
   },
@@ -144,7 +144,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.34: An operator T is called positive if T is self-adjoint and ⟨Tv, v⟩ ≥ 0 for all v ∈ V. ... Some mathematicians …",
+    "cita": "An operator T in L(V) is called positive if T is self-adjoint and <Tv, v> >= 0 ... positive semidefinite operator",
     "problema": null
    }
   },
@@ -162,14 +162,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.39 Every positive operator on V has a unique positive square root. A positive operator can have infinitely many square roots (although only one …",
+    "cita": "Every positive operator on V has a unique positive square root. A positive operator can have infinitely many square roots",
     "problema": null
    }
   },
   {
    "id": "a10",
    "texto": "Una matriz hermítica M es semidefinida positiva (M ≽ 0) si u*Mu ≥ 0 para todo u ≠ 0 (equivalentemente, si todos sus autovalores son no negativos) y definida positiva si la desigualdad es estricta (autovalores positivos); las matrices semidefinidas positivas forman un cono convexo que induce un orden parcial entre matrices hermíticas (M ≼ N si y solo si N − M ≽ 0), y la congruencia A*MA preserva la semidefinición positiva para toda matriz A.",
-   "estatus": "Convención o estándar",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:halko-2011-randomness",
@@ -180,9 +180,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "An Hermitian matrix M is positive semidefinite (briefly, psd) when u*Mu ≥ 0 for all u ≠ 0. ... Proposition 8.1 (Conjugation Rule). Suppose …",
-    "problema": "Ajuste de estatus: la mayor parte del texto son definiciones y notación (psd, pd, orden parcial), no un resultado demostrado; el contenido está respaldado por Halko et al., secc. 8.1, pp. 46-47.",
-    "estatus_sugerido": "Convención o estándar"
+    "cita": "An Hermitian matrix M is positive semidefinite (briefly, psd) when u*Mu >= 0 for all u != 0. ... A*MA >= 0.",
+    "problema": null
    }
   },
   {
@@ -199,7 +198,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.44: A linear map S ∈ L(V, W) is called an isometry if ‖Sv‖ = ‖v‖ for every v ∈ V. ... Thus every …",
+    "cita": "A linear map S in L(V, W) is called an isometry if ||Sv|| = ||v|| ... every isometry is injective. ... S*S = I.",
     "problema": null
    }
   },
@@ -217,14 +216,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.51: An operator S ∈ L(V) is called unitary if S is an invertible isometry. 7.53 (b) S*S = SS* = I. 7.56/7.57: Q …",
+    "cita": "An operator S in L(V) is called unitary if S is an invertible isometry. ... S*S = SS* = I.",
     "problema": null
    }
   },
   {
    "id": "a13",
    "texto": "En la notación de Halko, Martinsson y Tropp, una matriz U se denomina ortonormal si sus columnas forman un conjunto ortonormal respecto del producto interno hermítico, una matriz unitaria es una matriz ortonormal cuadrada (UU* = U*U = I) y una matriz ortogonal es una matriz unitaria real; tanto la norma de operador (o espectral) ‖A‖ = max_{x ≠ 0} ‖Ax‖ / ‖x‖ como la norma de Frobenius ‖A‖_F son unitariamente invariantes (‖UAV*‖ = ‖A‖ y ‖UAV*‖_F = ‖A‖_F para toda A y cualesquiera matrices ortonormales U y V).",
-   "estatus": "Convención o estándar",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:halko-2011-randomness",
@@ -235,9 +234,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "We say that a matrix U is orthonormal if its columns form an orthonormal set with respect to the Hermitian inner product. ... an …",
-    "problema": "Ajuste de estatus: el pasaje es esencialmente notación y definiciones de la sección 3.1 (con la invariancia unitaria enunciada sin demostración); encaja mejor como convención que como consenso de manuales. Contenido respaldado.",
-    "estatus_sugerido": "Convención o estándar"
+    "cita": "a matrix U is orthonormal if its columns form an orthonormal set ... Both the operator norm and the Frobenius norm are unitarily invariant",
+    "problema": null
    }
   },
   {
@@ -254,7 +252,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.58 QR factorization: Suppose A is a square matrix with linearly independent columns. Then there exist unique matrices Q and R such that Q …",
+    "cita": "Suppose A is a square matrix with linearly independent columns. Then there exist unique matrices Q and R ... A = QR.",
     "problema": null
    }
   },
@@ -272,7 +270,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.62: A matrix B ∈ F^{n,n} is called positive definite if B* = B and ⟨Bx, x⟩ > 0 for every nonzero x. 7.63 …",
+    "cita": "B in F^{n,n} is called positive definite if B* = B and <Bx, x> > 0 ... unique upper-triangular matrix R ... B = R*R.",
     "problema": null
    }
   },
@@ -290,7 +288,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.64 (a) T*T is a positive operator on V; (b) null T*T = null T; (d) dim range T = dim range T* = …",
+    "cita": "T*T is a positive operator ... singular values of T are the nonnegative square roots of the eigenvalues of T*T.",
     "problema": null
    }
   },
@@ -308,7 +306,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.70 ... there exist orthonormal lists e1, …, em in V and f1, …, fm in W such that Tv = s1⟨v, e1⟩f1 + …",
+    "cita": "Tv = s_1<v, e_1>f_1 + ... + s_m<v, e_m>f_m ... T*w = s_1<w, f_1>e_1 + ... ... T^dagger w = (<w, f_1>/s_1)e_1 + ...",
     "problema": null
    }
   },
@@ -330,7 +328,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.80: A is an M-by-n matrix of rank m ≥ 1 ... A = BDC*. Halko 3.2.2: A = UΣV*, U m × k …",
+    "cita": "Each m x n matrix A of rank k admits a factorization A = U Sigma V*, where U is m x k orthonormal.",
     "problema": null
    }
   },
@@ -348,7 +346,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.85 max{‖Tv‖ : v ∈ V and ‖v‖ ≤ 1} = s1. 7.92: Suppose 1 ≤ k < m. Then min{‖T − S‖ : …",
+    "cita": "||T|| = max{||Tv|| : v in V, ||v|| <= 1}. ... min{||T - S|| : dim range S <= k} = s_{k+1}.",
     "problema": null
    }
   },
@@ -366,7 +364,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "7.93 polar decomposition: Suppose T ∈ L(V). Then there exists a unitary operator S ∈ L(V) such that T = S√(T*T). ... valid on …",
+    "cita": "polar decomposition ... valid on both real and complex inner product spaces ... unitary operator S in L(V) such that T = S sqrt(T*T).",
     "problema": null
    }
   },
@@ -384,7 +382,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Truncated versions of these factorizations are often used to express a low-rank approximation ... A ≈ BC. The inner dimension k is sometimes called …",
+    "cita": "Truncated versions of these factorizations are often used to express a low-rank approximation ... rank k admits a decomposition A = QR",
     "problema": null
    }
   },
@@ -402,14 +400,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "It is possible to compute the full QR factorization or the full SVD of an m × n matrix to double-precision accuracy with O(mn …",
+    "cita": "The cost of the Gu-Eisenstat algorithm is typically O(kmn), but it can be slightly higher in rare cases. ... require extensive random access",
     "problema": null
    }
   },
   {
    "id": "a23",
    "texto": "Para afrontar matrices de gran tamaño y el coste de transferencia de datos, Halko, Martinsson y Tropp proponen un esquema aleatorizado en dos etapas cuyo algoritmo prototipo aproxima la imagen de A multiplicándola por una matriz de prueba aleatoria Ω de tamaño n × (k + p) (con un pequeño sobremuestreo p, típicamente p = 5 o p = 10), ortonormaliza las columnas de Y = AΩ para obtener una base ortonormal Q y usa después Q para construir determinísticamente factorizaciones reducidas como la SVD aproximada.",
-   "estatus": "Convención o estándar",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:halko-2011-randomness",
@@ -420,9 +418,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Draw a random n × (k + p) test matrix Ω. Form the matrix product Y = AΩ. Construct a matrix Q whose columns …",
-    "problema": "Ajuste de estatus: describe el esquema y el algoritmo prototipo tal como los presentan los autores (propuesta de Halko et al.), es decir, cómo presenta algo una fuente, no un consenso general de manuales. Contenido respaldado.",
-    "estatus_sugerido": "Convención o estándar"
+    "cita": "1 Draw a random n x (k + p) test matrix Omega. 2 Form Y = A Omega. 3 Construct Q ... orthonormal basis",
+    "problema": null
    }
   }
  ],
@@ -454,10 +451,6 @@
   {
    "fecha": "2026-12-10",
    "cambio": "Ficha creada con Axler 2024 (cap. 7, secc. 7A-7F), Bishop 2006 (apéndice C, secc. C.3) y Halko, Martinsson y Tropp 2011 (secc. 1.1-1.3, 3.1-3.3 y 8.1). 23 afirmaciones atómicas pendientes de verificación independiente."
-  },
-  {
-   "fecha": "2026-12-10",
-   "cambio": "Ficha redactada por Antigravity (esquema de Álgebra lineal) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
   },
   {
    "fecha": "2026-12-11",

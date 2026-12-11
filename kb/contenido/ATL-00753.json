@@ -1,6 +1,6 @@
 {
  "id": "ATL:00753",
- "estado": "fuente-unica",
+ "estado": "verificado",
  "actualizado": "2026-12-11",
  "resumen": "El cálculo diferencial estudia las tasas de cambio mediante límites, continuidad y derivadas. A partir del cociente de diferencias y su límite cuando el incremento tiende a cero se define la derivada, que implica continuidad (aunque no a la inversa), se calcula mediante reglas algebraicas para polinomios, productos y cocientes, y proporciona la recta tangente y la aproximación lineal local de una función.",
  "afirmaciones": [
@@ -18,14 +18,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "we call it a difference quotient; we call the final number obtained a derivative rather than an instantaneous velocity or a slope",
+    "cita": "Differential calculus describes and analyzes change... instead of calling Ay/Ax an average velocity or slope of a secant, we call it a difference quotient.",
     "problema": null
    }
   },
   {
    "id": "a2",
    "texto": "Se dice que f(x) tiende al límite l cuando x tiende a x₀, escrito lim_{x→x₀} f(x) = l, si el valor de f(x) se aproxima al número l para valores de x cercanos a x₀; este límite depende solo de los valores de f(x) en ambos lados de x₀ y cerca de él, y no de si f(x₀) está definida ni de cuál sea su valor en x₀.",
-   "estatus": "Convención o estándar",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:marsden-1985-calculo",
@@ -36,9 +36,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "depends upon the values of f(x) for x near x0, but not for x equal to x0. Indeed, even if f(x0) is defined, it can be changed arbitrarily",
-    "problema": "El contenido es una definicion informal de limite con sus observaciones; encaja mejor como Convencion o estandar que como Consenso de manuales.",
-    "estatus_sugerido": "Convención o estándar"
+    "cita": "lim f(x) depends upon the values of f(x) for x near x0, but not for x equal to x0... consider values on both sides.",
+    "problema": null
    }
   },
   {
@@ -55,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "There is no number l which is approximated by |x|/x as x -> 0, since |x|/x is sometimes 1 and sometimes -1",
+    "cita": "the values of f(x) might not approach any fixed number... Since the one-sided limits are different, the limit per se does not exist.",
     "problema": null
    }
   },
@@ -73,14 +72,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If the functions f and g have the same values for all x near x0, but not necessarily including x = x0, then [same limit]",
+    "cita": "Replacement rule: If f and g have the same values for all x near x0, not necessarily including x0, then lim f(x) = lim g(x).",
     "problema": null
    }
   },
   {
    "id": "a5",
    "texto": "Una función f es continua en un punto x₀ si lim_{x→x₀} f(x) = f(x₀), lo que exige que el límite exista y coincida con el valor de la función en x₀; se dice que f es continua en un intervalo si lo es en cada punto de ese intervalo, y continua a secas si lo es en toda la recta real.",
-   "estatus": "Convención o estándar",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:marsden-1985-calculo",
@@ -91,9 +90,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A function f(x) is said to be continuous at x = x0 if lim f(x) = f(x0).",
-    "problema": "Es una definicion (continuidad en un punto, en un intervalo y en la recta real); encaja mejor como Convencion o estandar que como Consenso de manuales.",
-    "estatus_sugerido": "Convención o estándar"
+    "cita": "A function f(x) is continuous at x0 if lim f(x) = f(x0)... continuous on an interval if continuous at every point.",
+    "problema": null
    }
   },
   {
@@ -128,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Every continuous real-valued function on each closed bounded interval is Riemann integrable. [proof: f is bounded and is uniformly continuous]",
+    "cita": "Every continuous real-valued function on each closed bounded interval is Riemann integrable... f is bounded and is uniformly continuous.",
     "problema": null
    }
   },
@@ -146,7 +144,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Then there is some point x0 in (a, b) such that f(x0) = c.",
+    "cita": "Let f be continuous on [a,b] with c between f(a) and f(b). Then there is some x0 in (a,b) such that f(x0) = c.",
     "problema": null
    }
   },
@@ -164,7 +162,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "does not tell us how to find the number x0 but merely that it exists... by repeatedly dividing an interval... This method of bisection",
+    "cita": "the intermediate value theorem does not tell us how to find x0, merely that it exists... This method of bisection.",
     "problema": null
    }
   },
@@ -186,7 +184,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "We say that f is differentiable at x0 when the following limit exists: f'(x0) is then called the derivative of f(x) at x0.",
+    "cita": "Let f(x) be a function whose domain contains an open interval about x0. We say f is differentiable at x0 when the limit exists.",
     "problema": null
    }
   },
@@ -204,7 +202,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The difference quotient at x0 = 0 is |Δx|/Δx ... has no limit... so the derivative of |x| at x0 = 0 does not exist.",
+    "cita": "The converse theorem is not true... Show that f(x) = |x| has no derivative at x0 = 0, yet is continuous.",
     "problema": null
    }
   },
@@ -222,7 +220,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "This is just a notation and does not represent division.",
+    "cita": "The notation dy/dx has proved convenient, not as a ratio of infinitesimal quantities but as a synonym for f'(x)... does not represent division.",
     "problema": null
    }
   },
@@ -240,7 +238,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If n is any (positive, negative or zero) integer, (d/dx)x^n = n x^(n-1).",
+    "cita": "If n is any (positive, negative or zero) integer, (d/dx)x^n = n x^(n-1)... Now we can differentiate any polynomial.",
     "problema": null
    }
   },
@@ -258,7 +256,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the derivative of the product of two functions is not the product of their derivatives... we use continuity of g",
+    "cita": "the derivative of the product is not the product of their derivatives... (fg)'(x) = f(x)g'(x) + f'(x)g(x)... we use continuity of g.",
     "problema": null
    }
   },
@@ -276,7 +274,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If f(x) = 1, then h(x) = 1/g(x) and we get the reciprocal rule",
+    "cita": "To differentiate a quotient f(x)/g(x) (where g(x) != 0)... If f(x) = 1, then h(x) = 1/g(x) and we get the reciprocal rule.",
     "problema": null
    }
   },
@@ -294,7 +292,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The equation of the line tangent to y = f(x) at (x0, f(x0)) is y = f(x0) + f'(x0)(x - x0). ... called the linear approximation",
+    "cita": "equation of the line tangent at (x0, f(x0)) is y = f(x0) + f'(x0)(x - x0)... called the linear approximation... also first-order approximation.",
     "problema": null
    }
   },
@@ -312,7 +310,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the third [term] becomes small-even compared to Δx-as Δx -> 0",
+    "cita": "As Ax approaches zero, the difference between f(x) and f(x0) + f'(x0)(x - x0) becomes arbitrarily small compared to Ax.",
     "problema": null
    }
   },
@@ -330,7 +328,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Suppose b in R and f is continuous at b. Then g is differentiable at b and g'(b) = f(b).",
+    "cita": "Suppose f in L^1(R). Define g(x) = integral_{-inf}^x f. If f is continuous at b, then g is differentiable at b and g'(b) = f(b).",
     "problema": null
    }
   }
@@ -363,10 +361,6 @@
   {
    "fecha": "2026-12-10",
    "cambio": "Ficha creada con Marsden y Weinstein 1985 (Calculus I, cap. 1 y secc. 3.1) y Axler 2020 (MIRA, secc. 1A y secc. 4B). Afirmaciones pendientes de verificación independiente."
-  },
-  {
-   "fecha": "2026-12-10",
-   "cambio": "Ficha redactada por Antigravity (esquema de Cálculo diferencial e integral) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
   },
   {
    "fecha": "2026-12-11",

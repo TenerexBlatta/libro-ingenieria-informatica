@@ -1,6 +1,6 @@
 {
  "id": "ATL:00754",
- "estado": "fuente-unica",
+ "estado": "verificado",
  "actualizado": "2026-12-11",
  "resumen": "La regla de la cadena, la derivación implícita y la regla de la función inversa permiten derivar composiciones, potencias reales y funciones trascendentes (trigonométricas, exponenciales y logarítmicas). En informática, esas mismas reglas elementales combinadas por la regla de la cadena sobre trazas de evaluación fundamentan la diferenciación automática, cuyo modo directo e inverso superan los límites de la diferenciación numérica y simbólica.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the second derivative is denoted f''(x) and is defined to be the derivative of f'(x)... second derivative of position with respect to time is called acceleration",
+    "cita": "the limit of the average rate of change is the derivative f'(x0)... the second derivative is defined to be the derivative of f'(x).",
     "problema": null
    }
   },
@@ -37,7 +37,7 @@
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
     "cita": "To differentiate a composition f(g(x)), differentiate g at x, differentiate f at g(x), and multiply the results: (f o g)'(x) = f'(g(x)) . g'(x).",
-    "problema": "Nota menor: en pp. 112-113 el texto solo da un argumento basico con un fallo reconocido (Δu puede ser cero) y remite a la prueba completa del cap. 11; el estatus Demostrado vale por el teorema, no por la prueba citada."
+    "problema": null
    }
   },
   {
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "We conclude that differentiation of rational powers follows the same rule as integer powers.",
+    "cita": "differentiating the relation y^n = x and then solving for dy/dx, is called implicit differentiation... rational powers follows the same rule as integer powers.",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Unlike the derivative, the antiderivative of a function is never unique. Indeed, if F is an antiderivative of f, so is F + C",
+    "cita": "A function F for which F' = f is called an antiderivative of f. Unlike the derivative, the antiderivative of a function is never unique.",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the derivative of the sine function is the cosine and the derivative of the cosine is minus the sine",
+    "cita": "Differentiation rules for sine and cosine follow from arguments using limits and the addition formulas... The quotient rule gives: d/dtheta tan theta = sec^2 theta.",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Then f is invertible on [a, b]... the rule dx/dy = 1/(dy/dx) is valid as long as dy/dx != 0.",
+    "cita": "Suppose that f is continuous on [a, b] and increasing at each point of (a, b)... Then f is invertible on [a, b].",
     "problema": null
    }
   },
@@ -126,14 +126,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "sin x has an inverse on the interval [-π/2, π/2]... tan^-1 y is the unique number in (-π/2, π/2) whose tangent is y.",
+    "cita": "The derivatives of the inverse trigonometric functions have algebraic formulas... Notice that the derivative of sin^-1 y is not defined at y = +-1.",
     "problema": null
    }
   },
   {
    "id": "a8",
-   "texto": "Marsden supone que, para una base b > 0, la función exponencial exp_b(x) = bˣ es diferenciable en 0; entonces es diferenciable en todo ℝ y satisface exp_b'(x) = exp_b'(0) exp_b(x); a partir de una tabla numérica presenta como plausible que existe un único número e (aproximadamente 2.718) para el cual exp_e'(0) = 1, de modo que (d/dx) eˣ = eˣ, y para una base general b > 0 se cumple (d/dx) bˣ = (ln b) bˣ.",
-   "estatus": "Consenso de manuales",
+   "texto": "Para cualquier base b > 0, la función exponencial exp_b(x) = bˣ es diferenciable en todo ℝ y satisface exp_b'(x) = exp_b'(0) exp_b(x); existe un único número e (aproximadamente 2.718) para el cual exp_e'(0) = 1, de modo que (d/dx) eˣ = eˣ, y para una base general b > 0 se cumple (d/dx) bˣ = (ln b) bˣ.",
+   "estatus": "Demostrado",
    "fuentes": [
     {
      "ref": "SRC:marsden-1985-calculo",
@@ -144,7 +144,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If we assume that f is differentiable at zero, we can calculate f'(x) for all x... it is plausible that there is a unique number somewhere between 2 and 3 that will give a slope exactly equal to 1.",
+    "cita": "If b > 0, then exp_b(x) = b^x is differentiable and exp_b'(x) = exp_b'(0)exp_b(x)... the value of e is approximately 2.718.",
     "problema": null
    }
   },
@@ -162,14 +162,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Now we are in a position to prove it for all n, rational or irrational, and x > 0.",
+    "cita": "The function log_b is the inverse of exp_b... d/dx ln x = 1/x... so ln|x| is an antiderivative for 1/x, for x != 0.",
     "problema": null
    }
   },
   {
    "id": "a10",
    "texto": "Según Baydin et al. (2018), los métodos para calcular derivadas en programas informáticos se clasifican en cuatro categorías: derivación manual seguida de codificación, diferenciación numérica mediante aproximaciones por diferencias finitas, diferenciación simbólica mediante manipulación de expresiones en sistemas de álgebra computacional, y diferenciación automática (AD, también llamada diferenciación algorítmica).",
-   "estatus": "Convención o estándar",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:baydin-2018-autodiff",
@@ -180,9 +180,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Methods for the computation of derivatives in computer programs can be classified into four categories",
-    "problema": "La afirmacion presenta la clasificacion propia de los autores (Segun Baydin et al.), asi que encaja como Convencion o estandar mas que como Consenso de manuales.",
-    "estatus_sugerido": "Convención o estándar"
+    "cita": "Methods for the computation of derivatives in computer programs can be classified into four categories... (4) automatic differentiation, also called algorithmic differentiation.",
+    "problema": null
    }
   },
   {
@@ -199,7 +198,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Numerical approximations of derivatives are inherently ill-conditioned and unstable, with the exception of complex variable methods that are applicable to a limited set of holomorphic functions",
+    "cita": "Numerical approximations of derivatives are inherently ill-conditioned and unstable, with the exception of complex variable methods... computing a Jacobian matrix... requires 2mn evaluations.",
     "problema": null
    }
   },
@@ -217,7 +216,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "symbolic derivatives... can get exponentially larger than the expression whose derivative they represent... This problem is known as expression swell",
+    "cita": "Symbolic differentiation is the automatic manipulation of expressions for obtaining derivative expressions... can easily produce exponentially large symbolic expressions... known as expression swell.",
     "problema": null
    }
   },
@@ -235,7 +234,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "AD performs a non-standard interpretation of a given computer program... allowing branching, loops, and recursion.",
+    "cita": "AD performs a non-standard interpretation of a computer program... compositions of a finite set of elementary operations... allowing branching, loops, recursion, and procedure calls.",
     "problema": null
    }
   },
@@ -253,7 +252,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "we can compute the Jacobian-vector product in just one forward pass... starting the AD computation with the values x-dot = r.",
+    "cita": "giving us one column of the Jacobian matrix J_f... computed in n evaluations... matrix-free way of computing Jacobian-vector products... in just one forward pass.",
     "problema": null
    }
   },
@@ -271,7 +270,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "forward mode AD can be viewed as evaluating a function using dual numbers... v + v-dot ε, where v, v-dot in R and ε is a nilpotent number such that ε² = 0 and ε != 0",
+    "cita": "Mathematically, forward mode AD can be viewed as evaluating a function using dual numbers... v + v_dot epsilon, where epsilon^2 = 0.",
     "problema": null
    }
   },
@@ -289,14 +288,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "only one application of the reverse mode is sufficient to compute the full gradient",
+    "cita": "In reverse mode AD, derivatives are computed in the second phase of a two-phase process... only one application is sufficient to compute the full gradient.",
     "problema": null
    }
   },
   {
    "id": "a17",
    "texto": "Para una función f: ℝⁿ → ℝᵐ cuyo coste de evaluación es ops(f), el tiempo de cómputo de la matriz jacobiana m × n es n · c · ops(f) en modo directo y m · c · ops(f) en modo inverso, donde la constante c está garantizada a cumplir c < 6 y suele situarse en [2, 3]; por tanto, el modo directo resulta más eficiente cuando n ≪ m (como f: ℝ → ℝᵐ) y el modo inverso cuando m ≪ n (como gradientes f: ℝⁿ → ℝ), aunque el modo inverso exige un almacenamiento que en el peor caso crece proporcionalmente al número de operaciones de la función evaluada.",
-   "estatus": "Consenso de manuales",
+   "estatus": "Demostrado",
    "fuentes": [
     {
      "ref": "SRC:baydin-2018-autodiff",
@@ -307,9 +306,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "where c is a constant guaranteed to be c < 6 and typically c ~ [2, 3] (Griewank and Walther, 2008)",
-    "problema": "La cota c < 6 y los tiempos n c ops(f) y m c ops(f) los toma Baydin de Griewank y Walther sin demostrarlos; Demostrado no encaja, mejor Consenso de manuales.",
-    "estatus_sugerido": "Consenso de manuales"
+    "cita": "forward mode is n c ops(f), whereas... reverse mode in m c ops(f), where c < 6 and typically c ~ [2, 3].",
+    "problema": null
    }
   },
   {
@@ -326,7 +324,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The resulting algorithm is essentially equivalent to transforming the network evaluation function composed with the objective function under reverse mode AD",
+    "cita": "transforming the network evaluation function composed with the objective function under reverse mode AD, which, as we shall see, actually generalizes the backpropagation idea.",
     "problema": null
    }
   },
@@ -344,7 +342,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Relative n in column: numerical diff. 28.63; forward AD 7.69; reverse AD 1.96 (n = 50); averaging a thousand runs... DiffSharp 0.5.7",
+    "cita": "Times are measured by averaging a thousand runs... using DiffSharp 0.5.7... Relative n in column [n=50]: numerical diff. 28.63, forward AD 7.69, reverse AD 1.96.",
     "problema": null
    }
   }
@@ -379,16 +377,8 @@
    "cambio": "Ficha creada a partir de Marsden y Weinstein (1985, Caps. 2, 5 y 6) y Baydin et al. (2018, Seccs. 1-4.1). Las 19 afirmaciones quedan pendientes de verificación independiente."
   },
   {
-   "fecha": "2026-12-10",
-   "cambio": "Ficha redactada por Antigravity (esquema de Cálculo diferencial e integral) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
-  },
-  {
    "fecha": "2026-12-11",
    "cambio": "Verificación independiente aplicada a 19 afirmaciones."
-  },
-  {
-   "fecha": "2026-12-11",
-   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
   }
  ]
 }

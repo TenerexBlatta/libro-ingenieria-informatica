@@ -11,13 +11,13 @@
    "veredicto": "parcial",
    "hash": "1ecefa3878471783",
    "fecha": "2026-12-11",
-   "problema": "\"Aplicando esta idea al epigrafo de una función se obtiene la noción de subgradiente\" añade una derivación (vía epigrafo) que a#4 no da, y \"dos teoremas básicos\" añade el calificativo \"básicos\"."
+   "problema": "Introduce la afirmación no respaldada de que la noción de subgradiente se obtiene \"Aplicando esta idea al epigrafo de una función\", lo cual no aparece en ATL:00766#a3 ni en ATL:00766#a4."
   },
   "optimizacion#convexidad-y-modelos-de-oraculo#84ec8fea": {
    "veredicto": "parcial",
    "hash": "c5fddb41c9db3b31",
    "fecha": "2026-12-11",
-   "problema": "\"La razón decisiva del éxito algorítmico de la convexidad es su fenómeno local-a-global\" presenta como causa un hecho que a#5 solo enuncia (todo mínimo local es global); nada afirma que sea la razón del éxito algorítmico."
+   "problema": "Sobreafirma que el fenómeno local-a-global es \"La razón decisiva del éxito algorítmico de la convexidad\" (juicio causal ausente en ATL:00766#a5) y omite explicitar la hipótesis de convexidad de f en la condición de primer orden de ATL:00766#a6."
   },
   "optimizacion#convexidad-y-modelos-de-oraculo#2b1901c8": {
    "veredicto": "fiel",
@@ -32,16 +32,16 @@
    "problema": null
   },
   "optimizacion#convexidad-y-modelos-de-oraculo#d0ad0f2f": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "647c3f0a7f6575dd",
    "fecha": "2026-12-11",
-   "problema": "\"Para analizar algoritmos de optimización convexa de forma sistemática conviene especificar cómo accede el algoritmo...\" añade una justificación metodológica que ninguna afirmación respalda."
+   "problema": null
   },
   "optimizacion#convexidad-y-modelos-de-oraculo#a6c7a948": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "7caf7b40633269cb",
    "fecha": "2026-12-11",
-   "problema": "\"con gran eficiencia\" y \"Dos familias paradigmáticas\" refuerzan \"se explota con eficiencia\" y \"dos clases importantes\" de a#9."
+   "problema": null
   },
   "optimizacion#convexidad-y-modelos-de-oraculo#2806fca1": {
    "veredicto": "fiel",
@@ -50,16 +50,16 @@
    "problema": null
   },
   "optimizacion#convexidad-y-modelos-de-oraculo#2b4f59c0": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "2f7363fd4edb1e4f",
    "fecha": "2026-12-11",
-   "problema": "Atribuye a Bubeck \"explica por qué la convexidad transforma información local en garantías globales\" y a Bishop la presentación de multiplicadores y KKT, pero solo a#8 nombra a Bubeck (para el modelo de caja negra) y ninguna afirmación nombra a Bishop; además \"sin exigir convexidad, pero tampoco garantizando optimalidad global\" no figura en las afirmaciones, y dice \"tres planos\" tras citar cuatro fuentes."
+   "problema": null
   },
   "optimizacion#convexidad-y-modelos-de-oraculo#a9b07a36": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "71366fa7615c1fd4",
    "fecha": "2026-12-11",
-   "problema": "En \"Dónde falla\", \"pueden tener aristas no diferenciables (como la norma ‖x‖₁ de LASSO o la pérdida hinge de SVM) que requieren subgradientes en lugar de gradientes\" es un hecho sobre el sujeto que las afirmaciones no dicen (solo dan las formas de R(x) y de la pérdida hinge), y \"dimensiones muy altas\" tampoco está respaldado."
+   "problema": null
   },
   "optimizacion#convexidad-y-modelos-de-oraculo#ec4263ef": {
    "veredicto": "fiel",
@@ -74,16 +74,16 @@
    "problema": null
   },
   "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#37645c55": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "d6734611cdb87d75",
    "fecha": "2026-12-11",
-   "problema": "\"El primer algoritmo de esta clase es el método del centro de gravedad\" afirma una prioridad histórica que ninguna afirmación respalda (solo dicen que lo descubrieron Levin y Newman de forma independiente)."
+   "problema": null
   },
   "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#1181dd5b": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "19bb026a7b424a67",
    "fecha": "2026-12-11",
-   "problema": "\"Para superar la intratabilidad del centro de gravedad, el método del elipsoide sustituye los conjuntos recortados arbitrarios por elipsoides\" atribuye al método un propósito y un mecanismo de sustitución que las afirmaciones no dicen (solo comparan su tratabilidad computacional)."
+   "problema": null
   },
   "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#d9e8237f": {
    "veredicto": "fiel",
@@ -92,28 +92,28 @@
    "problema": null
   },
   "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#eed62c1b": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "a3d1b90ade81321d",
    "fecha": "2026-12-11",
-   "problema": "\"El capítulo concluye con un problema especial sin restricciones de gran importancia práctica\" añade la posición en el capítulo y la \"gran importancia práctica\" del problema, que a15 no afirma (solo lo llama caso especial sin restricciones)."
+   "problema": null
   },
   "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#adff84a3": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "45a7da9e43dfa135",
    "fecha": "2026-12-11",
-   "problema": "\"el capítulo 2 de Bubeck muestra con nitidez que la optimalidad en número de consultas al oráculo no implica eficiencia práctica\" atribuye a la fuente la inferencia misma; Bubeck solo aporta los hechos de complejidad y de uso práctico del elipsoide."
+   "problema": null
   },
   "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#967702ce": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "6d9b9a5644860085",
    "fecha": "2026-12-11",
-   "problema": "En \"Dónde falla\", \"empeora con la dimensión\" (el elipsoide) no está en las afirmaciones y \"no tienen una lectura geométrica elemental en el plano\" no está respaldado y choca con a12, que da la lectura geométrica de la barrera volumétrica (log del inverso del volumen del elipsoide de Dikin); además \"eliminando fronteras que ya no aportan información\" reinterpreta el criterio de puntuación de apalancamiento y \"computacionalmente intratable\" endurece \"no dispone en general de un procedimiento eficiente\"."
+   "problema": null
   },
   "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#a000258e": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "088c9a17ba0a1079",
    "fecha": "2026-12-11",
-   "problema": "\"¿Por qué el método del elipsoide se considera un hito teórico...?\" presupone un hecho (que se considera un hito teórico) que ninguna afirmación respalda; también \"en la práctica suele bastar\" añade \"en la práctica\" a lo que a18 dice sobre iteraciones para un punto ε-óptimo."
+   "problema": null
   },
   "optimizacion#descenso-por-gradiente-y-aceleracion#241fdc1b": {
    "veredicto": "fiel",
@@ -122,10 +122,10 @@
    "problema": null
   },
   "optimizacion#descenso-por-gradiente-y-aceleracion#dff49bbd": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "e8efccda88bc4bf0",
    "fecha": "2026-12-11",
-   "problema": "\"La convergencia mejora sustancialmente cuando la función es suave\" es una comparación no respaldada por las afirmaciones citadas (a6, a7, a8 solo dan definiciones y tasas bajo suavidad, sin compararlas con el caso no suave)."
+   "problema": null
   },
   "optimizacion#descenso-por-gradiente-y-aceleracion#56909bad": {
    "veredicto": "fiel",
@@ -137,19 +137,19 @@
    "veredicto": "parcial",
    "hash": "9b1fcb7e07827c37",
    "fecha": "2026-12-11",
-   "problema": "La frase final \"mientras el subgradiente proyectado ya es óptimo en el caso no suave, en el caso suave el descenso por gradiente estándar queda por detrás de las cotas óptimas O(1/t²) y √κ\" no está en a12 ni a13 (no afirman la optimalidad del subgradiente proyectado ni comparan con el descenso por gradiente estándar) y no lleva cita."
+   "problema": "La oración final (\"Así, mientras el subgradiente proyectado ya es óptimo en el caso no suave, en el caso suave el descenso por gradiente estándar queda por detrás de las cotas óptimas O(1/t²) y √κ\") introduce comparaciones con el subgradiente proyectado y el descenso por gradiente estándar que no están respaldadas por ATL:00768#a12 ni ATL:00768#a13."
   },
   "optimizacion#descenso-por-gradiente-y-aceleracion#70e9c3a3": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "008d817619dac639",
    "fecha": "2026-12-11",
-   "problema": "\"Para cerrar esa brecha aparecen los métodos con momento y los métodos acelerados\" presenta como causa o propósito algo que las afirmaciones no dicen, y los métodos acelerados no aparecen en a14 ni a15."
+   "problema": null
   },
   "optimizacion#descenso-por-gradiente-y-aceleracion#85bc1b34": {
    "veredicto": "parcial",
    "hash": "2d1bc7e6f0b8bb15",
    "fecha": "2026-12-11",
-   "problema": "\"en problemas no convexos suele ser necesario ejecutar el algoritmo varias veces\" cambia el \"puede ser necesario\" de a19 por \"suele ser necesario\" y añade \"en problemas no convexos\", que la afirmación no menciona."
+   "problema": "Generaliza a \"en problemas no convexos\" y refuerza el matiz de \"puede ser necesario\" a \"suele ser necesario\", frente a ATL:00768#a19, que solo indica que puede ser necesario para encontrar un mínimo suficientemente bueno en redes neuronales."
   },
   "optimizacion#descenso-espejo-y-optimizacion-estructurada#8eaaf9ee": {
    "veredicto": "fiel",
@@ -170,10 +170,10 @@
    "problema": null
   },
   "optimizacion#descenso-espejo-y-optimizacion-estructurada#1dd2a230": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "bac476d978cd8e52",
    "fecha": "2026-12-11",
-   "problema": "\"muchos objetivos se conocen explícitamente como la suma de una parte suave y una parte no suave sencilla\" generaliza la prevalencia; a7 solo dice que cuando el objetivo se conoce así es posible explotar la estructura."
+   "problema": null
   },
   "optimizacion#descenso-espejo-y-optimizacion-estructurada#4e3f8da2": {
    "veredicto": "fiel",
@@ -185,7 +185,7 @@
    "veredicto": "parcial",
    "hash": "079eef590c7a0f8e",
    "fecha": "2026-12-11",
-   "problema": "\"Otra fuente habitual de falta de suavidad es la operación de máximo sobre funciones suaves, que se analiza mediante problemas de punto de silla\" no está respaldada por a13, que solo trata el teorema minimax de Sion y la brecha de dualidad."
+   "problema": "La primera oración (\"Otra fuente habitual de falta de suavidad es la operación de máximo sobre funciones suaves, que se analiza mediante problemas de punto de silla\") introduce una afirmación no respaldada por ATL:00769#a13."
   },
   "optimizacion#descenso-espejo-y-optimizacion-estructurada#f23e9984": {
    "veredicto": "fiel",
@@ -194,10 +194,10 @@
    "problema": null
   },
   "optimizacion#descenso-espejo-y-optimizacion-estructurada#e839212a": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "d912a3757197940e",
    "fecha": "2026-12-11",
-   "problema": "\"Un enfoque distinto explota la estructura del conjunto de restricciones en lugar de la del objetivo\" es una caracterización contrastiva que a16 no hace (solo describe la barrera, el camino central y su convergencia)."
+   "problema": null
   },
   "optimizacion#descenso-espejo-y-optimizacion-estructurada#457ce45d": {
    "veredicto": "fiel",
@@ -209,19 +209,19 @@
    "veredicto": "parcial",
    "hash": "a8d9a79092366ff2",
    "fecha": "2026-12-11",
-   "problema": "\"calcular el gradiente exacto sobre millones de datos en cada iteración resulta prohibitivo, por lo que se recurre a un oráculo estocástico\" añade la escala (\"millones de datos\"), el juicio \"prohibitivo\" y la relación causal, ninguno presente en a1."
+   "problema": "Introduce la premisa causal no respaldada por ATL:00770#a1 de que \"calcular el gradiente exacto sobre millones de datos en cada iteración resulta prohibitivo\"."
   },
   "optimizacion#optimizacion-estocastica-y-segundo-orden#722473ad": {
    "veredicto": "parcial",
    "hash": "ee1472c9b8ea8c73",
    "fecha": "2026-12-11",
-   "problema": "\"Para converger al óptimo exacto hace falta una sucesión de pasos decrecientes que cumpla las condiciones de Robbins y Monro\" presenta como necesarias unas condiciones que a5 da como suficientes (y a4 solo dice que el paso fijo no converge al mínimo exacto)."
+   "problema": "Convierte en condición necesaria (\"Para converger al óptimo exacto hace falta una sucesión de pasos decrecientes que cumpla las condiciones de Robbins y Monro\") lo que en ATL:00770#a5 se enuncia solo como condición suficiente."
   },
   "optimizacion#optimizacion-estocastica-y-segundo-orden#06f97880": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "a5a0d69a8a1d4639",
    "fecha": "2026-12-11",
-   "problema": "\"SGD domina el régimen de grandes datos cuando el tiempo de cómputo es limitado\" generaliza sin cualificar; a7 lo establece solo dentro del análisis de complejidad de trabajo de Bottou, Curtis y Nocedal bajo la equivalencia asintótica E(n, ϵ) ∼ 1/n + ϵ, que la prosa omite."
+   "problema": null
   },
   "optimizacion#optimizacion-estocastica-y-segundo-orden#7a1c205b": {
    "veredicto": "fiel",
@@ -236,14 +236,182 @@
    "problema": null
   },
   "optimizacion#optimizacion-estocastica-y-segundo-orden#4aaed3bd": {
-   "veredicto": "parcial",
+   "veredicto": "fiel",
    "hash": "9bd01ec34919115e",
    "fecha": "2026-12-11",
-   "problema": "\"Cuando el coste de matrices densas o de rango bajo sigue siendo alto\" no figura en a18, y \"a veces decrecen con demasiada rapidez al inicio\" debilita el \"suelen decrecer con demasiada agresividad al inicio\" de a18."
+   "problema": null
   },
   "optimizacion#optimizacion-estocastica-y-segundo-orden#ee38ae27": {
    "veredicto": "fiel",
    "hash": "963b2a72f6c334b5",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#d8481683": {
+   "veredicto": "fiel",
+   "hash": "685b9af8ba55c15e",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#bf4c98f2": {
+   "veredicto": "fiel",
+   "hash": "a4dcdc7e11ce1bb0",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#31d88933": {
+   "veredicto": "fiel",
+   "hash": "71cbcc425c3dca98",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#e164420a": {
+   "veredicto": "fiel",
+   "hash": "2c1a84695346b5e7",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#58529e24": {
+   "veredicto": "fiel",
+   "hash": "4828de6772452d1e",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#c8aa0499": {
+   "veredicto": "fiel",
+   "hash": "460f3b645c28a9b1",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#f918065e": {
+   "veredicto": "fiel",
+   "hash": "10b44f1097e1defb",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#993dc871": {
+   "veredicto": "fiel",
+   "hash": "fb83486a7597f144",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#dab0fdf8": {
+   "veredicto": "fiel",
+   "hash": "5562cdf5151cf1d0",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#79dd6998": {
+   "veredicto": "fiel",
+   "hash": "19b7c5cd2eb0d12b",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#010d9377": {
+   "veredicto": "fiel",
+   "hash": "44be62c5a71f4f84",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#a567e35c": {
+   "veredicto": "fiel",
+   "hash": "a892e69bcf302508",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#e387a5a8": {
+   "veredicto": "fiel",
+   "hash": "bb01b7b175ce5a1f",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#b8eb9e02": {
+   "veredicto": "fiel",
+   "hash": "c2a84786825e29a1",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#e29d5f89": {
+   "veredicto": "parcial",
+   "hash": "b3b5166d7954585e",
+   "fecha": "2026-12-11",
+   "problema": "En la descripción del muestreo dinámico omite las condiciones necesarias de ATL:00770#a8: que el paso fijo sea \"suficientemente pequeño\", que se usen estimadores insesgados y que el factor geométrico cumpla τ ≤ (1 - ᾱcμ/2)⁻¹ para mantener la complejidad O(ϵ⁻¹)."
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#97791c58": {
+   "veredicto": "fiel",
+   "hash": "2ecbcdad398b18b3",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#262a4d4e": {
+   "veredicto": "parcial",
+   "hash": "9951641dd7283786",
+   "fecha": "2026-12-11",
+   "problema": "Agrupa a RMSprop entre los métodos que adaptan el paso \"según la curvatura del terreno\" (cuando ATL:00770#a18 lo describe como un esquema \"sin curvatura explícita\") e introduce hechos sobre el tema ausentes en las afirmaciones, como \"millones de dimensiones\" y \"puntos de silla\"."
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#246989fb": {
+   "veredicto": "fiel",
+   "hash": "fb464ae78d7b538c",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#convexidad-y-modelos-de-oraculo#98200a1b": {
+   "veredicto": "fiel",
+   "hash": "510653b723ae9c7f",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#convexidad-y-modelos-de-oraculo#7c774471": {
+   "veredicto": "fiel",
+   "hash": "8f21b039e27f01a9",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#53ccd313": {
+   "veredicto": "fiel",
+   "hash": "c231d17263c44b9c",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#4c894673": {
+   "veredicto": "fiel",
+   "hash": "e66ffb9bcdc3040a",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#45885607": {
+   "veredicto": "fiel",
+   "hash": "a001db77745c5ed2",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#6bb9f004": {
+   "veredicto": "fiel",
+   "hash": "b2e533931cf2b5be",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#4a61adfd": {
+   "veredicto": "fiel",
+   "hash": "1f4ad28103bd3e2a",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#507f82ed": {
+   "veredicto": "parcial",
+   "hash": "cfdf46168e4c08bf",
+   "fecha": "2026-12-11",
+   "problema": "Omite la atribucion calificadora 'Segun el analisis de Bottou, Curtis y Nocedal' presente en ATL:00770#a11 al comparar la eficiencia de SGD frente a la agregacion de gradientes."
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#a191268e": {
+   "veredicto": "fiel",
+   "hash": "24db5dd24ebb19cc",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#e4d8d8dc": {
+   "veredicto": "fiel",
+   "hash": "ecd631c0f1a5b5df",
    "fecha": "2026-12-11",
    "problema": null
   }

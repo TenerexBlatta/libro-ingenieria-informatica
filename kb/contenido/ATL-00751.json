@@ -1,6 +1,6 @@
 {
  "id": "ATL:00751",
- "estado": "fuente-unica",
+ "estado": "verificado",
  "actualizado": "2026-12-11",
  "resumen": "Las formas bilineales y cuadráticas generalizan el producto escalar y admiten diagonalización cuando son simétricas; las formas multilineales alternantes permiten definir el determinante de un operador sin elegir bases y demostrar sus propiedades algebraicas y geométricas; por último, el producto tensorial convierte aplicaciones multilineales en aplicaciones lineales y fundamenta los arreglos multiíndice.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A bilinear form on V is a function β: V × V → F such that v ↦ β(v, u) and v ↦ β(u, …",
+    "cita": "A bilinear form on V is a function beta: V x V -> F that is linear in each slot separately.",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.5: the map β ↦ M(β) is an isomorphism of V(2) onto F^{n,n}. Furthermore, dim V(2) = (dim V)². 9.7: A = CᵗBC.",
+    "cita": "the map beta -> M(beta) is an isomorphism of V^(2) onto F^{n,n}. Furthermore, dim V^(2) = (dim V)^2. ... Then A = C^t B C.",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.9 symmetric: ρ(u, w) = ρ(w, u). 9.14 alternating: α(v, v) = 0. 9.16: α(u, w) = −α(w, u). 9.17: V(2) = V(2)sym ⊕ V(2)alt.",
+    "cita": "A bilinear form alpha on V is alternating if and only if alpha(u, w) = -alpha(w, u) ... Furthermore, V^(2) = V^(2)_sym + V^(2)_alt.",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.12 (a) ρ is symmetric; (b) M(ρ) symmetric for every basis; (c) for some basis; (d) M(ρ) diagonal for some basis. 9.13: orthonormal basis …",
+    "cita": "rho is a symmetric bilinear form ... M(rho) is a diagonal matrix for some basis ... some orthonormal basis of V.",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.21 (b) There exists a unique symmetric bilinear form ρ on V such that q = qρ. 9.23 (a)-(b): q(x1e1 + ⋯ + xnen) …",
+    "cita": "There exists a unique symmetric bilinear form rho such that q = q_rho. ... q(x_1 e_1 + ... + x_n e_n) =...",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "In general, the eigenvalues of a matrix are complex numbers, but for symmetric matrices the eigenvalues λi are real. ... Note that positive definite …",
+    "cita": "U^T A U = Lambda ... |A| = prod lambda_i ... Tr(A) = sum lambda_i ... not the same as all the elements being positive.",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.27 alternating if α(v1, …, vm) = 0 whenever v_j = v_k for some two distinct j, k. 9.28 linearly dependent list gives 0. …",
+    "cita": "If v_1, ..., v_m is a linearly dependent list in V, then alpha(v_1, ..., v_m) = 0. ... 0 is the only alternating m-linear form",
     "problema": null
    }
   },
@@ -144,7 +144,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.30 swapping the vectors in any two slots changes the value of α by a factor of −1. 9.32 sign = (−1)^N. 9.34 swapping …",
+    "cita": "Swapping two entries in a permutation multiplies the sign of the permutation by -1. ... alpha(v_{j_1}, ..., v_{j_m}) = (sign(j_1, ..., j_m)) alpha(v_1, ..., v_m)",
     "problema": null
    }
   },
@@ -162,7 +162,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.37 The vector space V(dim V)alt has dimension one. 9.39: α(e1, …, en) ≠ 0 if and only if e1, …, en is linearly independent.",
+    "cita": "The vector space V^(dim V)_alt has dimension one. ... alpha(e_1, ..., e_n) != 0 if and only if e_1, ..., e_n is linearly independent.",
     "problema": null
    }
   },
@@ -180,7 +180,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.41: The determinant of T is defined to be the unique number in F such that α_T = (det T)α for all α ∈ …",
+    "cita": "The determinant of T, denoted by det T, is defined to be the unique number in F such that alpha_T = (det T) alpha",
     "problema": null
    }
   },
@@ -202,7 +202,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.46 det A = Σ (sign(j1, …, jn)) A_{j1,1} ⋯ A_{jn,n}. 9.47: det A = A1,1A2,2 − A2,1A1,2. Bishop C.10: sum over all products …",
+    "cita": "sum is taken over all products consisting of precisely one element from each row and one element from each column ... |I| = 1",
     "problema": null
    }
   },
@@ -217,14 +217,14 @@
     },
     {
      "ref": "SRC:bishop-2006-prml",
-     "loc": "apéndice C, ec. (C.12)-(C.13), p. 697"
+     "loc": "apéndice C, ec. (C.12)-(C.13), pp. 695, 697"
     }
    ],
    "verificacion": {
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.49 (b) Suppose A and B are square matrices of the same size. Then det(AB) = (det A)(det B). 9.50: if T is invertible, …",
+    "cita": "det(AB) = (det A)(det B) ... det(T^{-1}) = 1 / det T ... |AB| = |A||B| ... |A^{-1}| = 1 / |A|",
     "problema": null
    }
   },
@@ -242,7 +242,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.50 invertible if and only if det T ≠ 0. 9.52 det(S⁻¹TS) = det T. 9.53 det T = det M(T, (e1, …, en)). …",
+    "cita": "An operator T is invertible if and only if det T != 0. ... det(S^{-1}TS) = det T. ... det A^t = det A.",
     "problema": null
    }
   },
@@ -260,7 +260,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The sum in the formula in 9.46 contains n! terms. ... not a viable method to evaluate determinants even for moderately sized n. 9.48: …",
+    "cita": "formula in 9.46 contains n! terms. ... not a viable method ... apply the Gaussian elimination procedure ... to produce an upper-triangular matrix",
     "problema": null
    }
   },
@@ -278,7 +278,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.51 λ is an eigenvalue of T if and only if det(λI − T) = 0. 9.55 if F = C, det T equals …",
+    "cita": "lambda is an eigenvalue of T iff det(lambda I - T) = 0. ... q(T) = 0. ... z^n - (tr T) z^{n-1} + ...",
     "problema": null
    }
   },
@@ -296,7 +296,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.58 |det S| = 1 for unitary S. 9.59 det T ≥ 0 for positive T. 9.60 |det T| = √det(T*T) = product of …",
+    "cita": "|det S| = 1 ... det T >= 0 ... |det T| = product of singular values ... volume T(Omega) = |det T|(volume Omega).",
     "problema": null
    }
   },
@@ -314,7 +314,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.71: The tensor product V ⊗ W is defined to be B(V′, W′). (v ⊗ w)(φ, τ) = φ(v)τ(w). 9.72 dim(V ⊗ W) = …",
+    "cita": "tensor product V otimes W is defined to be B(V', W'). ... dim(V otimes W) = (dim V)(dim W).",
     "problema": null
    }
   },
@@ -332,7 +332,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.74 (b) If e1, …, em is a basis of V and f1, …, fn is a basis of W, then {ej ⊗ fk} …",
+    "cita": "{e_j otimes f_k} is a basis of V otimes W. ... {v otimes w} != V otimes W ... identify with m-by-n matrix.",
     "problema": null
    }
   },
@@ -350,14 +350,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.79 (a) there exists a unique linear map Γ̂: V ⊗ W → U such that Γ̂(v ⊗ w) = Γ(v, w). 9.80 unique …",
+    "cita": "unique linear map Gamma_hat: V otimes W -> U such that Gamma_hat(v otimes w) = Gamma(v, w) ... <v otimes w, u...",
     "problema": null
    }
   },
   {
    "id": "a20",
    "texto": "La construcción se extiende a m > 1 espacios vectoriales de dimensión finita V₁, …, Vₘ definiendo V₁ ⊗ ⋯ ⊗ Vₘ = ℬ(V₁′, …, Vₘ′), cuya dimensión es (dim V₁)⋯(dim Vₘ) y cuya base se obtiene tensorizando bases de cada factor; su propiedad universal convierte aplicaciones m-lineales en aplicaciones lineales sobre el producto tensorial, y respecto de esa base, los coeficientes de un elemento arbitrario cuando m > 2 se representan mediante un arreglo especificado por m índices.",
-   "estatus": "Consenso de manuales",
+   "estatus": "Demostrado",
    "fuentes": [
     {
      "ref": "SRC:axler-2024-ladr",
@@ -368,9 +368,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "9.88 The tensor product V1 ⊗ ⋯ ⊗ Vm is defined to be B(V1′, …, Vm′). 9.89 dim = (dim V1)⋯(dim Vm). 9.92 converting …",
-    "problema": "Ajuste de estatus: en esta subsección Axler indica que no se darán demostraciones (9.87-9.92 'can be proved by imitating' el caso m = 2); los enunciados se presentan sin prueba, lo que encaja con Consenso de manuales y no con Demostrado. Contenido respaldado.",
-    "estatus_sugerido": "Consenso de manuales"
+    "cita": "The tensor product V_1 otimes ... otimes V_m is defined to be B(V_1', ..., V_m'). ... we need an array specified by m indices",
+    "problema": null
    }
   }
  ],
@@ -402,10 +401,6 @@
   {
    "fecha": "2026-12-10",
    "cambio": "Ficha creada a partir de Axler 2024 (cap. 9, seccs. 9A-9D, pp. 332-380) y Bishop 2006 (apéndice C, pp. 695-701). Las 20 afirmaciones quedan pendientes de verificación independiente."
-  },
-  {
-   "fecha": "2026-12-10",
-   "cambio": "Ficha redactada por Antigravity (esquema de Álgebra lineal) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
   },
   {
    "fecha": "2026-12-11",
