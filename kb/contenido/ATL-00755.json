@@ -1,6 +1,6 @@
 {
  "id": "ATL:00755",
- "estado": "verificado",
+ "estado": "fuente-unica",
  "actualizado": "2026-12-11",
  "resumen": "La primera y la segunda derivada permiten determinar la monotonía, la concavidad, los puntos de inflexión y los extremos locales de una función real de una variable, mientras que el teorema del valor extremo y el teorema del valor medio conectan ese comportamiento local con el global. En funciones convexas en ℝⁿ, los subgradientes y el gradiente aportan cotas lineales globales y garantizan que todo mínimo local es global.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "f is increasing at x0 if there is (a,b) containing x0 with f(x)<f(x0) for x<x0 and f(x)>f(x0) for x>x0; increasing on I.",
+    "cita": "Let f be a function defined on an interval I. If f(x1) < f(x2) for all x1 < x2 in I, we say that f is increasing on I.",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If f'(x0)>0, f is increasing at x0. If f'(x0)<0, decreasing. If f'(x0)=0, the test is inconclusive.",
+    "cita": "If f'(x0) > 0, f is increasing at x0. If f'(x0) < 0, f is decreasing at x0. If f'(x0) = 0, the test is inconclusive.",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "x0 is a local minimum point if there is an open interval (a,b) around x0 with f(x)>=f(x0)... critical points where f'(x0)=0.",
+    "cita": "Points x0 where f'(x0) = 0 are called critical points of f.",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Suppose x0 is a critical point. If f'(x) changes sign from negative to positive at x0, then x0 is a (strict) local minimum point.",
+    "cita": "If f'(x) changes sign from negative to positive at x0, then x0 is a (strict) local minimum point for f.",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Suppose f'(x0)=0. If f''(x0)>0, x0 is a (strict) local minimum; if f''(x0)<0, maximum; if f''(x0)=0, inconclusive.",
+    "cita": "If f''(x0) > 0, then x0 is a (strict) local minimum point... If f''(x0) = 0, the test is inconclusive.",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If there is (a,b) about x0 such that f(x)>l(x) for x in (a,b) other than x0, f is concave upward; graph lies locally above.",
+    "cita": "If there is an open interval (a, b) about x0 such that f(x) > l(x) for all x in (a, b) other than x0, then f is called concave upward at x0.",
     "problema": null
    }
   },
@@ -144,7 +144,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If f''(x0)>0, f is concave upward at x0; if f''(x0)<0, concave downward; if f''(x0)=0, upward, downward, or neither.",
+    "cita": "If f''(x0) = 0, then f may be either concave upward at x0, concave downward at x0, or neither.",
     "problema": null
    }
   },
@@ -162,7 +162,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If x0 is an inflection point, f''(x0)=0. If f''(x0)=0 and f'''(x0)!=0, then x0 is an inflection point for f.",
+    "cita": "f(x) = x^4 does not have an inflection point at x0 = 0... whereas f(x) = x^5 does have an inflection point at x0 = 0",
     "problema": null
    }
   },
@@ -180,7 +180,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If M is a real number with f(x)<=M for all x in I and f(x0)=M for some x0, M is the maximum value.",
+    "cita": "If M is a real number such that f(x) <= M for all x in I and f(x0) = M for at least one x0 in I, then we call M the maximum value",
     "problema": null
    }
   },
@@ -198,8 +198,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "two conditions together are sufficient to ensure f has maximum and minimum on I: f is continuous on I and I is closed.",
-    "problema": null
+    "cita": "two conditions together are sufficient to ensure that f has both a maximum and a minimum value on I: f is continuous on I; I is a closed interval.",
+    "problema": "Nota menor: Marsden omite la prueba de este teorema (p. 180); el estatus Demostrado vale por ser teorema, no por la prueba citada."
    }
   },
   {
@@ -216,7 +216,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Make a list x1,...,xn consisting of critical points of f on (a,b) and endpoints a and b. Compute f(x1),...,f(xn).",
+    "cita": "Make a list consisting of the critical points of f on (a, b) and the endpoints a and b... The largest of the f(xi) is the maximum value of f on [a, b].",
     "problema": null
    }
   },
@@ -234,7 +234,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Let f be continuous on [a,b] and differentiable on (a,b), with f(a)=f(b)=0. Then there is x0 in (a,b) with f'(x0)=0.",
+    "cita": "Let f be continuous on [a, b] and differentiable on (a, b), and assume that f(a) = f(b) = 0. Then there is a point x0 in (a, b) at which f'(x0) = 0.",
     "problema": null
    }
   },
@@ -252,7 +252,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "f'(x0)=[f(b)-f(a)]/(b-a) for some x0 in (a,b)... secant line parallel to tangent line... average velocity equals instantaneous velocity.",
+    "cita": "the average velocity of a moving object during an interval of time is equal to the instantaneous velocity at some moment in the interval",
     "problema": null
    }
   },
@@ -270,7 +270,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Assume A<=f'(x)<=B on (a,b). Then A<=[f(x2)-f(x1)]/[x2-x1]<=B... If f'(x)=0 on (a,b), f is constant on [a,b].",
+    "cita": "If f'(x) = 0 on (a, b), then f is constant on [a, b]... observe that F(x) - G(x) has zero derivative, so it is a constant.",
     "problema": null
    }
   },
@@ -288,7 +288,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "X is convex if it contains all of its segments... f is convex if it lies below its chords... epigraph is convex.",
+    "cita": "A function f : X -> R is said to be convex if it always lies below its chords... a function is convex if and only if its epigraph is a convex set.",
     "problema": null
    }
   },
@@ -306,7 +306,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "g is a subgradient of f at x if f(x)-f(y)<=g^T(x-y)... if f is convex and differentiable at x then nabla f(x) in df(x).",
+    "cita": "If for all x in X, ∂f(x) != empty then f is convex. Conversely if f is convex then for any x in int(X), ∂f(x) != empty.",
     "problema": null
    }
   },
@@ -324,7 +324,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If x is a local minimum of convex f then x is a global minimum... iff 0 in df(x)... nabla f(x*)^T(x*-y)<=0.",
+    "cita": "If x is a local minimum of f then x is a global minimum of f. Furthermore this happens if and only if 0 in ∂f(x).",
     "problema": null
    }
   }
@@ -357,6 +357,10 @@
   {
    "fecha": "2026-12-10",
    "cambio": "Ficha creada con Marsden y Weinstein 1985 (Calculus I, cap. 3, secc. 3.2-3.6) y Bubeck 2015 (Convex Optimization, secc. 1 y 1.2-1.3). 18 afirmaciones atómicas pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Cálculo diferencial e integral) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
   },
   {
    "fecha": "2026-12-11",

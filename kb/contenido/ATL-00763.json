@@ -1,6 +1,6 @@
 {
  "id": "ATL:00763",
- "estado": "verificado",
+ "estado": "fuente-unica",
  "actualizado": "2026-12-11",
  "resumen": "La inferencia bayesiana interpreta la probabilidad como medida de incertidumbre y actualiza distribuciones a priori sobre parámetros mediante el teorema de Bayes al observar datos. Combinada con la teoría de la decisión y las funciones de pérdida, permite separar la inferencia probabilística de la elección de acciones óptimas en clasificación, regresión y contraste de hipótesis.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Now we turn to the more general Bayesian view, in which probabilities provide a quantification of uncertainty.",
+    "cita": "Cox (1946) showed that if numerical values are used to represent degrees of belief, then a simple set of axioms ... leads uniquely to a set of rules",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "from the Bayesian viewpoint there is only a single data set D (namely the one that is actually observed), and the uncertainty in the parameters is expressed through a probability distribution over w.",
+    "cita": "In a frequentist setting, w is considered to be a fixed parameter, whose value is determined by some form of 'estimator'",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the probability P(HIV|T+) depends on the sensitivity, specificity, and the incidence rate... P(HIV|T2+) = 0.9999",
+    "cita": "the reality is that P(HIV|T +) = 0.5 ... P(HIV|T 2+) ... = 0.9999",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A classical maximum likelihood estimate of the probability of landing heads would give 1... a Bayesian approach with any reasonable prior will lead to a much less extreme conclusion.",
+    "cita": "a fair-looking coin is tossed three times and lands heads each time. A classical maximum likelihood estimate ... would give 1",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "maximizing the posterior distribution is equivalent to minimizing the regularized sum-of-squares error function... with a regularization parameter given by lambda = alpha/beta.",
+    "cita": "maximizing the posterior distribution is equivalent to minimizing the regularized sum-of-squares error function ... λ = α/β",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The first term in (1.71) represents the uncertainty in the predicted value of t due to the noise on the target variables... the second term arises from the uncertainty in the parameters w",
+    "cita": "The first term in (1.71) represents the uncertainty ... due to the noise on the target variables ... the second term arises from the uncertainty in the parameters w",
     "problema": null
    }
   },
@@ -144,7 +144,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the posterior distribution... will have the same functional form as the prior. This property is called conjugacy",
+    "cita": "the effect of observing a data set of m observations of x=1 and l observations of x=0 has been to increase the value of a by m, and the value of b by l",
     "problema": null
    }
   },
@@ -162,7 +162,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "this result shows that, on average, the posterior variance of theta is smaller than the prior variance... for a particular observed data set it is possible for the posterior variance to be larger",
+    "cita": "this result only holds on average, and that for a particular observed data set it is possible for the posterior variance to be larger than the prior variance",
     "problema": null
    }
   },
@@ -180,7 +180,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "p(sigma) propto 1/sigma. Note that again this is an improper prior... p(ln sigma) = const.",
+    "cita": "if the domain of λ is unbounded, this prior distribution cannot be correctly normalized ... Such priors are called improper.",
     "problema": null
    }
   },
@@ -198,7 +198,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "we see that each x should be assigned to the class having the largest posterior probability p(Ck|x).",
+    "cita": "each x should be assigned to the class having the largest posterior probability p(Ck|x)",
     "problema": null
    }
   },
@@ -216,7 +216,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the decision rule that minimizes the expected loss is the one that assigns each new x to the class j for which the quantity sum_k L_kj p(Ck|x) is a minimum.",
+    "cita": "the decision rule that minimizes the expected loss is the one that assigns each new x to the class j for which the quantity ∑k Lkj p(Ck|x) is a minimum",
     "problema": null
    }
   },
@@ -234,14 +234,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "setting theta = 1 will ensure that all examples are rejected, whereas if there are K classes then setting theta < 1/K will ensure that no examples are rejected.",
+    "cita": "setting θ=1 will ensure that all examples are rejected, whereas if there are K classes then setting θ<1/K will ensure that no examples are rejected",
     "problema": null
    }
   },
   {
    "id": "a14",
    "texto": "Bishop identifica tres enfoques en orden decreciente de complejidad para resolver problemas de clasificación: los modelos generativos, que infieren p(x|C_k) y p(C_k) (o la distribución conjunta p(x, C_k)) y aplican el teorema de Bayes antes de decidir; los modelos discriminativos, que infieren directamente las probabilidades a posteriori p(C_k|x) antes de aplicar teoría de la decisión; y las funciones discriminantes, que mapean cada entrada x directamente a una etiqueta de clase sin que intervengan probabilidades.",
-   "estatus": "Consenso de manuales",
+   "estatus": "Convención o estándar",
    "fuentes": [
     {
      "ref": "SRC:bishop-2006-prml",
@@ -252,8 +252,9 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "we can identify three distinct approaches to solving decision problems... given, in decreasing order of complexity, by: (a)... generative models... (b)... discriminative models... (c)... discriminant function",
-    "problema": null
+    "cita": "three distinct approaches ... in decreasing order of complexity ... (c) Find a function f(x), called a discriminant function ... In this case, probabilities play no role.",
+    "problema": null,
+    "estatus_sugerido": "Convención o estándar"
    }
   },
   {
@@ -270,7 +271,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the optimal least squares predictor is given by the conditional mean... Because it is independent of y(x), it represents the irreducible minimum value of the loss function.",
+    "cita": "The second term is the variance of the distribution of t ... irreducible minimum value of the loss function.",
     "problema": null
    }
   },
@@ -288,7 +289,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Note that the Delta AIC, Delta BIC, and BF approaches have an option to accept the null hypothesis. Standard null hypothesis testing never accepts the null",
+    "cita": "Standard null hypothesis testing never accepts the null ... the ΔAIC, ΔBIC, and BF approaches have an option to accept the null hypothesis.",
     "problema": null
    }
   },
@@ -306,14 +307,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The ratio of likelihoods Bij = P(data|Hi)/P(data|Hj) is called Bayes Factor... when we have composite hypothesis, we average the likelihood with a prior and if it is an improper function they are not well defined.",
+    "cita": "the Bayesian estimate under a quadratic loss function is the mean of p(θ|x) ... c1 = c2 then P(θ≤a) = 1/2 and we shall have the median",
     "problema": null
    }
   },
   {
    "id": "a18",
    "texto": "En las notas de curso sin revisión de Maña (2017, preprint), una región creíble de contenido probabilístico 1 − α es una región V_α del espacio paramétrico tal que ∫_{V_α} p(θ|x) dθ = 1 − α, y la región de máxima densidad a posteriori (HPD) elige la región de mínimo volumen con p(θ₁|x) ≥ p(θ₂|x) para θ₁ ∈ C y θ₂ ∉ C (salvo un subconjunto de medida cero); Maña contrapone esta afirmación directa sobre el parámetro tras observar los datos con la del intervalo de confianza frecuentista, cuyo porcentaje refiere a la proporción de intervalos que contendrían el valor verdadero al repetir el experimento muchas veces.",
-   "estatus": "Consenso de manuales",
+   "estatus": "Convención o estándar",
    "fuentes": [
     {
      "ref": "SRC:mana-2017-prob",
@@ -324,13 +325,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A credible region with probability content 1 - alpha is a region of V_alpha subseteq Theta of the parametric space such that P(theta in V_alpha) = int_{V_alpha} p(theta|x) dtheta = 1 - alpha",
-    "problema": null
+    "cita": "credible region with probability content 1−α is a region of Vα⊆Θ ... P(θ∈Vα) = ∫ p(θ|x)dθ = 1−α",
+    "problema": null,
+    "estatus_sugerido": "Convención o estándar"
    }
   },
   {
    "id": "a19",
-   "texto": "Aunque el marco bayesiano se remonta al siglo XVIII, Bishop señala que su uso práctico estuvo limitado durante mucho tiempo por la dificultad de marginalizar (sumar o integrar) sobre todo el espacio de parámetros, y advierte que una mala elección de la distribución a priori puede producir malos resultados con alta confianza; la expansión práctica de los métodos bayesianos se apoyó en métodos de muestreo como Monte Carlo por cadenas de Markov (MCMC), en aproximaciones deterministas como Bayes variacional y propagación de expectativas, y en técnicas frecuentistas como la validación cruzada para protegerse al comparar modelos.",
+   "texto": "Aunque el marco bayesiano se remonta al siglo XVIII, Bishop señala que su uso práctico estuvo limitado durante mucho tiempo por la dificultad de marginalizar (sumar o integrar) sobre todo el espacio de parámetros, y advierte que una mala elección de la distribución a priori puede producir malos resultados con alta confianza; la expansión práctica de los métodos bayesianos se apoyó en métodos de muestreo como Monte Carlo por cadenas de Markov (MCMC) y en aproximaciones deterministas como Bayes variacional y propagación de expectativas.",
    "estatus": "Consenso de manuales",
    "fuentes": [
     {
@@ -342,7 +344,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bayesian methods based on poor choices of prior can give poor results with high confidence... sampling methods, such as Markov chain Monte Carlo... deterministic approximation schemes such as variational Bayes and expectation propagation",
+    "cita": "practical application of Bayesian methods was for a long time severely limited by the difficulties ... marginalize (sum or integrate) over the whole of parameter space",
     "problema": null
    }
   }
@@ -377,8 +379,16 @@
    "cambio": "Ficha inicial creada a partir de Bishop (2006, PRML), Herzog, Francis y Clarke (2019) y el complemento de nivel D de Maña (2017, preprint). 19 afirmaciones atómicas pendientes de verificación independiente."
   },
   {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Probabilidad y estadística computacional) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
    "fecha": "2026-12-11",
    "cambio": "Verificación independiente aplicada a 19 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
   }
  ]
 }

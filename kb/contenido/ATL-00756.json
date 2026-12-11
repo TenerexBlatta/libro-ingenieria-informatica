@@ -1,6 +1,6 @@
 {
  "id": "ATL:00756",
- "estado": "verificado",
+ "estado": "fuente-unica",
  "actualizado": "2026-12-11",
  "resumen": "La integral definida formaliza el área con signo y la acumulación mediante sumas inferiores y superiores sobre particiones de un intervalo cerrado y acotado. Toda función continua en [a, b] es integrable, y el teorema fundamental del cálculo vincula integración y derivación como operaciones inversas; las limitaciones de la integral de Riemann frente a discontinuidades, funciones no acotadas y límites puntuales motivan la teoría de Lebesgue.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A partition of [a, b] is a finite list x0, x1, ..., xn, where a = x0 < x1 < ... < xn = b.",
+    "cita": "Suppose a, b in R with a < b. A partition of [a, b] is a finite list of the form x0, x1, ..., xn, ...",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Sigma is the capital Greek letter sigma... i is called a dummy index... Sum c a_i = c Sum a_i, where c is a constant.",
+    "cita": "Here sigma is the capital Greek letter sigma ... a dummy index; we can replace it everywhere by any other letter without changing the value.",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The lower and upper Riemann sums... approximate the area under the graph of a nonnegative function (or, more generally, the signed area).",
+    "cita": "The lower and upper Riemann sums ... approximate the area under the graph of a nonnegative function (or, more generally, the signed area corresponding to ...",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "adjoining more points to a partition increases the lower Riemann sum and decreases the upper Riemann sum.",
+    "cita": "adjoining more points to a partition increases the lower Riemann sum and decreases the upper Riemann sum ... L(f,P,[a,b]) <= U(f,P',[a,b]).",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A bounded function on a closed bounded interval is called Riemann integrable if its lower Riemann integral equals its upper Riemann integral... Gaston Darboux.",
+    "cita": "Our definition of Riemann integration is actually a small modification of Riemann's definition that was proposed by Gaston Darboux (1842-1917).",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "f is integrable if upper and lower sums for f can be found which are arbitrarily close together... lim(Un - Ln) = 0.",
+    "cita": "If we can find L's and U's arbitrarily close together, lying on either side of a number A, then A must be the signed area ...",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "It lies above all the lower sums and below all the upper sums... the Riemann sums approach the integral... as n -> infinity.",
+    "cita": "It lies above all the lower sums and below all the upper sums constructed using the same partition ... Riemann sums approach the integral.",
     "problema": null
    }
   },
@@ -148,7 +148,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Every continuous real-valued function on each closed bounded interval is Riemann integrable.",
+    "cita": "Existence: If f is continuous on [a, b], then it has an integral. / Every continuous real-valued function on each closed bounded interval is Riemann ...",
     "problema": null
    }
   },
@@ -166,7 +166,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "f is bounded and is uniformly continuous... U(f,[a,b]) - L(f,[a,b]) <= (b-a)epsilon... (b-a) inf f <= integral <= (b-a) sup f.",
+    "cita": "U(f,[a,b]) - L(f,[a,b]) <= (b - a)epsilon for all epsilon > 0 ... (b - a) inf f <= integral of f <= (b - ...",
     "problema": null
    }
   },
@@ -184,14 +184,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "These properties hold for all functions f and g that have integrals... If a = b, we define integral_a^b f(x) dx to be zero.",
+    "cita": "These properties hold for all functions f and g that have integrals. / if b < a ... we define integral = - integral; if ...",
     "problema": null
    }
   },
   {
    "id": "a11",
    "texto": "Una integral definida ∫_a^b f(x) dx con extremos especificados es un número, mientras que una integral indefinida ∫ f(x) dx es una función (una antiderivada de f, determinada salvo una constante aditiva arbitraria C). Una fórmula de integral indefinida ∫ f(x) dx = F(x) + C puede comprobarse derivando el miembro derecho para verificar que se obtiene el integrando f(x).",
-   "estatus": "Consenso de manuales",
+   "estatus": "Convención o estándar",
    "fuentes": [
     {
      "ref": "SRC:marsden-1985-calculo",
@@ -202,8 +202,9 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Note that a definite integral is a number, while an indefinite integral is a function (determined up to an additive constant).",
-    "problema": null
+    "cita": "a definite integral is a number, while an indefinite integral is a function (determined up to an additive constant).",
+    "problema": "Estatus: la distinción definida/indefinida es terminología y definición del autor (más que consenso sin prueba); encaja mejor como Convención o estándar. Contenido fiel a la fuente.",
+    "estatus_sugerido": "Convención o estándar"
    }
   },
   {
@@ -220,7 +221,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Suppose that F is differentiable everywhere on [a, b] and F' is integrable on [a, b]... a telescoping sum which collapses to F(xn) - F(x0).",
+    "cita": "Suppose that the function F is differentiable everywhere on [a, b] and that F' is integrable on [a, b]. Then integral F' = F(b) - ...",
     "problema": null
    }
   },
@@ -238,7 +239,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Differentiating the integral of f with respect to the upper limit gives f... the rate of change of exposed area A... equals f(x).",
+    "cita": "Alternative Version: d/dx of integral_a^x f(s) ds = f(x) ... the rate of change of exposed area A with respect to x, dA/dx, equals f(x).",
     "problema": null
    }
   },
@@ -256,7 +257,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The integral is always the displacement; to get the actual distance travelled, we must change the sign of the integral... when the velocity is negative.",
+    "cita": "The integral is always the displacement; to get the actual distance travelled, we must change the sign of the integral over the periods when the ...",
     "problema": null
    }
   },
@@ -274,7 +275,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Riemann integration does not handle functions with many discontinuities... L(f, [0, 1]) = 0 and U(f, [0, 1]) = 1... f is not Riemann integrable.",
+    "cita": "inf f = 0 and sup f = 1 ... L(f,[0,1]) = 0 and U(f,[0,1]) = 1. Because L != U, we conclude that f ...",
     "problema": null
    }
   },
@@ -292,7 +293,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "U(f, P, [0, 1]) = infinity for every partition P... lim_{a->0+} integral_a^1 f = 2... the function f is unbounded on every such subinterval.",
+    "cita": "we would have U(f,P,[0,1]) = infinity for every partition P ... the idea of taking Riemann integrals over subdomains and then taking limits can fail.",
     "problema": null
    }
   },
@@ -310,7 +311,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the pointwise limit of a sequence of Riemann integrable functions bounded by 1 need not be Riemann integrable... undesirable hypothesis that f is Riemann integrable.",
+    "cita": "f is not Riemann integrable even though f is the pointwise limit of a sequence of integrable functions bounded by 1.",
     "problema": null
    }
   },
@@ -328,7 +329,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Suppose f in L^1(R)... if f is continuous at b, then g'(b) = f(b)... Then g'(b) = f(b) for almost every b in R.",
+    "cita": "Fundamental Theorem of Calculus: f in L1(R) ... f continuous at b ... g'(b) = f(b). / Lebesgue Differentiation Theorem: g'(b) = f(b) for almost ...",
     "problema": null
    }
   }
@@ -361,6 +362,10 @@
   {
    "fecha": "2026-12-10",
    "cambio": "Ficha creada a partir de Marsden y Weinstein (1985, cap. 4) y Axler (2020, cap. 1 y secc. 4B). Afirmaciones a1-a18 pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Cálculo diferencial e integral) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
   },
   {
    "fecha": "2026-12-11",

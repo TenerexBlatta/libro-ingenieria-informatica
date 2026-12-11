@@ -1,13 +1,13 @@
 {
  "id": "ATL:00770",
- "estado": "verificado",
+ "estado": "fuente-unica",
  "actualizado": "2026-12-11",
  "resumen": "El descenso por gradiente estocástico (SGD) permite optimizar riesgos esperados y empíricos a gran escala usando estimaciones ruidosas de bajo coste por iteración, aunque el ruido impone tasas sublineares. Para superar estas limitaciones existen dos grandes vías: los métodos de reducción de varianza (muestreo dinámico, SVRG, SAGA, SAG y promediado de iterados) y los métodos de segundo orden o reescalado (Newton inexacto sin hessiana, quasi-Newton/L-BFGS, Gauss-Newton, gradiente natural y reescalado diagonal), junto con el descenso por coordenadas aleatorio para problemas estructurados.",
  "afirmaciones": [
   {
    "id": "a1",
    "texto": "Un oráculo estocástico de primer orden para una función convexa f : X → ℝ recibe un punto x ∈ X y devuelve una variable aleatoria g̃(x) tal que 𝔼[g̃(x) | x] ∈ ∂f(x). En aprendizaje automático aparecen dos casos canónicos: minimizar la pérdida esperada f(x) = 𝔼_ξ[ℓ(x, ξ)], donde un conjunto de m muestras i.i.d. limita el acceso a una sola pasada sobre los datos para preservar las esperanzas condicionales, y minimizar la pérdida empírica f(x) = (1/m) ∑_{i=1}^m f_i(x) eligiendo un índice I uniformemente al azar en [m], caso en el que pueden realizarse tantas pasadas como se desee.",
-   "estatus": "Consenso de manuales",
+   "estatus": "Convención o estándar",
    "fuentes": [
     {
      "ref": "SRC:bubeck-2015-convex",
@@ -18,8 +18,9 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "stochastic oracle for a convex function... E(g~(x)|x) in partial f(x)... expected loss... limited to m queries... single pass over the data... empirical loss... as many passes as one wishes.",
-    "problema": null
+    "cita": "a stochastic oracle ... outputs a random variable g~(x) such that E g~(x) ∈ ∂f(x). ... E(g~(x)|x) ∈ ∂f(x)",
+    "problema": "Contenido fiel; solo el estatus no encaja: el nucleo es una definicion (oraculo estocastico) mas dos ejemplos de presentacion, mas cercano a Convencion o estandar que a Consenso de manuales.",
+    "estatus_sugerido": "Convención o estándar"
    }
   },
   {
@@ -36,13 +37,13 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 6.1... S-MD with eta = (R/B)sqrt(2/t) satisfies Ef((1/t) sum xs) - min f(x) <= RB sqrt(2/t)... Theorem 6.2... SGD with eta_s = 2/(alpha(s+1)) satisfies... <= 2B^2/(alpha(t+1)).",
+    "cita": "S-MD with η = (R/B)√(2/t) satisfies E f((1/t)Σ x_s) − min f ≤ RB√(2/t) ... SGD with η_s = 2/(α(s+1)) ... ≤ 2B²/(α(t+1))",
     "problema": null
    }
   },
   {
    "id": "a3",
-   "texto": "Para un oráculo estocástico general, la suavidad de f no aporta aceleración asintótica frente a la tasa 1/√t de optimización no suave, en contraste con el oráculo exacto (donde se alcanza 1/t con gradiente y 1/t² con aceleración de Nesterov). Si f es convexa y β-suave y el oráculo satisface 𝔼‖∇f(x) - g̃(x)‖_*² ≤ σ², el descenso espejo estocástico logra una brecha esperada acotada por Rσ√(2/t) + βR²/t; promediar m consultas independientes en mini-batch SGD reduce la varianza por un factor 1/m, lo que resulta útil al paralelizar entre múltiples procesadores o reutilizar cálculos en un mismo punto.",
+   "texto": "Para un oráculo estocástico general, la suavidad de f no aporta aceleración frente a la tasa 1/√t de optimización no suave, en contraste con el oráculo exacto (donde se alcanza 1/t con gradiente y 1/t² con aceleración de Nesterov). Si f es convexa y β-suave y el oráculo satisface 𝔼‖∇f(x) - g̃(x)‖_*² ≤ σ², el descenso espejo estocástico logra una brecha esperada acotada por Rσ√(2/t) + βR²/t; promediar m consultas independientes en mini-batch SGD reduce la varianza por un factor 1/m, lo que resulta útil al paralelizar entre múltiples procesadores o reutilizar cálculos en un mismo punto.",
    "estatus": "Demostrado",
    "fuentes": [
     {
@@ -54,7 +55,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "smoothness does not bring any acceleration for a general stochastic oracle... Theorem 6.3... <= R sigma sqrt(2/t) + beta R^2/t... distributed between multiple processors... calculations can be re-used",
+    "cita": "smoothness does not bring any acceleration for a general stochastic oracle ... mini-batch SGD can be a better option than basic SGD in at least two situations",
     "problema": null
    }
   },
@@ -72,7 +73,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 4.6... 0 < alpha_bar <= mu/(L M_G)... E[F(wk) - F*] -> alpha_bar L M / (2 c mu)... selecting a smaller stepsize worsens the contraction constant... arrive closer to the optimal value.",
+    "cita": "selecting a smaller stepsize worsens the contraction constant in the convergence rate, but allows one to arrive closer to the optimal value",
     "problema": null
    }
   },
@@ -90,7 +91,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 4.7... alpha_k = beta/(gamma + k) for some beta > 1/(c mu)... E[F(wk) - F*] <= nu/(gamma + k)... additional requirement is critical to ensure the O(1/k) convergence rate.",
+    "cita": "α_k = β/(γ+k) for some β > 1/(cμ) and γ > 0 such that α_1 ≤ μ/(LM_G) ... E[F(w_k) − F*] ≤ ν/(γ+k)",
     "problema": null
    }
   },
@@ -108,7 +109,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 4.8... -> alpha_bar L M / mu... Theorem 4.10... weighted average norm of the squared gradients converges to zero even if... M > 0... Theorem 4.9... lim inf E[||nabla F(wk)||_2^2] = 0.",
+    "cita": "the weighted average norm of the squared gradients converges to zero even if the gradients are noisy ... lim inf E[‖∇F(w_k)‖²] = 0",
     "problema": null
    }
   },
@@ -126,7 +127,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "E(n, epsilon) ~ 1/n + epsilon... T_stoch(n, epsilon) ~ 1/epsilon... optimal error is proportional to 1/T_max... T_batch(n, epsilon) ~ n log(1/epsilon)... proportional to log(T_max)/T_max + 1/T_max.",
+    "cita": "T_stoch(n,ε) ∼ 1/ε ... T_batch(n,ε) ∼ n log(1/ε) ... optimal error is proportional to log(T_max)/T_max + 1/T_max",
     "problema": null
    }
   },
@@ -144,13 +145,13 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 5.1... V[g(wk, xi_k)] <= M zeta^(k-1)... Corollary 5.2... Theorem 5.3... tau in (1, (1 - alpha_bar c mu / 2)^-1]... total number of evaluations... is O(epsilon^-1).",
+    "cita": "τ ∈ (1, (1 − ᾱcμ/2)^{-1}] ... the total number of evaluations of a stochastic gradient ... is O(ε^{-1})",
     "problema": null
    }
   },
   {
    "id": "a9",
-   "texto": "Al minimizar sin restricciones una suma finita f(x) = (1/m) ∑_{i=1}^m f_i(x) donde cada f_i es convexa y β-suave y f es α-fuertemente convexa (con número de condición κ = β/α), el descenso por gradiente básico requiere O(mκ log(1/ε)) evaluaciones de gradiente y SGD requiere O(1/(αε)), mientras que métodos de reducción de varianza como SAG, SDCA y SVRG solo requieren O((m + κ) log(1/ε)). SVRG opera por épocas centrando el oráculo con la dirección ∇f_{i_t}(x_t) - ∇f_{i_t}(y) + ∇f(y) y, con paso constante η = 1/(10β) y longitud de época k = 20κ, satisface 𝔼f(y^{(s+1)}) - f(x_*) ≤ 0,9^s (f(y^{(1)}) - f(x_*)).",
+   "texto": "Al minimizar sin restricciones una suma finita f(x) = (1/m) ∑_{i=1}^m f_i(x) donde cada f_i es convexa y β-suave y f es α-fuertemente convexa (con número de condición κ = β/α), el descenso por gradiente básico requiere O(mκ log(1/ε)) evaluaciones de gradiente y SGD (con un promediado apropiado) requiere O(1/(αε)), mientras que métodos de reducción de varianza como SAG, SDCA y SVRG solo requieren O((m + κ) log(1/ε)). SVRG opera por épocas centrando el oráculo con la dirección ∇f_{i_t}(x_t) - ∇f_{i_t}(y) + ∇f(y) y, con paso constante η = 1/(10β) y longitud de época k = 20κ, satisface 𝔼f(y^{(s+1)}) - f(x_*) ≤ 0,9^s (f(y^{(1)}) - f(x_*)).",
    "estatus": "Demostrado",
    "fuentes": [
     {
@@ -162,7 +163,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "gradient descent requires O(m kappa log(1/epsilon))... SGD... O(1/(alpha epsilon))... SAG... SDCA... O((m+kappa)log(1/epsilon))... Theorem 6.5... SVRG with eta = 1/(10 beta) and k = 20 kappa satisfies... <= 0.9^s",
+    "cita": "Theorem 6.5 ... SVRG with eta = 1/(10 beta) and k = 20 kappa satisfies E f(y(s+1)) - f(x*) <= 0.9^s (f(y(1)) - f(x*))",
     "problema": null
    }
   },
@@ -180,14 +181,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "SAGA... gk <- nabla fj(wk) - nabla fj(w[j]) + (1/n) sum nabla fi(w[i])... unbiased... linear rate... need to store n stochastic gradient vectors... SAG... not an unbiased estimator... linear rate",
+    "cita": "g_k ← ∇f_j(w_k) − ∇f_j(w_[j]) + (1/n)Σ∇f_i(w_[i]) ... per-iteration cost of Algorithm 5.2 is the same as in a basic SG method",
     "problema": null
    }
   },
   {
    "id": "a11",
-   "texto": "Aunque SVRG, SAGA y SAG alcanzan convergencia lineal en problemas fuertemente convexos, su tiempo de cálculo escala como T(n, ϵ) ∼ (n + κ) log(1/ϵ) y crece con el número de ejemplos n. Según el análisis de Bottou, Curtis y Nocedal, cuando n es muy grande y κ es cercano a 1, SGD sigue siendo más eficiente (pudiendo alcanzar el error de prueba óptimo en una sola época), mientras que los métodos de agregación de gradientes destacan en el régimen con κ ≫ n o cuando se busca alta precisión sobre el riesgo empírico.",
-   "estatus": "Consenso de manuales",
+   "texto": "Aunque SVRG, SAGA y SAG alcanzan convergencia lineal en problemas fuertemente convexos, su tiempo de cálculo escala como T(n, ϵ) ∼ (n + κ) log(1/ϵ) y crece con el número de ejemplos n. Según el análisis de Bottou, Curtis y Nocedal, cuando n es muy grande y κ es cercano a 1, SGD sigue siendo más eficiente (pudiendo alcanzar el error de prueba óptimo en una sola época), mientras que los métodos de agregación de gradientes pueden ser superiores en el régimen con κ ≫ n o cuando se busca alta precisión sobre el riesgo empírico, aunque los autores señalan que no se sabe cuán útiles resultarán en la práctica.",
+   "estatus": "Disputado o abierto",
    "fuentes": [
     {
      "ref": "SRC:bottou-2018-optimization",
@@ -198,7 +199,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "computing times for SVRG, SAGA, and SAG are T(n, epsilon) ~ (n + kappa) log(1/epsilon)... if kappa is close to 1, then SG is clearly more efficient... regime with kappa >> n",
+    "cita": "At present, it is not known how useful gradient aggregation methods will prove to be in the future of large-scale machine learning.",
     "problema": null
    }
   },
@@ -216,7 +217,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Polyak [125]... Juditsky [126]... stepsizes diminishing at a slower rate of O(1/(k^a)) for some a in (1/2, 1)... E[||w~k - w*||_2^2] = O(1/k)... adverse effects caused by ill-conditioning disappear.",
+    "cita": "stepsizes diminishing at a slower rate of O(1/k^a), a ∈ (1/2,1) ... E‖w_k−w*‖² = O(1/k^a) while E‖w~_k−w*‖² = O(1/k)",
     "problema": null
    }
   },
@@ -234,7 +235,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "first-order methods... are not scale invariant... Newton's method... quadratic rate of convergence... invariant to linear transformations... stochastic methods... cannot achieve a convergence rate that is faster than sublinear... constant is independent of the conditioning",
+    "cita": "if the sequence of Hessian approximations satisfies {H_k} → ∇²F(w*)^{-1}, then the constant is independent of the conditioning of the Hessian",
     "problema": null
    }
   },
@@ -252,7 +253,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "CG applied to (6.4b) does not require access to the Hessian itself, only Hessian-vector products... more tolerant to noise in the Hessian estimate... trust region... terminate CG if... direction of negative curvature",
+    "cita": "the iteration is more tolerant to noise in the Hessian estimate than it is to noise in the gradient estimate ... terminate CG if ... negative curvature",
     "problema": null
    }
   },
@@ -270,7 +271,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "BFGS... secant equation H_{k+1}^-1 sk = vk... local superlinear rate... L-BFGS... O(d)... 4md operations... only provably linear... use of mini-batches... same seed xi_k... decouple",
+    "cita": "ensures that the secant equation H_{k+1}^{-1} s_k = v_k holds ... local superlinear rate of convergence ... only provably linear [L-BFGS]",
     "problema": null
    }
   },
@@ -288,7 +289,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Gauss-Newton... affine approximation of the prediction function... using only first-order information... guaranteed to be positive semidefinite... generalized Gauss-Newton matrix... regularizing it by adding... a positive multiple of the identity",
+    "cita": "approximation is guaranteed to be positive semidefinite, even when the full Hessian itself may be indefinite ... regularizing it by adding ... a positive multiple of the identity",
     "problema": null
    }
   },
@@ -306,7 +307,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "natural gradient method aims to be invariant with respect to all differentiable and invertible transformations... D_KL(hw || h_{w+delta w}) approx (1/2) delta w^T G(w) delta w... wk+1 = wk - alpha_k G^-1(wk) nabla F(wk)... G(wk) approaches the Hessian",
+    "cita": "D_KL(h_w‖h_{w+δw}) ≈ ½ δw^T G(w) δw ... w_{k+1} = w_k − α_k G^{-1}(w_k)∇F(w_k) ... G(w_k) approaches the Hessian matrix ∇²F(w_k)",
     "problema": null
    }
   },
@@ -324,7 +325,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "diagonal or block-diagonal scaling matrices... RMSprop... dividing each component of g(wk, xi_k) by the square root of the corresponding running average... Adagrad... replaces the running average by a sum... stepsizes decrease too aggressively early",
+    "cita": "Adagrad ... replaces the running average by a sum ... its stepsizes decrease too aggressively early in the optimization",
     "problema": null
    }
   },
@@ -342,7 +343,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "directional smoothness... RCD(gamma)... Theorem 6.7... Ef(xt) - f(x*) <= 2 R_{1-gamma}^2(x1) (sum beta_i^gamma) / (t-1)... Theorem 6.8... <= (1 - 1/kappa_gamma)^t (f(x1) - f(x*)).",
+    "cita": "Ef(x_t) − f(x*) ≤ 2R²_{1−γ}(x_1) Σβ_i^γ/(t−1) ... (1 − 1/κ_γ)^t (f(x_1) − f(x*)), κ_γ = Σβ_i^γ/α",
     "problema": null
    }
   },
@@ -360,8 +361,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Powell [127]... nonconvex continuously differentiable function of three variables... Theorem 7.1... E[F(wk+1)] - F* <= (1 - c/(d L_hat))^k (F(w1) - F*)... d coordinate updates... SDCA",
-    "problema": "El localizador indica secc. 7.2, pero Coordinate Descent Methods corresponde a la secc. 7.3 (pp. 71-73)."
+    "cita": "Powell gives an example of a nonconvex ... function of three variables for which a cyclic CD method ... cycles without converging",
+    "problema": null
    }
   }
  ],
@@ -395,8 +396,16 @@
    "cambio": "Ficha creada con Bubeck 2015 (cap. 6, pp. 329-341) y Bottou, Curtis y Nocedal 2018 (secc. 4-6 y 7.2, pp. 26-73). 20 afirmaciones atómicas pendientes de verificación independiente."
   },
   {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Optimización) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
    "fecha": "2026-12-11",
    "cambio": "Verificación independiente aplicada a 20 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 3 afirmaciones."
   }
  ]
 }

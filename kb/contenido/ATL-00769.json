@@ -1,6 +1,6 @@
 {
  "id": "ATL:00769",
- "estado": "verificado",
+ "estado": "fuente-unica",
  "actualizado": "2026-12-11",
  "resumen": "Cuando la geometría del dominio no es euclídea o el objetivo no es suave en el modelo de caja negra, explotar la estructura del problema mejora sustancialmente las tasas de convergencia. Esta sección cubre el descenso espejo, el promediado dual y mirror prox mediante divergencias de Bregman; los métodos proximales (ISTA, FISTA y variantes de segundo orden) para sumas de un término suave y otro no suave; las formulaciones de punto de silla (SP-MD y SP-MP); y los métodos de punto interior basados en el camino central y barreras autoconcordantes.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bubeck (pp. 296-297) motiva el descenso espejo exactamente por la perdida de tasas independientes de la dimension en normas no euclideas y por la dualidad B/B* en espacios de Banach.",
+    "cita": "gradient descent strategy does not even make sense: ... gradients ... are elements of the dual space B* and thus one cannot perform the computation x-η∇f(x)",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bubeck (pp. 297-298, secc. 4.1) define la divergencia de Bregman, las tres propiedades del mapa espejo y la existencia y unicidad de la proyeccion de Bregman.",
+    "cita": "Φ is strictly convex and differentiable. The gradient of Φ takes all possible values, ∇Φ(D) = R^n. The gradient of Φ diverges on the boundary of D",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Coincide con el Teorema 4.2 (pp. 299-300) y la reescritura proximal en la ec. (4.5) (p. 301) de Bubeck.",
+    "cita": "mirror descent with η = (R/L)√(2ρ/t) satisfies f((1/t)Σ x_s) − f(x*) ≤ RL√(2/(ρt))",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bubeck (secc. 4.3, pp. 301-302) presenta las configuraciones de bola y simplex con las formulas de divergencia de Bregman, proyeccion y tasas sqrt(log n / t) frente a sqrt(n / t).",
+    "cita": "mirror descent with the negative entropy achieves a rate of convergence of order √(log n / t). ... regular subgradient descent achieves only √(n/t)",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Coincide fielmente con la definicion de descenso espejo perezoso / dual averaging (ec. 4.6) y el Teorema 4.3 (pp. 303-304) de Bubeck.",
+    "cita": "∇Φ(y_{t+1}) = ∇Φ(y_t) − ηg_t, and also y_1 is such that ∇Φ(y_1) = 0 ... dual averaging with η = (R/L)√(ρ/(2t)) satisfies ... ≤ 2RL√(2/(ρt))",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Respaldado por el Teorema 4.4 (secc. 4.5, pp. 305-307) y la generalizacion a campos vectoriales beta-Lipschitz en la ec. (4.11) (secc. 4.6, p. 308) de Bubeck.",
+    "cita": "mirror prox with η = ρ/β satisfies f((1/t)Σ y_{s+1}) − f(x*) ≤ βR²/(ρt)",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bubeck (cap. 5, pp. 309-310) contrasta el deterioro de 1/t^2 a 1/sqrt(t) en el modelo de caja negra con la explotacion de estructura en LASSO.",
+    "cita": "non-smoothness dramatically deteriorates the rate of convergence of first order methods from 1/t² to 1/√t ... LASSO objective ... sum of a smooth part and a simple non-smooth part",
     "problema": null
    }
   },
@@ -148,7 +148,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Tanto Bubeck (pp. 310-311, ec. 5.1) como Bottou, Curtis y Nocedal (pp. 75-76, ec. 8.3) respaldan por separado la formulacion proximal de primer orden, su equivalencia con el operador proximal tras un paso de gradiente y su utilidad para terminos separables como la norma l1.",
+    "cita": "(Bottou) the iteration is equivalent to applying a proximal mapping to the result of a gradient descent step ... when it is the ℓ1-norm, or, more generally, when it is separable",
     "problema": null
    }
   },
@@ -170,7 +170,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Tanto Bubeck (p. 311) como Bottou, Curtis y Nocedal (p. 77, ecs. 8.7-8.9) derivan por separado la solucion analitica coordenada a coordenada mediante el operador de contraccion / umbralizacion suave que define ISTA.",
+    "cita": "(Bubeck) analytical solution given by τ_{λη}(x0), where τ is the shrinkage operator ... τ_α(x) = (|x|−α)+ sign(x)",
     "problema": null
    }
   },
@@ -188,7 +188,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bubeck (secc. 5.1, pp. 310-311) establece exactamente ambas cotas de convergencia para ISTA y FISTA.",
+    "cita": "with η = 1/β one has f(x_t)+g(x_t) − (f(x*)+g(x*)) ≤ β‖x_1−x*‖²/(2t) ... FISTA ... ≤ 2β‖x_1−x*‖²/t²",
     "problema": null
    }
   },
@@ -206,13 +206,13 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bottou, Curtis y Nocedal demuestran la tasa lineal en el Teorema 8.1 (pp. 75-76) y explican la induccion de dispersion de ISTA tras la ec. (8.8) (p. 77).",
+    "cita": "α ∈ (0, 1/L] ... Φ(w_{k+1}) − Φ(w*) ≤ (1−αc)^k (Φ(w_1) − Φ(w*)) ... component with absolute value less than α_kλ, then that component is set to zero",
     "problema": null
    }
   },
   {
    "id": "a12",
-   "texto": "Para problemas con regularización ℓ₁, Bottou, Curtis y Nocedal distinguen dos clases de métodos de segundo orden de conjunto activo: los métodos de Newton proximales, que minimizan en cada iteración la suma de un modelo cuadrático de F (con su hessiano o una aproximación cuasi-Newton H_k) y la penalización λ‖w‖₁ (resuelta habitualmente por descenso por coordenadas y con criterios de parada inexactos basados en un paso ISTA), y los métodos basados en ortantes, que aprovechan que el objetivo es suave dentro de cada ortante para resolver un subproblema cuadrático suave sobre las variables libres y proyectar la búsqueda lineal sobre el ortante activo.",
+   "texto": "Para problemas con regularización ℓ₁, Bottou, Curtis y Nocedal distinguen dos clases de métodos de segundo orden de conjunto activo: los métodos de Newton proximales, que minimizan en cada iteración la suma de un modelo cuadrático de F (con su hessiano o una aproximación cuasi-Newton H_k) y la penalización λ‖w‖₁ (que puede resolverse por descenso por coordenadas, especialmente adecuado en algunas aplicaciones, y con criterios de parada inexactos basados en un paso ISTA), y los métodos basados en ortantes, que aprovechan que el objetivo es suave dentro de cada ortante para resolver un subproblema cuadrático suave sobre las variables libres y proyectar la búsqueda lineal sobre el ortante activo.",
    "estatus": "Consenso de manuales",
    "fuentes": [
     {
@@ -224,7 +224,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Sintetiza fielmente las subsecciones 8.2.1 (Newton proximal, descenso por coordenadas y criterio de parada basado en ISTA) y 8.2.2 (metodos basados en ortantes, ecs. 8.14-8.18) en Bottou, Curtis y Nocedal (pp. 78-81).",
+    "cita": "proximal Newton and orthant-based methods represent two efficient classes of second-order active-set methods for solving the l1-norm regularized problem",
     "problema": null
    }
   },
@@ -242,7 +242,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Coincide con la exposicion del teorema minimax de Sion, la brecha de dualidad y la cota mediante el campo vectorial g(z) en la ec. (5.3) de Bubeck (pp. 312-313).",
+    "cita": "By Sion's minimax theorem there exists a pair (x*,y*) ∈ X×Y such that φ(x*,y*) = min max φ = max min φ ... duality gap max φ(x~,y) − min φ(x,y~)",
     "problema": null
    }
   },
@@ -260,7 +260,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Coincide con los Teoremas 5.1 y 5.2 de Bubeck (seccs. 5.2.2-5.2.3, pp. 314-316) sobre SP-MD y SP-MP.",
+    "cita": "SP-MD ... ≤ (R_X L_X + R_Y L_Y)√(2/t) ... SP-MP ... ≤ max(β11 R_X², β22 R_Y², β12 R_X R_Y, β21 R_X R_Y) 4/t",
     "problema": null
    }
   },
@@ -278,7 +278,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bubeck (secc. 5.2.4, pp. 316-318) deriva la complejidad para el maximo de m funciones suaves frente a Omega(1/epsilon^2) y presenta las aplicaciones a juegos matriciales de suma cero y clasificacion lineal de margen maximo (ec. 5.4).",
+    "cita": "ε-optimal point of f(x) = max f_i(x) in O((βR_X² + L R_X √log m)/ε) iterations ... black-box procedures would have required Ω(1/ε²)",
     "problema": null
    }
   },
@@ -296,7 +296,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Coincide con el planteamiento de los metodos de punto interior, la reduccion al epigrafo, la definicion de barrera y el camino central en Bubeck (seccs. 5.3-5.3.1, pp. 318-319).",
+    "cita": "x*(t) ∈ argmin tc^T x + F(x). In IPM the path (x*(t)) is referred to as the central path ... x*(t) → x* as t → +∞",
     "problema": null
    }
   },
@@ -314,7 +314,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Respaldado por Bubeck (seccs. 5.3.2-5.3.3, pp. 320-324): Teorema 5.3, invarianza afin, Definiciones 5.1 y 5.2 y Teorema 5.4.",
+    "cita": "Newton's method is affine invariant ... f is standard self-concordant if self-concordant with constant M = 2 ... λ_f(x) ≤ 1/4, then λ_f(x_+) ≤ 2λ_f(x)²",
     "problema": null
    }
   },
@@ -332,7 +332,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Respaldado por Bubeck (seccs. 5.3.4-5.3.6, pp. 324-328): ec. (5.9), Definicion 5.3, Teorema 5.6 y ejemplos de barreras logaritmicas para LP y SDP en p. 328. Nota menor: el localizador menciona el Teorema 5.5 aunque la afirmacion no enuncia el resultado general de existencia de barreras O(n)-autoconcordantes.",
+    "cita": "F is a ν-self-concordant barrier if it is a standard self-concordant function, and it is 1/ν-exp-concave ... t_{k+1} = (1 + 1/(13√ν)) t_k",
     "problema": null
    }
   },
@@ -350,7 +350,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bottou, Curtis y Nocedal (secc. 8.2, p. 79) senalan explicitamente esa desventaja de los metodos de punto interior frente a los metodos de conjunto activo para regularizacion l1.",
+    "cita": "by staying away from the boundary of the feasible region, it does not promote the fast generation of sparse solutions, which is in stark contrast with the methods described below",
     "problema": null
    }
   }
@@ -385,8 +385,16 @@
    "cambio": "Ficha creada a partir de Bubeck (2015, caps. 4 y 5) y Bottou, Curtis y Nocedal (2018, secc. 8) con 19 afirmaciones atómicas pendientes de verificación independiente."
   },
   {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Optimización) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
    "fecha": "2026-12-11",
    "cambio": "Verificación independiente aplicada a 19 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
   }
  ]
 }

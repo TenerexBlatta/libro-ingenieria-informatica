@@ -1,6 +1,6 @@
 {
  "id": "ATL:00762",
- "estado": "verificado",
+ "estado": "fuente-unica",
  "actualizado": "2026-12-11",
  "resumen": "La inferencia frecuentista evalúa hipótesis sobre parámetros poblacionales a partir de muestras finitas mediante distribuciones muestrales, estadísticos de prueba, p-valores y control de errores tipo I y II. Al escalar a múltiples contrastes, la tasa de error familiar y la tasa de falsos descubrimientos acotan los falsos positivos, mientras que el diseño experimental riguroso y el análisis de potencia protegen frente a sesgos de publicación, parada opcional y flexibilidad analítica.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. pp. 27-28 y p. 54 (ec. 4.1): define error de muestreo, distribucion muestral gaussiana por TCL y error estandar estimado s_x = s / sqrt(n).",
+    "cita": "The Central Limit Theorem tells us that the distribution of the sample means is similar to a Gaussian ... The larger the sample size n, the smaller is the standard deviation",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "James et al. pp. 559 y 562 (secc. 13.1.1): 'treatment of H0 and Ha is asymmetric... focus on using data to reject H0... we talk about failing to reject H0.'",
+    "cita": "H0 is treated as the default state of the world, and we focus on using data to reject H0. ... if we fail to reject H0, then our findings are more nebulous",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "James et al. p. 560 (ecs. 13.1-13.2 y nota 6): formula exacta del estadistico t de dos muestras y aclaracion de que asume varianzas iguales.",
+    "cita": "T = (mu_t - mu_c) / (s sqrt(1/nt + 1/nc)) ... is an estimator of the pooled standard deviation ... (13.2) assumes that the control and treatment groups have equal variance.",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "James et al. pp. 560-561 (secc. 13.1.1): 'probability of observing a test statistic equal to or more extreme... under the assumption that H0 is in fact true... This is not correct!'",
+    "cita": "The p-value is defined as the probability of observing a test statistic equal to or more extreme than the observed statistic, under the assumption that H0 is in fact true.",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. p. 39 (ec. 3.12) y p. 106 (secc. 9.1): deduce t = d * sqrt(n/2) para igual n y concluye que t y el p-valor confunden tamano de efecto y n.",
+    "cita": "the t-value combines an estimate of the effect size d with the sample size, which is why the t-value, and hence the p-value, confounds effect and sample size and ... represents only partial information",
     "problema": null
    }
   },
@@ -112,7 +112,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Ambas fuentes respaldan la afirmacion completa: James et al. pp. 562-563 (tabla 13.1) y Herzog et al. pp. 33-34 y p. 53 definen errores tipo I y II y su compromiso.",
+    "cita": "By only rejecting H0 when the p-value is below alpha ... Type I error rate will be less than or equal to alpha. There typically is a trade-off",
     "problema": null
    }
   },
@@ -130,7 +130,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "James et al. pp. 562-563 (nota 9): 'ensure that the Type I error rate will be less than or equal to alpha... below 10^-9... report the p-value itself.'",
+    "cita": "in some areas of physics, it is typical to reject H0 only if the p-value is below 10^-9! ... advise against blind adherence to this arbitrary choice",
     "problema": null
    }
   },
@@ -148,7 +148,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. pp. 37-38 y p. 87: define potencia como 1 - beta (Hit rate) y explica que el calculo a priori exige un tamano de efecto poblacional para hallar n.",
+    "cita": "Power is the Hit rate. The Hit rate is 1 - Type II error rate. ... computing power requires a specific population standardized effect size.",
     "problema": null
    }
   },
@@ -166,7 +166,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. p. 55 (secc. 4.3.3): 'the one-tailed test has a higher power... must be made based on theoretical justification; it cannot be determined by the data or the outcome.'",
+    "cita": "the one-tailed test has a higher power than a corresponding two-tailed test. ... Decisions about whether to use a one-tailed or a two-tailed test must be made based on theoretical justification",
     "problema": null
    }
   },
@@ -184,7 +184,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. pp. 55-58 (secc. 4.4-4.5, tablas 4.1-4.2): recoge todos los supuestos (i.i.d., gaussianidad o n=30, razon/intervalo, varianzas iguales, n fijo), Welch y no parametricas.",
+    "cita": "The t-test requires that the population distributions are Gaussians or sample sizes are large (often a value of n = 30 suffices).",
     "problema": null
    }
   },
@@ -202,7 +202,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "James et al. pp. 577-578 (secc. 13.5 y 13.5.1): 'randomly permute the n_X + n_Y observations B times... only if H0 holds, and the distributions of X and Y are the same.'",
+    "cita": "we randomly permute the nX + nY observations B times ... T*1,...,T*B ... can be viewed as an approximation of the null distribution of T under H0.",
     "problema": null
    }
   },
@@ -220,7 +220,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "James et al. pp. 565-566 (ecs. 13.3-13.5, tabla 13.2): define FWER = Pr(V >= 1), deriva 1 - (1 - alpha)^m bajo independencia y calcula 0.994 para alpha=0.05, m=100.",
+    "cita": "FWER = Pr(V >= 1) ... FWER(alpha) = 1 - (1 - alpha)^m ... alpha = 0.05 leads to a FWER of 1 - (1 - 0.05)^100 = 0.994.",
     "problema": null
    }
   },
@@ -238,7 +238,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "James et al. pp. 567-569 (ec. 13.6 y alg. 13.1): demuestra Bonferroni via desigualdad de la union sin independencia y expone Holm como uniformemente mas potente.",
+    "cita": "Holm’s method makes no independence assumptions about the m hypothesis tests, and is uniformly more powerful than the Bonferroni method",
     "problema": null
    }
   },
@@ -256,7 +256,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "James et al. pp. 572-574 (ec. 13.9 y nota 15): 'FDR = E(V/R)' (con 0 si R=0 en nota 15) como alternativa menos restrictiva para analisis exploratorios con m grande.",
+    "cita": "when m is large, then trying to prevent any false positives (as in FWER control) is simply too stringent ... FDR = E(FDP) = E(V/R).",
     "problema": null
    }
   },
@@ -274,7 +274,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "James et al. pp. 575-576 (alg. 13.2 y ec. 13.10): describe Benjamini-Hochberg exacto, garantia FDR <= q bajo independencia o dependencia leve y umbral dependiente de los datos.",
+    "cita": "As long as the m p-values are independent or only mildly dependent, then the Benjamini-Hochberg procedure guarantees that FDR <= q.",
     "problema": null
    }
   },
@@ -292,7 +292,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. pp. 68-71 (secc. 6.1-6.3): expone ANOVA de una via, cociente F entre/dentro de grupos, F = t^2 para k = 2 con igual p-valor y necesidad de pruebas post-hoc.",
+    "cita": "a one-way independent measures ANOVA with two levels ... F = t2. The p-value here will be the same for the ANOVA and the two-tailed t-test.",
     "problema": null
    }
   },
@@ -310,7 +310,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. pp. 96, 98-99 y 101-102 (ecs. 8.2, 8.5, 8.6): Pearson en [-1, 1], linealidad, atipicos, cuarteto de Anscombe, simetria/causalidad y recta m = r(s_y/s_x), b = y_bar - m x_bar.",
+    "cita": "Pearson’s correlation. Correlation values range between -1.0 and +1.0 ... correlations are very sensitive to outliers ... m = r sy/sx",
     "problema": null
    }
   },
@@ -328,13 +328,13 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. p. 52 (secc. 4.1) y pp. 106-107 (secc. 9.1-9.2): estudio experimental vs. cohorte, g de Hedges frente a d de Cohen y meta-analisis ponderado por n.",
+    "cita": "Experimental study: samples are randomly assigned to two groups. ... Cohort study: the groups are defined by predefined labels",
     "problema": null
    }
   },
   {
    "id": "a19",
-   "texto": "En el informe de 2015 de la Open Science Collaboration sobre la replicación de 97 estudios de psicología publicados en tres revistas principales, solo el 36% produjo resultados consistentes con los originales; el sesgo de publicación, que consiste en publicar selectivamente los hallazgos estadísticamente significativos y suprimir los no significativos, hace que la literatura publicada sobreestime de forma notable la magnitud de los efectos.",
+   "texto": "En el informe de 2015 de la Open Science Collaboration sobre la replicación de 97 estudios de psicología publicados en tres revistas principales, solo el 36% produjo resultados consistentes con los originales; el sesgo de publicación, que consiste en publicar selectivamente los hallazgos estadísticamente significativos y suprimir los no significativos, puede sobreestimar de forma notable la magnitud de los efectos, según muestran experimentos simulados.",
    "estatus": "Evidencia empírica",
    "fuentes": [
     {
@@ -346,7 +346,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. p. 112 y pp. 116-117 (secc. 10.1 y 10.3): Open Science Collaboration (2015), 36% de 97 estudios en tres revistas; sesgo de publicacion sobreestima efectos.",
+    "cita": "only 36% of the replication studies produced results consistent with the original studies ... published studies can dramatically overestimate the magnitude of effects.",
     "problema": null
    }
   },
@@ -364,7 +364,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. p. 118, pp. 128-129 y pp. 134-135: parada opcional, HARKing, flexibilidad analitica y prerregistro (util pragmaticamente pero sin aportar justificacion teorica).",
+    "cita": "if you do not know what you would have done under all possible scenarios, then you cannot know the Type I error rate ... Preregistration does not, and cannot, provide such justification",
     "problema": null
    }
   }
@@ -399,8 +399,16 @@
    "cambio": "Ficha creada con Herzog, Francis y Clarke (2019) y James et al. (2023, ISLP) como fuentes de nivel A. 20 afirmaciones atómicas pendientes de verificación independiente."
   },
   {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Probabilidad y estadística computacional) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
    "fecha": "2026-12-11",
    "cambio": "Verificación independiente aplicada a 20 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
   }
  ]
 }

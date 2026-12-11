@@ -1,6 +1,6 @@
 {
  "id": "ATL:00747",
- "estado": "verificado",
+ "estado": "fuente-unica",
  "actualizado": "2026-12-11",
  "resumen": "Las aplicaciones lineales preservan la suma y el producto por escalares entre espacios vectoriales; en dimensión finita, fijadas sendas bases, quedan representadas de forma biyectiva por matrices cuya multiplicación corresponde a la composición de aplicaciones. El núcleo, la imagen, el rango, la invertibilidad, los espacios cociente y el espacio dual articulan la estructura algebraica y geométrica de estas transformaciones.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A linear map from V to W is a function with additivity and homogeneity... L(V, W) is a vector space... T(0) = 0.",
+    "cita": "additivity T(u+v)=Tu+Tv; homogeneity T(lambda v)=lambda(Tv). Linear maps take 0 to 0: T(0)=0. L(V,W) is a vector space.",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If v1, ..., vn is a basis of V and w1, ..., wn in W, there is a unique linear map T with Tvk =",
+    "cita": "Suppose v1,...,vn is a basis of V and w1,...,wn in W. Then there exists a unique linear map T: V -> W such [...]",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "(ST)(u) = S(Tu)... associativity, identity TI = IT = T, distributive properties... Multiplication of linear maps is not commutative.",
+    "cita": "If T in L(U,V) and S in L(V,W), then the product ST is defined by (ST)(u) = S(Tu). Multiplication of linear maps is not commutative.",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "null T is a subspace of V; injective iff null T = {0}; range T is a subspace of W; surjective iff range T =",
+    "cita": "null T is a subspace of V. range T is a subspace of W. T is injective if and only if null T [...]",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Suppose V is finite-dimensional and T in L(V, W). Then range T is finite-dimensional and dim V = dim null T + dim range T.",
+    "cita": "Suppose V is finite-dimensional and T in L(V,W). Then range T is finite-dimensional and dim V = dim null T + dim range T.",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "dim V > dim W: not injective; dim V < dim W: not surjective; homogeneous system with more variables than equations has nonzero solutions.",
+    "cita": "A homogeneous system of linear equations with more variables than equations has nonzero solutions. An inhomogeneous system with more equations than variables has [...]",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Tvk = A_{1,k}w1 + ... + A_{m,k}wm... (AB)_{j,k} = sum_r A_{j,r}B_{r,k}... M(ST) = M(S)M(T).",
+    "cita": "If T in L(U,V) and S in L(V,W), then M(ST) = M(S)M(T). [defs. 3.31 and 3.41 give the matrix of T and the product]",
     "problema": null
    }
   },
@@ -148,7 +148,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The transpose is obtained by interchanging rows and columns... (AC)^t = C^t A^t; Bishop: (A^T)_{ij} = A_{ji}... (AB)^T = B^T A^T.",
+    "cita": "Axler: The transpose of a matrix A is the matrix obtained from A by interchanging rows and columns; (AC)^t = C^t A^t. Bishop: [...]",
     "problema": null
    }
   },
@@ -166,7 +166,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "An m-by-n matrix A with column rank c >= 1 has an m-by-c matrix C and c-by-n matrix R with A = CR.",
+    "cita": "Suppose A is an m-by-n matrix with entries in F and column rank c >= 1. Then there exist an m-by-c matrix C [...]",
     "problema": null
    }
   },
@@ -184,7 +184,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "column rank is dimension of span of columns in F^{m,1}; row rank in F^{1,n}; column rank equals row rank; defined as rank.",
+    "cita": "Suppose A in F^{m,n}. Then the column rank of A equals the row rank of A. The rank of a matrix A is [...]",
     "problema": null
    }
   },
@@ -202,7 +202,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A linear map is invertible iff it is injective and surjective... if dim V = dim W < inf, invertible iff injective iff surjective.",
+    "cita": "A linear map is invertible if and only if it is injective and surjective. [dim V = dim W] T is invertible <=> [...]",
     "problema": null
    }
   },
@@ -220,7 +220,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Two finite-dimensional vector spaces are isomorphic iff they have the same dimension... M is an isomorphism... dim L(V, W) = (dim V)(dim W).",
+    "cita": "Two finite-dimensional vector spaces over F are isomorphic if and only if they have the same dimension. dim L(V,W) = (dim V)(dim W).",
     "problema": null
    }
   },
@@ -238,7 +238,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "M(Tv) = M(T)M(v)... dim range T equals the column rank of M(T)... A = C^{-1}BC... M(T^{-1}) = (M(T))^{-1}.",
+    "cita": "M(Tv) = M(T)M(v). dim range T equals the column rank of M(T). A = C^-1 B C. M(T^-1) = (M(T))^-1.",
     "problema": null
    }
   },
@@ -256,7 +256,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A square matrix A is invertible if AB = BA = I for unique square B of same size; (AC)^{-1} = C^{-1}A^{-1}.",
+    "cita": "if A and C are invertible square matrices of the same size, then AC is invertible and (AC)^-1 = C^-1 A^-1. [uniqueness: 'The [...]",
     "problema": null
    }
   },
@@ -274,7 +274,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "(A^T)^{-1} = (A^{-1})^T... (A + BD^{-1}C)^{-1} = A^{-1} - A^{-1}B(D + CA^{-1}B)^{-1}CA^{-1}, known as the Woodbury identity",
+    "cita": "Bishop: (A^T)^-1 = (A^-1)^T (C.4). Woodbury (C.7): useful when A is large and diagonal [...] B has many rows but few columns (and [...]",
     "problema": null
    }
   },
@@ -292,7 +292,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "dim(V1 x ... x Vm) = sum dim Vk; dim V/U = dim V - dim U; V/(null T) and range T are isomorphic.",
+    "cita": "dim(V1 x ... x Vm) = dim V1 + ... + dim Vm. dim V/U = dim V - dim U. T~ is [...]",
     "problema": null
    }
   },
@@ -310,7 +310,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "dim V' = dim V; v = sum phik(v)vk; dual basis is a basis of V'; T'(phi) = phi o T.",
+    "cita": "dim V' = dim V. The dual basis of a basis of V is a basis of V'. v = phi1(v)v1 + ... [...]",
     "problema": null
    }
   },
@@ -328,7 +328,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "dim U^0 = dim V - dim U... null T' = (range T)^0... range T' = (null T)^0... M(T') = (M(T))^t.",
+    "cita": "dim U^0 = dim V - dim U. null T' = (range T)^0. range T' = (null T)^0. M(T') = (M(T))^t. T surjective [...]",
     "problema": null
    }
   },
@@ -346,7 +346,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "||A|| = max_{x!=0} ||Ax||/||x||... ||A||_F = (sum |a_{jk}|^2)^{1/2}... ||A||^2 = ||A*A|| = ||AA*||... Both are unitarily invariant.",
+    "cita": "Halko: We usually measure the magnitude of a matrix A with the operator norm [...] The Frobenius norm is given by [...] Both [...]",
     "problema": null
    }
   },
@@ -401,6 +401,10 @@
   {
    "fecha": "2026-12-10",
    "cambio": "Tras autoverificación independiente (17/19 respaldadas, 2 parciales), se separa a10 en a10 (Axler: dimensión del span de columnas y filas) y a20 (Bishop: número máximo de filas o columnas linealmente independientes), y se deja a14 atribuida solo a Axler (definición de invertibilidad de matrices cuadradas)."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Álgebra lineal) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
   },
   {
    "fecha": "2026-12-11",

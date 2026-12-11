@@ -1,6 +1,6 @@
 {
  "id": "ATL:00760",
- "estado": "verificado",
+ "estado": "fuente-unica",
  "actualizado": "2026-12-11",
  "resumen": "Un espacio de probabilidad (Ω, F, P) formaliza los eventos como elementos de una σ-álgebra con medida total 1, mientras que las reglas de la suma y del producto articulan la probabilidad conjunta, marginal y condicional. A partir de ellas, el teorema de Bayes invierte probabilidades condicionales y muestra cómo la evidencia actualiza una probabilidad a priori, revelando por qué omitir la tasa base o basarse solo en razones de momios conduce a conclusiones erróneas.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Axler pp. 380-381 (def. 12.1): 'A probability measure on (Omega, F) is a measure P on (Omega, F) such that P(Omega) = 1... triple (Omega, F, P) is called a probability space.'",
+    "cita": "A probability measure on (W, F) is a measure P on (W, F) such that P(W) = 1. W is called the sample space. An event is an element of F.",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Axler p. 380: 'probability theory is not simply the special case of measure theory... independent sets and independent random variables... coming together in the first half of the twentieth century.'",
+    "cita": "probability theory is not simply the special case of measure theory where the whole space has measure 1.",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Axler pp. 381-382 (ej. 12.2): recoge exactamente los tres ejemplos (medida de conteo dividida entre n, Lebesgue en [0, 1] y h dlambda gaussiana en R).",
+    "cita": "Let l denote Lebesgue measure on the interval [0, 1]. Then l is a probability measure on ([0, 1], B)",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Axler p. 382 (def. 12.4 y ej. 12.5): 'An event A is said to happen almost surely if the probability of A is 1... does not mean that the event definitely happens.'",
+    "cita": "An event A is said to happen almost surely if the probability of A is 1, or equivalently if P(W n A) = 0.",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Axler p. 383 (lema 12.6): enuncia y demuestra el lema de Borel-Cantelli con sum P(A_n) < infinity implicando probabilidad 0 de ocurrencia infinita.",
+    "cita": "such that sum P(An) < infinity. Then P({w in W : w in An for infinitely many n}) = 0.",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Axler pp. 383-384 (def. 12.7 y ej. 12.8): define independencia de dos eventos y de familias, e ilustra con moneda justa ('do not depend upon previous results').",
+    "cita": "The independence of the events A and B above captures the notion that the results of a fair coin toss do not depend upon previous results.",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Axler p. 385 (prop. 12.10): enuncia y demuestra 'relative of Borel-Cantelli Lemma' para familias independientes con serie divergente, dando probabilidad 1.",
+    "cita": "independent family of events such that sum P(An) = infinity. Then P({w : w in An for infinitely many n}) = 1.",
     "problema": null
    }
   },
@@ -144,7 +144,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bishop pp. 12-13 (secc. 1.2): 'consistent framework for the quantification and manipulation of uncertainty... fraction of times... in the limit... lie in the interval [0, 1]... sum to one.'",
+    "cita": "Probability theory provides a consistent framework for the quantification and manipulation of uncertainty",
     "problema": null
    }
   },
@@ -162,7 +162,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bishop pp. 13-14 (ecs. 1.5-1.10): deriva la regla de la suma y define p(X = x_i) como probabilidad marginal obtenida al sumar sobre todos los valores de Y.",
+    "cita": "p(X = xi) = sum_j p(X = xi, Y = yj) which is the sum rule of probability.",
     "problema": null
    }
   },
@@ -180,7 +180,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bishop pp. 14-15 (ecs. 1.8-1.11): define probabilidad condicional, deriva la regla del producto y senala que ambas reglas forman la base de toda la maquinaria probabilistica.",
+    "cita": "These two simple rules form the basis for all of the probabilistic machinery that we use throughout this book.",
     "problema": null
    }
   },
@@ -198,7 +198,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bishop p. 17 (secc. 1.2): 'if the joint distribution of two variables factorizes into the product of the marginals... X and Y are said to be independent... p(Y|X) = p(Y).'",
+    "cita": "if the joint distribution of two variables factorizes into the product of the marginals ... then X and Y are said to be independent.",
     "problema": null
    }
   },
@@ -216,7 +216,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. p. 4 (secc. 1.1.1): 'A conditional probability P(A|B) takes information of an event B into account' (baraja de 52 cartas) y 'Events are independent when... P(A|B) = P(A)'.",
+    "cita": "Events are independent when the conditional probability is the same as the unconditional probability: P(A|B) = P(A).",
     "problema": null
    }
   },
@@ -234,7 +234,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bishop p. 15 (ecs. 1.12-1.13): deriva el teorema de Bayes a partir de la regla del producto y simetria, e interpreta el denominador como constante de normalizacion.",
+    "cita": "From the product rule, together with the symmetry property p(X,Y)=p(Y,X), we immediately obtain ... Bayes’ theorem",
     "problema": null
    }
   },
@@ -252,7 +252,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bishop p. 17 (secc. 1.2): define prior p(B) y posterior p(B|F) y muestra que 'the evidence is sufficiently strong that it outweighs the prior'.",
+    "cita": "the evidence is sufficiently strong that it outweighs the prior and makes it more likely that the red box was chosen",
     "problema": null
    }
   },
@@ -270,7 +270,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. p. 4 (secc. 1.1.1): lista las cuatro definiciones exactas (Sensitivity, Specificity, False Positive Rate, Miss Rate).",
+    "cita": "Sensitivity: The probability that the test is positive given that the patient is infected.",
     "problema": null
    }
   },
@@ -288,7 +288,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. pp. 5-7 (secc. 1.1.1): calcula P(HIV|T+) = 0.5 para incidencia 0.0001 y 1/11 aprox 0.1 para 1/100,000; 'If any of these terms is missing, then conclusions are void.'",
+    "cita": "the probability P(HIV|T +) depends on the sensitivity, specificity, and the incidence rate ... If any of these terms is missing, then conclusions are void.",
     "problema": null
    }
   },
@@ -306,13 +306,13 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. pp. 7-8 (secc. 1.1.2): calcula P(HIV|T2+) = 0.9999 bajo independencia (nota 2) y explica en Comment 1 por que en realidad es menor.",
+    "cita": "In reality, when doctors run the test a second time they discover that P(HIV|T 2+) is lower than 0.9999.",
     "problema": null
    }
   },
   {
    "id": "a18",
-   "texto": "La razón de momios (odds ratio, OR = (a/c)/(b/d) = (a·d)/(b·c) en una tabla 2×2 que cruza enfermedad con presencia o ausencia de un factor de riesgo) compara de modo compacto un grupo expuesto con uno de control (con OR = 1 cuando no hay efecto), pero es independiente de la tasa de incidencia de la enfermedad. Por ello proporciona solo información parcial: un OR elevado resulta poco relevante si la enfermedad es rara y el efecto principal a/c es pequeño, y un efecto principal alto tampoco implica riesgo atribuible al factor cuando el OR es 1.",
+   "texto": "La razón de momios (odds ratio, OR = (a/c)/(b/d) = (a·d)/(b·c) en una tabla 2×2 que cruza enfermedad con presencia o ausencia de un factor de riesgo) compara de modo compacto un grupo expuesto con uno de control (con OR = 1 cuando no hay efecto), pero es independiente de la tasa de incidencia de la enfermedad. Por ello proporciona solo información parcial: un OR elevado resulta poco relevante si la enfermedad es rara y el efecto principal a/c es pequeño, y un efecto principal a/c alto tampoco es motivo de preocupación cuando el OR es 1.",
    "estatus": "Consenso de manuales",
    "fuentes": [
     {
@@ -324,7 +324,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Herzog et al. pp. 9-11 (secc. 1.2.1-1.2.2): define OR = (a/c)/(b/d) = (a*d)/(b*c), OR = 1 sin efecto, independencia de la tasa de incidencia e informacion parcial.",
+    "cita": "Odds Ratios are independent of the rate of non-affected people... a high OR is of almost no relevance if, for example, a disease is rare.",
     "problema": null
    }
   }
@@ -359,8 +359,16 @@
    "cambio": "Ficha creada a partir de Axler 2020 (Cap. 12, pp. 380-385), Bishop 2006 (Cap. 1, Sec. 1.2, pp. 12-17) y Herzog, Francis y Clarke 2019 (Cap. 1, pp. 4-11). Las 18 afirmaciones quedan pendientes de verificación independiente."
   },
   {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Probabilidad y estadística computacional) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
    "fecha": "2026-12-11",
    "cambio": "Verificación independiente aplicada a 18 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
   }
  ]
 }

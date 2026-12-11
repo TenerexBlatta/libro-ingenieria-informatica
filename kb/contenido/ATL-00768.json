@@ -1,6 +1,6 @@
 {
  "id": "ATL:00768",
- "estado": "verificado",
+ "estado": "fuente-unica",
  "actualizado": "2026-12-11",
  "resumen": "El descenso por gradiente y sus variantes de primer orden permiten optimizar funciones en dimensiones muy altas con complejidad de oráculo independiente de la dimensión. Las tasas de convergencia dependen decisivamente de las propiedades geométricas del objetivo (continuidad Lipschitz, β-suavidad y α-convexidad fuerte), y existen cotas inferiores de caja negra que muestran cómo el momento y la aceleración de Nesterov cierran la brecha hacia la tasa óptima.",
  "afirmaciones": [
@@ -22,7 +22,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Starting at some initial point x1... xt+1 = xt - eta nabla f(xt)... steepest descent direction; w^(tau+1) = w^(tau) - eta nabla E(w^(tau))... gradient descent or steepest descent.",
+    "cita": "Bubeck: step in the direction that minimizes the local ﬁrst order Taylor approximation (steepest descent direction). Bishop: small step in the direction of the negative",
     "problema": null
    }
   },
@@ -40,7 +40,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Techniques that use the whole data set at once are called batch methods... On-line gradient descent, also known as sequential... or stochastic... based on one data point at a time",
+    "cita": "Techniques that use the whole data set at once are called batch methods... On-line gradient descent, also known as sequential gradient descent or stochastic gradient",
     "problema": null
    }
   },
@@ -58,13 +58,13 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "obtain an oracle complexity independent of the dimension... attractive for optimization in very high dimension... computational complexity remains at least linear in the dimension",
+    "cita": "methods of the type (3.1) can obtain an oracle complexity independent of the dimension. This feature makes them particularly attractive for optimization in very high",
     "problema": null
    }
   },
   {
    "id": "a4",
-   "texto": "Sea X ⊂ ℝⁿ un conjunto compacto y convexo contenido en una bola euclídea de radio R centrada en x₁ ∈ X, y sea f convexa con subgradientes acotados por ‖g‖ ≤ L para todo x ∈ X y g ∈ ∂f(x) (lo que implica que f es L-Lipschitz en X). El método de descenso por subgradiente proyectado itera y_{t+1} = x_t − ηg_t (con g_t ∈ ∂f(x_t)) y x_{t+1} = Π_X(y_{t+1}), y con tamaño de paso η = R / (L√t) garantiza f((1/t) ∑_{s=1}^t x_s) − f(x*) ≤ RL / √t, lo que implica una complejidad de oráculo de Θ(1/ε²) independiente de n; en sentido estricto no es un método de descenso porque no garantiza f(x_{t+1}) ≤ f(x_t).",
+   "texto": "Sea X ⊂ ℝⁿ un conjunto compacto y convexo contenido en una bola euclídea de radio R centrada en x₁ ∈ X, y sea f convexa con subgradientes acotados por ‖g‖ ≤ L para todo x ∈ X y g ∈ ∂f(x) (lo que implica que f es L-Lipschitz en X). El método de descenso por subgradiente proyectado itera y_{t+1} = x_t − ηg_t (con g_t ∈ ∂f(x_t)) y x_{t+1} = Π_X(y_{t+1}), y con tamaño de paso η = R / (L√t) garantiza f((1/t) ∑_{s=1}^t x_s) − f(x*) ≤ RL / √t, lo que implica una complejidad de oráculo de O(1/ε²), con constantes R y L que pueden depender de la dimensión n; en sentido estricto no es un método de descenso porque no garantiza f(x_{t+1}) ≤ f(x_t).",
    "estatus": "Demostrado",
    "fuentes": [
     {
@@ -76,13 +76,13 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 3.2. The projected subgradient descent method with eta = R/(L sqrt(t)) satisfies f((1/t) sum xs) - f(x*) <= RL/sqrt(t)... Theta(1/epsilon^2)... not a descent method.",
+    "cita": "Thus to reach an epsilon-optimal point one needs Theta(1/eps^2) calls to the oracle ... quantities R and L may depend on the dimension",
     "problema": null
    }
   },
   {
    "id": "a5",
-   "texto": "En el descenso por subgradiente proyectado, el cuello de botella computacional suele ser el paso de proyección Π_X, que constituye un problema de optimización convexa por sí mismo (salvo conjuntos con solución analítica como la bola euclídea o con algoritmos combinatorios rápidos como la bola ℓ₁); además, el paso fijo óptimo depende del horizonte t, aunque con un paso variable η_s = R / (L√s) se obtiene la misma tasa salvo un factor log t.",
+   "texto": "En el descenso por subgradiente proyectado, el cuello de botella computacional suele ser el paso de proyección Π_X, que constituye un problema de optimización convexa por sí mismo (salvo conjuntos con solución analítica como la bola euclídea o con algoritmos combinatorios rápidos como la bola ℓ₁); además, el paso fijo recomendado por el teorema 3.2 depende del horizonte t, aunque con un paso variable η_s = R / (L√s) se obtiene la misma tasa salvo un factor log t.",
    "estatus": "Consenso de manuales",
    "fuentes": [
     {
@@ -94,7 +94,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The computational bottleneck... is often the projection step... convex optimization problem by itself... time-varying step size of the form eta_s = R/(L sqrt(s))... up to a log t factor.",
+    "cita": "The computational bottleneck of the projected subgradient descent is often the projection step (3.3) which is a convex optimization problem by itself.",
     "problema": null
    }
   },
@@ -112,7 +112,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "continuously differentiable function f is beta-smooth if the gradient nabla f is beta-Lipschitz... Lemma 3.4... f is convex and beta-smooth if and only if (3.4) holds true.",
+    "cita": "We say that a continuously diﬀerentiable function f is beta-smooth if the gradient is beta-Lipschitz... f is convex and beta-smooth if and only if (3.4)",
     "problema": null
    }
   },
@@ -130,7 +130,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 3.3... f(xt) - f(x*) <= 2 beta ||x1 - x*||^2 / (t-1)... f(x - (1/beta)nabla f(x)) - f(x) <= -(1/(2beta))||nabla f(x)||^2... Theorem 3.7",
+    "cita": "Theorem 3.3: f(xt) - f(x*) <= 2 beta ||x1-x*||^2/(t-1). Theorem 3.7: projected gradient descent with eta = 1/beta satisﬁes f(xt)-f(x*) <= (3 beta ||x1-x*||^2 +",
     "problema": null
    }
   },
@@ -148,7 +148,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "conditional gradient descent, introduced in Frank and Wolfe [1956]... replaces the projection step... by a linear optimization over X... Theorem 3.8... f(xt) - f(x*) <= 2 beta R^2 / (t+1).",
+    "cita": "it replaces the projection step of projected gradient descent by a linear optimization over X... f(xt) - f(x*) <= 2 beta R^2/(t+1)",
     "problema": null
    }
   },
@@ -166,7 +166,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "f is alpha-strongly convex if... f(x) - f(y) <= nabla f(x)^T (x-y) - (alpha/2)||x-y||^2... does not require differentiability... quadratic lower bound... always has beta >= alpha.",
+    "cita": "one always has beta >= alpha... strong convexity is a dual assumption to smoothness",
     "problema": null
    }
   },
@@ -184,7 +184,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "improve the oracle complexity from O(1/epsilon^2) to O(1/(alpha epsilon))... Theorem 3.9... projected subgradient descent with eta_s = 2/(alpha(s+1)) satisfies... <= 2 L^2 / (alpha(t+1)).",
+    "cita": "Let f be alpha-strongly convex and L-Lipschitz on X. Then projected subgradient descent with eta_s = 2/(alpha(s+1)) satisﬁes ... <= 2L^2/(alpha(t+1))",
     "problema": null
    }
   },
@@ -202,7 +202,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 3.10... ||xt+1 - x*||^2 <= exp(-t/kappa)||x1 - x*||^2... Theorem 3.12... gradient descent with eta = 2/(alpha+beta) satisfies f(xt+1) - f(x*) <= (beta/2)exp(-4t/(kappa+1))||x1 - x*||^2.",
+    "cita": "Theorem 3.10: ||x_{t+1}-x*||^2 <= exp(-t/kappa)||x1-x*||^2. Theorem 3.12: gradient descent with eta = 2/(alpha+beta) satisﬁes f(x_{t+1}) - f(x*) <= (beta/2) exp(-4t/(kappa+1))||x1-x*||^2",
     "problema": null
    }
   },
@@ -220,7 +220,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 3.13. Let t <= n... min f(xs) - min f(x) >= RL / (2(1+sqrt(t)))... >= L^2 / (8 alpha t)... restricted to a number of iterations smaller than the dimension",
+    "cita": "as we saw in Chapter 2 one can always obtain an exponential rate of convergence when the number of calls to the oracle is larger",
     "problema": null
    }
   },
@@ -238,7 +238,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 3.14. Let t <= (n-1)/2... >= (3 beta / 32) ||x1-x*||^2 / (t+1)^2... Theorem 3.15. Let kappa > 1... l2 -> R... >= (alpha/2)((sqrt(kappa)-1)/(sqrt(kappa)+1))^(2(t-1))||x1-x*||^2.",
+    "cita": "Theorem 3.14. Let t <= (n-1)/2... >= 3 beta/32 ||x1-x*||^2/(t+1)^2. Theorem 3.15: ... >= (alpha/2)((sqrt(kappa)-1)/(sqrt(kappa)+1))^{2(t-1)}||x1-x*||^2",
     "problema": null
    }
   },
@@ -256,14 +256,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "wk+1 <- wk - alpha_k nabla F(wk) + beta_k(wk - wk-1)... discretization of a certain second-order ordinary differential equation with friction... heavy ball method... exponentially decaying average of past gradients",
+    "cita": "it represents a discretization of a certain second-order ordinary diﬀerential equation with friction. Of course, when beta_k = 0 for all k, it reduces to",
     "problema": null
    }
   },
   {
    "id": "a15",
    "texto": "Cuando F es una cuadrática estrictamente convexa con autovalores mínimo c > 0 y máximo L ≥ c (número de condición κ = L/c ≥ 1), el descenso por gradiente con paso fijo y el método de la bola pesada convergen linealmente en distancia a la solución con constantes de contracción (κ − 1)/(κ + 1) y (√κ − 1)/(√κ + 1), respectivamente, si bien alcanzar esas tasas exige conocer c y L. Si en cambio (α_k, β_k) se elige de forma óptima en cada iteración minimizando F(w_k − α∇F(w_k) + β(w_k − w_{k−1})), el método coincide exactamente con el algoritmo de gradiente conjugado lineal.",
-   "estatus": "Demostrado",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:bottou-2018-optimization",
@@ -274,13 +274,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "strictly convex quadratic... contraction constants respectively given by (kappa-1)/(kappa+1) and (sqrt(kappa)-1)/(sqrt(kappa)+1)... requires knowledge of (c,L)... if (alpha_k, beta_k) is chosen optimally... exactly the linear conjugate gradient",
-    "problema": null
+    "cita": "if (alpha_k,beta_k) is chosen optimally for all k, in the sense that the pair is chosen to solve min F(...), then (7.1) is exactly the",
+    "problema": "Estatus: Bottou et al. enuncian estas tasas y la equivalencia con CG sin demostrarlas (citan otras referencias); encaja mejor Consenso de manuales que Demostrado.",
+    "estatus_sugerido": "Consenso de manuales"
    }
   },
   {
    "id": "a16",
-   "texto": "El método de gradiente acelerado de Nesterov se formula en dos pasos como w̃_k ← w_k + β_k(w_k − w_{k−1}) y w_{k+1} ← w̃_k − α_k∇F(w̃_k): invierte el orden respecto al método con momento estándar al aplicar primero el término de momento y evaluar el gradiente en el punto extrapolado w̃_k. Según Bottou, Curtis y Nocedal, aunque no existe una explicación intuitiva ampliamente aceptada de su mecanismo, para funciones convexas continuamente diferenciables con gradiente Lipschitz mejora la convergencia en valor objetivo de O(1/k) a la tasa óptima O(1/k²).",
+   "texto": "El método de gradiente acelerado de Nesterov se formula en dos pasos como w̃_k ← w_k + β_k(w_k − w_{k−1}) y w_{k+1} ← w̃_k − α_k∇F(w̃_k): invierte el orden respecto al método con momento estándar al aplicar primero el término de momento y evaluar el gradiente en el punto extrapolado w̃_k. Según Bottou, Curtis y Nocedal, aunque no existe una explicación intuitiva ampliamente aceptada de su mecanismo, para funciones convexas continuamente diferenciables con gradiente Lipschitz mejora la convergencia en valor objetivo de O(1/k) a la tasa óptima O(1/k²), siempre que se tome α_k = α > 0 y β_k creciente hacia 1, elegidos adecuadamente.",
    "estatus": "Consenso de manuales",
    "fuentes": [
     {
@@ -292,7 +293,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "accelerated gradient method proposed by Nesterov... reversal in the order of computation... converges with a rate O(1/k^2)... no intuitive explanation... has been widely accepted.",
+    "cita": "no intuitive explanation as to how Nesterov's method achieves this optimal rate has been widely accepted",
     "problema": null
    }
   },
@@ -310,7 +311,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 3.18... f(yt) - f(x*) <= ((alpha+beta)/2)||x1-x*||^2 exp(-(t-1)/sqrt(kappa))... Theorem 3.19... f(yt) - f(x*) <= 2 beta ||x1-x*||^2 / t^2.",
+    "cita": "Theorem 3.19: f(yt)-f(x*) <= 2 beta ||x1-x*||^2/t^2. Theorem 3.18: f(yt)-f(x*) <= ((alpha+beta)/2)||x1-x*||^2 exp(-(t-1)/sqrt(kappa))",
     "problema": null
    }
   },
@@ -328,7 +329,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "popular in the community working on training deep neural networks... Theoretical guarantees about the inclusion of momentum in stochastic settings are elusive... only hope that acceleration might improve the constants",
+    "cita": "Theoretical guarantees about the inclusion of momentum in stochastic settings are elusive... one can only hope that acceleration might improve the constants... the rate itself",
     "problema": null
    }
   },
@@ -346,7 +347,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "turns out to be a poor algorithm... conjugate gradients and quasi-Newton methods, which are much more robust and much faster... run a gradient-based algorithm multiple times... independent validation set.",
+    "cita": "Bishop: in fact it turns out to be a poor algorithm... conjugate gradients and quasi-Newton methods, which are much more robust and much faster than",
     "problema": null
    }
   }
@@ -381,8 +382,16 @@
    "cambio": "Ficha creada con Bubeck (2015, cap. 3), Bottou, Curtis y Nocedal (2018, secc. 3.1-3.2 y 7.1-7.2) y Bishop (2006, secc. 5.2.4). 19 afirmaciones atómicas pendientes de verificación independiente."
   },
   {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Optimización) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
    "fecha": "2026-12-11",
    "cambio": "Verificación independiente aplicada a 19 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 3 afirmaciones."
   }
  ]
 }

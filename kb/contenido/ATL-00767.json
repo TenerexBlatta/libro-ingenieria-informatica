@@ -7,7 +7,7 @@
   {
    "id": "a1",
    "texto": "En el planteamiento de optimización convexa en dimensión finita de Bubeck, se considera un cuerpo convexo X ⊂ ℝⁿ (un conjunto convexo compacto con interior no vacío) contenido en una bola euclídea de radio R y que contiene una bola euclídea de radio r (r, R > 0), junto con una función continua y convexa f : X → [−B, B]. Los algoritmos de caja negra de este marco tienen una complejidad de oráculo lineal o cuadrática en la dimensión n, requieren únicamente un oráculo de separación para el conjunto de restricciones X y suelen denominarse métodos de planos de corte; en particular, permiten resolver el problema de factibilidad (encontrar un punto x ∈ X dado solo un oráculo de separación para X).",
-   "estatus": "Consenso de manuales",
+   "estatus": "Convención o estándar",
    "fuentes": [
     {
      "ref": "SRC:bubeck-2015-convex",
@@ -18,8 +18,9 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "these algorithms have an oracle complexity which is linear (or quadratic) in the dimension... they only need a separation oracle... cutting plane methods.",
-    "problema": null
+    "cita": "they only need a separation oracle for the constraint set X. In the literature such algorithms are often referred to as cutting plane methods",
+    "problema": "Estatus: es el planteamiento y la terminología del capítulo de Bubeck, no una afirmación de consenso; encaja mejor Convención o estándar.",
+    "estatus_sugerido": "Convención o estándar"
    }
   },
   {
@@ -36,7 +37,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "let S1 = X, and for t>=1... Compute ct = (1/vol(St)) integral... St+1 = St intersect {x: (x-ct)^T wt <= 0}... Levin [1965] and Newman [1965].",
+    "cita": "discovered independently on both sides of the Wall by Levin [1965] and Newman [1965]",
     "problema": null
    }
   },
@@ -54,7 +55,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 2.1. The center of gravity method satisfies f(xt) - min f(x) <= 2B(1 - 1/e)^(t/n)... requires O(n log(2B/epsilon)) queries... Omega(n log(1/epsilon)) calls",
+    "cita": "for epsilon small enough one needs Omega(n log(1/epsilon)) calls to the oracle in order to ﬁnd an epsilon-optimal point, see Nemirovski and Yudin [1983] for",
     "problema": null
    }
   },
@@ -72,7 +73,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Lemma 2.2 (Grunbaum [1960]). Let K be a centered convex set... Vol(K intersect {x: x^T w >= 0}) >= (1/e) Vol(K)... vol(St+1) <= (1-1/e)^t vol(X).",
+    "cita": "Lemma 2.2 (Grünbaum). Let K be a centered convex set... Vol(K ∩ {x^T w >= 0}) >= (1/e) Vol(K)",
     "problema": null
    }
   },
@@ -90,7 +91,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "finding the center of gravity ct is a very difficult problem by itself, and we do not have computationally efficient procedure... In Section 6.7",
+    "cita": "ﬁnding the center of gravity ct is a very diﬃcult problem by itself, and we do not have computationally eﬃcient procedure to carry out this",
     "problema": null
    }
   },
@@ -108,7 +109,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "an ellipsoid is a convex set of the form E = {x in R^n: (x-c)^T H^-1 (x-c) <= 1}... semi-axes of E are given by the eigenvectors of H",
+    "cita": "the semi-axes of E are given by the eigenvectors of H, with lengths given by the square root of the corresponding eigenvalues",
     "problema": null
    }
   },
@@ -126,7 +127,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Lemma 2.3... vol(E) <= exp(-1/(2n)) vol(E0). Furthermore for n>=2 one can take... the unique ellipsoid of minimal volume that satisfy (2.3).",
+    "cita": "the ellipsoid given by (2.5) and (2.6) is the unique ellipsoid of minimal volume that satisfy (2.3)",
     "problema": null
    }
   },
@@ -144,7 +145,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Let E0 be the Euclidean ball of radius R that contains X... H0 = R^2 In... If ct not in X then call the separation oracle... otherwise call the first order oracle",
+    "cita": "If ct not in X then call the separation oracle... otherwise call the ﬁrst order oracle at ct to obtain wt in df(ct)",
     "problema": null
    }
   },
@@ -162,7 +163,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Theorem 2.4. For t >= 2n^2 log(R/r) the ellipsoid method satisfies {c1,...,ct} intersect X != empty and f(xt) - min f(x) <= (2BR/r) exp(-t/(2n^2)).",
+    "cita": "the former needs O(n^2 log(1/epsilon)) calls to the oracles while the latter requires only O(n log(1/epsilon)) calls",
     "problema": null
    }
   },
@@ -180,14 +181,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "overall complexity of O(max(m,n)n^3 log(1/epsilon)) for LPs and O(max(m,n^2)n^6 log(1/epsilon)) for SDPs... almost never used in practice... too rigid",
+    "cita": "the ellipsoid method is almost never used in practice, essentially because the method is too rigid to exploit the potential easiness of real problems",
     "problema": null
    }
   },
   {
    "id": "a11",
    "texto": "En el problema de factibilidad, el método de planos de corte de Vaidya (1989, 1996) combina las ventajas del centro de gravedad y del elipsoide: alcanza una complejidad de oráculo de O(n log n) y una complejidad computacional de O(n⁴), frente a O(n²) de oráculo y O(n⁴) computacional del elipsoide, y O(n) de oráculo con complejidad computacional no clara del centro de gravedad. Bubeck señala además que el avance de Lee et al. (2015) permite reducir esa complejidad computacional esencialmente hasta O(n³) salvo factores logarítmicos.",
-   "estatus": "Demostrado",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:bubeck-2015-convex",
@@ -198,8 +199,9 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "algorithm of Vaidya [1989, 1996] which has oracle complexity O(n log(n)) and computational complexity O(n^4)... Lee et al. [2015]... brought down to O(n^3).",
-    "problema": null
+    "cita": "Vaidya has oracle complexity O(n log(n)) and computational complexity O(n^4), thus getting the best of both the center of gravity and the ellipsoid method",
+    "problema": "Estatus: las complejidades computacionales de Vaidya y la mejora de Lee et al. se citan sin prueba en el texto; encaja mejor Consenso de manuales que Demostrado.",
+    "estatus_sugerido": "Consenso de manuales"
    }
   },
   {
@@ -216,7 +218,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "logarithmic barrier F(x)... volumetric barrier v(x) = (1/2) log det(nabla^2 F(x))... leverage score sigma_i(x)... nabla v(x)... nabla^2 v(x) >= Q(x).",
+    "cita": "v(x) is equal to the logarithm of the inverse volume of the Dikin ellipsoid (for the logarithmic barrier) at x",
     "problema": null
    }
   },
@@ -234,7 +236,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "We fix epsilon <= 0.006... initial polytope... is a simplex (m0 = n+1)... removing the ith row... adding... one step of Newton's method on vt initialized at xt-1",
+    "cita": "It can be shown that the volumetric barrier is a self-concordant barrier... it is enough to do one step of Newton's method on vt initialized",
     "problema": null
    }
   },
@@ -252,7 +254,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "vt+1(xt+1) - vt(xt) >= -epsilon... >= (1/20) sqrt(epsilon)... Vaidya's method stops after O(n log(nR/r)) steps... included in the Dikin ellipsoid E(z, 2m)",
+    "cita": "after 2t iterations, case 2 must have happened at least t-1 times... Vaidya's method stops after O(n log(nR/r)) steps",
     "problema": null
    }
   },
@@ -270,7 +272,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "unconstrained optimization of a convex quadratic function f(x) = (1/2)x^T Ax - b^T x... equivalent to solving the linear system Ax = b... exact optimum x* in at most n steps.",
+    "cita": "admits a simple ﬁrst-order black-box procedure which attains the exact optimum x* in at most n steps",
     "problema": null
    }
   },
@@ -288,7 +290,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "xt+1 is the minimizer of f on x0 + span{p0,...,pt}... xn = x*... minimizer of f on x0 + span{nabla f(x0),...,nabla f(xt)}... rewriting of the (linear) conjugate gradient",
+    "cita": "xt+1 is the minimizer of f on x0 + span{p0,...,pt}... xt+1 is the minimizer of f on x0 + span{grad f(x0),...,grad f(xt)}",
     "problema": null
    }
   },
@@ -306,14 +308,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "non-linear conjugate gradient... known as the Fletcher-Reeves method. Another popular version in practice is the Polak-Ribiere method",
+    "cita": "the above form is known as the Fletcher-Reeves method. Another popular version in practice is the Polak-Ribière method",
     "problema": null
    }
   },
   {
    "id": "a18",
    "texto": "El método del gradiente conjugado lineal suele obtener una solución aproximada en muchas menos de n iteraciones: si κ denota el número de condición de A (el cociente entre su mayor y su menor autovalor), alcanza un punto ε-óptimo en un número de iteraciones de orden √κ log(1/ε), que Bubeck identifica como la tasa óptima entre los métodos de primer orden.",
-   "estatus": "Demostrado",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:bubeck-2015-convex",
@@ -324,8 +326,9 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "denoting kappa for the condition number of A... linear conjugate gradient attains an epsilon optimal point in a number of iterations of order sqrt(kappa) log(1/epsilon)... optimal rate",
-    "problema": null
+    "cita": "linear conjugate gradient attains an epsilon optimal point in a number of iterations of order sqrt(kappa) log(1/epsilon)",
+    "problema": "Estatus: Bubeck solo dice 'one can show' y difiere la discusión al capítulo siguiente; la tasa no se demuestra en el texto citado, encaja mejor Consenso de manuales que Demostrado.",
+    "estatus_sugerido": "Consenso de manuales"
    }
   }
  ],
@@ -353,6 +356,10 @@
   {
    "fecha": "2026-12-10",
    "cambio": "Ficha creada a partir de SRC:bubeck-2015-convex (cap. 2, pp. 244-261). Queda en fuente-unica con 18 afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Optimización) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
   },
   {
    "fecha": "2026-12-11",

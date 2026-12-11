@@ -1,6 +1,6 @@
 {
  "id": "ATL:00764",
- "estado": "verificado",
+ "estado": "fuente-unica",
  "actualizado": "2026-12-11",
  "resumen": "El remuestreo reutiliza repetidamente los datos observados mediante validación cruzada y bootstrap para estimar el error fuera de muestra y la incertidumbre de los estimadores. Los métodos de Monte Carlo aproximan esperanzas intratables mediante muestras numéricas, desde la transformación inversa, el rechazo y el muestreo por importancia hasta las cadenas de Markov Monte Carlo (Metropolis-Hastings, Gibbs y Monte Carlo hamiltoniano).",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "They involve repeatedly drawing samples from a training set and refitting a model of interest on each sample in order to obtain additional information about the fitted model.",
+    "cita": "cross-validation can be used to estimate the test error ... or to select the appropriate level of flexibility",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the validation estimate of the test error rate can be highly variable... the validation set error rate may tend to overestimate the test error rate for the model fit on the entire data set.",
+    "cita": "the validation set error rate may tend to overestimate the test error rate for the model fit on the entire data set",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "With least squares linear or polynomial regression, an amazing shortcut makes the cost of LOOCV the same as that of a single model fit!",
+    "cita": "performing LOOCV multiple times will always yield the same results ... The leverage lies between 1/n and 1",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "This approach involves randomly dividing the set of observations into k groups, or folds, of approximately equal size... LOOCV is a special case of k-fold CV in which k is set to equal n.",
+    "cita": "LOOCV is a special case of k-fold CV in which k is set to equal n",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "one performs k-fold cross-validation using k = 5 or k = 10, as these values have been shown empirically to yield test error rate estimates that suffer neither from excessively high bias nor from very high variance.",
+    "cita": "k=5 or k=10, as these values have been shown empirically to yield test error rate estimates that suffer neither from excessively high bias nor from very high variance",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The sampling is performed with replacement, which means that the same observation can occur more than once in the bootstrap data set.",
+    "cita": "The sampling is performed with replacement ... SE_B(α̂) = sqrt(1/(B−1) ∑(α̂*r − 1/B ∑α̂*r')²)",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the accuracy of the estimator therefore does not depend on the dimensionality of z... the samples {z(l)} might not be independent, and so the effective sample size might be much smaller",
+    "cita": "the accuracy of the estimator therefore does not depend on the dimensionality of z",
     "problema": null
    }
   },
@@ -144,7 +144,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the transformation technique depends for its success on the ability to calculate and then invert the indefinite integral of the required distribution.",
+    "cita": "Obviously, the transformation technique depends for its success on the ability to calculate and then invert the indefinite integral",
     "problema": null
    }
   },
@@ -162,7 +162,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The most popular (and essentially the best) algorithms are based on congruential relations... together with binary and/or shuffling operations",
+    "cita": "based on congruential relations ... together with binary and/or shuffling operations",
     "problema": null
    }
   },
@@ -180,7 +180,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "we introduce a constant k whose value is chosen such that kq(z) >= p_tilde(z) for all values of z... p(accept) = (1/k) int p_tilde(z) dz.",
+    "cita": "we need a constant k whose value is chosen such that kq(z) ≥ p̃(z) ... p(accept) = (1/k) ∫ p̃(z)dz",
     "problema": null
    }
   },
@@ -198,7 +198,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "In D-dimensions the optimum value of k is given by k = (sigma_q/sigma_p)^D... Thus the acceptance rate diminishes exponentially with dimensionality.",
+    "cita": "The acceptance rate diminishes exponentially with dimensionality ... can play a role as a subroutine in more sophisticated algorithms",
     "problema": null
    }
   },
@@ -216,7 +216,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "a major drawback of the importance sampling method is the potential to produce results that are arbitrarily in error and with no diagnostic indication.",
+    "cita": "a major drawback of the importance sampling method is the potential to produce results that are arbitrarily in error and with no diagnostic indication",
     "problema": null
    }
   },
@@ -234,7 +234,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The resulting L samples are only approximately distributed according to p(z), but the distribution becomes correct in the limit L -> infinity.",
+    "cita": "The resulting L samples are only approximately distributed according to p(z), but the distribution becomes correct in the limit L→∞.",
     "problema": null
    }
   },
@@ -252,7 +252,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A sufficient (but not necessary) condition for ensuring that the required distribution p(z) is invariant is to choose the transition probabilities to satisfy the property of detailed balance",
+    "cita": "A sufficient (but not necessary) condition ... is to choose the transition probabilities to satisfy the property of detailed balance",
     "problema": null
    }
   },
@@ -270,7 +270,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "For a symmetric proposal distribution the Metropolis-Hastings criterion (11.44) reduces to the standard Metropolis criterion given by (11.33).",
+    "cita": "the evaluation of the acceptance criterion does not require knowledge of the normalizing constant Zp",
     "problema": null
    }
   },
@@ -288,7 +288,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "for a multivariate Gaussian the number of steps required to obtain independent samples scales like (sigma_max/sigma_2)^2 where sigma_2 is the second-smallest standard deviation",
+    "cita": "number of steps ... is of order (σmax/σmin)²",
     "problema": null
    }
   },
@@ -306,7 +306,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A sufficient condition for ergodicity is that none of the conditional distributions be anywhere zero... Thus the Metropolis-Hastings steps are always accepted.",
+    "cita": "A sufficient condition for ergodicity is that none of the conditional distributions be anywhere zero.",
     "problema": null
    }
   },
@@ -324,7 +324,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the number of steps needed to obtain independent samples from the distribution will be of order (L/l)^2... conditional distributions for individual nodes depend only on the variables in the corresponding Markov blankets",
+    "cita": "the number of steps needed to obtain independent samples ... will be of order (L/l)²",
     "problema": null
    }
   },
@@ -342,7 +342,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Hybrid Monte Carlo combines Hamiltonian dynamics with the Metropolis algorithm and thereby removes any bias associated with the discretization.",
+    "cita": "min(1, exp{H(z, r) − H(z⋆, r⋆)}) ... leapfrog integration scheme is time-reversible ... preserves phase-space volume exactly",
     "problema": null
    }
   },
@@ -360,7 +360,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "probability mass, pi(q) dq, and hence the dominant contributions to expectations, concentrates in a neighborhood called the typical set... Hamiltonian Monte Carlo... exploiting the differential structure of the target probability density.",
+    "cita": "typical set is an invariant object that does not depend on the irrelevant details of any particular choice of parameters",
     "problema": null
    }
   }
@@ -397,6 +397,10 @@
   {
    "fecha": "2026-12-10",
    "cambio": "Ficha creada con James et al. 2023 (ISLP, cap. 5), Bishop 2006 (PRML, cap. 11) y complementos de nivel D atribuidos explícitamente de Mana 2017 (Lecture 3) y Betancourt 2018 (secc. 1 y 3). Las 20 afirmaciones quedan pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Probabilidad y estadística computacional) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
   },
   {
    "fecha": "2026-12-11",

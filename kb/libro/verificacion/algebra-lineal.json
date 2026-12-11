@@ -2,28 +2,28 @@
  "capitulo": "algebra-lineal",
  "bloques": {
   "algebra-lineal#espacios-vectoriales-y-bases#cc2b0e70": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "35e67a70be710e57",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"Para estudiar espacios vectoriales reales y complejos a la vez\" atribuye a Axler un propósito que la afirmación a1 no enuncia (solo dice que 𝐅 denota ℝ o ℂ)."
   },
   "algebra-lineal#espacios-vectoriales-y-bases#6cc7bd94": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "18878bda44b6bb82",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"El concepto abstracto de espacio vectorial extrae precisamente las leyes algebraicas de 𝐅ⁿ\" no está en ninguna afirmación citada, y \"Directamente de los axiomas se deduce\" añade una derivación que a5 no afirma."
   },
   "algebra-lineal#espacios-vectoriales-y-bases#a543b393": {
    "veredicto": "parcial",
    "hash": "2f2de1541858542b",
    "fecha": "2026-12-11",
-   "problema": "La cláusula 'ya que la unión de subespacios rara vez forma un subespacio' presenta como causa lo que en ATL:00746#a7 es solo un contraste introducido por 'por el contrario'."
+   "problema": "\"ya que la unión de subespacios rara vez forma un subespacio\" presenta como causa lo que a7 enuncia solo como contraste (\"por el contrario\")."
   },
   "algebra-lineal#espacios-vectoriales-y-bases#8c5cc489": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "e2700665fb05c4e6",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"Gracias a ese lema se demuestra que\" afirma que la demostración usa el lema de dependencia lineal, cosa que a14 no dice."
   },
   "algebra-lineal#espacios-vectoriales-y-bases#d1f53695": {
    "veredicto": "fiel",
@@ -32,10 +32,10 @@
    "problema": null
   },
   "algebra-lineal#espacios-vectoriales-y-bases#9337a416": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "279a5c266f1c101e",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"conocer la dimensión reduce a la mitad el trabajo de comprobar una base\" es una afirmación cuantitativa que a18 no contiene (solo dice que esas listas son bases)."
   },
   "algebra-lineal#espacios-vectoriales-y-bases#e9fb3c55": {
    "veredicto": "fiel",
@@ -44,16 +44,16 @@
    "problema": null
   },
   "algebra-lineal#espacios-vectoriales-y-bases#69900304": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "a3db87537e11b2d5",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"quitar un vector deja elementos inalcanzables y añadir uno más crea redundancia\" y \"un espacio vectorial distinto de {0} admite múltiples bases diferentes\" son hechos sobre el tema que ninguna afirmación respalda."
   },
   "algebra-lineal#espacios-vectoriales-y-bases#cee74f8d": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "c2882956a1f97150",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "La primera pregunta presupone que \"ℂ y ℝ² tienen los mismos elementos como conjuntos\" y que la dimensión \"cambia\" de ℝ a ℂ, pero a17 solo compara ℝ² sobre ℝ con ℂ sobre ℂ y no afirma esa identificación."
   },
   "algebra-lineal#aplicaciones-lineales-y-matrices#95e670fb": {
    "veredicto": "fiel",
@@ -62,16 +62,16 @@
    "problema": null
   },
   "algebra-lineal#aplicaciones-lineales-y-matrices#1f26235b": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "af6d5ab333b31fe0",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"De esta igualdad se desprenden restricciones dimensionales inmediatas\" atribuye a las consecuencias de a6 (incluidos los sistemas de ecuaciones) un origen en dim V = dim null T + dim range T que a6 no afirma."
   },
   "algebra-lineal#aplicaciones-lineales-y-matrices#92cafc21": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "6ec8f6af8b2d1298",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"Esta descomposición conduce a una igualdad básica\" presenta la igualdad de rangos como consecuencia de la factorización A = CR, algo que a10 no dice; \"De manera equivalente\" tampoco está respaldado como equivalencia entre la definición de Axler y la de Bishop."
   },
   "algebra-lineal#aplicaciones-lineales-y-matrices#89200670": {
    "veredicto": "fiel",
@@ -86,22 +86,22 @@
    "problema": null
   },
   "algebra-lineal#aplicaciones-lineales-y-matrices#f5716321": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "09605457e4b48960",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"para analizar aproximaciones y algoritmos matriciales\" añade un contexto de uso que a19 no contiene."
   },
   "algebra-lineal#aplicaciones-lineales-y-matrices#1052d932": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "d2a75385f70c2da4",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "Nombra a \"Halko, Martinsson y Tropp\" y les atribuye las normas espectral y de Frobenius (y a ellos y a Bishop la fórmula de Woodbury) cuando ninguna afirmación menciona esa fuente ni esa atribución; \"las tres fuentes\" no se sostiene con las afirmaciones."
   },
   "algebra-lineal#aplicaciones-lineales-y-matrices#02a6b01c": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "a54b229c20d671aa",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"la equivalencia entre inyectividad y sobreyectividad requiere dimensión finita e igual\" convierte en condición necesaria lo que a11 da como condición suficiente (con fallo en dimensión infinita)."
   },
   "algebra-lineal#aplicaciones-lineales-y-matrices#ead6fd6f": {
    "veredicto": "fiel",
@@ -110,16 +110,16 @@
    "problema": null
   },
   "algebra-lineal#valores-y-vectores-propios#71814d18": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "f3a620dc3f17012c",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"Los subespacios invariantes no triviales más simples son los de dimensión 1\" y \"estructura especialmente rica\" son valoraciones que a1 no enuncia (solo da la equivalencia con tener autovalor)."
   },
   "algebra-lineal#valores-y-vectores-propios#158d77f6": {
    "veredicto": "parcial",
    "hash": "933ad1a66ce9bb8f",
    "fecha": "2026-12-11",
-   "problema": "En 'sobre ℝ todo polinomio no constante factoriza de manera única en factores lineales y factores cuadráticos reales (x² + bₖx + cₖ) con bₖ² < 4cₖ' omite 'salvo orden' y el factor de 'una constante real' que exige ATL:00748#a3."
+   "problema": "\"Gracias a ese teorema, todo operador...\" presenta el teorema fundamental del álgebra como causa del resultado de a4, vínculo que las afirmaciones no establecen."
   },
   "algebra-lineal#valores-y-vectores-propios#370cc717": {
    "veredicto": "fiel",
@@ -146,28 +146,28 @@
    "problema": null
   },
   "algebra-lineal#valores-y-vectores-propios#c4bca57e": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "2940998b5750faf7",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"lo que define tr T como un funcional lineal sobre ℒ(V)\" atribuye la linealidad a la identidad y al cambio de base, cuando a19 solo deriva de ellos la independencia de la base y añade la linealidad como hecho aparte (\"Además\")."
   },
   "algebra-lineal#valores-y-vectores-propios#24d9baaf": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "281b705bb7c5f30e",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"Axler construye ... sin recurrir a determinantes\" y \"el caso simétrico real habitual en aprendizaje automático\" son premisas sobre las fuentes presentadas como hechos y que ninguna afirmación respalda."
   },
   "algebra-lineal#valores-y-vectores-propios#b32b44f2": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "00e2c3803e7df3f7",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"la forma de Jordan agrupa las direcciones que se encadenan por un desplazamiento antes de escalarse\" describe la estructura de los bloques de Jordan con un hecho que a16/a17 no afirman."
   },
   "algebra-lineal#valores-y-vectores-propios#cc935bbb": {
    "veredicto": "parcial",
    "hash": "a090ca5a6bbf14d4",
    "fecha": "2026-12-11",
-   "problema": "La primera pregunta introduce la premisa no respaldada de que 'el mismo operador sobre ℂ² sí admite autovalores y una matriz diagonal', pues ATL:00748#a4 y ATL:00748#a6 solo garantizan autovalores y una matriz triangular superior sobre ℂ."
+   "problema": "La primera pregunta presupone que la rotación de 90° \"sobre ℂ² sí admite ... una matriz diagonal\", pero las afirmaciones solo garantizan autovalores en ℂ (a4) y que existen operadores no diagonalizables (a8), no que ese operador sea diagonalizable."
   },
   "algebra-lineal#espacios-con-producto-interno#a37ba0ac": {
    "veredicto": "fiel",
@@ -179,7 +179,7 @@
    "veredicto": "parcial",
    "hash": "0b4c715a7d058c3a",
    "fecha": "2026-12-11",
-   "problema": "La expresión 'De ella se siguen dos identidades geométricas esenciales' atribuye la igualdad del paralelogramo a la desigualdad de Cauchy-Schwarz y llama 'identidades' a una desigualdad, lo cual no figura en ATL:00749#a6."
+   "problema": "\"A partir de esa descomposición ortogonal se demuestra la desigualdad de Cauchy-Schwarz\" y \"De ella se siguen dos identidades\" añaden relaciones de derivación que a5 y a6 no afirman."
   },
   "algebra-lineal#espacios-con-producto-interno#f146aa39": {
    "veredicto": "fiel",
@@ -188,10 +188,10 @@
    "problema": null
   },
   "algebra-lineal#espacios-con-producto-interno#d6e4c0a6": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "3fea92376571be35",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "La frase \"Esta existencia de bases ortonormales respalda el teorema de representación de Riesz\" presenta una relación de dependencia que ninguna afirmación establece (a10 solo usa una base ortonormal para expresar el vector, sin decir que la existencia de bases respalde el teorema)."
   },
   "algebra-lineal#espacios-con-producto-interno#ddc257b4": {
    "veredicto": "fiel",
@@ -212,10 +212,10 @@
    "problema": null
   },
   "algebra-lineal#espacios-con-producto-interno#02efd53d": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "bad361f97a44a705",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"la regresión lineal en aprendizaje automático\" añade una clasificación de campo que ninguna afirmación (a18-a20) enuncia; las afirmaciones solo hablan de modelos lineales de regresión según Bishop."
   },
   "algebra-lineal#espacios-con-producto-interno#7d402e14": {
    "veredicto": "fiel",
@@ -227,13 +227,13 @@
    "veredicto": "parcial",
    "hash": "64ef4e67d79ec75c",
    "fecha": "2026-12-11",
-   "problema": "En 'Dónde falla' añade el hecho no respaldado por las afirmaciones del bloque de que el espacio puede 'estar formado por funciones continuas cuya distancia se mide con una integral'."
+   "problema": "En \"Dónde falla\", \"estar formado por funciones continuas cuya distancia se mide con una integral\" es un hecho sobre los espacios con producto interno que no aparece en ninguna afirmación (solo hay ℝ o ℂ, dimensión finita o general)."
   },
   "algebra-lineal#espacios-con-producto-interno#dd74efaf": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "6acc4ff75c30cb1f",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "La segunda pregunta (\"qué consecuencias tiene la simetría conjugada sobre la linealidad de la correspondencia de Riesz\") presupone que la simetría conjugada causa la no linealidad; a10 solo dice que no es lineal si F = ℂ porque φ_{λv} equivale al conjugado de λ por φᵥ, sin vincularlo a la simetría conjugada."
   },
   "algebra-lineal#operadores-y-descomposiciones#2ed8b5a2": {
    "veredicto": "fiel",
@@ -266,40 +266,40 @@
    "problema": null
   },
   "algebra-lineal#operadores-y-descomposiciones#82a7eceb": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "70c2c6b0ac40e50c",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"Las propiedades anteriores dan lugar a dos factorizaciones matriciales centrales para la resolución de sistemas lineales\" presenta un nexo causal y un uso (Cholesky para resolver sistemas, 'centrales') que las afirmaciones a14 y a15 no dicen; solo a14 vincula QR con Ax = b."
   },
   "algebra-lineal#operadores-y-descomposiciones#888607db": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "441defcab286c3e3",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"el papel de los autovalores lo asumen los valores singulares\" y \"incluso rectangulares\" no figuran en a16-a18; a16 solo define los valores singulares como raíces de los autovalores de T*T."
   },
   "algebra-lineal#operadores-y-descomposiciones#5285466f": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "13921cc8c5296762",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "\"consecuencias inmediatas\" presenta la norma, la aproximación óptima y la descomposición polar (\"estructura de los operadores\") como derivadas de la SVD, algo que a19 y a20 no afirman (a20 no menciona la SVD)."
   },
   "algebra-lineal#operadores-y-descomposiciones#12634990": {
    "veredicto": "parcial",
    "hash": "e74c9b6ff0143f68",
    "fecha": "2026-12-11",
-   "problema": "Elimina el matiz 'pueden resultar muy lentas' de ATL:00750#a22 al afirmar 'se vuelven muy lentas' e intensifica 'de forma eficiente' de ATL:00750#a21 como 'reduce drásticamente el almacenamiento y acelera las multiplicaciones matriciales'."
+   "problema": "\"reduce drásticamente el almacenamiento y acelera las multiplicaciones matriciales\" exagera a21, que solo dice que permite almacenar y multiplicar \"de forma eficiente\" cuando k es mucho menor que m y n."
   },
   "algebra-lineal#operadores-y-descomposiciones#f60add8d": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "a34f43df71aede29",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "Presenta como hechos sobre las fuentes datos que las afirmaciones de este paquete no contienen: Axler construye la teoría \"sin coordenadas\" \"para demostrar\" los resultados, y Bishop se orienta a \"covarianzas, núcleos y hessianos en aprendizaje automático\" (a4 no nombra a Bishop ni esos usos); además \"lo que ... Halko denominan semidefinido positivo\" atribuye a Halko la terminología de a10, que no lleva esa atribución."
   },
   "algebra-lineal#operadores-y-descomposiciones#4b13dcde": {
    "veredicto": "parcial",
    "hash": "24cc9eb41205ee1e",
    "fecha": "2026-12-11",
-   "problema": "Invierte el orden de la descomposición polar T = S√(T*T) de ATL:00750#a20 al decir 'primero se rota o refleja... luego se estira o encoge', y en 'Dónde falla' incluye 'el teorema espectral complejo' entre los que 'se aplican a espacios de cualquier dimensión finita, reales o complejos', generalizando indebidamente ATL:00750#a7."
+   "problema": "Añade hechos sobre el sujeto no cubiertos: el orden \"primero se rota ... luego se estira\" invierte T = S√(T*T) (a20, primero el positivo y luego el unitario) y \"ejes perpendiculares\"/\"rota o refleja\" no están en las afirmaciones; en \"Dónde falla\", decir que \"el teorema espectral complejo se aplica a espacios ... reales o complejos\" contradice a7, que lo enuncia solo para espacios complejos."
   },
   "algebra-lineal#operadores-y-descomposiciones#f19c9f91": {
    "veredicto": "fiel",
@@ -344,16 +344,16 @@
    "problema": null
   },
   "algebra-lineal#formas-bilineales-determinantes-y-tensores#00408107": {
-   "veredicto": "fiel",
+   "veredicto": "parcial",
    "hash": "2b2b7e0e4d481f48",
    "fecha": "2026-12-11",
-   "problema": null
+   "problema": "Presenta como hechos premisas sin respaldo en las afirmaciones: \"Axler lo relega al último capítulo\", \"demostraciones breves de la multiplicatividad y la invariancia\", \"advierte contra resolver det(λI − A) = 0\", \"Bishop ... parte directamente de la fórmula matricial de permutaciones\" (a11 no se atribuye a Bishop) y \"porque en aprendizaje automático ... objeto de trabajo cotidiano\" (a6 no da ese motivo)."
   },
   "algebra-lineal#formas-bilineales-determinantes-y-tensores#9c55a19a": {
    "veredicto": "parcial",
    "hash": "147ea98713e9b2dc",
    "fecha": "2026-12-11",
-   "problema": "En 'Dónde falla' exagera ATL:00751#a18 al afirmar que 'la mayoría de los tensores no se factorizan como un único producto v ⊗ w', cuando la afirmación solo establece que el conjunto de productos elementales no coincide con todo V ⊗ W."
+   "problema": "En \"Dónde falla\", \"la mayoría de los tensores no se factorizan\" exagera a18 (solo dice que los productos elementales no coinciden con todo V ⊗ W) y el vínculo del signo con \"la orientación\" no aparece en ninguna afirmación."
   },
   "algebra-lineal#formas-bilineales-determinantes-y-tensores#81501585": {
    "veredicto": "fiel",
@@ -361,93 +361,207 @@
    "fecha": "2026-12-11",
    "problema": null
   },
-  "algebra-lineal#espacios-con-producto-interno#60299578": {
+  "algebra-lineal#espacios-vectoriales-y-bases#9afc95c2": {
    "veredicto": "fiel",
-   "hash": "850b6cba623c6008",
+   "hash": "227d7eb86878c3e7",
    "fecha": "2026-12-11",
    "problema": null
   },
-  "algebra-lineal#espacios-con-producto-interno#0e9d1ae5": {
+  "algebra-lineal#espacios-vectoriales-y-bases#75ff2e08": {
    "veredicto": "fiel",
-   "hash": "a02deaa9f1d659a9",
+   "hash": "1ddb1129123f56e7",
    "fecha": "2026-12-11",
    "problema": null
   },
-  "algebra-lineal#espacios-con-producto-interno#5fbe5113": {
+  "algebra-lineal#aplicaciones-lineales-y-matrices#9f78f2b8": {
    "veredicto": "fiel",
-   "hash": "76f2e8b5d1ccecbb",
+   "hash": "2f1f062078d67870",
    "fecha": "2026-12-11",
    "problema": null
   },
-  "algebra-lineal#espacios-con-producto-interno#ae634436": {
+  "algebra-lineal#valores-y-vectores-propios#bb462302": {
    "veredicto": "fiel",
-   "hash": "72819dd707124faf",
+   "hash": "93329bcd54b9baea",
    "fecha": "2026-12-11",
    "problema": null
   },
-  "algebra-lineal#espacios-vectoriales-y-bases#602a0665": {
+  "algebra-lineal#espacios-con-producto-interno#11df8c60": {
    "veredicto": "fiel",
-   "hash": "69f47dc517aaf48a",
+   "hash": "37c6f37a734f3675",
    "fecha": "2026-12-11",
    "problema": null
   },
-  "algebra-lineal#valores-y-vectores-propios#92fb851b": {
+  "algebra-lineal#operadores-y-descomposiciones#5719f660": {
+   "veredicto": "fiel",
+   "hash": "e588d4ed694f8509",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#formas-bilineales-determinantes-y-tensores#5a91a878": {
    "veredicto": "parcial",
-   "hash": "d13b332ac5cb2477",
+   "hash": "9927c9b660584da8",
    "fecha": "2026-12-11",
-   "problema": "Añade el vínculo deductivo 'Gracias a ese teorema' entre el teorema fundamental del álgebra (ATL:00748#a3) y la existencia de autovalores en espacios complejos de dimensión finita (ATL:00748#a4), relación que ninguna de las afirmaciones citadas establece."
+   "problema": "En el texto: \"factor de escala de volumen con signo\" y \"cubo unitario\" no aparecen en las afirmaciones (a16 solo dice que sobre ℝⁿ T escala volúmenes por |det T|); además \"omite el signo que en la fórmula por permutaciones pondera cada término\" confunde el signo de la permutación con un supuesto signo del volumen, algo que ninguna afirmación vincula."
   },
-  "algebra-lineal#valores-y-vectores-propios#281a7e51": {
+  "algebra-lineal#espacios-vectoriales-y-bases#8532b0c4": {
    "veredicto": "fiel",
-   "hash": "9d809b14a1d16bc7",
+   "hash": "aa9c57485f33cb05",
    "fecha": "2026-12-11",
    "problema": null
   },
-  "algebra-lineal#espacios-con-producto-interno#86e91425": {
+  "algebra-lineal#espacios-vectoriales-y-bases#0ea0fcb0": {
+   "veredicto": "fiel",
+   "hash": "177444f79d2ac9f0",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#aplicaciones-lineales-y-matrices#e13e71f4": {
+   "veredicto": "fiel",
+   "hash": "2876179b92f66993",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#ef8a4a87": {
+   "veredicto": "fiel",
+   "hash": "6381f4d5e103a032",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#espacios-con-producto-interno#d5a956d9": {
+   "veredicto": "fiel",
+   "hash": "58da13c0ffd9c917",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#operadores-y-descomposiciones#06237825": {
+   "veredicto": "fiel",
+   "hash": "42daae7bf952d36d",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#espacios-vectoriales-y-bases#05c37677": {
+   "veredicto": "fiel",
+   "hash": "a2a295fffa712064",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#aplicaciones-lineales-y-matrices#df06b684": {
+   "veredicto": "fiel",
+   "hash": "dc5bef3cec2e436e",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#4e208cb8": {
+   "veredicto": "fiel",
+   "hash": "20594f0fa04a64c2",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#b221a094": {
+   "veredicto": "fiel",
+   "hash": "21092c9d238252ae",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#espacios-con-producto-interno#fadb40e3": {
+   "veredicto": "fiel",
+   "hash": "7c451715cb91852d",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#operadores-y-descomposiciones#143a5b6e": {
+   "veredicto": "fiel",
+   "hash": "67f34361adfe8731",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#espacios-vectoriales-y-bases#631d3b70": {
+   "veredicto": "fiel",
+   "hash": "96d4411f8c2748d8",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#aplicaciones-lineales-y-matrices#37e602fc": {
+   "veredicto": "fiel",
+   "hash": "a79766c87cdb41a9",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#18f98100": {
    "veredicto": "parcial",
-   "hash": "304ae5aa0d94a87e",
+   "hash": "af789bb9bb5fa433",
    "fecha": "2026-12-11",
-   "problema": "Afirma que la desigualdad de Cauchy-Schwarz se demuestra 'a partir de esa descomposición ortogonal', un detalle de demostración que no aparece en ATL:00749#a4 ni en ATL:00749#a5."
+   "problema": "\"En cualquier espacio de dimensión finita sobre ℝ o ℂ\" añade una restricción del cuerpo que la afirmación a5 no enuncia (solo dice \"Si V es de dimensión finita\" con 𝐅 genérico)."
   },
-  "algebra-lineal#espacios-con-producto-interno#c608a467": {
+  "algebra-lineal#espacios-con-producto-interno#2c422af9": {
    "veredicto": "fiel",
-   "hash": "caa134665111ae2a",
+   "hash": "2163ae1b6b3cfc01",
    "fecha": "2026-12-11",
    "problema": null
   },
-  "algebra-lineal#operadores-y-descomposiciones#cfa75f20": {
+  "algebra-lineal#operadores-y-descomposiciones#abeebb70": {
    "veredicto": "fiel",
-   "hash": "fd8580f7c763d4ef",
+   "hash": "57e4166662d24ee2",
    "fecha": "2026-12-11",
    "problema": null
   },
-  "algebra-lineal#operadores-y-descomposiciones#eb0ce42b": {
+  "algebra-lineal#operadores-y-descomposiciones#93141da6": {
    "veredicto": "fiel",
-   "hash": "5ace5ed7fc459bc9",
+   "hash": "ecd0d024170935f1",
    "fecha": "2026-12-11",
    "problema": null
   },
-  "algebra-lineal#formas-bilineales-determinantes-y-tensores#487b9765": {
+  "algebra-lineal#espacios-vectoriales-y-bases#82811d92": {
+   "veredicto": "fiel",
+   "hash": "37e7bfd2bcd481cd",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#aplicaciones-lineales-y-matrices#54c1a82e": {
+   "veredicto": "fiel",
+   "hash": "f5b52170bc35194b",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#2016ba11": {
    "veredicto": "parcial",
-   "hash": "9d3ab81f0020bd60",
+   "hash": "09dc0a8c69684408",
    "fecha": "2026-12-11",
-   "problema": "En 'Dónde falla' introduce que el signo del determinante está vinculado a la 'orientación', un concepto que no aparece en ninguna de las afirmaciones citadas (ATL:00751#a1 a a20)."
+   "problema": "\"En el cálculo matricial, aplicar repetidamente...\" omite que la afirmación a21 sitúa las identidades derivadas (∂/∂A Tr(AB) = Bᵀ, etc.) \"en el cálculo matricial que recopila Bishop\", de modo que la atribución se pierde y se presentan como hechos generales; además \"invariante numérico que relaciona matrices, operadores y autovalores\" es una caracterización que ninguna afirmación enuncia."
   },
-  "algebra-lineal#valores-y-vectores-propios#21a59f3e": {
+  "algebra-lineal#espacios-con-producto-interno#d3114a43": {
    "veredicto": "fiel",
-   "hash": "079dc39b2d43aa88",
-   "fecha": "2026-12-11",
-   "problema": null
-  },
-  "algebra-lineal#espacios-con-producto-interno#76350422": {
-   "veredicto": "fiel",
-   "hash": "641a1f29de160b09",
+   "hash": "7b44c06f8f8af73c",
    "fecha": "2026-12-11",
    "problema": null
   },
-  "algebra-lineal#formas-bilineales-determinantes-y-tensores#b504accb": {
+  "algebra-lineal#operadores-y-descomposiciones#e70734f9": {
    "veredicto": "fiel",
-   "hash": "7442322efd866cf7",
+   "hash": "da042e98d7cea7c0",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#formas-bilineales-determinantes-y-tensores#288f257f": {
+   "veredicto": "fiel",
+   "hash": "01587b60ab0f5408",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#c6ca6b9a": {
+   "veredicto": "fiel",
+   "hash": "b17449439895b412",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#c9dfd4d1": {
+   "veredicto": "fiel",
+   "hash": "a9b0e92444d0996f",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#formas-bilineales-determinantes-y-tensores#12d31482": {
+   "veredicto": "fiel",
+   "hash": "43beebb233aa848d",
    "fecha": "2026-12-11",
    "problema": null
   }
