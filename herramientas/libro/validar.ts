@@ -1,6 +1,9 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import type { Kb, Informe } from '../kb/tipos.ts';
 import type { Libro } from './tipos.ts';
 import { estadoBloque } from './prosa.ts';
+import { dirLibro } from './cargar.ts';
 
 export function validarLibro(kb: Kb, libro: Libro): Informe {
   const errores: string[] = [], avisos: string[] = [];
@@ -52,6 +55,17 @@ export function validarLibro(kb: Kb, libro: Libro): Informe {
         if (/—/.test(b.md)) avisos.push(`${d2}: usa raya larga (estilo: evitarla)`);
         if (/!\[[^\]]*\]\(/.test(b.md)) E(`${d2}: lleva una imagen; el libro no admite imágenes en la prosa (el HTML único no hace peticiones de red)`);
         if (b.tipo === 'analogia' && !/D[oó]nde falla/i.test(b.md)) E(`${d2}: la analogía debe decir «Dónde falla»`);
+        if (b.tipo === 'figura') {
+          const campos: Record<string, string> = {};
+          for (const l of b.md.split(/\r?\n/)) {
+            const idx = l.indexOf(':');
+            if (idx > 0) campos[l.slice(0, idx).trim()] = l.slice(idx + 1).trim();
+          }
+          if (!campos.imagen) E(`${d2}: la figura debe indicar "imagen:" (ruta relativa dentro de kb/libro/)`);
+          else if (!fs.existsSync(path.join(dirLibro(libro.raiz), campos.imagen))) E(`${d2}: no existe el archivo de figura "${campos.imagen}" en kb/libro/`);
+          if (!campos.alt) E(`${d2}: la figura debe incluir texto alternativo "alt:"`);
+          if (campos.modelo && !fs.existsSync(path.join(dirLibro(libro.raiz), campos.modelo))) E(`${d2}: no existe el modelo 3D "${campos.modelo}" en kb/libro/`);
+        }
         if (sec.estado === 'publicada') {
           const e = estadoBloque(kb, libro, clave, sec, b);
           if (e === 'falta' || e === 'no-fiel') E(`${d2}: sin veredicto «fiel» en la verificación de prosa (paquete-prosa ${clave})`);

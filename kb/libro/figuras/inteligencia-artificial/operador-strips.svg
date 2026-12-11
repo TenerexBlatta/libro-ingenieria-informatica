@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 250" role="img">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1F1B18"/>
+    </marker>
+    <marker id="arr-ox" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#8E3B2F"/>
+    </marker>
+    <marker id="arr-br" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#A67C37"/>
+    </marker>
+    <marker id="arr-ol" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#536345"/>
+    </marker>
+    <filter id="sh" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1F1B18" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <style>
+    .bg { fill: #FBF8F2; }
+    .card { fill: #F6F1E7; stroke: #CFC4B0; stroke-width: 1.4; rx: 8; filter: url(#sh); }
+    .card-ox { fill: #F9EFEA; stroke: #8E3B2F; stroke-width: 1.6; rx: 8; filter: url(#sh); }
+    .card-ol { fill: #EFF3EC; stroke: #536345; stroke-width: 1.6; rx: 8; filter: url(#sh); }
+    .card-br { fill: #FAF4E6; stroke: #A67C37; stroke-width: 1.6; rx: 8; filter: url(#sh); }
+    .node { fill: #FBF8F2; stroke: #1F1B18; stroke-width: 1.8; }
+    .node-obs { fill: #E7DCC7; stroke: #8E3B2F; stroke-width: 2; }
+    .node-lat { fill: #FAF4E6; stroke: #A67C37; stroke-width: 2; }
+    .t-h { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #1F1B18; }
+    .t-s { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 11.5px; fill: #574F46; }
+    .t-lbl { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #8E3B2F; }
+    .t-ol { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #536345; }
+    .t-br { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #8B6523; }
+    .t-math { font-family: 'Literata', Georgia, serif; font-size: 14px; font-style: italic; fill: #1F1B18; }
+    .edge { fill: none; stroke: #1F1B18; stroke-width: 1.7; }
+    .edge-ox { fill: none; stroke: #8E3B2F; stroke-width: 1.9; }
+    .edge-br { fill: none; stroke: #A67C37; stroke-width: 1.9; }
+    .edge-ol { fill: none; stroke: #536345; stroke-width: 1.9; }
+    .dash { stroke-dasharray: 5 4; }
+  </style>
+<rect class="bg" width="780" height="250" rx="6"/>
+  <rect class="card" x="26" y="48" width="196" height="132"/>
+  <text class="t-h" x="124" y="76" text-anchor="middle">Estado actual s</text>
+  <text class="t-s" x="124" y="102" text-anchor="middle">AT(Robot, a)</text>
+  <text class="t-s" x="124" y="124" text-anchor="middle">AT(Caja, a)</text>
+  <text class="t-s" x="124" y="146" text-anchor="middle">FREE(b)</text>
+
+  <rect class="card-br" x="266" y="28" width="248" height="172"/>
+  <text class="t-br" x="390" y="54" text-anchor="middle">Operador STRIPS: MOVER(Caja, a, b)</text>
+  <text class="t-s" x="282" y="82">Precondiciones: AT(Robot,a) ∧ AT(Caja,a)</text>
+  <text class="t-lbl" x="282" y="114">Lista Delete (-): AT(Robot,a), AT(Caja,a)</text>
+  <text class="t-ol" x="282" y="146">Lista Add (+): AT(Robot,b), AT(Caja,b)</text>
+  <text class="t-s" x="282" y="178">s' = (s \ Delete) ∪ Add</text>
+
+  <rect class="card-ol" x="558" y="48" width="196" height="132"/>
+  <text class="t-ol" x="656" y="76" text-anchor="middle">Nuevo estado s'</text>
+  <text class="t-s" x="656" y="102" text-anchor="middle">AT(Robot, b)</text>
+  <text class="t-s" x="656" y="124" text-anchor="middle">AT(Caja, b)</text>
+  <text class="t-s" x="656" y="146" text-anchor="middle">FREE(b)</text>
+
+  <line class="edge-br" x1="222" y1="114" x2="262" y2="114" marker-end="url(#arr-br)"/>
+  <line class="edge-ol" x1="514" y1="114" x2="554" y2="114" marker-end="url(#arr-ol)"/>
+  <text class="t-s" x="390" y="228" text-anchor="middle">Las listas Add y Delete evitan reescribir los hechos del mundo que no cambian (problema del marco).</text>
+</svg>

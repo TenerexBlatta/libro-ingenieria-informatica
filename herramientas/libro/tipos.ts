@@ -7,7 +7,7 @@ export interface CapituloIndice {
 export interface Parte { clave: string; numero: string; titulo: string; capitulos: CapituloIndice[] }
 export interface IndiceLibro { naturaleza: string; partes: Parte[] }
 
-export type TipoBloque = 'parrafo' | 'transicion' | 'analogia' | 'para-pensar' | 'interpretacion';
+export type TipoBloque = 'parrafo' | 'transicion' | 'analogia' | 'para-pensar' | 'interpretacion' | 'figura';
 export interface Bloque { clave: string; tipo: TipoBloque; md: string; notas: string[][] }
 /** atl: el tema del pozo que desarrolla la sección ({#id .atl-00251}), o null si no corresponde a uno. */
 export interface SeccionFuente { id: string; titulo: string; estado: 'publicada' | 'en-preparacion'; atl: string | null; bloques: Bloque[] }

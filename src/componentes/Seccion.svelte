@@ -43,8 +43,67 @@
     apagar = setTimeout(() => (activa = null), 2200);
   }
 
+  let modelViewerCargado = false;
+  function cargarModelViewer(): Promise<void> {
+    if (modelViewerCargado || customElements.get('model-viewer')) {
+      modelViewerCargado = true;
+      return Promise.resolve();
+    }
+    return new Promise((resolve, reject) => {
+      const sc = document.createElement('script');
+      sc.type = 'module';
+      sc.src = 'https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js';
+      sc.onload = () => { modelViewerCargado = true; resolve(); };
+      sc.onerror = () => reject(new Error('No se pudo cargar el visor 3D'));
+      document.head.appendChild(sc);
+    });
+  }
+
   function alPulsar(e: MouseEvent) {
-    const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[data-nota], a[data-volver]');
+    const target = e.target as HTMLElement;
+    const btnCopiar = target.closest<HTMLButtonElement>('button[data-copiar-tex]');
+    if (btnCopiar) {
+      e.preventDefault();
+      const tex = btnCopiar.dataset.copiarTex ?? '';
+      navigator.clipboard?.writeText(tex).then(() => {
+        btnCopiar.dataset.copiado = '1';
+        btnCopiar.textContent = 'Copiado';
+        setTimeout(() => { delete btnCopiar.dataset.copiado; btnCopiar.textContent = 'TeX'; }, 1400);
+      }).catch(() => {});
+      return;
+    }
+
+    const btn3d = target.closest<HTMLButtonElement>('button.figura-btn-3d');
+    if (btn3d) {
+      e.preventDefault();
+      const fig = btn3d.closest<HTMLElement>('.figura-visual');
+      const escena = fig?.querySelector<HTMLElement>('.figura-escena');
+      const modelo = btn3d.dataset.modelo;
+      if (!fig || !escena || !modelo) return;
+      if (btn3d.dataset.activo === '1') {
+        const previo = escena.dataset.htmlPrevio;
+        if (previo !== undefined) escena.innerHTML = previo;
+        delete btn3d.dataset.activo;
+        btn3d.textContent = 'Explorar en 3D';
+        return;
+      }
+      if (location.protocol === 'file:') {
+        btn3d.textContent = '3D disponible en la versión web';
+        return;
+      }
+      escena.dataset.htmlPrevio = escena.innerHTML;
+      btn3d.textContent = 'Cargando 3D...';
+      cargarModelViewer().then(() => {
+        escena.innerHTML = `<model-viewer src="${modelo}" alt="${btn3d.dataset.alt ?? ''}" camera-controls auto-rotate shadow-intensity="0.6" exposure="1"></model-viewer>`;
+        btn3d.dataset.activo = '1';
+        btn3d.textContent = 'Volver a imagen 2D';
+      }).catch(() => {
+        btn3d.textContent = 'Sin conexión para visor 3D';
+      });
+      return;
+    }
+
+    const a = target.closest<HTMLAnchorElement>('a[data-nota], a[data-volver]');
     if (!a) return;
     e.preventDefault();
     if (a.dataset.nota) {

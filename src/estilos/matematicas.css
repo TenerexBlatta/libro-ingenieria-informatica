@@ -1,32 +1,56 @@
-/* Tipografía matemática (KaTeX): armonizada con Literata y el papel del libro. */
-.katex {
-  font-size: 1.04em;
+/* Motor matemático (MathJax 3 SVG) y figuras 2D/3D de Blender:
+   armonizados con la tipografía Literata y el papel del libro. */
+
+.math-mjx {
   color: inherit;
   font-style: normal;
-  text-rendering: auto;
+  line-height: 0;
 }
 
-.katex-display {
-  margin: 0;
-  overflow-x: auto;
-  overflow-y: hidden;
-  padding: 0.25em 0;
+.math-mjx svg {
+  display: inline-block;
+  vertical-align: -0.18em;
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.math-inline {
+  display: inline-block;
+  margin: 0 0.04em;
+}
+
+.math-display {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+}
+
+.math-display svg {
+  vertical-align: middle;
+  font-size: 1.08em;
 }
 
 .formula-bloque {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.45em;
-  margin: 1.25em 0;
-  padding: 0.45em 0.5em;
+  gap: 0.55em;
+  margin: 1.35em 0;
+  padding: 0.85em 2.8em 0.85em 1.1em;
+  background: color-mix(in srgb, var(--papel-claro) 72%, transparent);
+  border: 1px solid var(--regla);
+  border-left: 3px solid var(--brass);
+  border-radius: 5px;
   overflow-x: auto;
   overflow-y: hidden;
   scrollbar-width: thin;
   scrollbar-color: var(--regla-fuerte) transparent;
 }
 
-.formula-bloque > .katex-display {
+.formula-bloque > .math-display {
   flex: 0 1 auto;
   max-width: 100%;
 }
@@ -34,19 +58,115 @@
 .formula-bloque .formula-nota {
   flex: none;
   align-self: flex-start;
-  margin-top: 0.35em;
+  margin-top: 0.25em;
+}
+
+.formula-copiar {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  font-family: var(--f-ui);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--tinta-4);
+  background: var(--papel);
+  border: 1px solid var(--regla);
+  border-radius: 3px;
+  padding: 2px 6px;
+  cursor: pointer;
+  opacity: 0.45;
+  transition: opacity 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.formula-bloque:hover .formula-copiar,
+.formula-copiar:focus-visible {
+  opacity: 1;
+  color: var(--oxblood);
+  border-color: var(--regla-fuerte);
+}
+
+.formula-copiar[data-copiado="1"] {
+  opacity: 1;
+  color: var(--olive);
+  border-color: var(--olive);
 }
 
 span.formula-bloque {
   display: block;
   text-align: center;
+  padding: 0.65em 0.9em;
 }
 
 /* Evita doble cursiva dentro de bloques de interpretación en cursiva. */
-.didactico .katex {
+.didactico .math-mjx {
   font-style: normal;
 }
 
 .didactico .formula-bloque {
-  margin: 0.9em 0;
+  margin: 0.95em 0;
+}
+
+/* Figuras 2D/3D generadas en Blender (renders SVG/WebP + visor 3D GLB opcional). */
+.figura-visual {
+  margin: 1.6em 0;
+  padding: 14px 16px 12px;
+  background: var(--papel-claro);
+  border: 1px solid var(--regla);
+  border-radius: 6px;
+}
+
+.figura-visual .figura-escena {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--papel);
+  border: 1px solid var(--regla);
+  border-radius: 4px;
+  overflow: hidden;
+  min-height: 180px;
+}
+
+.figura-visual .figura-escena img,
+.figura-visual .figura-escena svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.figura-visual .figura-pie {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  margin-top: 10px;
+  font-family: var(--f-ui);
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--tinta-3);
+}
+
+.figura-visual .figura-btn-3d {
+  font-family: var(--f-ui);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--oxblood);
+  background: var(--papel);
+  border: 1px solid var(--regla-fuerte);
+  border-radius: 4px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.figura-visual .figura-btn-3d:hover {
+  background: var(--papel-hondo);
+}
+
+.figura-visual model-viewer {
+  width: 100%;
+  height: 360px;
+  background: var(--papel);
+  --poster-color: transparent;
 }
