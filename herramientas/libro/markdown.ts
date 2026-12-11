@@ -7,7 +7,7 @@ import type { Bloque, CapituloFuente, SeccionFuente, TipoBloque } from './tipos.
 export const NOTA_RE = /\[\^(ATL:\d{5}#a\d+)\]/g;
 const GRUPO_RE = /(?:\[\^ATL:\d{5}#a\d+\])+/g;
 const SECCION_RE = /^##\s+(.+?)\s*\{#([a-z0-9-]+)((?:\s+\.[a-z0-9-]+)*)\s*\}\s*$/;
-const DIDACTICOS = new Set<TipoBloque>(['analogia', 'para-pensar', 'interpretacion']);
+const DIDACTICOS = new Set<TipoBloque>(['analogia', 'para-pensar', 'interpretacion', 'figura']);
 
 const md = new MarkdownIt({ html: false, linkify: false, typographer: false }).use(pluginMatematicas);
 

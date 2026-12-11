@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { renderBloque } from './markdown.ts';
+import { dirLibro } from './cargar.ts';
 import type { Kb, Nodo } from '../kb/tipos.ts';
 import type { Libro, SeccionFuente, Bloque } from './tipos.ts';
 import type { DatosLibro, CapituloD, SeccionD, NotaD, RefNota, NodoTemario, FuenteD } from '../../src/lib/datos.ts';
@@ -10,6 +11,42 @@ const ROTULOS: Record<string, string> = { analogia: 'Una forma de verlo', 'para-
 const peticion = (que: string, titulo: string) => `Investiga ${que} «${titulo}» siguiendo PROTOCOLO.md`;
 const tituloNodo = (n: Nodo) => n.titulo.es || n.titulo.en;
 const porOrden = (a: Nodo, b: Nodo) => (a.orden ?? 0) - (b.orden ?? 0) || a.id.localeCompare(b.id);
+
+function escaparHtml(s: string): string {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function renderFigura(raiz: string, b: Bloque): string {
+  const campos: Record<string, string> = {};
+  for (const l of b.md.split(/\r?\n/)) {
+    const idx = l.indexOf(':');
+    if (idx > 0) campos[l.slice(0, idx).trim()] = l.slice(idx + 1).trim();
+  }
+  const baseLibro = dirLibro(raiz);
+  const imgRel = campos.imagen || '';
+  const imgAbs = path.join(baseLibro, imgRel);
+  const alt = escaparHtml(campos.alt || '');
+  const pie = campos.pie ? escaparHtml(campos.pie) : '';
+  const modelo = campos.modelo ? escaparHtml(campos.modelo.replace(/^\/+/, '')) : '';
+
+  let medioHtml = '';
+  if (imgRel && fs.existsSync(imgAbs)) {
+    const ext = path.extname(imgAbs).toLowerCase();
+    if (ext === '.svg') {
+      medioHtml = fs.readFileSync(imgAbs, 'utf8');
+    } else {
+      const mime = ext === '.webp' ? 'image/webp' : ext === '.png' ? 'image/png' : 'image/jpeg';
+      const b64 = fs.readFileSync(imgAbs).toString('base64');
+      medioHtml = `<img src="data:${mime};base64,${b64}" alt="${alt}" loading="lazy" decoding="async" />`;
+    }
+  }
+
+  const btn3d = modelo
+    ? `<button type="button" class="figura-btn-3d" data-modelo="${modelo}" data-alt="${alt}">Explorar en 3D</button>`
+    : '';
+  const pieHtml = pie || btn3d ? `<figcaption class="figura-pie"><span>${pie}</span>${btn3d}</figcaption>` : '';
+  return `<figure class="figura-visual"${modelo ? ` data-modelo-src="${modelo}"` : ''}><div class="figura-escena" role="img" aria-label="${alt}">${medioHtml}</div>${pieHtml}</figure>`;
+}
 
 function envolver(b: Bloque, html: string): string {
   const r = ROTULOS[b.tipo];
@@ -41,6 +78,10 @@ function seccionD(kb: Kb, capitulo: string, s: SeccionFuente): SeccionD {
     return { id: s.id, titulo: s.titulo, estado: 'en-preparacion', html: null, notas: [], peticion: peticion(s.atl ?? `${capitulo}#${s.id}`, s.titulo) };
   let n = 1; const partes: string[] = []; const notas: NotaD[] = [];
   for (const b of s.bloques) {
+    if (b.tipo === 'figura') {
+      partes.push(renderFigura(kb.raiz, b));
+      continue;
+    }
     const r = renderBloque(b, n);
     partes.push(envolver(b, r.html));
     notas.push(...notasDe(kb, b.notas, n));

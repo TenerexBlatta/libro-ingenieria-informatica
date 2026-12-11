@@ -109,46 +109,58 @@ describe('renderBloque', () => {
   });
 });
 
-describe('renderBloque: fórmulas matemáticas (KaTeX)', () => {
+describe('renderBloque: fórmulas matemáticas (MathJax 3 SVG)', () => {
   const b = (md: string) => ({ clave: 'mate#s#x', tipo: 'parrafo' as const, md, notas: [] });
 
-  test('renderiza fórmulas inline con $...$ y \\(...\\) en HTML + MathML sin errores', () => {
+  test('renderiza fórmulas inline con $...$ y \\(...\\) en SVG accesible sin errores', () => {
     const r1 = renderBloque(b('Sea $p \\land q$ una conjunción y \\(\\forall x\\, P(x)\\) un predicado.[^ATL:00666#a1]'), 1);
-    expect(r1.html).toContain('class="katex"');
-    expect(r1.html).toContain('class="katex-mathml"');
-    expect(r1.html).toContain('<math');
-    expect(r1.html).toContain('class="katex-html"');
-    expect(r1.html).not.toContain('katex-error');
+    expect(r1.html).toContain('class="math-mjx math-inline"');
+    expect(r1.html).toContain('<svg');
+    expect(r1.html).toContain('role="math"');
+    expect(r1.html).not.toContain('data-mjx-error');
     expect(r1.html).toContain('id="ref-mate-s-1"');
     expect(r1.usadas).toBe(1);
   });
 
-  test('renderiza fórmulas en bloque con $$...$$ y \\[...\\] en modo display', () => {
+  test('renderiza fórmulas en bloque con $$...$$ y \\[...\\] en modo display con botón TeX', () => {
     const r1 = renderBloque(b('$$\n\\sum_{k=1}^{n} x_k p_k = \\mu\n$$[^ATL:00690#a1]'), 2);
     expect(r1.html).toContain('class="formula-bloque"');
-    expect(r1.html).toContain('class="katex-display"');
+    expect(r1.html).toContain('class="math-mjx math-display"');
+    expect(r1.html).toContain('class="formula-copiar"');
+    expect(r1.html).toContain('<svg');
     expect(r1.html).toContain('id="ref-mate-s-2"');
-    expect(r1.html).not.toContain('katex-error');
+    expect(r1.html).not.toContain('data-mjx-error');
     expect(r1.usadas).toBe(1);
 
     const r2 = renderBloque(b('\\[ |A \\cup B| = |A| + |B| - |A \\cap B| \\]'), 1);
     expect(r2.html).toContain('class="formula-bloque"');
-    expect(r2.html).toContain('class="katex-display"');
-    expect(r2.html).not.toContain('katex-error');
+    expect(r2.html).toContain('class="math-mjx math-display"');
+    expect(r2.html).not.toContain('data-mjx-error');
+  });
+
+  test('auto-detecta y renderiza expresiones matemáticas y lógicas en Unicode', () => {
+    const r = renderBloque(b('La norma cumple ‖v‖ = √⟨v, v⟩ para todo v ∈ ℝⁿ y p ∧ q ⇒ r.[^ATL:00749#a2]'), 1);
+    expect(r.html).toContain('class="math-mjx math-inline"');
+    expect(r.html).toContain('<svg');
+    expect(r.html).not.toContain('data-mjx-error');
+    expect(r.html).toContain('La norma cumple');
+    expect(r.html).toContain('para todo');
+    expect(r.usadas).toBe(1);
   });
 
   test('no interpreta precios con $ ni código inline como fórmulas', () => {
     const r = renderBloque(b('Cuesta \\$100 o $ 5 y el código `$HOME` queda literal.'), 1);
-    expect(r.html).not.toContain('class="katex"');
+    expect(r.html).not.toContain('class="math-mjx');
     expect(r.html).toContain('$100');
     expect(r.html).toContain('<code>$HOME</code>');
   });
 
-  test('parseCapitulo mantiene intacto un bloque $$ multilínea con líneas en blanco dentro', () => {
-    const md = '---\nclave: m\ntitulo: M\nentradilla: E\n---\n\n## S {#s}\n\n$$\na = 1\n\nb = 2\n$$[^ATL:00666#a1]\n';
+  test('parseCapitulo mantiene intacto un bloque $$ multilínea y reconoce :::figura', () => {
+    const md = '---\nclave: m\ntitulo: M\nentradilla: E\n---\n\n## S {#s}\n\n$$\na = 1\n\nb = 2\n$$[^ATL:00666#a1]\n\n:::figura\nimagen: figuras/demo.svg\nalt: Demo\n:::\n';
     const bloques = parseCapitulo('m', md).secciones[0].bloques;
-    expect(bloques).toHaveLength(1);
+    expect(bloques).toHaveLength(2);
     expect(bloques[0].md).toContain('a = 1');
     expect(bloques[0].md).toContain('b = 2');
+    expect(bloques[1].tipo).toBe('figura');
   });
 });

@@ -36,6 +36,7 @@ export function huellaBloque(kb: Kb, sec: SeccionFuente, b: Bloque): string {
 
 /** ¿Tiene este bloque un veredicto «fiel» vigente (misma huella)? */
 export function estadoBloque(kb: Kb, libro: Libro, capitulo: string, sec: SeccionFuente, b: Bloque): 'fiel' | 'falta' | 'no-fiel' | 'cambiado' {
+  if (b.tipo === 'figura') return 'fiel';
   const v = libro.verificaciones.get(capitulo)?.bloques[b.clave];
   if (!v) return 'falta';
   if (v.hash !== huellaBloque(kb, sec, b)) return 'cambiado';
