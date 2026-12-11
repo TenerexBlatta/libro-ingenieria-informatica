@@ -1,0 +1,90 @@
+{
+ "area": "ATL:00759",
+ "nodos": [
+  {
+   "id": "ATL:00759",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 22,
+   "titulo": {
+    "en": "Probability and Statistics",
+    "es": "Probabilidad y estadística computacional"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00760",
+   "tipo": "tema",
+   "padre": "ATL:00759",
+   "orden": 1,
+   "titulo": {
+    "en": "Probability Spaces, Conditional Probability and Bayes' Theorem",
+    "es": "Espacios de probabilidad, probabilidad condicional y teorema de Bayes"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00761",
+   "tipo": "tema",
+   "padre": "ATL:00759",
+   "orden": 2,
+   "titulo": {
+    "en": "Random Variables, Distributions and Limit Theorems",
+    "es": "Variables aleatorias, distribuciones y teoremas límite"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00762",
+   "tipo": "tema",
+   "padre": "ATL:00759",
+   "orden": 3,
+   "titulo": {
+    "en": "Frequentist Inference, Hypothesis Testing and Experimental Design",
+    "es": "Inferencia frecuentista, contraste de hipótesis y diseño experimental"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00763",
+   "tipo": "tema",
+   "padre": "ATL:00759",
+   "orden": 4,
+   "titulo": {
+    "en": "Bayesian Inference and Decision Theory",
+    "es": "Inferencia bayesiana y teoría de la decisión"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00764",
+   "tipo": "tema",
+   "padre": "ATL:00759",
+   "orden": 5,
+   "titulo": {
+    "en": "Resampling and Monte Carlo Methods",
+    "es": "Remuestreo y métodos de Monte Carlo"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "id": "ATL:00760",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Un espacio de probabilidad (Ω, F, P) formaliza los eventos como elementos de una σ-álgebra con medida total 1, mientras que las reglas de la suma y del producto articulan la probabilidad conjunta, marginal y condicional. A partir de ellas, el teorema de Bayes invierte probabilidades condicionales y muestra cómo la evidencia actualiza una probabilidad a priori, revelando por qué omitir la tasa base o basarse solo en razones de momios conduce a conclusiones erróneas.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "En la teoría moderna de la probabilidad, dada una σ-álgebra F sobre un conjunto Ω, una medida de probabilidad sobre (Ω, F) es una medida P sobre (Ω, F) tal que P(Ω) = 1. En esta terminología, Ω se denomina espacio muestral, cada elemento de F se denomina evento, P(A) es la probabilidad del evento A y la terna (Ω, F, P) se llama espacio de probabilidad.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 12, p. 380-381 (def. 12.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A probability measure on (W, F) is a measure P on (W, F) such that P(W) = 1. W is called the sample space. An event is an element of F.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según Axler, aunque una medida de probabilidad es una medida cuya medida del espacio completo es 1, la teoría de la probabilidad no es simplemente un caso particular de la teoría de la medida: investiga preguntas propias que no surgen en teoría de la medida (como la independencia de conjuntos y de variables aleatorias) y emplea vocabulario y notación distintos debido a desarrollos históricos separados que solo convergieron en la primera mitad del siglo XX.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 12, p. 380"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "probability theory is not simply the special case of measure theory where the whole space has measure 1.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Como ejemplos básicos de medidas de probabilidad, Axler señala: un conjunto finito Ω de n elementos con la σ-álgebra de todos sus subconjuntos y la medida de conteo dividida entre n; el intervalo [0, 1] con la σ-álgebra de Borel B y la medida de Lebesgue λ; y ℝ con la σ-álgebra de Borel B y la medida h dλ donde h(x) = (1 / √(2π)) e^(-x²/2).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 12, p. 381-382 (ej. 12.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Let l denote Lebesgue measure on the interval [0, 1]. Then l is a probability measure on ([0, 1], B)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "En un espacio de probabilidad (Ω, F, P), un evento A ocurre casi seguramente si P(A) = 1, o de modo equivalente si P(Ω \\ A) = 0. Como ilustra la medida de Lebesgue sobre [0, 1], donde un número elegido es casi seguramente irracional y la probabilidad de que sea racional es 0, tener probabilidad 1 no significa que el evento ocurra necesariamente ni tener probabilidad 0 significa que sea imposible.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 12, p. 382 (def. 12.4 y ej. 12.5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An event A is said to happen almost surely if the probability of A is 1, or equivalently if P(W n A) = 0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "El lema de Borel-Cantelli establece que si (Ω, F, P) es un espacio de probabilidad y A₁, A₂, ... es una sucesión de eventos tal que ∑_{n=1}^∞ P(Aₙ) < ∞, entonces P({ω ∈ Ω : ω ∈ Aₙ para infinitos n ∈ ℤ⁺}) = 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 12, p. 383 (lema 12.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "such that sum P(An) < infinity. Then P({w in W : w in An for infinitely many n}) = 0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "En un espacio de probabilidad (Ω, F, P), dos eventos A y B son independientes si P(A ∩ B) = P(A) · P(B); más generalmente, una familia de eventos {A_k}_{k ∈ Γ} es independiente si P(A_{k₁} ∩ ... ∩ A_{kₙ}) = P(A_{k₁}) · ... · P(A_{kₙ}) para cualesquiera elementos distintos k₁, ..., kₙ ∈ Γ. En el lanzamiento de una moneda justa, esta noción captura que el resultado de un lanzamiento no depende de los resultados previos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 12, p. 383-384 (def. 12.7 y ej. 12.8)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The independence of the events A and B above captures the notion that the results of a fair coin toss do not depend upon previous results.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Como resultado emparentado con el lema de Borel-Cantelli bajo independencia, si (Ω, F, P) es un espacio de probabilidad y {Aₙ}_{n ∈ ℤ⁺} es una familia independiente de eventos tal que ∑_{n=1}^∞ P(Aₙ) = ∞, entonces P({ω ∈ Ω : ω ∈ Aₙ para infinitos n ∈ ℤ⁺}) = 1.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 12, p. 385 (prop. 12.10)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "independent family of events such that sum P(An) = infinity. Then P({w : w in An for infinitely many n}) = 1.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En reconocimiento de patrones, Bishop presenta la teoría de la probabilidad como un marco consistente para cuantificar y manipular la incertidumbre procedente del ruido en las mediciones y del tamaño finito de los conjuntos de datos; inicialmente define la probabilidad de un evento como la fracción de veces que ocurre en el límite de infinitos ensayos, acotada en [0, 1], y señala que si varios eventos son mutuamente excluyentes e incluyen todos los resultados posibles, sus probabilidades suman 1.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.2, p. 12-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Probability theory provides a consistent framework for the quantification and manipulation of uncertainty",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Para dos variables aleatorias discretas X e Y con probabilidad conjunta p(X = xᵢ, Y = yⱼ), la probabilidad marginal p(X = xᵢ) se obtiene sumando las probabilidades conjuntas sobre todos los valores posibles de Y, lo que constituye la regla de la suma: p(X) = ∑_Y p(X, Y).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.2, p. 13-14 (ecs. 1.5-1.10)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "p(X = xi) = sum_j p(X = xi, Y = yj) which is the sum rule of probability.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "La probabilidad condicional p(Y = yⱼ | X = xᵢ) es la fracción de instancias con X = xᵢ en las que además se cumple Y = yⱼ, y junto con la probabilidad conjunta y la marginal da lugar a la regla del producto: p(X, Y) = p(Y | X) p(X). Según Bishop, las reglas de la suma y del producto forman la base de toda la maquinaria probabilística de su libro.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.2, p. 14-15 (ecs. 1.8-1.11)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "These two simple rules form the basis for all of the probabilistic machinery that we use throughout this book.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En la presentación de Bishop, dos variables aleatorias X e Y son independientes si su distribución conjunta se factoriza como el producto de las marginales, p(X, Y) = p(X)p(Y); de la regla del producto se sigue entonces que p(Y | X) = p(Y), de modo que la distribución condicional de Y dado X no depende del valor de X.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.2, p. 17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "if the joint distribution of two variables factorizes into the product of the marginals ... then X and Y are said to be independent.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En la exposición introductoria de Herzog, Francis y Clarke, una probabilidad condicional P(A | B) tiene en cuenta la información de un evento B (como extraer una segunda carta sin reposición de una baraja de 52 cartas), mientras que los eventos son independientes cuando la probabilidad condicional coincide con la no condicional, P(A | B) = P(A) (como al devolver la primera carta a la baraja antes de la segunda extracción).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 1, secc. 1.1.1, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Events are independent when the conditional probability is the same as the unconditional probability: P(A|B) = P(A).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "A partir de la regla del producto y la simetría p(X, Y) = p(Y, X) se obtiene el teorema de Bayes: p(Y | X) = p(X | Y) p(Y) / p(X). Usando la regla de la suma, el denominador se expresa como p(X) = ∑_Y p(X | Y) p(Y) y actúa como la constante de normalización necesaria para que la suma de p(Y | X) sobre todos los valores de Y sea igual a 1.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.2, p. 15 (ecs. 1.12-1.13)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "From the product rule, together with the symmetry property p(X,Y)=p(Y,X), we immediately obtain ... Bayes’ theorem",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Bishop interpreta el teorema de Bayes como la actualización de una probabilidad al incorporar evidencia: la probabilidad p(B) disponible antes de observar los datos se denomina probabilidad a priori (prior), y la probabilidad condicional p(B | F) obtenida tras observar F se denomina probabilidad a posteriori (posterior). Una evidencia suficientemente fuerte puede superar a la probabilidad a priori y volver más probable una hipótesis que antes era menos probable.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, secc. 1.2, p. 17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the evidence is sufficiently strong that it outweighs the prior and makes it more likely that the red box was chosen",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En el contexto de una prueba diagnóstica para una infección, Herzog, Francis y Clarke definen cuatro probabilidades condicionales: sensibilidad (probabilidad de resultado positivo dado que el paciente está infectado), especificidad (resultado negativo dado que no está infectado), tasa de falsos positivos (resultado positivo dado que no está infectado) y tasa de omisión o miss rate (resultado negativo dado que está infectado).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 1, secc. 1.1.1, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Sensitivity: The probability that the test is positive given that the patient is infected.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Aplicando el teorema de Bayes a una prueba de VIH con sensibilidad 0,9999 y especificidad 0,9999 en una población con tasa de incidencia 0,0001 (1 de cada 10.000 personas), la probabilidad de estar infectado dado un resultado positivo es P(VIH | T+) = 0,5, y cae a 1/11 ≈ 0,1 si la incidencia es 1/100.000. Así, P(VIH | T+) depende conjuntamente de la sensibilidad, la especificidad y la tasa de incidencia, y si falta cualquiera de estos tres términos las conclusiones carecen de validez.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 1, secc. 1.1.1, p. 5-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the probability P(HIV|T +) depends on the sensitivity, specificity, and the incidence rate ... If any of these terms is missing, then conclusions are void.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En el mismo ejemplo diagnóstico, repetir la prueba una segunda vez en quienes dieron positivo, asumiendo que ambas pruebas son independientes para una misma persona, eleva la probabilidad posterior a P(VIH | T2+) = 0,9999; sin embargo, Herzog, Francis y Clarke señalan que en la práctica clínica el valor real es menor porque algunas personas no infectadas arrojan positivos consistentes (debido a moléculas que parecen ser similares a los anticuerpos a los que es sensible la prueba).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 1, secc. 1.1.2, p. 7-8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In reality, when doctors run the test a second time they discover that P(HIV|T 2+) is lower than 0.9999.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "La razón de momios (odds ratio, OR = (a/c)/(b/d) = (a·d)/(b·c) en una tabla 2×2 que cruza enfermedad con presencia o ausencia de un factor de riesgo) compara de modo compacto un grupo expuesto con uno de control (con OR = 1 cuando no hay efecto), pero es independiente de la tasa de incidencia de la enfermedad. Por ello proporciona solo información parcial: un OR elevado resulta poco relevante si la enfermedad es rara y el efecto principal a/c es pequeño, y un efecto principal a/c alto tampoco es motivo de preocupación cuando el OR es 1.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 1, secc. 1.2.1-1.2.2, p. 9-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Odds Ratios are independent of the rate of non-affected people... a high OR is of almost no relevance if, for example, a disease is rare.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un espacio de probabilidad puede imaginarse como un presupuesto fijo de 1 unidad de credibilidad repartido entre todos los resultados posibles de un experimento, y condicionar a un evento B equivale a recortar el universo a solo los casos donde B ocurrió y reescalar ese presupuesto para que vuelva a sumar 1.",
+  "donde_falla": "La metáfora del presupuesto funciona bien para conjuntos finitos de resultados, pero oculta las sutilezas de la teoría de la medida en espacios continuos: en [0, 1] con la medida de Lebesgue, un evento de probabilidad 0 (como elegir un número racional) sigue siendo posible y no equivale a la imposibilidad lógica, y además no todo subconjunto del espacio muestral pertenece necesariamente a la σ-álgebra de eventos medibles."
+ },
+ "para_pensar": [
+  "En una prueba médica con sensibilidad y especificidad de 0,9999, ¿por qué un resultado positivo en una persona elegida al azar de la población general (incidencia 0,0001) lleva a P(VIH | T+) = 0,5, mientras que en un hospital donde acuden personas con motivos para sospechar una infección la probabilidad posterior suele ser mayor?",
+  "Si se repite una prueba diagnóstica sobre el mismo paciente, ¿qué supuesto probabilístico permite pasar de P(VIH | T+) = 0,5 a P(VIH | T2+) = 0,9999, y por qué puede fallar ese supuesto en la práctica?"
+ ],
+ "mirada_critica": "Interpretación: las tres fuentes abordan la probabilidad desde planos distintos que conviene articular sin confundir. Axler construye el fundamento riguroso mediante espacios de medida (Ω, F, P) con P(Ω) = 1, indispensable para trabajar con espacios continuos, eventos casi seguros y sucesiones infinitas (como en Borel-Cantelli). Bishop parte de frecuencias límite y variables discretas para extraer dos reglas operativas mínimas (suma y producto) y el teorema de Bayes como motor de actualización entre prior y posterior en reconocimiento de patrones. Herzog, Francis y Clarke muestran el coste práctico de confundir P(A | B) con P(B | A), ignorar la tasa base o decidir con medidas de información parcial como la razón de momios.",
+ "vacios": [
+  "No se aborda todavía la definición formal de probabilidad condicional respecto de una sub-σ-álgebra ni la construcción de espacios de probabilidad continuos mediante densidades (tratada en Bishop secc. 1.2.1 y en la siguiente sección del capítulo).",
+  "Los ejemplos de tasas base y razón de momios provienen únicamente de Herzog, Francis y Clarke (2019); no se contrastaron con un segundo manual de bioestadística o epidemiología.",
+  "El enfoque axiomático de medida (Axler) y el enfoque frecuentista introductorio (Bishop) se presentan en afirmaciones separadas; no se incluye aquí la discusión filosófica completa entre interpretaciones frecuentista y bayesiana."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 1, secc. 1.2.1-1.2.3 (densidades de probabilidad, esperanzas, covarianzas y probabilidades bayesianas), p. 17-24"
+  },
+  {
+   "ref": "SRC:axler-2020-mira",
+   "loc": "cap. 12, p. 385-391 (variables aleatorias, esperanza, varianza y desigualdad de Chebyshev)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada a partir de Axler 2020 (Cap. 12, pp. 380-385), Bishop 2006 (Cap. 1, Sec. 1.2, pp. 12-17) y Herzog, Francis y Clarke 2019 (Cap. 1, pp. 4-11). Las 18 afirmaciones quedan pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Probabilidad y estadística computacional) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 18 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

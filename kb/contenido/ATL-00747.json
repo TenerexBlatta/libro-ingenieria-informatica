@@ -1,0 +1,414 @@
+{
+ "id": "ATL:00747",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Las aplicaciones lineales preservan la suma y el producto por escalares entre espacios vectoriales; en dimensión finita, fijadas sendas bases, quedan representadas de forma biyectiva por matrices cuya multiplicación corresponde a la composición de aplicaciones. El núcleo, la imagen, el rango, la invertibilidad, los espacios cociente y el espacio dual articulan la estructura algebraica y geométrica de estas transformaciones.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Una aplicación lineal de un espacio vectorial V a un espacio vectorial W sobre un cuerpo F es una función T: V → W que cumple aditividad (T(u + v) = Tu + Tv para todos u, v ∈ V) y homogeneidad (T(λv) = λ(Tv) para todo λ ∈ F y todo v ∈ V); toda aplicación lineal cumple T(0) = 0, y el conjunto ℒ(V, W) de todas las aplicaciones lineales de V a W forma un espacio vectorial con la suma y el producto por escalar definidos punto a punto.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3A, pp. 52, 55-56 (defs. 3.1, 3.2, 3.5; props. 3.6, 3.10)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "additivity T(u+v)=Tu+Tv; homogeneity T(lambda v)=lambda(Tv). Linear maps take 0 to 0: T(0)=0. L(V,W) is a vector space.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según el lema de la aplicación lineal, si v₁, ..., vₙ es una base de V y w₁, ..., wₙ son vectores cualesquiera de W, entonces existe una única aplicación lineal T: V → W tal que Tvₖ = wₖ para cada k = 1, ..., n.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3A, p. 54 (lema 3.4)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Suppose v1,...,vn is a basis of V and w1,...,wn in W. Then there exists a unique linear map T: V -> W such [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Si T ∈ ℒ(U, V) y S ∈ ℒ(V, W), su producto ST ∈ ℒ(U, W) se define como la composición (ST)(u) = S(Tu) para todo u ∈ U; este producto es asociativo, distributivo respecto de la suma y satisface TI = IT = T con los operadores identidad correspondientes, pero en general no es conmutativo incluso cuando ST y TS están ambos definidos.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3A, pp. 55-56 (def. 3.7, prop. 3.8, ej. 3.9)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If T in L(U,V) and S in L(V,W), then the product ST is defined by (ST)(u) = S(Tu). Multiplication of linear maps is not commutative.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Para toda aplicación lineal T ∈ ℒ(V, W), el núcleo null T = {v ∈ V : Tv = 0} es un subespacio de V y la imagen range T = {Tv : v ∈ V} es un subespacio de W; además, T es inyectiva si y solo si null T = {0}, y es sobreyectiva si y solo si range T = W.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3B, pp. 59-62 (defs. 3.11, 3.14, 3.16, 3.19; props. 3.13, 3.15, 3.18)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "null T is a subspace of V. range T is a subspace of W. T is injective if and only if null T [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "El teorema fundamental de las aplicaciones lineales establece que, si V es de dimensión finita y T ∈ ℒ(V, W), entonces range T es de dimensión finita y se cumple dim V = dim null T + dim range T.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3B, p. 62 (teo. 3.21)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Suppose V is finite-dimensional and T in L(V,W). Then range T is finite-dimensional and dim V = dim null T + dim range T.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Si V y W son espacios vectoriales de dimensión finita, ninguna aplicación lineal de V a W es inyectiva cuando dim V > dim W, y ninguna es sobreyectiva cuando dim V < dim W; en términos de sistemas de ecuaciones lineales, un sistema homogéneo con más variables que ecuaciones posee soluciones no nulas, y un sistema inhomogéneo con más ecuaciones que variables carece de solución para alguna elección de los términos constantes.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3B, pp. 63-65 (props. 3.22, 3.24, 3.26, 3.28)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A homogeneous system of linear equations with more variables than equations has nonzero solutions. An inhomogeneous system with more equations than variables has [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Fijadas una base v₁, ..., vₙ de V y una base w₁, ..., wₘ de W, la matriz ℳ(T) de T ∈ ℒ(V, W) es la matriz m × n cuyas entradas Aⱼ,ₖ cumplen Tvₖ = A₁,ₖw₁ + ... + Aₘ,ₖwₘ; definiendo el producto matricial (AB)ⱼ,ₖ = ∑ᵣ Aⱼ,ᵣBᵣ,ₖ (que en general no es conmutativo), la matriz del producto de dos aplicaciones lineales con bases compatibles coincide con el producto de sus matrices: ℳ(ST) = ℳ(S)ℳ(T).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3C, pp. 69, 73-74 (defs. 3.31, 3.41; prop. 3.43)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If T in L(U,V) and S in L(V,W), then M(ST) = M(S)M(T). [defs. 3.31 and 3.41 give the matrix of T and the product]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "La traspuesta de una matriz A se obtiene intercambiando sus filas y columnas (la entrada en fila i, columna j de la traspuesta es la entrada en fila j, columna i de A) y, para matrices de dimensiones compatibles, la traspuesta de un producto invierte el orden de los factores: (AB)ᵀ = BᵀAᵀ.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3C, pp. 77-78 (def. 3.54 y comentario tras ej. 3.55)"
+    },
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "apénd. C, secc. C.1, p. 695 (ec. C.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Axler: The transpose of a matrix A is the matrix obtained from A by interchanging rows and columns; (AC)^t = C^t A^t. Bishop: [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Toda matriz A de tamaño m × n con entradas en F y rango de columnas c ≥ 1 admite una factorización columna-fila A = CR, donde C es una matriz m × c y R es una matriz c × n con entradas en F.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3C, p. 78 (prop. 3.56)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Suppose A is an m-by-n matrix with entries in F and column rank c >= 1. Then there exist an m-by-c matrix C [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Para toda matriz A ∈ Fᵐ,ⁿ, el rango de columnas (la dimensión del subespacio generado por sus columnas en Fᵐ,¹) es igual al rango de filas (la dimensión del subespacio generado por sus filas en F¹,ⁿ), y ese valor común se define como el rango de A.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3C, pp. 77-79 (def. 3.52, prop. 3.57, def. 3.58)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Suppose A in F^{m,n}. Then the column rank of A equals the row rank of A. The rank of a matrix A is [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Una aplicación lineal T ∈ ℒ(V, W) es invertible (existe una única T⁻¹ ∈ ℒ(W, V) tal que T⁻¹T = I y TT⁻¹ = I) si y solo si es inyectiva y sobreyectiva; cuando V y W son de dimensión finita con dim V = dim W, las condiciones de ser invertible, inyectiva y sobreyectiva son equivalentes entre sí, equivalencia que falla en espacios de dimensión infinita.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3D, pp. 82-84 (def. 3.59, props. 3.60, 3.63, ej. 3.64, prop. 3.65)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A linear map is invertible if and only if it is injective and surjective. [dim V = dim W] T is invertible <=> [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Un isomorfismo es una aplicación lineal invertible, y dos espacios vectoriales de dimensión finita sobre F son isomorfos si y solo si tienen la misma dimensión; fijadas bases de V y W de dimensiones n y m, la asignación ℳ es un isomorfismo entre ℒ(V, W) y el espacio de matrices Fᵐ,ⁿ, por lo que dim ℒ(V, W) = (dim V)(dim W).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3D, pp. 86-87 (def. 3.69, props. 3.70, 3.71, 3.72)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Two finite-dimensional vector spaces over F are isomorphic if and only if they have the same dimension. dim L(V,W) = (dim V)(dim W).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En espacios de dimensión finita con bases fijadas, toda aplicación lineal T ∈ ℒ(V, W) actúa mediante multiplicación matricial en coordenadas (ℳ(Tv) = ℳ(T)ℳ(v)) y dim range T coincide con el rango de columnas de ℳ(T) para cualquier elección de bases; además, si T ∈ ℒ(V), sus matrices A y B respecto de dos bases u₁, ..., uₙ y v₁, ..., vₙ se relacionan por la fórmula de cambio de base A = C⁻¹BC con C = ℳ(I, (u₁, ..., uₙ), (v₁, ..., vₙ)), y si T es invertible entonces ℳ(T⁻¹) = (ℳ(T))⁻¹.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3D, pp. 89-90, 93 (props. 3.76, 3.78, 3.84, 3.86)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "M(Tv) = M(T)M(v). dim range T equals the column rank of M(T). A = C^-1 B C. M(T^-1) = (M(T))^-1.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Una matriz cuadrada A es invertible si existe una matriz cuadrada A⁻¹ del mismo tamaño tal que AA⁻¹ = A⁻¹A = I; tal inversa es única, y si A y B son matrices cuadradas invertibles del mismo tamaño, entonces su producto AB es invertible y satisface (AB)⁻¹ = B⁻¹A⁻¹.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3D, p. 91 (def. 3.80)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "if A and C are invertible square matrices of the same size, then AC is invertible and (AC)^-1 = C^-1 A^-1. [uniqueness: 'The [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Bajo compatibilidad de dimensiones y existencia de inversas, la inversa de la traspuesta cumple (Aᵀ)⁻¹ = (A⁻¹)ᵀ, y la identidad de Woodbury establece (A + BD⁻¹C)⁻¹ = A⁻¹ - A⁻¹B(D + CA⁻¹B)⁻¹CA⁻¹, lo que resulta computacionalmente más económico cuando A es grande y fácil de invertir (por ejemplo, diagonal) mientras B tiene muchas filas y pocas columnas (y a la inversa para C).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "apénd. C, secc. C.1, pp. 695-696 (ecs. C.4, C.7)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bishop: (A^T)^-1 = (A^-1)^T (C.4). Woodbury (C.7): useful when A is large and diagonal [...] B has many rows but few columns (and [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "El producto cartesiano V₁ × ... × Vₘ de espacios vectoriales de dimensión finita sobre F tiene dimensión igual a la suma dim V₁ + ... + dim Vₘ; dado un subespacio U de V, el espacio cociente V/U = {v + U : v ∈ V} es un espacio vectorial que en dimensión finita cumple dim(V/U) = dim V - dim U, y toda T ∈ ℒ(V, W) induce una aplicación lineal inyectiva T̃: V/(null T) → W que establece un isomorfismo entre V/(null T) y range T.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3E, pp. 96-97, 99, 101-102 (defs. 3.87, 3.99, 3.104; props. 3.92, 3.103, 3.105, 3.107)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "dim(V1 x ... x Vm) = dim V1 + ... + dim Vm. dim V/U = dim V - dim U. T~ is [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Un funcional lineal sobre V es un elemento de ℒ(V, F) y el espacio dual de V es V′ = ℒ(V, F); si V es de dimensión finita, entonces dim V′ = dim V y la base dual φ₁, ..., φₙ asociada a una base v₁, ..., vₙ de V (con φⱼ(vₖ) = 1 si k = j y 0 si k ≠ j) es una base de V′ tal que v = φ₁(v)v₁ + ... + φₙ(v)vₙ para todo v ∈ V. Además, cada T ∈ ℒ(V, W) induce su aplicación dual T′ ∈ ℒ(W′, V′) definida por T′(φ) = φ ∘ T.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3F, pp. 105-107 (defs. 3.108, 3.110, 3.112, 3.118; props. 3.111, 3.114, 3.116)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "dim V' = dim V. The dual basis of a basis of V is a basis of V'. v = phi1(v)v1 + ... [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Para U ⊆ V, el anulador U⁰ = {φ ∈ V′ : φ(u) = 0 para todo u ∈ U} es un subespacio de V′ que, cuando V es de dimensión finita y U es un subespacio, satisface dim U⁰ = dim V - dim U; si V y W son de dimensión finita y T ∈ ℒ(V, W), entonces null T′ = (range T)⁰, range T′ = (null T)⁰, T es sobreyectiva si y solo si T′ es inyectiva, T es inyectiva si y solo si T′ es sobreyectiva, y respecto de las bases duales la matriz de T′ es la traspuesta de la matriz de T: ℳ(T′) = (ℳ(T))ᵗ.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 3, secc. 3F, pp. 109-113 (def. 3.121; props. 3.124, 3.125, 3.128, 3.129, 3.130, 3.131, 3.132)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "dim U^0 = dim V - dim U. null T' = (range T)^0. range T' = (null T)^0. M(T') = (M(T))^t. T surjective [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En la geometría hermítica estándar sobre ℂⁿ, el tamaño de una matriz A se mide habitualmente mediante la norma de operador (o espectral) ‖A‖ = max_{x ≠ 0} ‖Ax‖ / ‖x‖ o la norma de Frobenius ‖A‖_F = (∑_{j,k} |a_{j,k}|²)¹/²; denotando por A* la traspuesta conjugada (adjunta) de A, se cumple ‖A‖² = ‖A*A‖ = ‖AA*‖ para toda matriz A, y ambas normas son unitariamente invariantes: ‖UAV*‖ = ‖A‖ y ‖UAV*‖_F = ‖A‖_F para matrices ortonormales U y V.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:halko-2011-randomness",
+     "loc": "secc. 3.1, pp. 17-18"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Halko: We usually measure the magnitude of a matrix A with the operator norm [...] The Frobenius norm is given by [...] Both [...]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En la formulación de Bishop, el rango de una matriz se define como el número máximo de filas linealmente independientes o, de manera equivalente, el número máximo de columnas linealmente independientes.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "apénd. C, secc. C.1, p. 696"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The rank of a matrix is the maximum number of linearly independent rows (or equivalently the maximum number of linearly independent columns).",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una aplicación lineal puede pensarse como una receta de transformación de señales o coordenadas que respeta mezclas y escalados, mientras que su matriz es la tabla concreta de números que expresa esa receta una vez elegidos dos sistemas de unidades (las bases del dominio y del codominio). Cambiar de base es reexpresar la misma transformación en otro sistema de coordenadas sin alterar lo que hace la aplicación en sí.",
+  "donde_falla": "La metáfora de las unidades sugiere solo reescalados simples y oculta aspectos estructurales esenciales del álgebra lineal, como que una aplicación puede colapsar todo un subespacio no nulo al vector cero (su núcleo), que la equivalencia entre inyectividad y sobreyectividad requiere dimensión finita e igual en dominio y codominio, o que la dualidad actúa sobre funcionales y no sobre los vectores originales."
+ },
+ "para_pensar": [
+  "Si una aplicación lineal T: V → W entre espacios de dimensión finita tiene un núcleo no trivial, ¿qué información sobre los vectores de entrada se pierde al aplicar T, y cómo relaciona el teorema fundamental esa pérdida con el tamaño de su imagen?",
+  "¿Por qué una misma aplicación lineal T ∈ ℒ(V) puede tener matrices muy distintas al cambiar de base, pero el rango de su matriz permanece inalterado?"
+ ],
+ "mirada_critica": "Interpretación: el contraste entre las tres fuentes muestra dos planos complementarios del mismo objeto. Axler privilegia la visión intrínseca y libre de coordenadas, donde las aplicaciones lineales, sus núcleos, sus cocientes y sus duales existen antes de fijar bases y la traspuesta emerge naturalmente como la matriz de la aplicación dual. Bishop y Halko, Martinsson y Tropp operan directamente en el plano matricial y computacional, donde interesan identidades algebraicas eficientes como la fórmula de Woodbury y medidas cuantitativas como las normas espectral y de Frobenius. Conviene no confundir una propiedad intrínseca de la aplicación (como su rango o invertibilidad) con un artefacto de la representación elegida.",
+ "vacios": [
+  "Las definiciones y teoremas centrales sobre aplicaciones lineales, espacios cociente y dualidad dependen únicamente de Axler (2024); solo la propiedad de traspuesta del producto cuenta con doble respaldo directo en Bishop (2006), mientras que el rango y las identidades de matrices inversas se presentan en afirmaciones separadas por diferencias de formulación.",
+  "No se abordan en esta sección la doble dualidad (V″ y el isomorfismo canónico con V en dimensión finita) ni las aplicaciones bilineales y formas cuadráticas.",
+  "El cálculo numérico de inversas, el condicionamiento y las factorizaciones concretas (QR, SVD) quedan para secciones posteriores del capítulo."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:axler-2024-ladr",
+   "loc": "cap. 5 (autovalores y autovectores) y cap. 6 (espacios con producto interno)"
+  },
+  {
+   "ref": "SRC:halko-2011-randomness",
+   "loc": "secc. 3.2 (factorizaciones matriciales estándar: QR pivoteada y SVD)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada con Axler (2024, cap. 3), Bishop (2006, apénd. C.1) y Halko, Martinsson y Tropp (2011, secc. 3.1). 19 afirmaciones atómicas pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Tras autoverificación independiente (17/19 respaldadas, 2 parciales), se separa a10 en a10 (Axler: dimensión del span de columnas y filas) y a20 (Bishop: número máximo de filas o columnas linealmente independientes), y se deja a14 atribuida solo a Axler (definición de invertibilidad de matrices cuadradas)."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Álgebra lineal) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 20 afirmaciones."
+  }
+ ]
+}

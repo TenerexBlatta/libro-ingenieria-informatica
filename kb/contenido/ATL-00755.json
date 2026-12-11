@@ -1,0 +1,370 @@
+{
+ "id": "ATL:00755",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "La primera y la segunda derivada permiten determinar la monotonía, la concavidad, los puntos de inflexión y los extremos locales de una función real de una variable, mientras que el teorema del valor extremo y el teorema del valor medio conectan ese comportamiento local con el global. En funciones convexas en ℝⁿ, los subgradientes y el gradiente aportan cotas lineales globales y garantizan que todo mínimo local es global.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Una función f es creciente en un punto x₀ si existe un intervalo (a, b) que contiene a x₀ tal que f(x) < f(x₀) para a < x < x₀ y f(x) > f(x₀) para x₀ < x < b, y es decreciente en x₀ si se cumplen las desigualdades opuestas; en un intervalo I, f es creciente en I si f(x₁) < f(x₂) para todo x₁ < x₂ en I, y decreciente en I si f(x₁) > f(x₂) para todo x₁ < x₂ en I.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.2, pp. 146, 149"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Let f be a function defined on an interval I. If f(x1) < f(x2) for all x1 < x2 in I, we say that f is increasing on I.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Si f'(x₀) > 0, entonces f es creciente en x₀; si f'(x₀) < 0, entonces f es decreciente en x₀; si f'(x₀) = 0, el criterio no es concluyente, como muestran las funciones y = x³, y = −x³ e y = x² en x₀ = 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.2, p. 148"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If f'(x0) > 0, f is increasing at x0. If f'(x0) < 0, f is decreasing at x0. If f'(x0) = 0, the test is inconclusive.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Un punto x₀ se llama punto de mínimo local de f si existe un intervalo abierto (a, b) alrededor de x₀ tal que f(x) ≥ f(x₀) para todo x en (a, b), y punto de máximo local si f(x) ≤ f(x₀) para todo x en (a, b); los puntos x₀ donde f'(x₀) = 0 se denominan puntos críticos de f.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.2, p. 151"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Points x0 where f'(x0) = 0 are called critical points of f.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Si x₀ es un punto de máximo local o de mínimo local de una función diferenciable f, entonces x₀ es un punto crítico, es decir, f'(x₀) = 0; sin embargo, no todo punto crítico es un máximo o mínimo local.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.2, p. 151"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If x0 is a local maximum or minimum point of a (differentiable) function f, then x0 is a critical point, i.e., f'(x0) = 0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Sea x₀ un punto crítico de f (f'(x₀) = 0): si f'(x) cambia de signo de negativo a positivo en x₀, entonces x₀ es un punto de mínimo local estricto; si f'(x) cambia de positivo a negativo en x₀, entonces x₀ es un punto de máximo local estricto; si f'(x) es negativo para todo x ≠ x₀ cerca de x₀, f es decreciente en x₀; y si f'(x) es positivo para todo x ≠ x₀ cerca de x₀, f es creciente en x₀.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.2, p. 153"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If f'(x) changes sign from negative to positive at x0, then x0 is a (strict) local minimum point for f.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Supóngase que f'(x₀) = 0: según el criterio de la segunda derivada, si f''(x₀) > 0 entonces x₀ es un punto de mínimo local estricto, si f''(x₀) < 0 entonces x₀ es un punto de máximo local estricto, y si f''(x₀) = 0 el criterio no es concluyente, como ilustran y = x³, y = −x³, y = x⁴ e y = −x⁴ en x₀ = 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.3, p. 157"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If f''(x0) > 0, then x0 is a (strict) local minimum point... If f''(x0) = 0, the test is inconclusive.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Comparando f(x) con su aproximación lineal l(x) = f(x₀) + f'(x₀)(x − x₀) en x₀, se dice que f es cóncava hacia arriba en x₀ si existe un intervalo abierto (a, b) alrededor de x₀ tal que f(x) > l(x) para todo x en (a, b) distinto de x₀, y cóncava hacia abajo en x₀ si f(x) < l(x) para todo x en (a, b) distinto de x₀; geométricamente, la gráfica de f queda localmente por encima o por debajo de su recta tangente en x₀.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.3, p. 158"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If there is an open interval (a, b) about x0 such that f(x) > l(x) for all x in (a, b) other than x0, then f is called concave upward at x0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Si f''(x₀) > 0, entonces f es cóncava hacia arriba en x₀; si f''(x₀) < 0, entonces f es cóncava hacia abajo en x₀; si f''(x₀) = 0, entonces f puede ser cóncava hacia arriba en x₀, cóncava hacia abajo en x₀ o ninguna de las dos cosas.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.3, p. 159"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If f''(x0) = 0, then f may be either concave upward at x0, concave downward at x0, or neither.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Un punto x₀ es un punto de inflexión de f si f es dos veces diferenciable cerca de x₀ y f'' cambia de signo en x₀; si x₀ es un punto de inflexión de f entonces f''(x₀) = 0, y si f''(x₀) = 0 y f'''(x₀) ≠ 0 entonces x₀ es un punto de inflexión, mientras que si f''(x₀) = f'''(x₀) = 0 el criterio falla (f(x) = x⁴ no tiene punto de inflexión en 0, pero f(x) = x⁵ sí lo tiene).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.3, pp. 159-160"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "f(x) = x^4 does not have an inflection point at x0 = 0... whereas f(x) = x^5 does have an inflection point at x0 = 0",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Para una función f definida en un intervalo I de números reales, un número real M es el valor máximo (global) de f en I si f(x) ≤ M para todo x en I y f(x₀) = M para al menos un x₀ en I, y un número real m es el valor mínimo de f en I si f(x) ≥ m para todo x en I y f(x₁) = m para al menos un x₁ en I; los puntos x₀ y x₁ donde se alcanzan se denominan puntos de máximo o mínimo (globales) de f en I.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.5, pp. 177-178"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If M is a real number such that f(x) <= M for all x in I and f(x0) = M for at least one x0 in I, then we call M the maximum value",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según el teorema del valor extremo, dos condiciones conjuntas son suficientes para garantizar que una función f tenga tanto valor máximo como valor mínimo en un intervalo I: que f sea continua en I y que I sea un intervalo cerrado; estas condiciones no son necesarias, y si I no es cerrado los extremos pueden no existir.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.5, p. 180"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "two conditions together are sufficient to ensure that f has both a maximum and a minimum value on I: f is continuous on I; I is a closed interval.",
+    "problema": "Nota menor: Marsden omite la prueba de este teorema (p. 180); el estatus Demostrado vale por ser teorema, no por la prueba citada."
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Para hallar los máximos y mínimos de una función f continua en un intervalo cerrado [a, b] y diferenciable en (a, b), se forma una lista con todos los puntos críticos de f en (a, b) y los extremos a y b, y se evalúa f en cada uno de ellos: el mayor valor es el máximo de f en [a, b] y el menor es el mínimo, alcanzados en los puntos correspondientes de la lista.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.5, pp. 180-181"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Make a list consisting of the critical points of f on (a, b) and the endpoints a and b... The largest of the f(xi) is the maximum value of f on [a, b].",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "El teorema de Rolle establece que si f es continua en [a, b], diferenciable en (a, b) y cumple f(a) = f(b) = 0, entonces existe un punto x₀ en (a, b) tal que f'(x₀) = 0; Marsden y Weinstein lo demuestran combinando el teorema del valor extremo con la prueba del punto crítico.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.6, p. 193"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Let f be continuous on [a, b] and differentiable on (a, b), and assume that f(a) = f(b) = 0. Then there is a point x0 in (a, b) at which f'(x0) = 0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "El teorema del valor medio garantiza que si f es continua en [a, b] y diferenciable en (a, b), existe al menos un punto x₀ en (a, b) tal que f'(x₀) = [f(b) − f(a)] / (b − a); geométricamente, la recta secante entre dos puntos de una gráfica suave es paralela a la tangente en algún punto intermedio, y físicamente, la velocidad media en un intervalo coincide con la velocidad instantánea en algún instante de ese intervalo.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.6, pp. 191-192, 194"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the average velocity of a moving object during an interval of time is equal to the instantaneous velocity at some moment in the interval",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Para una función f continua en [a, b] y diferenciable en (a, b), el teorema del valor medio implica que si A ≤ f'(x) ≤ B para todo x en (a, b), entonces A ≤ [f(x₂) − f(x₁)] / (x₂ − x₁) ≤ B para cualesquiera dos puntos distintos x₁ y x₂ en [a, b]; en particular, si f'(x) = 0 en (a, b) entonces f es constante en [a, b], y si F'(x) = G'(x) en (a, b) entonces F(x) − G(x) es constante.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 3, secc. 3.6, p. 192"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If f'(x) = 0 on (a, b), then f is constant on [a, b]... observe that F(x) - G(x) has zero derivative, so it is a constant.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según Bubeck, un conjunto X ⊂ ℝⁿ es convexo si contiene todos sus segmentos, es decir, (1 − γ)x + γy ∈ X para todo (x, y, γ) ∈ X × X × [0, 1]; una función f : X → ℝ es convexa si queda siempre por debajo de sus cuerdas, es decir, f((1 − γ)x + γy) ≤ (1 − γ)f(x) + γf(y) para todo (x, y, γ) ∈ X × X × [0, 1], lo cual equivale a que su epígrafe epi(f) = {(x, t) ∈ X × ℝ : t ≥ f(x)} sea un conjunto convexo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "secc. 1, p. 232; secc. 1.2, p. 235"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A function f : X -> R is said to be convex if it always lies below its chords... a function is convex if and only if its epigraph is a convex set.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Para X ⊂ ℝⁿ y f : X → ℝ, un vector g ∈ ℝⁿ es un subgradiente de f en x ∈ X (g ∈ ∂f(x)) si f(x) − f(y) ≤ gᵀ(x − y) para todo y ∈ X, lo que significa que f queda por encima de la función lineal y ↦ f(x) + gᵀ(y − x); si X es convexo y ∂f(x) ≠ ∅ para todo x ∈ X entonces f es convexa, y recíprocamente si f es convexa entonces ∂f(x) ≠ ∅ para todo x en el interior de X, y si además f es diferenciable en x entonces ∇f(x) ∈ ∂f(x).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "secc. 1.2, pp. 235-236 (definición 1.2 y proposición 1.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If for all x in X, ∂f(x) != empty then f is convex. Conversely if f is convex then for any x in int(X), ∂f(x) != empty.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En una función convexa f, si x es un mínimo local de f entonces x es un mínimo global de f, y esto ocurre si y solo si 0 ∈ ∂f(x); además, si X es un conjunto convexo cerrado en el que f es convexa y diferenciable, entonces x* ∈ argmin_{x ∈ X} f(x) si y solo si ∇f(x*)ᵀ(x* − y) ≤ 0 para todo y ∈ X.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "secc. 1.3, pp. 237-238 (proposiciones 1.2 y 1.3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If x is a local minimum of f then x is a global minimum of f. Furthermore this happens if and only if 0 in ∂f(x).",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Buscar el punto más bajo de una función diferenciable se parece a caminar por un paisaje con niebla mirando solo la inclinación bajo los pies: una pendiente cero indica que el terreno se aplana, pero sin ver el resto del paisaje podría tratarse de un valle local, una cima o un rellano en una cuesta. Si el paisaje tiene forma de cuenco (una función convexa), cualquier fondo local garantiza haber llegado al punto más bajo de todo el terreno.",
+  "donde_falla": "El paisaje físico es continuo y de dos dimensiones, mientras que los criterios de cálculo diferencial se aplican a funciones reales con hipótesis precisas de continuidad y diferenciabilidad, y la convexidad de Bubeck vive en ℝⁿ y admite funciones no diferenciables mediante subgradientes."
+ },
+ "para_pensar": [
+  "Si una función diferenciable cumple f'(x₀) = 0 y f''(x₀) = 0, ¿por qué no basta con saber que ambas derivadas se anulan para decidir si x₀ es un máximo, un mínimo o un punto de inflexión?",
+  "¿En qué sentido cambia la utilidad de una condición local como ∇f(x) = 0 cuando sabemos que la función es convexa frente a cuando no lo es?"
+ ],
+ "mirada_critica": "Interpretación: Marsden y Weinstein desarrollan la teoría clásica de una variable, donde la primera y la segunda derivada solo dan información local y hace falta apoyarse en el teorema del valor extremo o en el teorema del valor medio para pasar a conclusiones globales en un intervalo. Bubeck muestra por qué la convexidad transforma ese panorama en ℝⁿ: al hacer que el gradiente sea un subgradiente, la información local de primer orden produce una cota inferior lineal global y convierte todo mínimo local en mínimo global.",
+ "vacios": [
+  "Las definiciones y teoremas de cálculo diferencial de una variable (monotonía, concavidad, puntos de inflexión, extremos globales, teorema de Rolle y teorema del valor medio) se apoyan en una sola fuente (Marsden y Weinstein 1985).",
+  "El pasaje consultado de Bubeck (secc. 1.2-1.3) desarrolla la caracterización de primer orden de la convexidad mediante subgradientes y gradiente, pero no la caracterización de segundo orden mediante la matriz hessiana.",
+  "No se tratan aquí extremos alcanzados en puntos donde la función no es diferenciable ni extensiones como el teorema del valor medio de Cauchy o la regla de L'Hôpital."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:marsden-1985-calculo",
+   "loc": "cap. 3, secc. 3.4 (trazado de gráficas) y secc. 3.5, pp. 182-189 (problemas aplicados de máximos y mínimos)"
+  },
+  {
+   "ref": "SRC:bubeck-2015-convex",
+   "loc": "secc. 1.4-1.5, pp. 238-241 (modelo de caja negra y optimización estructurada)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada con Marsden y Weinstein 1985 (Calculus I, cap. 3, secc. 3.2-3.6) y Bubeck 2015 (Convex Optimization, secc. 1 y 1.2-1.3). 18 afirmaciones atómicas pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Cálculo diferencial e integral) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 18 afirmaciones."
+  }
+ ]
+}

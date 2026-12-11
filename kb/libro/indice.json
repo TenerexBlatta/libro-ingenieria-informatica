@@ -24,7 +24,9 @@
      "clave": "algebra-lineal",
      "numero": 2,
      "titulo": "Álgebra lineal",
-     "cubre": [],
+     "cubre": [
+      "ATL:00745"
+     ],
      "antes": [
       "fundamentos-matematicos"
      ],
@@ -36,7 +38,9 @@
      "clave": "calculo",
      "numero": 3,
      "titulo": "Cálculo diferencial e integral",
-     "cubre": [],
+     "cubre": [
+      "ATL:00752"
+     ],
      "antes": [
       "fundamentos-matematicos"
      ],
@@ -49,7 +53,9 @@
      "clave": "probabilidad-y-estadistica",
      "numero": 4,
      "titulo": "Probabilidad y estadística computacional",
-     "cubre": [],
+     "cubre": [
+      "ATL:00759"
+     ],
      "antes": [
       "calculo"
      ],
@@ -61,7 +67,9 @@
      "clave": "optimizacion",
      "numero": 5,
      "titulo": "Optimización",
-     "cubre": [],
+     "cubre": [
+      "ATL:00765"
+     ],
      "antes": [
       "algebra-lineal",
       "calculo"

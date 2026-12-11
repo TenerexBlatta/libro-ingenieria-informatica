@@ -1,0 +1,411 @@
+{
+ "id": "ATL:00749",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Un producto interno dota a un espacio vectorial real o complejo de nociones de norma y ortogonalidad, de las que se deducen Cauchy-Schwarz, la desigualdad triangular, las bases ortonormales construidas por Gram-Schmidt y el teorema de representación de Riesz. En dimensión finita, la proyección ortogonal sobre un subespacio resuelve el problema de mejor aproximación y fundamenta tanto la pseudoinversa de Moore-Penrose como el ajuste por mínimos cuadrados.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Sobre un espacio vectorial V sobre F (donde F denota ℝ o ℂ), un producto interno es una función que asigna a cada par ordenado (u, v) de elementos de V un escalar ⟨u, v⟩ ∈ F con cinco propiedades: positividad (⟨v, v⟩ ≥ 0, es decir, real y no negativo), definición (⟨v, v⟩ = 0 si y solo si v = 0), aditividad y homogeneidad en la primera entrada (⟨u + v, w⟩ = ⟨u, w⟩ + ⟨v, w⟩ y ⟨λu, v⟩ = λ⟨u, v⟩) y simetría conjugada (⟨u, v⟩ igual al conjugado complejo de ⟨v, u⟩, que en espacios reales se reduce a ⟨u, v⟩ = ⟨v, u⟩). Un espacio con producto interno es un espacio vectorial V dotado de un producto interno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6A, pp. 181, 183-184 (def. 6.2 y 6.4)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An inner product on V is a function that takes each ordered pair (u, v) of elements of V to a number ⟨u, v⟩ …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Todo producto interno en V induce una norma definida por ‖v‖ = √⟨v, v⟩; en Fⁿ con el producto interno euclídeo estándar, la norma es ‖(z₁, ..., zₙ)‖ = √(|z₁|² + ... + |zₙ|²). Además, la norma cumple ‖v‖ = 0 si y solo si v = 0, y ‖λv‖ = |λ|‖v‖ para todo λ ∈ F y todo v ∈ V.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6A, pp. 184, 186 (ej. 6.3(a), def. 6.7, ej. 6.8(a), prop. 6.9)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Norm: For v ∈ V, the norm of v, denoted by ‖v‖, is defined by ‖v‖ = √⟨v, v⟩. (6.9) ‖v‖ = 0 if …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Dos vectores u, v ∈ V se llaman ortogonales si ⟨u, v⟩ = 0, una relación que no depende del orden de los vectores. El vector cero es ortogonal a todo vector de V y es el único vector de V ortogonal a sí mismo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6A, p. 187 (def. 6.10, prop. 6.11)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Two vectors u, v ∈ V are called orthogonal if ⟨u, v⟩ = 0. ... 0 is the only vector in V that is …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "En todo espacio con producto interno V se cumple el teorema de Pitágoras: si u, v ∈ V son ortogonales, entonces ‖u + v‖² = ‖u‖² + ‖v‖². Además, para cualesquiera u, v ∈ V con v ≠ 0, se obtiene la descomposición ortogonal u = c v + w con c = ⟨u, v⟩ / ‖v‖² y w = u − c v, donde ⟨w, v⟩ = 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6A, pp. 187-188 (teor. 6.12, prop. 6.13)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Suppose u, v ∈ V. If u and v are orthogonal, then ‖u + v‖² = ‖u‖² + ‖v‖². (6.13) u = cv + …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "La desigualdad de Cauchy-Schwarz establece que para cualesquiera u, v ∈ V se verifica |⟨u, v⟩| ≤ ‖u‖‖v‖, y la igualdad se cumple si y solo si uno de los dos vectores es un múltiplo escalar del otro.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6A, p. 189 (teor. 6.14)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This inequality is an equality if and only if one of u, v is a scalar multiple of the other.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Para cualesquiera u, v ∈ V se cumplen la desigualdad triangular, ‖u + v‖ ≤ ‖u‖ + ‖v‖ (con igualdad si y solo si uno de los vectores es un múltiplo real no negativo del otro), y la igualdad del paralelogramo, ‖u + v‖² + ‖u − v‖² = 2(‖u‖² + ‖v‖²).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6A, pp. 190-191 (teor. 6.17 y 6.21)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "6.17 triangle inequality ... equality if and only if one of u, v is a nonnegative real multiple of the other. 6.21 parallelogram equality.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Una lista e₁, ..., eₘ de vectores en V se llama ortonormal si cada vector tiene norma 1 y es ortogonal a todos los demás de la lista (⟨eⱼ, eₖ⟩ = 1 si j = k y 0 si j ≠ k). Toda lista ortonormal satisface ‖a₁e₁ + ... + aₘeₘ‖² = |a₁|² + ... + |aₘ|² para cualesquiera escalares a₁, ..., aₘ ∈ F y es linealmente independiente; si V es de dimensión finita, toda lista ortonormal de longitud dim V es una base ortonormal de V.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6B, pp. 197-199 (def. 6.22, prop. 6.24, cor. 6.25, def. 6.27, prop. 6.28)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A list of vectors is called orthonormal if each vector in the list has norm 1 and is orthogonal to all the other vectors …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Para toda lista ortonormal e₁, ..., eₘ en V y todo v ∈ V se cumple la desigualdad de Bessel: |⟨v, e₁⟩|² + ... + |⟨v, eₘ⟩|² ≤ ‖v‖². Si e₁, ..., eₙ es una base ortonormal de V, entonces para cualesquiera u, v ∈ V se verifica v = ⟨v, e₁⟩e₁ + ... + ⟨v, eₙ⟩eₙ, la identidad de Parseval ‖v‖² = |⟨v, e₁⟩|² + ... + |⟨v, eₙ⟩|², y ⟨u, v⟩ igual a la suma de los productos de ⟨u, eₖ⟩ por el conjugado complejo de ⟨v, eₖ⟩ para k = 1, ..., n.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6B, pp. 198, 200 (teor. 6.26 y 6.30)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "6.26 Bessel's inequality ... 6.30: v = ⟨v, e1⟩e1 + ⋯ + ⟨v, en⟩en, ‖v‖² = |⟨v, e1⟩|² + ⋯ + |⟨v, en⟩|².",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "El procedimiento de Gram-Schmidt convierte cualquier lista linealmente independiente v₁, ..., vₘ en V en una lista ortonormal e₁, ..., eₘ tal que span(v₁, ..., vₖ) = span(e₁, ..., eₖ) para cada k = 1, ..., m, definiendo inductivamente f₁ = v₁, fₖ = vₖ − ∑ⱼ₌₁^{k-1} (⟨vₖ, fⱼ⟩ / ‖fⱼ‖²)fⱼ y eₖ = fₖ / ‖fₖ‖. Como corolario, todo espacio con producto interno de dimensión finita tiene una base ortonormal y toda lista ortonormal en él puede extenderse a una base ortonormal.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6B, pp. 201-203 (teor. 6.32, cor. 6.35 y 6.36)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Then e1, …, em is an orthonormal list of vectors in V such that span(v1, …, vk) = span(e1, …, ek) for each k …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según el teorema de representación de Riesz, si V es de dimensión finita y φ: V → F es un funcional lineal sobre V, existe un único vector v ∈ V tal que φ(u) = ⟨u, v⟩ para todo u ∈ V; para cualquier base ortonormal e₁, ..., eₙ de V, ese vector se expresa como la suma de los productos del conjugado complejo de φ(eₖ) por eₖ (resultado independiente de la base ortonormal elegida). La correspondencia v ↦ φᵥ es biyectiva de V sobre su espacio dual V′, lineal si F = ℝ pero no lineal si F = ℂ porque φ_{λv} equivale al conjugado complejo de λ multiplicado por φᵥ.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6B, pp. 204-206 (def. 6.39, teor. 6.42); secc. 6C, p. 216 (teor. 6.58)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Suppose V is finite-dimensional and φ is a linear functional on V. Then there is a unique vector v ∈ V such that φ(u) …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Para cualquier subconjunto U de V, su complemento ortogonal U⊥ = {v ∈ V : ⟨u, v⟩ = 0 para todo u ∈ U} es un subespacio de V. Si U es un subespacio de dimensión finita de V, entonces V = U ⊕ U⊥ y (U⊥)⊥ = U; si además V es de dimensión finita, dim U⊥ = dim V − dim U.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6C, pp. 211-213 (def. 6.46, prop. 6.48, teor. 6.49, cor. 6.51, teor. 6.52)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "6.49: Suppose U is a finite-dimensional subspace of V. Then V = U ⊕ U⟂. 6.52: U = (U⟂)⟂. 6.51: dim U⟂ = dim …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Si U es un subespacio de dimensión finita de V, la proyección ortogonal P_U de V sobre U se define enviando cada v = u + w (con u ∈ U y w ∈ U⊥) al vector P_U v = u. El operador P_U es lineal en V y satisface range P_U = U, null P_U = U⊥, v − P_U v ∈ U⊥, P_U² = P_U y ‖P_U v‖ ≤ ‖v‖ para todo v ∈ V; además, si e₁, ..., eₘ es una base ortonormal de U, entonces P_U v = ⟨v, e₁⟩e₁ + ... + ⟨v, eₘ⟩eₘ.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6C, pp. 214-216 (def. 6.55, teor. 6.57)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "6.57 (a) P_U ∈ L(V); (d) range P_U = U; (e) null P_U = U⟂; (g) P_U² = P_U; (h) ‖P_U v‖ ≤ ‖v‖; …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En la geometría hermítica estándar de ℂⁿ con norma ‖x‖² = ∑ⱼ |xⱼ|² (donde A* denota la traspuesta conjugada de una matriz A), Halko, Martinsson y Tropp caracterizan un proyector ortogonal como una matriz hermítica P tal que P² = P, lo cual implica 0 ≼ P ≼ I. Un proyector ortogonal queda determinado completamente por su imagen: el proyector ortogonal sobre range(P)⊥ es I − P, y cuando M tiene rango de columnas completo, el proyector ortogonal P_M sobre range(M) se expresa explícitamente como P_M = M(M*M)⁻¹M*.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:halko-2011-randomness",
+     "loc": "secc. 3.1, p. 17; secc. 8.2, p. 48 (ec. 8.3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "An orthogonal projector is an Hermitian matrix P that satisfies the polynomial P² = P. This identity implies 0 ≼ P ≼ I. ... …",
+    "problema": "Ajuste de estatus: el pasaje es una definición de proyector ortogonal y una fórmula (8.3) enunciada sin demostración, no un resultado demostrado; el texto (Halko et al.) respalda el contenido.",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según Halko, Martinsson y Tropp, los proyectores ortogonales en ℂⁿ cumplen dos propiedades clave bajo transformaciones unitarias e inclusión de subespacios: si U es unitaria, entonces U*P_M U = P_{U*M}; y si range(N) ⊂ range(M), entonces para toda matriz A se verifica ‖P_N A‖ ≤ ‖P_M A‖ y ‖(I − P_M)A‖ ≤ ‖(I − P_N)A‖ en norma espectral.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:halko-2011-randomness",
+     "loc": "secc. 8.2, pp. 48-49 (prop. 8.4 y 8.5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Proposition 8.4. Suppose U is unitary. Then U*P_M U = P_{U*M}. Proposition 8.5. Suppose range(N) ⊂ range(M). Then ‖P_N A‖ ≤ ‖P_M A‖ and …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Si U es un subespacio de dimensión finita de V y v ∈ V, la proyección ortogonal P_U v es el único punto de U que minimiza la distancia a v: ‖v − P_U v‖ ≤ ‖v − u‖ para todo u ∈ U, con igualdad si y solo si u = P_U v.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6C, pp. 217-218 (teor. 6.61)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Furthermore, the inequality above is an equality if and only if u = P_U v. (6.61 minimizing distance to a subspace)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Si V es de dimensión finita y T ∈ L(V, W), la restricción de T a (null T)⊥ es una aplicación biyectiva de (null T)⊥ sobre range T. La pseudoinversa (también llamada inversa de Moore-Penrose) T† ∈ L(W, V) se define como T†w = (T|_{(null T)⊥})⁻¹ P_{range T} w; coincide con T⁻¹ cuando T es invertible y satisface TT† = P_{range T} y T†T = P_{(null T)⊥}.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6C, pp. 220-221 (prop. 6.67, def. 6.68, prop. 6.69)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "6.67 T|(null T)⟂ is a one-to-one map of (null T)⟂ onto range T. 6.69 (a) T† = T⁻¹; (b) TT† = P_range T; (c) …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Para todo espacio V de dimensión finita, toda aplicación lineal T ∈ L(V, W) y todo b ∈ W, el vector T†b ofrece la mejor aproximación a la ecuación Tx = b: satisface ‖T(T†b) − b‖ ≤ ‖Tx − b‖ para todo x ∈ V, con igualdad si y solo si x ∈ T†b + null T; además, entre todos los vectores x ∈ T†b + null T que alcanzan ese mínimo, T†b es el único de norma mínima (‖T†b‖ ≤ ‖x‖, con igualdad si y solo si x = T†b).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2024-ladr",
+     "loc": "cap. 6, secc. 6C, p. 222 (teor. 6.70)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "6.70 (a) ‖T(T†b) − b‖ ≤ ‖Tx − b‖, with equality if and only if x ∈ T†b + null T. (b) ‖T†b‖ ≤ …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En los modelos lineales de regresión con funciones base φⱼ(x) y ruido gaussiano aditivo de media cero sobre observaciones independientes {(xₙ, tₙ)}ₙ₌₁^N, Bishop muestra que maximizar la verosimilitud respecto a los pesos w equivale a minimizar el error de suma de cuadrados E_D(w) = (1/2) ∑ₙ (tₙ − wᵀφ(xₙ))². Al igualar el gradiente a cero se obtienen las ecuaciones normales w_ML = (ΦᵀΦ)⁻¹Φᵀt, donde Φ es la matriz de diseño N × M con entradas Φₙⱼ = φⱼ(xₙ), y Φ† ≡ (ΦᵀΦ)⁻¹Φᵀ es la pseudoinversa de Moore-Penrose de Φ (que coincide con Φ⁻¹ cuando Φ es cuadrada e invertible).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 3, secc. 3.1.1, pp. 140-142 (ecs. 3.7-3.17)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The quantity Φ† ≡ (ΦᵀΦ)⁻¹Φᵀ is known as the Moore-Penrose pseudo-inverse of the matrix Φ. ... if Φ is square and invertible ... Φ† …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En la interpretación geométrica de Bishop, cuando el número M de funciones base es menor que el número N de datos, las M columnas ϕⱼ de la matriz de diseño Φ generan un subespacio lineal S de dimensión M en el espacio N-dimensional de los valores objetivo, y el error de suma de cuadrados es igual (salvo el factor 1/2) al cuadrado de la distancia euclídea entre el vector de predicciones y = Φw ∈ S y el vector objetivo t = (t₁, ..., t_N)ᵀ. Por tanto, la solución de mínimos cuadrados y = Φw_ML corresponde a la proyección ortogonal de t sobre el subespacio S.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 3, secc. 3.1.2, p. 143 (fig. 3.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If the number M of basis functions is smaller than the number N of data points, then the M vectors φj(xn) will span a …",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Bishop señala que resolver directamente las ecuaciones normales en la práctica puede generar dificultades numéricas cuando ΦᵀΦ está próxima a ser singular (por ejemplo, cuando dos o más columnas ϕⱼ son colineales o casi colineales, lo que puede dar lugar a parámetros de gran magnitud), y que estos problemas pueden tratarse mediante la descomposición en valores singulares (SVD) o añadiendo un término de regularización que asegure la no singularidad de la matriz.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 3, secc. 3.1.2, p. 143"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In practice, a direct solution of the normal equations can lead to numerical difficulties when ΦᵀΦ is close to singular. ... addressed using the …",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "La proyección ortogonal sobre un subespacio se parece a la sombra que proyecta una vara sobre el suelo cuando el sol está exactamente en la vertical: entre todos los puntos del suelo, el extremo de la sombra es el más cercano al extremo de la vara, y la línea que une ambos puntos cae en ángulo recto sobre el suelo.",
+  "donde_falla": "El suelo físico es un plano de dimensión 2 en ℝ³ y la sombra solo capta la intuición euclídea real; en espacios con producto interno generales, el espacio puede tener dimensión arbitraria, ser complejo (donde la simetría conjugada introduce conjugaciones) o estar formado por funciones continuas cuya distancia se mide con una integral."
+ },
+ "para_pensar": [
+  "Si en un problema de regresión lineal las columnas de la matriz de diseño Φ son casi colineales, ¿por qué sigue estando bien definida la proyección ortogonal sobre el subespacio S pero se vuelve numéricamente delicado calcular w_ML mediante (ΦᵀΦ)⁻¹Φᵀt?",
+  "En un espacio con producto interno complejo, ¿qué consecuencias tiene la simetría conjugada sobre la linealidad de la correspondencia de Riesz v ↦ φᵥ frente al caso real?"
+ ],
+ "mirada_critica": "Interpretación: las tres fuentes abordan la misma geometría ortogonal desde niveles de abstracción complementarios. Axler formula el producto interno, las bases ortonormales, la proyección ortogonal y la pseudoinversa T† para espacios vectoriales abstractos (reales o complejos) sin recurrir inicialmente a matrices ni exigir que T tenga rango completo; Halko, Martinsson y Tropp trabajan directamente con matrices en la geometría hermítica de ℂⁿ y caracterizan los proyectores ortogonales mediante P* = P y P² = P junto con propiedades de norma espectral; Bishop aterriza esa misma estructura en la regresión lineal real, donde la fórmula Φ† = (ΦᵀΦ)⁻¹Φᵀ asume que ΦᵀΦ es invertible y hace visible la brecha entre la fórmula cerrada algebraica y su comportamiento numérico cuando aparecen columnas casi colineales.",
+ "vacios": [
+  "No se desarrollan aquí las variantes numéricamente estables del procedimiento de Gram-Schmidt (como Gram-Schmidt modificado o reflexiones de Householder), que se tratarán al abordar la factorización QR.",
+  "La fórmula explícita de la pseudoinversa mediante la descomposición en valores singulares (SVD) se pospone a la sección dedicada a factorizaciones matriciales.",
+  "Las condiciones adicionales necesarias para que el teorema de representación de Riesz y la descomposición V = U ⊕ U⊥ sigan valiendo en espacios de dimensión infinita (completitud y subespacios cerrados, propios de espacios de Hilbert) quedan fuera del alcance de esta sección."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:axler-2024-ladr",
+   "loc": "cap. 6, secc. 6B, p. 204 (teorema de Schur 6.38) y secc. 6C, pp. 218-219 (ej. 6.63 de aproximación de sin x)"
+  },
+  {
+   "ref": "SRC:halko-2011-randomness",
+   "loc": "secc. 8.1-8.2, pp. 46-49 (matrices semidefinidas positivas y propiedades de proyectores ortogonales)"
+  },
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 3, secc. 3.1.4, pp. 144-146 (mínimos cuadrados regularizados)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada con Axler 2024 (cap. 6: 6A, 6B y 6C), Halko, Martinsson y Tropp 2011 (secc. 3.1 y 8.2) y Bishop 2006 (secc. 3.1.1-3.1.2). Afirmaciones a1-a20 pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Álgebra lineal) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 20 afirmaciones."
+  }
+ ]
+}

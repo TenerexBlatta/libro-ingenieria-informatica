@@ -832,5 +832,236 @@
   "idioma": "en",
   "uso": "Artículo fundacional de la arquitectura Transformer, autoatención escalada y multicabeza, codificación posicional y análisis de complejidad frente a RNN y CNN.",
   "admision": "Capa 1 (arxiv.org) y excepción de versiones de autor (PROTOCOLO.md §2): publicado en NeurIPS 2017 (indexado en dblp.org). Se cita por las páginas 1-15 de la copia arXiv:1706.03762v7."
+ },
+ {
+  "id": "SRC:axler-2024-ladr",
+  "etiqueta": "Axler 2024 (LADR 4e)",
+  "nivel": "A",
+  "tipo": "libro de texto universitario",
+  "cita": "Axler, S. (2024). Linear Algebra Done Right (4.a ed.). Cham: Springer Nature Switzerland AG, serie Undergraduate Texts in Mathematics.",
+  "titulo": "Linear Algebra Done Right",
+  "autores": [
+   "Sheldon Axler"
+  ],
+  "editorial": "Springer Nature Switzerland AG",
+  "anio": 2024,
+  "edicion": "4.a edicion (2024), Open Access CC BY-NC 4.0 en SpringerLink",
+  "doi": "10.1007/978-3-031-41026-0",
+  "url": "https://link.springer.com/content/pdf/10.1007/978-3-031-41026-0.pdf",
+  "consultada": "2026-12-10",
+  "idioma": "en",
+  "uso": "Manual principal de esquema y definiciones para el capitulo de Algebra lineal (espacios vectoriales, aplicaciones lineales, matrices, autovalores, producto interno, teorema espectral, QR, Cholesky, SVD, formas bilineales, determinantes y tensores).",
+  "admision": "Capa 1 de PROTOCOLO.md §2: alojado directamente en link.springer.com (dominio admitido), edicion publicada oficial Open Access."
+ },
+ {
+  "id": "SRC:halko-2011-randomness",
+  "etiqueta": "Halko, Martinsson y Tropp 2011",
+  "nivel": "B",
+  "tipo": "survey revisado por pares (version de autor)",
+  "cita": "Halko, N., Martinsson, P.-G., y Tropp, J. A. (2011). Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix Decompositions. SIAM Review, 53(2), 217-288. Copia leida: arXiv:0909.4061v2.",
+  "titulo": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix Decompositions",
+  "autores": [
+   "Nathan Halko",
+   "Per-Gunnar Martinsson",
+   "Joel A. Tropp"
+  ],
+  "editorial": "SIAM (SIAM Review); version de autor en arXiv",
+  "anio": 2011,
+  "edicion": "Version de autor arXiv:0909.4061v2 (14 de diciembre de 2010, 74 pp.); difiere en paginacion de SIAM Review (pp. 217-288)",
+  "doi": "10.1137/090771806",
+  "url": "https://arxiv.org/pdf/0909.4061.pdf",
+  "consultada": "2026-12-10",
+  "idioma": "en",
+  "uso": "Segunda fuente para factorizaciones matriciales (QR pivoteada, SVD truncada, matrices semidefinidas positivas, proyectores ortogonales y costes computacionales).",
+  "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org (dominio admitido). Survey revisado por pares publicado en SIAM Review (nota: SIAM no figura en la lista de 12 dominios, por lo que se documenta su estatus de version de autor en arXiv)."
+ },
+ {
+  "id": "SRC:axler-2020-mira",
+  "etiqueta": "Axler 2020 (MIRA)",
+  "nivel": "A",
+  "tipo": "libro de texto universitario",
+  "cita": "Axler, S. (2020). Measure, Integration & Real Analysis. Cham: Springer Nature Switzerland AG, serie Graduate Texts in Mathematics, vol. 282.",
+  "titulo": "Measure, Integration & Real Analysis",
+  "autores": [
+   "Sheldon Axler"
+  ],
+  "editorial": "Springer Nature Switzerland AG",
+  "anio": 2020,
+  "edicion": "Edicion publicada (2020), Open Access CC BY-NC 4.0 en SpringerLink",
+  "doi": "10.1007/978-3-030-33143-6",
+  "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-33143-6.pdf",
+  "consultada": "2026-12-10",
+  "idioma": "en",
+  "uso": "Fuente de nivel A para integracion de Riemann y Lebesgue (Cap. 1-5), espacios de Hilbert y operadores (Cap. 6, 8, 10) y medidas de probabilidad y teoremas limite (Cap. 12).",
+  "admision": "Capa 1 de PROTOCOLO.md §2: alojado directamente en link.springer.com (dominio admitido), edicion publicada oficial Open Access."
+ },
+ {
+  "id": "SRC:baydin-2018-autodiff",
+  "etiqueta": "Baydin et al. 2018 (Autodiff)",
+  "nivel": "B",
+  "tipo": "survey revisado por pares (version de autor)",
+  "cita": "Baydin, A. G., Pearlmutter, B. A., Radul, A. A., y Siskind, J. M. (2018). Automatic Differentiation in Machine Learning: a Survey. Journal of Machine Learning Research, 18(153), 1-43. Copia leida: arXiv:1502.05767v4.",
+  "titulo": "Automatic Differentiation in Machine Learning: a Survey",
+  "autores": [
+   "Atilim Gunes Baydin",
+   "Barak A. Pearlmutter",
+   "Alexey Andreyevich Radul",
+   "Jeffrey Mark Siskind"
+  ],
+  "editorial": "JMLR; version de autor en arXiv",
+  "anio": 2018,
+  "edicion": "Version de autor arXiv:1502.05767v4 (febrero de 2018, 43 pp.)",
+  "doi": null,
+  "url": "https://arxiv.org/pdf/1502.05767.pdf",
+  "consultada": "2026-12-10",
+  "idioma": "en",
+  "uso": "Segunda fuente para diferenciacion simbolica, numerica y automatica (modos directo e inverso, regla de la cadena y jacobianos).",
+  "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org (dominio admitido). Survey revisado por pares publicado en JMLR (indexado en dblp.org)."
+ },
+ {
+  "id": "SRC:bubeck-2015-convex",
+  "etiqueta": "Bubeck 2015 (Convex Optimization)",
+  "nivel": "B",
+  "tipo": "monografia/survey revisado por pares (version de autor)",
+  "cita": "Bubeck, S. (2015). Convex Optimization: Algorithms and Complexity. Foundations and Trends in Machine Learning, 8(3-4), 231-358. Copia leida: arXiv:1405.4980v2.",
+  "titulo": "Convex Optimization: Algorithms and Complexity",
+  "autores": [
+   "Sebastien Bubeck"
+  ],
+  "editorial": "Now Publishers (Foundations and Trends in Machine Learning); version de autor en arXiv",
+  "anio": 2015,
+  "edicion": "Version de autor arXiv:1405.4980v2 (16 de noviembre de 2015, 130 pp. PDF; conserva paginacion 231-358)",
+  "doi": "10.1561/2200000050",
+  "url": "https://arxiv.org/pdf/1405.4980.pdf",
+  "consultada": "2026-12-10",
+  "idioma": "en",
+  "uso": "Fuente de esquema y definiciones para optimizacion convexa, modelos de oraculo, planos de corte, gradiente, aceleracion de Nesterov, mirror descent, metodos proximales, punto interior y SGD.",
+  "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org. Monografia revisada publicada en Foundations and Trends in Machine Learning (nota: Now Publishers no figura en los 12 dominios, indexado en dblp.org)."
+ },
+ {
+  "id": "SRC:marsden-1985-calculo-2",
+  "etiqueta": "Marsden y Weinstein 1985 (Calculus II)",
+  "nivel": "A",
+  "tipo": "libro de texto universitario",
+  "cita": "Marsden, J. E., y Weinstein, A. (1985). Calculus II (2.a ed.). Springer-Verlag, New York, serie Undergraduate Texts in Mathematics.",
+  "titulo": "Calculus II",
+  "autores": [
+   "Jerrold E. Marsden",
+   "Alan J. Weinstein"
+  ],
+  "editorial": "Springer-Verlag",
+  "anio": 1985,
+  "edicion": "2.a edicion (version publicada, copia en CaltechAUTHORS)",
+  "isbn": "0387909753",
+  "url": "https://authors.library.caltech.edu/records/hb74n-f9x09",
+  "consultada": "2026-12-10",
+  "idioma": "en",
+  "uso": "Manual de esquema para tecnicas de integracion, ecuaciones diferenciales, aplicaciones de la integral, sucesiones, series y polinomios de Taylor (Caps. 7-12).",
+  "admision": "Excepcion documentada en PROTOCOLO.md §2 (autorizada el 2026-12-09): libro publicado por Springer-Verlag alojado en el repositorio institucional CaltechAUTHORS con permiso del editor, mismo caso que Calculus I."
+ },
+ {
+  "id": "SRC:herzog-2019-stats",
+  "etiqueta": "Herzog, Francis y Clarke 2019",
+  "nivel": "A",
+  "tipo": "libro de texto universitario",
+  "cita": "Herzog, M. H., Francis, G., y Clarke, A. (2019). Understanding Statistics and Experimental Design: How to Not Lie with Statistics. Cham: Springer Nature Switzerland AG.",
+  "titulo": "Understanding Statistics and Experimental Design: How to Not Lie with Statistics",
+  "autores": [
+   "Michael H. Herzog",
+   "Gregory Francis",
+   "Aaron Clarke"
+  ],
+  "editorial": "Springer Nature Switzerland AG",
+  "anio": 2019,
+  "edicion": "Edicion publicada (2019), Open Access CC BY-NC 4.0 en SpringerLink",
+  "doi": "10.1007/978-3-030-03499-3",
+  "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-03499-3.pdf",
+  "consultada": "2026-12-10",
+  "idioma": "en",
+  "uso": "Manual universitario de nivel A para probabilidad basica, inferencia frecuentista, pruebas de hipotesis, p-valores, errores tipo I y II, potencia, pruebas multiples, correlacion, regresion y replicabilidad.",
+  "admision": "Capa 1 de PROTOCOLO.md §2: alojado directamente en link.springer.com (dominio admitido), edicion publicada oficial Open Access."
+ },
+ {
+  "id": "SRC:mana-2017-prob",
+  "etiqueta": "Mana 2017 (preprint, sin revision)",
+  "nivel": "D",
+  "tipo": "notas de curso (preprint sin revision)",
+  "cita": "Mana, C. (2017). Three Lectures on Probability and Statistics. arXiv:1610.05590v3 [physics.data-an].",
+  "titulo": "Three Lectures on Probability and Statistics",
+  "autores": [
+   "Carlos Mana"
+  ],
+  "editorial": "arXiv (CIEMAT, Madrid)",
+  "anio": 2017,
+  "edicion": "v3, 10 de enero de 2017 (171 pp. PDF; paginacion impresa 1-165)",
+  "doi": null,
+  "url": "https://arxiv.org/pdf/1610.05590.pdf",
+  "consultada": "2026-12-10",
+  "idioma": "en",
+  "uso": "Complemento de nivel D (siempre rotulado como preprint) para inferencia bayesiana (Lecture 2) y metodos Monte Carlo (Lecture 3).",
+  "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org. Nivel D: notas de curso sin revision por pares ni publicacion editorial confirmada; solo complementa."
+ },
+ {
+  "id": "SRC:betancourt-2018-hmc",
+  "etiqueta": "Betancourt 2018 (HMC, preprint)",
+  "nivel": "D",
+  "tipo": "articulo tutorial (preprint sin revision)",
+  "cita": "Betancourt, M. (2018). A Conceptual Introduction to Hamiltonian Monte Carlo. arXiv:1701.02434v2 [stat.ME].",
+  "titulo": "A Conceptual Introduction to Hamiltonian Monte Carlo",
+  "autores": [
+   "Michael Betancourt"
+  ],
+  "editorial": "arXiv",
+  "anio": 2018,
+  "edicion": "v2, 16 de julio de 2018 (60 pp.)",
+  "doi": null,
+  "url": "https://arxiv.org/pdf/1701.02434.pdf",
+  "consultada": "2026-12-10",
+  "idioma": "en",
+  "uso": "Complemento de nivel D (siempre rotulado como preprint) para geometria de distribuciones en alta dimension y Monte Carlo Hamiltoniano.",
+  "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org. Nivel D: preprint sin publicacion en revista revisada confirmada; solo complementa."
+ },
+ {
+  "id": "SRC:bottou-2018-optimization",
+  "etiqueta": "Bottou, Curtis y Nocedal 2018",
+  "nivel": "B",
+  "tipo": "survey revisado por pares (version de autor)",
+  "cita": "Bottou, L., Curtis, F. E., y Nocedal, J. (2018). Optimization Methods for Large-Scale Machine Learning. SIAM Review, 60(2), 223-311. Copia leida: arXiv:1606.04838v3.",
+  "titulo": "Optimization Methods for Large-Scale Machine Learning",
+  "autores": [
+   "Leon Bottou",
+   "Frank E. Curtis",
+   "Jorge Nocedal"
+  ],
+  "editorial": "SIAM (SIAM Review); version de autor en arXiv",
+  "anio": 2018,
+  "edicion": "Version de autor arXiv:1606.04838v3 (8 de febrero de 2018, 95 pp.; difiere en paginacion de SIAM Review pp. 223-311)",
+  "doi": "10.1137/16M1080173",
+  "url": "https://arxiv.org/pdf/1606.04838.pdf",
+  "consultada": "2026-12-10",
+  "idioma": "en",
+  "uso": "Segunda fuente de nivel B para optimizacion a gran escala, SGD, reduccion de varianza (SVRG, SAGA), metodos de segundo orden (Newton, quasi-Newton) y metodos proximales/regularizacion.",
+  "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org. Survey revisado por pares publicado en SIAM Review (nota: SIAM no figura en los 12 dominios)."
+ },
+ {
+  "id": "SRC:garrigos-2024-handbook",
+  "etiqueta": "Garrigos y Gower 2024 (preprint)",
+  "nivel": "D",
+  "tipo": "manual tecnico (preprint sin revision)",
+  "cita": "Garrigos, G., y Gower, R. M. (2024). Handbook of Convergence Theorems for (Stochastic) Gradient Methods. arXiv:2301.11235v3 [math.OC].",
+  "titulo": "Handbook of Convergence Theorems for (Stochastic) Gradient Methods",
+  "autores": [
+   "Guillaume Garrigos",
+   "Robert M. Gower"
+  ],
+  "editorial": "arXiv",
+  "anio": 2024,
+  "edicion": "v3, 9 de marzo de 2024 (84 pp.)",
+  "doi": null,
+  "url": "https://arxiv.org/pdf/2301.11235.pdf",
+  "consultada": "2026-12-10",
+  "idioma": "en",
+  "uso": "Complemento de nivel D (siempre rotulado como preprint) para tasas de convergencia de descenso por gradiente y SGD.",
+  "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org. Nivel D: preprint sin revision editorial confirmada; solo complementa."
  }
 ]
