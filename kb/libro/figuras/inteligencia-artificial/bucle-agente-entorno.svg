@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 310" role="img">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1F1B18"/>
+    </marker>
+    <marker id="arr-ox" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#8E3B2F"/>
+    </marker>
+    <marker id="arr-br" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#A67C37"/>
+    </marker>
+    <marker id="arr-ol" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#536345"/>
+    </marker>
+    <filter id="sh" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1F1B18" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <style>
+    .bg { fill: #FBF8F2; }
+    .card { fill: #F6F1E7; stroke: #CFC4B0; stroke-width: 1.4; rx: 8; filter: url(#sh); }
+    .card-ox { fill: #F9EFEA; stroke: #8E3B2F; stroke-width: 1.6; rx: 8; filter: url(#sh); }
+    .card-ol { fill: #EFF3EC; stroke: #536345; stroke-width: 1.6; rx: 8; filter: url(#sh); }
+    .card-br { fill: #FAF4E6; stroke: #A67C37; stroke-width: 1.6; rx: 8; filter: url(#sh); }
+    .node { fill: #FBF8F2; stroke: #1F1B18; stroke-width: 1.8; }
+    .node-obs { fill: #E7DCC7; stroke: #8E3B2F; stroke-width: 2; }
+    .node-lat { fill: #FAF4E6; stroke: #A67C37; stroke-width: 2; }
+    .t-h { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #1F1B18; }
+    .t-s { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 11.5px; fill: #574F46; }
+    .t-lbl { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #8E3B2F; }
+    .t-ol { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #536345; }
+    .t-br { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #8B6523; }
+    .t-math { font-family: 'Literata', Georgia, serif; font-size: 14px; font-style: italic; fill: #1F1B18; }
+    .edge { fill: none; stroke: #1F1B18; stroke-width: 1.7; }
+    .edge-ox { fill: none; stroke: #8E3B2F; stroke-width: 1.9; }
+    .edge-br { fill: none; stroke: #A67C37; stroke-width: 1.9; }
+    .edge-ol { fill: none; stroke: #536345; stroke-width: 1.9; }
+    .dash { stroke-dasharray: 5 4; }
+  </style>
+<rect class="bg" width="780" height="310" rx="6"/>
+  <rect class="card-ox" x="45" y="42" width="265" height="196"/>
+  <text class="t-h" x="177" y="70" text-anchor="middle">Agente racional</text>
+  <rect class="card-br" x="68" y="88" width="218" height="58"/>
+  <text class="t-br" x="177" y="111" text-anchor="middle">Estimador de estado (POMDP)</text>
+  <text class="t-s" x="177" y="131" text-anchor="middle">Estado de creencia b(s) vía Bayes</text>
+  <rect class="card" x="68" y="160" width="218" height="58"/>
+  <text class="t-h" x="177" y="183" text-anchor="middle">Política / Decisión</text>
+  <text class="t-s" x="177" y="203" text-anchor="middle">Elige acción a_t según utilidad / objetivos</text>
+
+  <rect class="card-ol" x="470" y="64" width="265" height="152"/>
+  <text class="t-h" x="602" y="96" text-anchor="middle">Entorno</text>
+  <text class="t-s" x="602" y="120" text-anchor="middle">Estado real s_t (oculto si es parcial)</text>
+  <text class="t-s" x="602" y="142" text-anchor="middle">Dinámica de transición P(s' | s, a)</text>
+  <text class="t-s" x="602" y="164" text-anchor="middle">Emite observación o_t y refuerzo r_t</text>
+  <text class="t-ol" x="602" y="194" text-anchor="middle">Estocástico · Dinámico · Continuo/Discreto</text>
+
+  <path class="edge-ox" d="M 310 190 C 375 190, 405 182, 466 182" marker-end="url(#arr-ox)"/>
+  <text class="t-lbl" x="390" y="174" text-anchor="middle">Acción a_t</text>
+
+  <path class="edge-ol" d="M 470 105 C 405 105, 375 112, 314 112" marker-end="url(#arr-ol)"/>
+  <text class="t-ol" x="390" y="94" text-anchor="middle">Percepción / Observación o_t</text>
+
+  <path class="edge-br dash" d="M 470 140 C 405 140, 375 142, 314 142" marker-end="url(#arr-br)"/>
+  <text class="t-br" x="390" y="133" text-anchor="middle">Refuerzo escalar r_t</text>
+
+  <text class="t-s" x="390" y="278" text-anchor="middle">En observabilidad total (MDP), o_t = s_t; en observabilidad parcial (POMDP), b(s) resume la historia.</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 260" role="img">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1F1B18"/>
+    </marker>
+    <marker id="arr-ox" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#8E3B2F"/>
+    </marker>
+    <marker id="arr-br" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#A67C37"/>
+    </marker>
+    <marker id="arr-ol" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#536345"/>
+    </marker>
+    <filter id="sh" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1F1B18" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <style>
+    .bg { fill: #FBF8F2; }
+    .card { fill: #F6F1E7; stroke: #CFC4B0; stroke-width: 1.4; rx: 8; filter: url(#sh); }
+    .card-ox { fill: #F9EFEA; stroke: #8E3B2F; stroke-width: 1.6; rx: 8; filter: url(#sh); }
+    .card-ol { fill: #EFF3EC; stroke: #536345; stroke-width: 1.6; rx: 8; filter: url(#sh); }
+    .card-br { fill: #FAF4E6; stroke: #A67C37; stroke-width: 1.6; rx: 8; filter: url(#sh); }
+    .node { fill: #FBF8F2; stroke: #1F1B18; stroke-width: 1.8; }
+    .node-obs { fill: #E7DCC7; stroke: #8E3B2F; stroke-width: 2; }
+    .node-lat { fill: #FAF4E6; stroke: #A67C37; stroke-width: 2; }
+    .t-h { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #1F1B18; }
+    .t-s { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 11.5px; fill: #574F46; }
+    .t-lbl { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #8E3B2F; }
+    .t-ol { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #536345; }
+    .t-br { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #8B6523; }
+    .t-math { font-family: 'Literata', Georgia, serif; font-size: 14px; font-style: italic; fill: #1F1B18; }
+    .edge { fill: none; stroke: #1F1B18; stroke-width: 1.7; }
+    .edge-ox { fill: none; stroke: #8E3B2F; stroke-width: 1.9; }
+    .edge-br { fill: none; stroke: #A67C37; stroke-width: 1.9; }
+    .edge-ol { fill: none; stroke: #536345; stroke-width: 1.9; }
+    .dash { stroke-dasharray: 5 4; }
+  </style>
+<rect class="bg" width="780" height="260" rx="6"/>
+  <text class="t-br" x="34" y="84">Estados latentes</text>
+  <text class="t-s" x="34" y="102">(cadena de Markov)</text>
+  <text class="t-lbl" x="34" y="182">Observaciones</text>
+  <text class="t-s" x="34" y="200">(emisiones visibles)</text>
+
+  <circle class="node-lat" cx="220" cy="88" r="24"/><text class="t-math" x="220" y="93" text-anchor="middle">z₁</text>
+  <circle class="node-lat" cx="370" cy="88" r="24"/><text class="t-math" x="370" y="93" text-anchor="middle">z₂</text>
+  <circle class="node-lat" cx="520" cy="88" r="24"/><text class="t-math" x="520" y="93" text-anchor="middle">z₃</text>
+  <circle class="node-lat" cx="670" cy="88" r="24"/><text class="t-math" x="670" y="93" text-anchor="middle">z₄</text>
+
+  <circle class="node-obs" cx="220" cy="186" r="24"/><text class="t-math" x="220" y="191" text-anchor="middle">x₁</text>
+  <circle class="node-obs" cx="370" cy="186" r="24"/><text class="t-math" x="370" y="191" text-anchor="middle">x₂</text>
+  <circle class="node-obs" cx="520" cy="186" r="24"/><text class="t-math" x="520" y="191" text-anchor="middle">x₃</text>
+  <circle class="node-obs" cx="670" cy="186" r="24"/><text class="t-math" x="670" y="191" text-anchor="middle">x₄</text>
+
+  <line class="edge-br" x1="244" y1="88" x2="342" y2="88" marker-end="url(#arr-br)"/>
+  <line class="edge-br" x1="394" y1="88" x2="492" y2="88" marker-end="url(#arr-br)"/>
+  <line class="edge-br" x1="544" y1="88" x2="642" y2="88" marker-end="url(#arr-br)"/>
+  <text class="t-s" x="295" y="76" text-anchor="middle">P(z₂|z₁)</text>
+  <text class="t-s" x="445" y="76" text-anchor="middle">P(z₃|z₂)</text>
+  <text class="t-s" x="595" y="76" text-anchor="middle">P(z₄|z₃)</text>
+
+  <line class="edge-ox" x1="220" y1="112" x2="220" y2="158" marker-end="url(#arr-ox)"/>
+  <line class="edge-ox" x1="370" y1="112" x2="370" y2="158" marker-end="url(#arr-ox)"/>
+  <line class="edge-ox" x1="520" y1="112" x2="520" y2="158" marker-end="url(#arr-ox)"/>
+  <line class="edge-ox" x1="670" y1="112" x2="670" y2="158" marker-end="url(#arr-ox)"/>
+  <text class="t-s" x="252" y="142">P(x₁|z₁)</text>
+  <text class="t-s" x="402" y="142">P(x₂|z₂)</text>
+  <text class="t-s" x="552" y="142">P(x₃|z₃)</text>
+  <text class="t-s" x="702" y="142">P(x₄|z₄)</text>
+
+  <text class="t-s" x="390" y="240" text-anchor="middle">Dado el estado oculto presente z_t, el futuro z_{t+1} es condicionalmente independiente del pasado z_{t-1}.</text>
+</svg>
