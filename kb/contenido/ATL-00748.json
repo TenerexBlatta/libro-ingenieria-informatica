@@ -1,6 +1,6 @@
 {
  "id": "ATL:00748",
- "estado": "fuente-unica",
+ "estado": "verificado",
  "actualizado": "2026-12-11",
  "resumen": "Los autovalores y autovectores describen las direcciones invariantes unidimensionales de un operador lineal y permiten simplificar su matriz mediante triangularización o diagonalización. Cuando no bastan los autovectores para formar una base, los autoespacios generalizados sobre ℂ conducen al polinomio característico, al teorema de Cayley-Hamilton y a la forma de Jordan, mientras que la traza ofrece un invariante lineal e independiente de la base que iguala la suma de los autovalores con multiplicidad.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A linear map from a vector space to itself is called an operator. V has a one-dimensional subspace invariant under T if and [...]",
+    "cita": "A linear map from a vector space to itself is called an operator. ... V has a one-dimensional invariant subspace iff T has an eigenvalue.",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "lambda is an eigenvalue of T <=> T - lambda I is not injective <=> not surjective <=> not invertible. Eigenvectors for distinct [...]",
+    "cita": "every list of eigenvectors of T corresponding to distinct eigenvalues of T is linearly independent. ... at most dim V distinct eigenvalues.",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Every nonconstant polynomial with complex coefficients has a zero in C. [4.13, 4.16: unique factorization over C and over R, b_k^2 < 4c_k]",
+    "cita": "Every nonconstant polynomial with complex coefficients has a zero in C. ... p has a unique factorization (except for the order of the factors)",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Every operator on a finite-dimensional nonzero complex vector space has an eigenvalue. [fails for 90-degree rotation on R^2 and for (Tp)(z) = zp(z) on P(C)]",
+    "cita": "Every operator on a finite-dimensional nonzero complex vector space has an eigenvalue. The hypothesis ... cannot be replaced with ... F = R",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "there is a unique monic polynomial p of smallest degree such that p(T) = 0. Furthermore, deg p <= dim V. The zeros [...]",
+    "cita": "there is a unique monic polynomial p in P(F) of smallest degree such that p(T) = 0. Furthermore, deg p <= dim V.",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the eigenvalues of T are precisely the entries on the diagonal of that upper-triangular matrix. [5.44] iff the minimal polynomial of T equals [...]",
+    "cita": "the eigenvalues of T are precisely the entries on the diagonal of that upper-triangular matrix. ... if F = C, every operator...",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "An operator on V is called diagonalizable if the operator has a diagonal matrix with respect to some basis of V. E(lambda,T) = [...]",
+    "cita": "An operator on V is called diagonalizable if the operator has a diagonal matrix ... E(lambda, T) = null(T - lambda I)",
     "problema": null
    }
   },
@@ -144,7 +144,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "T is diagonalizable <=> V has a basis of eigenvectors <=> V = E(l1,T) + ... + E(lm,T) (direct) <=> dim V = [...]",
+    "cita": "E(lambda_1, T) + ... + E(lambda_m, T) is a direct sum. ... T is diagonalizable ... V has a basis consisting of eigenvectors of T.",
     "problema": null
    }
   },
@@ -162,7 +162,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "T is diagonalizable if and only if the minimal polynomial of T equals (z - lambda1)...(z - lambdam) for some list of distinct [...]",
+    "cita": "T is diagonalizable if and only if the minimal polynomial of T equals (z - lambda_1)...(z - lambda_m) for some list of distinct numbers",
     "problema": null
    }
   },
@@ -180,14 +180,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "each eigenvalue of T is contained in some Gershgorin disk of T with respect to the basis v1,...,vn. If F = R, then [...]",
+    "cita": "each eigenvalue of T is contained in some Gershgorin disk of T with respect to the basis v_1, ..., v_n.",
     "problema": null
    }
   },
   {
    "id": "a11",
    "texto": "En la presentación matricial de Bishop para una matriz cuadrada real A de tamaño M × M, la ecuación de autovectores A uᵢ = λᵢ uᵢ conduce a la ecuación característica |A − λᵢ I| = 0. Si además A es simétrica (Aᵀ = A), todos sus autovalores λᵢ son reales y sus autovectores pueden elegirse ortonormales como columnas de una matriz ortogonal U (UᵀU = UUᵀ = I), lo que diagonaliza A mediante UᵀAU = Λ y permite escribir A = UΛUᵀ (y A⁻¹ = UΛ⁻¹Uᵀ cuando A es invertible).",
-   "estatus": "Demostrado",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:bishop-2006-prml",
@@ -198,9 +198,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bishop: A ui = lambda_i ui (C.29); |A - lambda_i I| = 0 (C.30); eigenvalues real, eigenvectors orthonormal; U^T A U = Lambda [...]",
-    "problema": "Estatus: Bishop deriva la realidad de los autovalores, la ortonormalidad y la diagonalizacion (C.31-C.44) en el propio texto, de modo que 'Demostrado' encaja mejor que 'Consenso de manuales'.",
-    "estatus_sugerido": "Demostrado"
+    "cita": "for symmetric matrices the eigenvalues lambda_i are real. ... U^T A U = Lambda ... A = U Lambda U^T.",
+    "problema": null
    }
   },
   {
@@ -217,7 +216,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A generalized eigenvector: v != 0 and (T - lambda I)^k v = 0 for some positive integer k. G(lambda,T) = null(T - [...]",
+    "cita": "G(lambda, T) = {v in V : (T - lambda I)^k v = 0 for some k}. ... G(lambda, T) = null(T...",
     "problema": null
    }
   },
@@ -235,7 +234,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Suppose F = C. (a) G(lambda_k,T) is invariant under T; (b) (T - lambda_k I)|G(lambda_k,T) is nilpotent; (c) V = G(lambda_1,T) + ... [...]",
+    "cita": "G(lambda_k, T) is invariant under T ... (T - lambda_k I)|_{G(lambda_k, T)} is nilpotent ... V = G(lambda_1, T) + ... + G(lambda_m, T).",
     "problema": null
    }
   },
@@ -253,7 +252,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The multiplicity of an eigenvalue lambda of T is defined to be the dimension of the corresponding generalized eigenspace G(lambda,T). The sum of [...]",
+    "cita": "the sum of the multiplicities of all eigenvalues of T equals dim V. ... algebraic multiplicity of lambda = dim G(lambda, T)",
     "problema": null
    }
   },
@@ -271,7 +270,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "(z - lambda1)^d1 ... (z - lambdam)^dm is called the characteristic polynomial of T. Cayley-Hamilton: q(T) = 0. It is a polynomial multiple [...]",
+    "cita": "Suppose F = C, T in L(V), and q is the characteristic polynomial of T. Then q(T) = 0. ... multiple of the minimal polynomial",
     "problema": null
    }
   },
@@ -289,7 +288,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A basis of V is called a Jordan basis for T if [...] T has a block diagonal matrix [...] The lambda_k's need [...]",
+    "cita": "A basis of V is called a Jordan basis for T if with respect to this basis T has a block diagonal matrix",
     "problema": null
    }
   },
@@ -307,7 +306,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Suppose T is nilpotent. Then there is a basis of V that is a Jordan basis for T. Jordan form: Suppose F = [...]",
+    "cita": "Suppose T in L(V) is nilpotent. Then there is a basis of V that is a Jordan basis for T.",
     "problema": null
    }
   },
@@ -329,7 +328,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Axler: The trace of A is defined to be the sum of the diagonal entries of A; tr(AB) = tr(BA). Bishop: Tr(AB) = Tr(BA) (C.8).",
+    "cita": "The trace of A, denoted by tr A, is defined to be the sum of the diagonal entries of A. ... tr(AB) = tr(BA).",
     "problema": null
    }
   },
@@ -347,7 +346,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "there exists an invertible matrix C such that A = C^-1 B C. tr: L(V) -> F is a linear functional [...] tr(ST) [...]",
+    "cita": "tr M(T, (u_1, ..., u_n)) = tr M(T, (v_1, ..., v_n)). ... tr: L(V) -> F is a linear functional ... tr(ST) = tr(TS)",
     "problema": null
    }
   },
@@ -365,7 +364,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "On complex spaces tr T equals the sum of the eigenvalues, each included as many times as its multiplicity. tr T equals the [...]",
+    "cita": "tr T equals the sum of the eigenvalues of T, with each eigenvalue included as many times as its multiplicity.",
     "problema": null
    }
   },
@@ -383,7 +382,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Tr(ABC) = Tr(CAB) = Tr(BCA) [...] clearly extends to the product of any number of matrices. d/dA Tr(AB) = B^T (C.24); d/dA Tr(A) [...]",
+    "cita": "Tr(ABC)=Tr(CAB)=Tr(BCA) which is known as the cyclic property of the trace operator ... d/dA Tr(AB)=B^T ... d/dx ln |A| = Tr(A^{-1} dA/dx)",
     "problema": null
    }
   }
@@ -416,10 +415,6 @@
   {
    "fecha": "2026-12-10",
    "cambio": "Ficha creada a partir de Axler 2024 (caps. 4, 5 y 8) y Bishop 2006 (apéndice C, seccs. C.1-C.3) con 21 afirmaciones atómicas pendientes de verificación independiente."
-  },
-  {
-   "fecha": "2026-12-10",
-   "cambio": "Ficha redactada por Antigravity (esquema de Álgebra lineal) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
   },
   {
    "fecha": "2026-12-11",

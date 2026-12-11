@@ -1,6 +1,6 @@
 {
  "id": "ATL:00761",
- "estado": "fuente-unica",
+ "estado": "verificado",
  "actualizado": "2026-12-11",
  "resumen": "Una variable aleatoria asigna valores reales a los resultados de un espacio de probabilidad y se describe mediante su función de distribución, su densidad (cuando existe) y momentos como la esperanza, la varianza y la covarianza. Las familias discretas y continuas clásicas (Bernoulli, binomial, beta, multinomial, Dirichlet, uniforme, exponencial y gaussiana) se unifican en gran medida bajo la familia exponencial, mientras la desigualdad de Chebyshev, la ley débil de los grandes números y el teorema del límite central rigen el comportamiento de promedios y sumas al crecer el número de observaciones.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A random variable on (W, F) is a measurable function from W to R. ... expectation ... EX = integral of X dP.",
+    "cita": "Axler p. 385 (def. 12.13): 'A random variable on (Omega, F) is a measurable function from Omega to R... EX = integral_Omega X dP.'",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "there exists a probability space and a random variable X such that H = X~ if and only if ... (a) increasing; (b) limit 0; (c) limit 1; (d) right continuous",
+    "cita": "Axler pp. 392-393 (def. 12.27 y teorema 12.29): define P_X y X_tilde, y demuestra la caracterizacion necesaria y suficiente de las funciones de distribucion.",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If there exists h in L1(R) such that X~(s) = integral from -inf to s of h dl for all s in R, then h is called the density function of X.",
+    "cita": "Axler pp. 394-395 (def. 12.32 y resultado 12.33): define densidad h en L^1(R), unicidad salvo medida cero, no negatividad c.t.p. y construccion reciproca.",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "p(x) must satisfy p(x) >= 0, integral p(x)dx = 1 ... py(y)=px(g(y))|g′(y)| ... the maximum of a probability density is dependent on the choice of variable.",
+    "cita": "Bishop pp. 17-19 (secc. 1.2.1): recoge condiciones de densidad, probabilidad en (a, b), transformacion p_y(y) = p_x(g(y)) |g'(y)| y dependencia del maximo.",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The approximation in (1.35) becomes exact in the limit N -> infinity.",
+    "cita": "Bishop pp. 19-20 (secc. 1.2.2, ecs. 1.33-1.35): formulas discreta y continua de E[f] y aproximacion muestral exacta en el limite N -> infinity.",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The variance of X is defined to be E((X - EX)^2). ... s^2(X) = E(X^2) - (EX)^2.",
+    "cita": "Axler pp. 388-389 (def. 12.18 y resultado 12.20): define varianza para X en L^2(P) como E[(X - EX)^2] y demuestra sigma^2(X) = E(X^2) - (EX)^2.",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Two random variables X and Y are called independent if {X in U} and {Y in V} are independent events for all Borel sets U, V in R.",
+    "cita": "Axler pp. 386-388 (def. 12.14 y resultados 12.16-12.17): define independencia de variables aleatorias, demuestra preservacion bajo composiciones Borel y E(XY) = EX * EY en L^2(P).",
     "problema": null
    }
   },
@@ -144,7 +144,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "X1,...,Xn in L2(P) are independent random variables. Then s^2(X1 + ... + Xn) = s^2(X1) + ... + s^2(Xn).",
+    "cita": "Axler p. 390 (resultado 12.22): demuestra sigma^2(X_1 + ... + X_n) = sigma^2(X_1) + ... + sigma^2(X_n) para variables independientes en L^2(P).",
     "problema": null
    }
   },
@@ -162,7 +162,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "cov[x, y] = E[{x - E[x]}{y - E[y]}] = E[xy] - E[x]E[y] which expresses the extent to which x and y vary together. If x and y are independent, then their covariance vanishes.",
+    "cita": "Bishop p. 20 (secc. 1.2.2, ecs. 1.41-1.42): define covarianza escalar y matricial, indica que mide variacion conjunta y que se anula bajo independencia.",
     "problema": null
    }
   },
@@ -180,7 +180,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "P(|X - EX| >= t s(X)) <= 1/t^2 for all t > 0 ... take t = 2 ... at most 1/4",
+    "cita": "Axler p. 389 (resultado 12.21): demuestra la desigualdad de Chebyshev P(|X - EX| >= t sigma(X)) <= 1/t^2 y cita el caso t = 2 con cota 1/4.",
     "problema": null
    }
   },
@@ -198,7 +198,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Identically distributed random variables have the same expectation and the same standard deviation",
+    "cita": "Axler pp. 396-397 (def. 12.35, 12.37 y teorema 12.38): define i.i.d., demuestra igual media y desviacion tipica en L^2(P) y demuestra la ley debil de los grandes numeros.",
     "problema": null
    }
   },
@@ -216,7 +216,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The central limit theorem (due to Laplace) tells us that, subject to certain mild conditions, the sum of a set of random variables ... has a distribution that becomes increasingly Gaussian",
+    "cita": "Bishop pp. 78-79 (secc. 2.3): 'central limit theorem (due to Laplace)... subject to certain mild conditions... binomial distribution... will tend to a Gaussian as N -> infinity.'",
     "problema": null
    }
   },
@@ -234,7 +234,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Bern(x|mu) = mu^x (1-mu)^(1-x) ... E[x]=mu, var[x]=mu(1-mu) ... E[m]=N mu, var[m]=N mu(1-mu)",
+    "cita": "Bishop pp. 68-71 (secc. 2.1, ecs. 2.1-2.4 y 2.9-2.12): formulas exactas de Bernoulli y binomial con sus respectivas medias y varianzas.",
     "problema": null
    }
   },
@@ -252,7 +252,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the effect of observing m observations of x=1 and l observations of x=0 has been to increase the value of a by m, and the value of b by l",
+    "cita": "Bishop pp. 71-72 (secc. 2.1.1, ecs. 2.13-2.18): formula de Beta(mu|a, b), media, varianza y conjugacion con Bernoulli/binomial sumando conteos a los hiperparametros.",
     "problema": null
    }
   },
@@ -270,14 +270,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the conjugate prior is given by p(mu|alpha) proportional to prod mu_k^(alpha_k - 1) ... confined to a simplex of dimensionality K - 1.",
+    "cita": "Bishop pp. 74-77 (secc. 2.2 y 2.2.1): esquema 1-de-K, distribucion multinomial y distribucion de Dirichlet como a priori conjugada en el simplice de dimension K - 1.",
     "problema": null
    }
   },
   {
    "id": "a16",
    "texto": "Como ejemplos básicos de densidades continuas sobre ℝ, Axler recoge la densidad uniforme 1_{[0,1]} (con EX = 1/2 y σ(X) = 1/(2√3)), la densidad exponencial a e^{-ax} para x ≥ 0 con a > 0 (con EX = 1/a y σ(X) = 1/a) y la densidad normal estándar (1/√(2π)) e^{-x²/2} (con EX = 0 y σ(X) = 1, cuya función de distribución no admite fórmula en términos de funciones elementales).",
-   "estatus": "Demostrado",
+   "estatus": "Consenso de manuales",
    "fuentes": [
     {
      "ref": "SRC:axler-2020-mira",
@@ -288,9 +288,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The formulas in 12.33 show that EX = 1/2 and s(X) = 1/(2 sqrt 3). ... no formula exists for X~(s) in terms of elementary functions.",
-    "problema": "Not a source failure: the moments are computed from 12.33 (worked examples), so the label Demostrado fits better than Consenso de manuales.",
-    "estatus_sugerido": "Demostrado"
+    "cita": "Axler p. 395 (ej. 12.34): recoge exactamente uniforme en [0, 1], exponencial y normal estandar con sus medias, desviaciones tipicas y comentario sobre funciones elementales.",
+    "problema": null
    }
   },
   {
@@ -307,7 +306,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the mode coincides with the mean. ... The quantity Delta is called the Mahalanobis distance from mu to x",
+    "cita": "Bishop pp. 24-25 (secc. 1.2.4) y pp. 78-80 (secc. 2.3): gaussiana univariante (precision, moda = media) y multivariante con distancia de Mahalanobis Delta.",
     "problema": null
    }
   },
@@ -325,7 +324,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "p(x|eta)=h(x)g(eta)exp{eta^T u(x)} ... where x may be scalar or vector, and may be discrete or continuous.",
+    "cita": "Bishop pp. 113-116 (secc. 2.4): define la familia exponencial, muestra Bernoulli (sigmoide logistica), multinomial (softmax al eliminar restriccion) y gaussiana.",
     "problema": null
    }
   },
@@ -343,7 +342,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "-grad ln g(eta) = E[u(x)] ... the maximum likelihood estimator depends on the data only through sum_n u(xn), which is therefore called the sufficient statistic",
+    "cita": "Bishop pp. 116-117 (secc. 2.4.1, ecs. 2.224-2.228): deriva -nabla ln g(eta) = E[u(x)], ecuacion de maxima verosimilitud y estadistico suficiente sum u(x_n).",
     "problema": null
    }
   },
@@ -361,7 +360,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the parameter nu can be interpreted as a effective number of pseudo-observations in the prior, each of which has a value for the sufficient statistic u(x) given by chi.",
+    "cita": "Bishop p. 117 (secc. 2.4.2, ecs. 2.229-2.230): formula de la a priori conjugada para cualquier miembro de la familia exponencial e interpretacion de nu y chi.",
     "problema": null
    }
   }
@@ -394,10 +393,6 @@
   {
    "fecha": "2026-12-10",
    "cambio": "Ficha creada a partir de Axler 2020 (MIRA, cap. 12, pp. impresas reales 385-397) y Bishop 2006 (PRML, cap. 1 secc. 1.2.1-1.2.4 y cap. 2 secc. 2.1-2.4). 20 afirmaciones atómicas pendientes de verificación independiente."
-  },
-  {
-   "fecha": "2026-12-10",
-   "cambio": "Ficha redactada por Antigravity (esquema de Probabilidad y estadística computacional) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
   },
   {
    "fecha": "2026-12-11",

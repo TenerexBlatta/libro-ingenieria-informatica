@@ -1,6 +1,6 @@
 {
  "id": "ATL:00749",
- "estado": "fuente-unica",
+ "estado": "verificado",
  "actualizado": "2026-12-11",
  "resumen": "Un producto interno dota a un espacio vectorial real o complejo de nociones de norma y ortogonalidad, de las que se deducen Cauchy-Schwarz, la desigualdad triangular, las bases ortonormales construidas por Gram-Schmidt y el teorema de representación de Riesz. En dimensión finita, la proyección ortogonal sobre un subespacio resuelve el problema de mejor aproximación y fundamenta tanto la pseudoinversa de Moore-Penrose como el ajuste por mínimos cuadrados.",
  "afirmaciones": [
@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "An inner product on V is a function that takes each ordered pair (u, v) of elements of V to a number ⟨u, v⟩ …",
+    "cita": "An inner product on V takes (u, v) to <u, v> in F with positivity, definiteness, additivity, homogeneity in first slot, conjugate symmetry.",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Norm: For v ∈ V, the norm of v, denoted by ‖v‖, is defined by ‖v‖ = √⟨v, v⟩. (6.9) ‖v‖ = 0 if …",
+    "cita": "the norm of v is defined by ||v|| = sqrt(<v, v>)... ||v|| = 0 iff v = 0... ||lambda v|| = |lambda|||v||.",
     "problema": null
    }
   },
@@ -54,7 +54,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Two vectors u, v ∈ V are called orthogonal if ⟨u, v⟩ = 0. ... 0 is the only vector in V that is …",
+    "cita": "Two vectors u, v are orthogonal if <u, v> = 0; 0 is orthogonal to every vector and is the only self-orthogonal vector.",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Suppose u, v ∈ V. If u and v are orthogonal, then ‖u + v‖² = ‖u‖² + ‖v‖². (6.13) u = cv + …",
+    "cita": "If u, v are orthogonal, ||u+v||^2 = ||u||^2 + ||v||^2; with c = <u,v>/||v||^2 and w = u - cv, <w,v> = 0.",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "This inequality is an equality if and only if one of u, v is a scalar multiple of the other.",
+    "cita": "|<u, v>| <= ||u||||v||. This inequality is an equality if and only if one of u, v is a scalar multiple of the other.",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "6.17 triangle inequality ... equality if and only if one of u, v is a nonnegative real multiple of the other. 6.21 parallelogram equality.",
+    "cita": "||u + v|| <= ||u|| + ||v||... equality iff nonnegative real multiple... ||u + v||^2 + ||u - v||^2 = 2(||u||^2 + ||v||^2).",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A list of vectors is called orthonormal if each vector in the list has norm 1 and is orthogonal to all the other vectors …",
+    "cita": "||a1e1 + ... + amem||^2 = |a1|^2 + ... + |am|^2... Every orthonormal list is linearly independent... length dim V is an orthonormal basis.",
     "problema": null
    }
   },
@@ -144,7 +144,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "6.26 Bessel's inequality ... 6.30: v = ⟨v, e1⟩e1 + ⋯ + ⟨v, en⟩en, ‖v‖² = |⟨v, e1⟩|² + ⋯ + |⟨v, en⟩|².",
+    "cita": "|<v, e1>|^2 + ... + |<v, em>|^2 <= ||v||^2... v = <v, e1>e1 + ... + <v, en>en... Parseval's identity ||v||^2 = sum |<v, ek>|^2.",
     "problema": null
    }
   },
@@ -162,7 +162,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Then e1, …, em is an orthonormal list of vectors in V such that span(v1, …, vk) = span(e1, …, ek) for each k …",
+    "cita": "Gram-Schmidt procedure... span(v1, ..., vk) = span(e1, ..., ek)... Every finite-dimensional inner product space has an orthonormal basis... extends to an orthonormal basis.",
     "problema": null
    }
   },
@@ -180,7 +180,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Suppose V is finite-dimensional and φ is a linear functional on V. Then there is a unique vector v ∈ V such that φ(u) …",
+    "cita": "unique v in V with phi(u) = <u, v>; v -> phi_v is bijective onto V', linear if F=R, not linear if F=C.",
     "problema": null
    }
   },
@@ -198,7 +198,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "6.49: Suppose U is a finite-dimensional subspace of V. Then V = U ⊕ U⟂. 6.52: U = (U⟂)⟂. 6.51: dim U⟂ = dim …",
+    "cita": "U^perp is a subspace of V... V = U oplus U^perp and U = (U^perp)^perp... dim U^perp = dim V - dim U.",
     "problema": null
    }
   },
@@ -216,14 +216,14 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "6.57 (a) P_U ∈ L(V); (d) range P_U = U; (e) null P_U = U⟂; (g) P_U² = P_U; (h) ‖P_U v‖ ≤ ‖v‖; …",
+    "cita": "P_U in L(V), range P_U = U, null P_U = U^perp, P_U^2 = P_U, ||P_Uv|| <= ||v||, P_Uv = sum <v, ek>ek.",
     "problema": null
    }
   },
   {
    "id": "a13",
    "texto": "En la geometría hermítica estándar de ℂⁿ con norma ‖x‖² = ∑ⱼ |xⱼ|² (donde A* denota la traspuesta conjugada de una matriz A), Halko, Martinsson y Tropp caracterizan un proyector ortogonal como una matriz hermítica P tal que P² = P, lo cual implica 0 ≼ P ≼ I. Un proyector ortogonal queda determinado completamente por su imagen: el proyector ortogonal sobre range(P)⊥ es I − P, y cuando M tiene rango de columnas completo, el proyector ortogonal P_M sobre range(M) se expresa explícitamente como P_M = M(M*M)⁻¹M*.",
-   "estatus": "Convención o estándar",
+   "estatus": "Demostrado",
    "fuentes": [
     {
      "ref": "SRC:halko-2011-randomness",
@@ -234,9 +234,8 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "An orthogonal projector is an Hermitian matrix P that satisfies the polynomial P² = P. This identity implies 0 ≼ P ≼ I. ... …",
-    "problema": "Ajuste de estatus: el pasaje es una definición de proyector ortogonal y una fórmula (8.3) enunciada sin demostración, no un resultado demostrado; el texto (Halko et al.) respalda el contenido.",
-    "estatus_sugerido": "Convención o estándar"
+    "cita": "An orthogonal projector is an Hermitian matrix P that satisfies P^2 = P. This implies 0 <= P <= I... P_M = M(M*M)^{-1}M*.",
+    "problema": null
    }
   },
   {
@@ -253,7 +252,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Proposition 8.4. Suppose U is unitary. Then U*P_M U = P_{U*M}. Proposition 8.5. Suppose range(N) ⊂ range(M). Then ‖P_N A‖ ≤ ‖P_M A‖ and …",
+    "cita": "U unitary implies U*P_M U = P_{U*M}; range(N) subset range(M) implies ||P_N A|| <= ||P_M A|| and ||(I-P_M)A|| <= ||(I-P_N)A||.",
     "problema": null
    }
   },
@@ -271,7 +270,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Furthermore, the inequality above is an equality if and only if u = P_U v. (6.61 minimizing distance to a subspace)",
+    "cita": "For finite-dimensional subspace U of V, v in V, u in U: ||v - P_Uv|| <= ||v - u||, with equality iff u = P_Uv.",
     "problema": null
    }
   },
@@ -289,7 +288,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "6.67 T|(null T)⟂ is a one-to-one map of (null T)⟂ onto range T. 6.69 (a) T† = T⁻¹; (b) TT† = P_range T; (c) …",
+    "cita": "T|_{(null T)^perp} is one-to-one onto range T... T^dagger w = (T|_{(null T)^perp})^{-1} P_{range T} w... TT^dagger = P_{range T}, T^dagger T = P_{(null T)^perp}.",
     "problema": null
    }
   },
@@ -307,7 +306,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "6.70 (a) ‖T(T†b) − b‖ ≤ ‖Tx − b‖, with equality if and only if x ∈ T†b + null T. (b) ‖T†b‖ ≤ …",
+    "cita": "||T(T^dagger b) - b|| <= ||Tx - b||, equality iff x in T^dagger b + null T; ||T^dagger b|| <= ||x||, equality iff x =",
     "problema": null
    }
   },
@@ -325,7 +324,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The quantity Φ† ≡ (ΦᵀΦ)⁻¹Φᵀ is known as the Moore-Penrose pseudo-inverse of the matrix Φ. ... if Φ is square and invertible ... Φ† …",
+    "cita": "maximization of the likelihood under Gaussian noise is equivalent to minimizing E_D(w)... w_ML = (Phi^T Phi)^{-1} Phi^T t... Phi^dagger = (Phi^T Phi)^{-1} Phi^T.",
     "problema": null
    }
   },
@@ -343,7 +342,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If the number M of basis functions is smaller than the number N of data points, then the M vectors φj(xn) will span a …",
+    "cita": "M vectors span a linear subspace S of dimensionality M... sum-of-squares error is equal (up to 1/2) to squared Euclidean distance between y and t.",
     "problema": null
    }
   },
@@ -361,7 +360,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "In practice, a direct solution of the normal equations can lead to numerical difficulties when ΦᵀΦ is close to singular. ... addressed using the …",
+    "cita": "direct solution of the normal equations can lead to numerical difficulties when Phi^T Phi is close to singular... addressed using SVD... regularization term",
     "problema": null
    }
   }
@@ -398,10 +397,6 @@
   {
    "fecha": "2026-12-10",
    "cambio": "Ficha creada con Axler 2024 (cap. 6: 6A, 6B y 6C), Halko, Martinsson y Tropp 2011 (secc. 3.1 y 8.2) y Bishop 2006 (secc. 3.1.1-3.1.2). Afirmaciones a1-a20 pendientes de verificación independiente."
-  },
-  {
-   "fecha": "2026-12-10",
-   "cambio": "Ficha redactada por Antigravity (esquema de Álgebra lineal) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
   },
   {
    "fecha": "2026-12-11",

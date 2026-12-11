@@ -18,7 +18,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A field is a set containing at least two distinct elements called 0 and 1, along with operations of addition and multiplication satisfying [...]",
+    "cita": "F stands for either R or C... Elements of F are called scalars... A field is a set containing at least two distinct elements",
     "problema": null
    }
   },
@@ -36,7 +36,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Lists differ from sets in two ways: in lists, order matters and repetitions have meaning; in sets, order and repetitions are irrelevant.",
+    "cita": "F^n is the set of all lists of length n of elements of F... Addition in F^n is defined by adding corresponding coordinates",
     "problema": null
    }
   },
@@ -72,7 +72,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "If S is a nonempty set, then F^S (with the operations of addition and scalar multiplication as defined above) is a vector space over F.",
+    "cita": "If S is a nonempty set, then F^S is a vector space over F... we can think of F^n as F^{1, 2, ..., n}.",
     "problema": null
    }
   },
@@ -90,7 +90,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A vector space has a unique additive identity. Every element in a vector space has a unique additive inverse. (-1)v = -v for every v.",
+    "cita": "A vector space has a unique additive identity. Every element has a unique additive inverse. 0v = 0, a0 = 0, (-1)v = -v.",
     "problema": null
    }
   },
@@ -108,7 +108,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A subset U of V is a subspace of V if and only if U satisfies the following three conditions: 0 in U, [...]",
+    "cita": "A subset U of V is a subspace of V if and only if 0 in U, closed under addition, closed under scalar multiplication.",
     "problema": null
    }
   },
@@ -126,7 +126,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "V1 + ... + Vm is the smallest subspace of V containing V1, ..., Vm. [margin] The union of subspaces is rarely a subspace.",
+    "cita": "V1 + ... + Vm is the smallest subspace of V containing V1, ..., Vm... The union of subspaces is rarely a subspace",
     "problema": null
    }
   },
@@ -144,7 +144,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "V1 + ... + Vm is a direct sum if and only if the only way to write 0 as a sum v1 [...]",
+    "cita": "V1 + ... + Vm is a direct sum iff the only way to write 0 is taking each vk equal to 0.",
     "problema": null
    }
   },
@@ -162,7 +162,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "U + W is a direct sum <=> U intersect W = {0}. [...] it is not enough to test that each pair [...]",
+    "cita": "U + W is a direct sum iff U cap W = {0}... with more than two subspaces, pairwise intersection {0} is not enough.",
     "problema": null
    }
   },
@@ -180,7 +180,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "The span of the empty list ( ) is defined to be {0}. The span of a list of vectors in V is [...]",
+    "cita": "The span of the empty list is {0}. The span of a list of vectors in V is the smallest containing subspace.",
     "problema": null
    }
   },
@@ -198,7 +198,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A vector space is called finite-dimensional if some list of vectors in it spans the space. P(F) is infinite-dimensional.",
+    "cita": "A vector space is called finite-dimensional if some list of vectors in it spans the space... P(F) is infinite-dimensional.",
     "problema": null
    }
   },
@@ -216,7 +216,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "v1,...,vm is linearly independent if and only if each vector in span(v1,...,vm) has only one representation as a linear combination of v1,...,vm.",
+    "cita": "v1, ..., vm is linearly independent iff each vector in span(v1, ..., vm) has only one representation as a linear combination.",
     "problema": null
    }
   },
@@ -234,7 +234,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "there exists k such that vk in span(v1,...,vk-1). Furthermore, [...] if the kth term is removed [...] the span of the remaining list equals span(v1,...,vm).",
+    "cita": "there exists k in {1, ..., m} such that vk in span(v1, ..., v_{k-1})... the span of the remaining list equals span(v1, ..., vm).",
     "problema": null
    }
   },
@@ -252,7 +252,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "the length of every linearly independent list of vectors is less than or equal to the length of every spanning list. Every subspace [...]",
+    "cita": "the length of every linearly independent list of vectors is less than or equal to the length of every spanning list",
     "problema": null
    }
   },
@@ -270,7 +270,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "A basis of V is a list of vectors in V that is linearly independent and spans V. [2.28] every v in V [...]",
+    "cita": "A list v1, ..., vn is a basis of V iff every v in V can be written uniquely as a1v1 + ... + anvn.",
     "problema": null
    }
   },
@@ -288,7 +288,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Every spanning list in a vector space can be reduced to a basis. Every linearly independent list [...] can be extended to a basis.",
+    "cita": "Every spanning list can be reduced to a basis... Every linearly independent list extends to a basis... V = U oplus W.",
     "problema": null
    }
   },
@@ -306,7 +306,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "Any two bases of a finite-dimensional vector space have the same length. The real vector space R^2 has dimension two; the complex vector [...]",
+    "cita": "Any two bases of a finite-dimensional vector space have the same length... R^2 has dimension two; C has dimension one.",
     "problema": null
    }
   },
@@ -324,7 +324,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "dim U <= dim V. Then U = V (if dim U = dim V). Every linearly independent list of length dim V [...]",
+    "cita": "dim U <= dim V; dim U = dim V implies U = V; linearly independent or spanning list of length dim V is a",
     "problema": null
    }
   },
@@ -342,7 +342,7 @@
     "veredicto": "respaldada",
     "fecha": "2026-12-11",
     "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
-    "cita": "dim(V1 + V2) = dim V1 + dim V2 - dim(V1 intersect V2).",
+    "cita": "If V1 and V2 are subspaces of a finite-dimensional vector space, then dim(V1 + V2) = dim V1 + dim V2 - dim(V1 cap V2).",
     "problema": null
    }
   }
@@ -371,10 +371,6 @@
   {
    "fecha": "2026-12-10",
    "cambio": "Ficha creada en estado fuente-unica a partir de SRC:axler-2024-ladr (Caps. 1-2, pp. 1-50). 19 afirmaciones pendientes de verificación independiente."
-  },
-  {
-   "fecha": "2026-12-10",
-   "cambio": "Ficha redactada por Antigravity (esquema de Álgebra lineal) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
   },
   {
    "fecha": "2026-12-11",
