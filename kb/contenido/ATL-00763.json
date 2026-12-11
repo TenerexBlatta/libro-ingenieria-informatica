@@ -1,0 +1,394 @@
+{
+ "id": "ATL:00763",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "La inferencia bayesiana interpreta la probabilidad como medida de incertidumbre y actualiza distribuciones a priori sobre parámetros mediante el teorema de Bayes al observar datos. Combinada con la teoría de la decisión y las funciones de pérdida, permite separar la inferencia probabilística de la elección de acciones óptimas en clasificación, regresión y contraste de hipótesis.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "En la interpretación clásica o frecuentista, las probabilidades se entienden como frecuencias de eventos aleatorios repetibles; en la visión bayesiana, más general, las probabilidades cuantifican la incertidumbre y permiten revisarla ante nueva evidencia incluso en eventos no repetibles, y resultados axiomáticos como el de Cox (1946) muestran que manipular grados de creencia coherentes conduce de forma única a las reglas de suma y producto de la probabilidad.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.2.3, p. 21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Cox (1946) showed that if numerical values are used to represent degrees of belief, then a simple set of axioms ... leads uniquely to a set of rules",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En la inferencia bayesiana sobre un vector de parámetros w, las suposiciones previas a observar los datos se expresan mediante una distribución a priori p(w), el efecto del conjunto de datos observado D mediante la función de verosimilitud p(D|w), y la incertidumbre tras observar D mediante la distribución a posteriori p(w|D) = p(D|w)p(w) / p(D), donde la constante de normalización es p(D) = ∫ p(D|w)p(w) dw; vista como función de w, la verosimilitud no es una distribución de probabilidad sobre w y su integral respecto de w no tiene por qué ser igual a uno.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.2.3, p. 22 (ecs. 1.43-1.45)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Note that the likelihood is not a probability distribution over w, and its integral with respect to w does not (necessarily) equal one.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Aunque la función de verosimilitud p(D|w) desempeña un papel central tanto en el paradigma frecuentista como en el bayesiano, en el enfoque frecuentista w se considera un parámetro fijo determinado por un estimador cuyas barras de error proceden de la distribución de posibles conjuntos de datos D, mientras que en el enfoque bayesiano existe un único conjunto de datos observado D y la incertidumbre sobre los parámetros se expresa mediante una distribución de probabilidad sobre w.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.2.3, pp. 22-23"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In a frequentist setting, w is considered to be a fixed parameter, whose value is determined by some form of 'estimator'",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Al actualizar probabilidades mediante el teorema de Bayes en pruebas diagnósticas, la probabilidad a posteriori de infección dado un resultado positivo depende a la vez de la sensibilidad, la especificidad y la tasa de incidencia: en el ejemplo de Herzog, Francis y Clarke con sensibilidad 0.9999, especificidad 0.9999 e incidencia 0.0001, un positivo da P(HIV|T+) = 0.5, pero repetir de manera independiente la prueba sobre quienes dieron positivo eleva la probabilidad a posteriori a P(HIV|T2+) = 0.9999.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 1, sec. 1.1.1-1.1.2, pp. 5-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the reality is that P(HIV|T +) = 0.5 ... P(HIV|T 2+) ... = 0.9999",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "El estimador frecuentista de máxima verosimilitud fija w en el valor que maximiza p(D|w) (equivalentemente, minimiza su logaritmo negativo), pero en conjuntos de datos pequeños puede producir sobreajuste severo: si una moneda de aspecto equilibrado cae cara en tres lanzamientos consecutivos, la máxima verosimilitud estima una probabilidad de cara igual a 1, mientras que un enfoque bayesiano con cualquier a priori razonable evita una conclusión tan extrema.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.2.3, p. 23; cap. 2, sec. 2.1.1, p. 71"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a fair-looking coin is tossed three times and lands heads each time. A classical maximum likelihood estimate ... would give 1",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "En el ajuste de curvas polinómicas con ruido gaussiano de precisión β y una distribución a priori gaussiana p(w|α) = N(w|0, α⁻¹I) sobre los coeficientes (donde α es un hiperparámetro), encontrar el valor más probable de w maximizando la distribución a posteriori (estimación máximo a posteriori o MAP) equivale a minimizar la función de error de suma de cuadrados regularizada con parámetro λ = α/β; sin embargo, Bishop señala que, al seguir produciendo una estimación puntual de w, esto no constituye todavía un tratamiento plenamente bayesiano.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.2.5-1.2.6, p. 30 (ecs. 1.65-1.67)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "maximizing the posterior distribution is equivalent to minimizing the regularized sum-of-squares error function ... λ = α/β",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Un tratamiento plenamente bayesiano aplica de forma consistente las reglas de suma y producto marginalizando (integrando) sobre todos los valores de w para obtener la distribución predictiva p(t|x, x_entrenamiento, t_entrenamiento) = ∫ p(t|x, w) p(w|x_entrenamiento, t_entrenamiento) dw; en el ajuste polinómico gaussiano de Bishop con α y β fijos, la distribución predictiva es gaussiana con varianza s²(x) = β⁻¹ + φ(x)ᵀ S φ(x), donde el primer término refleja el ruido en los objetivos y el segundo proviene de la incertidumbre sobre los parámetros w.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.2.6, pp. 30-31 (ecs. 1.68-1.72)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The first term in (1.71) represents the uncertainty ... due to the noise on the target variables ... the second term arises from the uncertainty in the parameters w",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Una distribución a priori se denomina conjugada respecto de una verosimilitud cuando la distribución a posteriori conserva la misma forma funcional que la a priori: para verosimilitudes de Bernoulli y binomiales, la a priori conjugada es la distribución beta Beta(μ|a, b), de modo que observar m casos con x = 1 y l casos con x = 0 actualiza los hiperparámetros a a + m y b + l (permitiendo interpretar a y b como un número efectivo de observaciones previas), y todo miembro de la familia exponencial admite una a priori conjugada con una interpretación análoga de pseudo-observaciones.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 2, sec. 2.1.1, pp. 71-72 (ecs. 2.13-2.18); sec. 2.4.2, p. 117 (ecs. 2.229-2.230)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the effect of observing a data set of m observations of x=1 and l observations of x=0 has been to increase the value of a by m, and the value of b by l",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Bajo el supuesto de datos independientes e idénticamente distribuidos (i.i.d.), la inferencia bayesiana admite aprendizaje secuencial usando la a posteriori tras cada observación como a priori para la siguiente; en el modelo beta-binomial, la probabilidad predictiva p(x = 1|D) = (m + a) / (m + a + l + b) se sitúa entre la media a priori y la estimación de máxima verosimilitud y coincide con esta última cuando m, l → ∞, y en general la varianza a posteriori de un parámetro θ es menor en promedio que la varianza a priori, aunque para un conjunto de datos concreto puede ser mayor.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 2, sec. 2.1.1, pp. 72-74 (ecs. 2.19-2.24)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "this result only holds on average, and that for a particular observed data set it is possible for the posterior variance to be larger than the prior variance",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Las distribuciones a priori no informativas buscan minimizar la influencia de la a priori sobre la a posteriori, pero en parámetros continuos elegir una densidad constante presenta dos problemas: en dominios no acotados su integral diverge (a priori impropia, utilizable solo si la a posteriori resultante es propia) y la constancia no se preserva bajo cambios no lineales de variable; para parámetros de escala σ > 0, la invariancia de escala lleva a la a priori impropia p(σ) ∝ 1/σ (equivalente a p(ln σ) = constante), y Bishop advierte además que las a prioris no informativas generan dificultades al comparar distintos modelos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.2.3, p. 23; cap. 2, sec. 2.4.3, pp. 117-120 (ecs. 2.231-2.240)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "if the domain of λ is unbounded, this prior distribution cannot be correctly normalized ... Such priors are called improper.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "La teoría de la decisión divide el problema en una etapa de inferencia, que estima las probabilidades pertinentes (como p(x, C_k) o p(C_k|x)), y una etapa de decisión, que elige una acción óptima a partir de esas probabilidades; en clasificación de K clases, la regla que minimiza la probabilidad de error de clasificación (o maximiza la probabilidad de acierto) asigna cada entrada x a la clase con mayor probabilidad a posteriori p(C_k|x).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.5 y 1.5.1, pp. 38-40 (ecs. 1.77-1.79)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "each x should be assigned to the class having the largest posterior probability p(Ck|x)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Cuando los distintos tipos de error tienen consecuencias desiguales (como en el diagnóstico médico de cáncer frente a falsos positivos), se introduce una función de pérdida (equivalente a una función de utilidad definida como el negativo de la pérdida) y una matriz de pérdidas L_kj que mide la pérdida de asignar a la clase C_j una entrada cuya clase real es C_k; la regla óptima que minimiza la pérdida esperada E[L] asigna cada entrada x a la clase j que minimiza ∑_k L_kj p(C_k|x).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.5.2, pp. 41-42 (ecs. 1.80-1.81)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the decision rule that minimizes the expected loss is the one that assigns each new x to the class j for which the quantity ∑k Lkj p(Ck|x) is a minimum",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Para reducir la tasa de error sobre los casos efectivamente clasificados, la opción de rechazo evita decidir en regiones de alta incertidumbre rechazando las entradas x cuya mayor probabilidad a posteriori p(C_k|x) sea menor o igual que un umbral θ: con θ = 1 se rechazan todos los ejemplos, con θ < 1/K (para K clases) no se rechaza ninguno, y el criterio puede extenderse a la minimización de la pérdida esperada si se especifica la pérdida asociada a rechazar.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.5.3, p. 42"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "setting θ=1 will ensure that all examples are rejected, whereas if there are K classes then setting θ<1/K will ensure that no examples are rejected",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Bishop identifica tres enfoques en orden decreciente de complejidad para resolver problemas de clasificación: los modelos generativos, que infieren p(x|C_k) y p(C_k) (o la distribución conjunta p(x, C_k)) y aplican el teorema de Bayes antes de decidir; los modelos discriminativos, que infieren directamente las probabilidades a posteriori p(C_k|x) antes de aplicar teoría de la decisión; y las funciones discriminantes, que mapean cada entrada x directamente a una etiqueta de clase sin que intervengan probabilidades.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.5.4, p. 43 (ecs. 1.82-1.83)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "three distinct approaches ... in decreasing order of complexity ... (c) Find a function f(x), called a discriminant function ... In this case, probabilities play no role.",
+    "problema": null,
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En problemas de regresión bajo pérdida cuadrática L(t, y(x)) = {y(x) − t}², la pérdida esperada E[L] = ∫∫ {y(x) − t}² p(x, t) dx dt se descompone en ∫ {y(x) − E[t|x]}² p(x) dx más un segundo término ∫ {E[t|x] − t}² p(x) dx independiente de y(x) que representa el ruido irreducible de los datos objetivo; por tanto, la función de regresión óptima que minimiza la pérdida cuadrática esperada es la media condicional y(x) = E_t[t|x].",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.5.5, pp. 46-47 (ecs. 1.86-1.90)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The second term is the variance of the distribution of t ... irreducible minimum value of the loss function.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Herzog, Francis y Clarke ilustran que un mismo conjunto de datos (n₁ = n₂ = 250, d = 0.183) puede arrojar un resultado estadísticamente significativo según un p-valor (p = 0.04 < 0.05) y a la vez aportar evidencia favorable al modelo nulo según ΔBIC = −2.03 o un factor de Bayes JZS BF = 0.755, porque cada estadístico responde a una pregunta inferencial distinta; a diferencia de las pruebas estándar de hipótesis nula, que nunca aceptan la hipótesis nula, los criterios ΔAIC, ΔBIC y los factores de Bayes ofrecen la opción de apoyar el modelo nulo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 12, sec. 12.3, p. 137 (PDF p. 141)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Standard null hypothesis testing never accepts the null ... the ΔAIC, ΔBIC, and BF approaches have an option to accept the null hypothesis.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En las notas de curso sin revisión de Maña (2017, preprint), el contraste bayesiano entre dos hipótesis exhaustivas H₁ y H₂ actualiza la razón de probabilidades a priori mediante el factor de Bayes B_ij = P(datos|H_i) / P(datos|H_j) (integrando sobre los parámetros con sus a prioris en hipótesis compuestas, donde a prioris impropias hacen que el factor no esté bien definido); asimismo, al plantear la estimación puntual como minimización del riesgo bayesiano a posteriori R(a|x) = ∫ l(a, θ) p(θ|x) dθ, Maña (2017) muestra que la pérdida cuadrática lleva a la media a posteriori, la pérdida lineal absoluta |θ − a| a la mediana y la pérdida 0-1 (en el límite ε → 0) a la moda.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mana-2017-prob",
+     "loc": "Lecture 2, sec. 10 y 10.1-10.2, pp. 101-103 y 106-107 (preprint)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the Bayesian estimate under a quadratic loss function is the mean of p(θ|x) ... c1 = c2 then P(θ≤a) = 1/2 and we shall have the median",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En las notas de curso sin revisión de Maña (2017, preprint), una región creíble de contenido probabilístico 1 − α es una región V_α del espacio paramétrico tal que ∫_{V_α} p(θ|x) dθ = 1 − α, y la región de máxima densidad a posteriori (HPD) elige la región de mínimo volumen con p(θ₁|x) ≥ p(θ₂|x) para θ₁ ∈ C y θ₂ ∉ C (salvo un subconjunto de medida cero); Maña contrapone esta afirmación directa sobre el parámetro tras observar los datos con la del intervalo de confianza frecuentista, cuyo porcentaje refiere a la proporción de intervalos que contendrían el valor verdadero al repetir el experimento muchas veces.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mana-2017-prob",
+     "loc": "Lecture 2, sec. 11 y 12, pp. 107-108 y 110-111 (preprint)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "credible region with probability content 1−α is a region of Vα⊆Θ ... P(θ∈Vα) = ∫ p(θ|x)dθ = 1−α",
+    "problema": null,
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Aunque el marco bayesiano se remonta al siglo XVIII, Bishop señala que su uso práctico estuvo limitado durante mucho tiempo por la dificultad de marginalizar (sumar o integrar) sobre todo el espacio de parámetros, y advierte que una mala elección de la distribución a priori puede producir malos resultados con alta confianza; la expansión práctica de los métodos bayesianos se apoyó en métodos de muestreo como Monte Carlo por cadenas de Markov (MCMC) y en aproximaciones deterministas como Bayes variacional y propagación de expectativas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 1, sec. 1.2.3, pp. 23-24"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "practical application of Bayesian methods was for a long time severely limited by the difficulties ... marginalize (sum or integrate) over the whole of parameter space",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "La inferencia bayesiana seguida de teoría de la decisión funciona como la toma de decisiones de un médico ante una prueba diagnóstica: primero actualiza la probabilidad de enfermedad combinando la prevalencia previa con el resultado del análisis (etapa de inferencia) y después decide si tratar, no tratar o pedir una segunda prueba sopesando la gravedad desigual de cada error posible (etapa de decisión).",
+  "donde_falla": "El diagnóstico binario con dos estados y dos acciones simplifica el problema: en el aprendizaje automático y la estadística paramétrica los parámetros suelen ser continuos y de alta dimensión, donde obtener la distribución a posteriori y la predictiva exige integrar sobre todo el espacio de parámetros (a menudo de forma aproximada mediante MCMC o métodos variacionales) y no solo multiplicar unas pocas probabilidades discretas."
+ },
+ "para_pensar": [
+  "Si en un problema de clasificación binaria las probabilidades a posteriori p(C_k|x) ya están bien calibradas, ¿en qué casos cambiar la matriz de pérdidas L_kj modifica la decisión óptima sin necesidad de volver a entrenar el modelo de inferencia?",
+  "¿Por qué una estimación MAP con a priori gaussiana equivale a una regularización cuadrática y, sin embargo, sigue perdiendo parte de la información que conserva la distribución predictiva plenamente bayesiana?"
+ ],
+ "mirada_critica": "Interpretación: la oposición entre estadística frecuentista y bayesiana suele presentarse como una disputa puramente filosófica, pero las fuentes muestran que ambos enfoques responden a preguntas distintas y se complementan en la práctica. El marco bayesiano ofrece un tratamiento coherente de la incertidumbre paramétrica y una conexión directa con las funciones de pérdida, aunque depende de la especificación de la a priori y de integrales costosas; por su parte, las herramientas frecuentistas de evaluación como la validación cruzada aportan una salvaguarda útil cuando la a priori o el modelo están mal especificados.",
+ "vacios": [
+  "La mayor parte de las definiciones formales sobre conjugación, distribución predictiva y teoría de la decisión en clasificación y regresión se apoyan aquí en Bishop (2006) como fuente principal de nivel A; sería deseable contrastarlas con un segundo manual universitario de nivel A especializado en teoría de la decisión bayesiana (como Berger 1985 o Robert 2007, no disponibles en acceso abierto en este proyecto).",
+  "El desarrollo del factor de Bayes, los estimadores puntuales bajo pérdida lineal y 0-1 y las regiones creíbles HPD se apoya en las notas de curso sin revisión de Maña (2017, nivel D), complementado en el contraste con p-valores por Herzog, Francis y Clarke (2019, nivel A); conviene reforzar esos resultados con una fuente de nivel A o B en una futura revisión.",
+  "No se desarrollan en detalle las técnicas computacionales de inferencia aproximada (MCMC, Bayes variacional, propagación de expectativas), que se tratan en la sección de métodos numéricos y muestreo."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bishop-2006-prml",
+   "loc": "cap. 2, sec. 2.3.6 (inferencia bayesiana para la gaussiana, pp. 97-102) y cap. 3, sec. 3.3-3.4 (regresión lineal bayesiana y comparación de modelos)"
+  },
+  {
+   "ref": "SRC:herzog-2019-stats",
+   "loc": "cap. 1, sec. 1.2 (razones de momios, información parcial y costes, pp. 9-11)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha inicial creada a partir de Bishop (2006, PRML), Herzog, Francis y Clarke (2019) y el complemento de nivel D de Maña (2017, preprint). 19 afirmaciones atómicas pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Probabilidad y estadística computacional) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 19 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

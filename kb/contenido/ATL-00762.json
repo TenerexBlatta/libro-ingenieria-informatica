@@ -1,0 +1,414 @@
+{
+ "id": "ATL:00762",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "La inferencia frecuentista evalúa hipótesis sobre parámetros poblacionales a partir de muestras finitas mediante distribuciones muestrales, estadísticos de prueba, p-valores y control de errores tipo I y II. Al escalar a múltiples contrastes, la tasa de error familiar y la tasa de falsos descubrimientos acotan los falsos positivos, mientras que el diseño experimental riguroso y el análisis de potencia protegen frente a sesgos de publicación, parada opcional y flexibilidad analítica.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Al extraer muestras aleatorias de tamaño n de una población, la media muestral suele diferir de la media poblacional por error de muestreo; según el teorema central del límite, la distribución muestral de las medias se aproxima a una distribución gaussiana centrada en la media poblacional cuya desviación estándar (el error estándar de la media, estimado como s_x̄ = s / √n) disminuye a medida que aumenta el tamaño muestral n.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 3, secc. 3.2 y 3.2.1, pp. 27-28; cap. 4, secc. 4.3.1, p. 54 (ec. 4.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The Central Limit Theorem tells us that the distribution of the sample means is similar to a Gaussian ... The larger the sample size n, the smaller is the standard deviation",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En el contraste de hipótesis nula (NHST), la hipótesis nula H0 representa la posición por defecto de ausencia de diferencia o efecto y la hipótesis alternativa Ha plantea que H0 no se cumple; el tratamiento es asimétrico, pues los datos se emplean para buscar evidencia que permita rechazar H0 y, si no se rechaza H0, no debe concluirse que H0 sea verdadera.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 13, secc. 13.1.1, pp. 559 y 562"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "H0 is treated as the default state of the world, and we focus on using data to reject H0. ... if we fail to reject H0, then our findings are more nebulous",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Para contrastar la igualdad de las medias poblacionales de dos grupos (H0: μ_t = μ_c) bajo el supuesto de varianzas poblacionales iguales, el estadístico t de dos muestras se define como T = (μ̂_t − μ̂_c) / (s · √(1/n_t + 1/n_c)), donde s es el estimador de la desviación estándar combinada de ambas muestras.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 13, secc. 13.1.1, p. 560 (ecs. 13.1-13.2 y nota 6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "T = (mu_t - mu_c) / (s sqrt(1/nt + 1/nc)) ... is an estimator of the pooled standard deviation ... (13.2) assumes that the control and treatment groups have equal variance.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "El p-valor se define como la probabilidad de observar un valor del estadístico de prueba igual o más extremo que el observado bajo el supuesto de que la hipótesis nula H0 es verdadera; no es la probabilidad de que H0 sea verdadera.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 13, secc. 13.1.1, pp. 560-561"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The p-value is defined as the probability of observing a test statistic equal to or more extreme than the observed statistic, under the assumption that H0 is in fact true.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En una prueba t de dos muestras con igual tamaño muestral n, el estadístico puede expresarse como t = d · √(n/2), donde d es el tamaño del efecto estandarizado estimado (d de Cohen); en consecuencia, tanto el valor t como el p-valor mezclan el tamaño del efecto con el tamaño muestral y proporcionan solo información parcial si no se reporta el tamaño del efecto.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 3, secc. 3.3, p. 39 (ec. 3.12); cap. 9, secc. 9.1, p. 106"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the t-value combines an estimate of the effect size d with the sample size, which is why the t-value, and hence the p-value, confounds effect and sample size and ... represents only partial information",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Al contrastar una hipótesis nula H0, un error tipo I (falso positivo) consiste en rechazar H0 cuando es verdadera, y un error tipo II (falso negativo) consiste en no rechazar H0 cuando es falsa; existe un compromiso entre ambos, de modo que hacer más estricto el criterio para reducir la tasa de error tipo I incrementa la tasa de error tipo II.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 13, secc. 13.1.2, pp. 562-563 (tabla 13.1)"
+    },
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 3, secc. 3.2.3, pp. 33-34; cap. 4, secc. 4.2, p. 53"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "By only rejecting H0 when the p-value is below alpha ... Type I error rate will be less than or equal to alpha. There typically is a trade-off",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Rechazar H0 únicamente cuando el p-valor es inferior a un umbral α garantiza que la tasa de error tipo I sea menor o igual que α; aunque en varios campos suele usarse α = 0,05, el umbral depende de la disciplina (en algunas áreas de la física se exige p < 10⁻⁹) y James et al. recomiendan informar el p-valor exacto en lugar de adherirse ciegamente a un corte arbitrario.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 13, secc. 13.1.1-13.1.2, pp. 562-563 (nota 9)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "in some areas of physics, it is typical to reject H0 only if the p-value is below 10^-9! ... advise against blind adherence to this arbitrary choice",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "La potencia estadística es la probabilidad de rechazar correctamente H0 cuando la hipótesis alternativa es verdadera, equivalente a 1 − β (donde β es la tasa de error tipo II); calcular la potencia a priori exige especificar un tamaño del efecto poblacional y permite determinar el tamaño muestral mínimo necesario para alcanzar una probabilidad deseada de detectar el efecto.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 3, secc. 3.2.5, pp. 37-38; cap. 7, secc. 7.2.2, p. 87"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Power is the Hit rate. The Hit rate is 1 - Type II error rate. ... computing power requires a specific population standardized effect size.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Una prueba t de una cola tiene mayor potencia que una prueba de dos colas para la misma tasa de error tipo I porque requiere un criterio menor al concentrarse en una sola dirección, pero la decisión de usar una o dos colas debe basarse en una justificación teórica previa y no puede tomarse tras observar los datos o al obtener un resultado no significativo en una prueba de dos colas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 4, secc. 4.3.3, p. 55"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the one-tailed test has a higher power than a corresponding two-tailed test. ... Decisions about whether to use a one-tailed or a two-tailed test must be made based on theoretical justification",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "La prueba t estándar de dos muestras asume datos independientes e idénticamente distribuidos (i.i.d.), distribuciones poblacionales gaussianas (o tamaños muestrales grandes, a menudo bastando n = 30), variable dependiente en escala de razón (aunque suele comportarse razonablemente en escala de intervalo), igualdad de varianzas poblacionales y tamaño muestral fijado de antemano; ante varianzas desiguales puede aplicarse la prueba de Welch (con menor potencia si las varianzas son iguales) y ante falta de normalidad existen pruebas no paramétricas, que suelen tener menor potencia.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 4, secc. 4.4 y 4.5, pp. 55-58 (tablas 4.1 y 4.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The t-test requires that the population distributions are Gaussians or sample sizes are large (often a value of n = 30 suffices).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Cuando no se dispone de una distribución nula teórica para un estadístico de prueba o existen dudas sobre los supuestos requeridos para ella (como tamaños muestrales pequeños), la distribución nula y el p-valor pueden aproximarse mediante un enfoque de remuestreo por permutaciones, intercambiando aleatoriamente las observaciones entre grupos B veces bajo el supuesto de que las distribuciones de ambos grupos son iguales.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 13, secc. 13.5 y 13.5.1, pp. 577-578"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we randomly permute the nX + nY observations B times ... T*1,...,T*B ... can be viewed as an approximation of the null distribution of T under H0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Al contrastar m hipótesis nulas simultáneamente, la tasa de error familiar (FWER) es la probabilidad de cometer al menos un error tipo I, FWER = Pr(V ≥ 1); si las m pruebas son independientes, todas las hipótesis nulas son verdaderas y cada una se controla al nivel α, entonces FWER(α) = 1 − (1 − α)ᵐ, que crece rápidamente con m (por ejemplo, con α = 0,05 y m = 100 alcanza 0,994).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 13, secc. 13.3.1, pp. 565-566 (ecs. 13.3-13.5 y tabla 13.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "FWER = Pr(V >= 1) ... FWER(alpha) = 1 - (1 - alpha)^m ... alpha = 0.05 leads to a FWER of 1 - (1 - 0.05)^100 = 0.994.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "La corrección de Bonferroni controla la FWER al nivel α fijando el umbral de rechazo individual en α/m, lo que funciona sin asumir independencia entre las pruebas gracias a la desigualdad de la unión, pero suele ser conservadora y reducir la potencia; el procedimiento escalonado de Holm también controla la FWER sin asumir independencia y es uniformemente más potente que Bonferroni, pues siempre rechaza al menos tantas hipótesis nulas.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 13, secc. 13.3.2, pp. 567-569 (ec. 13.6 y alg. 13.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Holm’s method makes no independence assumptions about the m hypothesis tests, and is uniformly more powerful than the Bonferroni method",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Cuando el número de hipótesis m es grande, controlar la FWER resulta demasiado estricto y reduce notablemente la potencia; como alternativa menos restrictiva, la tasa de falsos descubrimientos (FDR) se define como el valor esperado de la proporción de falsos positivos sobre el total de rechazos, FDR = E(V/R) (con V/R = 0 si R = 0), lo que se adapta a estudios exploratorios a gran escala donde se tolera una fracción controlada de falsos positivos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 13, secc. 13.3.3 y 13.4.1, pp. 572-574 (ec. 13.9 y nota 15)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "when m is large, then trying to prevent any false positives (as in FWER control) is simply too stringent ... FDR = E(FDP) = E(V/R).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "El procedimiento de Benjamini-Hochberg ordena los m p-valores (p_(1) ≤ p_(2) ≤ ... ≤ p_(m)), determina el mayor índice L = max{j : p_(j) < q·j/m} y rechaza todas las hipótesis nulas con p_j ≤ p_(L); siempre que los m p-valores sean independientes o solo ligeramente dependientes, garantiza FDR ≤ q mediante un umbral de rechazo que depende de todos los p-valores observados.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:james-2023-islp",
+     "loc": "cap. 13, secc. 13.4.2, pp. 575-576 (alg. 13.2 y ec. 13.10)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "As long as the m p-values are independent or only mildly dependent, then the Benjamini-Hochberg procedure guarantees that FDR <= q.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "El análisis de varianza (ANOVA) de una vía contrasta la igualdad de k medias poblacionales bajo una sola hipótesis nula global (H0: μ1 = μ2 = ... = μk) mediante el estadístico F, que divide la varianza estimada entre medias de grupo por la varianza estimada dentro de los grupos; para k = 2 se cumple F = t² con el mismo p-valor que la prueba t bilateral, y si el ANOVA resulta significativo se requieren pruebas post-hoc para identificar qué pares de medias difieren.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 6, secc. 6.1-6.3, pp. 68-71"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a one-way independent measures ANOVA with two levels ... F = t2. The p-value here will be the same for the ANOVA and the two-tailed t-test.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "La correlación de Pearson r = cov(x, y) / (s_x · s_y) normaliza la covarianza al intervalo [−1, 1] y mide únicamente relaciones lineales, por lo que es sensible a valores atípicos, puede coincidir en conjuntos de datos muy distintos (como el cuarteto de Anscombe) y no implica causalidad dada su simetría (cov(x, y) = cov(y, x)), pudiendo deberse a causalidad inversa, una variable intermedia o azar; la regresión lineal ajusta la recta de pendiente m = r · (s_y / s_x) e intercepto b = ȳ − m·x̄.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 8, secc. 8.1, 8.3 y 8.7, pp. 96, 98-99 y 101-102 (ecs. 8.2, 8.5 y 8.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Pearson’s correlation. Correlation values range between -1.0 and +1.0 ... correlations are very sensitive to outliers ... m = r sy/sx",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En un estudio experimental las muestras se asignan aleatoriamente a los grupos (por ejemplo, tratamiento frente a placebo), mientras que en un estudio de cohorte los grupos se definen por etiquetas preexistentes; el meta-análisis combina tamaños del efecto estandarizados ponderados por tamaño muestral (como g de Hedges, que corrige la sobreestimación de d de Cohen en muestras pequeñas) a través de estudios que miden esencialmente el mismo efecto para obtener una mejor estimación y mayor potencia.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 4, secc. 4.1, p. 52; cap. 9, secc. 9.1-9.2, pp. 106-107"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Experimental study: samples are randomly assigned to two groups. ... Cohort study: the groups are defined by predefined labels",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En el informe de 2015 de la Open Science Collaboration sobre la replicación de 97 estudios de psicología publicados en tres revistas principales, solo el 36% produjo resultados consistentes con los originales; el sesgo de publicación, que consiste en publicar selectivamente los hallazgos estadísticamente significativos y suprimir los no significativos, puede sobreestimar de forma notable la magnitud de los efectos, según muestran experimentos simulados.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 10, secc. 10.1 y 10.3, pp. 112 y 116-117"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "only 36% of the replication studies produced results consistent with the original studies ... published studies can dramatically overestimate the magnitude of effects.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Prácticas como la parada opcional (detener la recogida de datos al alcanzar significación o añadir observaciones si no se alcanza), formular hipótesis tras conocer los resultados (HARKing) y probar múltiples transformaciones o criterios de análisis hasta obtener p < 0,05 inflan la tasa real de error tipo I o ajustan las teorías al ruido; el prerregistro público del plan experimental y de análisis antes de recoger datos dificulta estas prácticas, aunque por sí solo no aporta justificación teórica a un diseño experimental.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:herzog-2019-stats",
+     "loc": "cap. 10, secc. 10.4, p. 118; cap. 11, secc. 11.3.3-11.3.5, pp. 128-129; cap. 12, secc. 12.2, pp. 134-135"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "if you do not know what you would have done under all possible scenarios, then you cannot know the Type I error rate ... Preregistration does not, and cannot, provide such justification",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un contraste de hipótesis frecuentista funciona como un detector de humo calibrado con un umbral fijo: si el humo supera el umbral salta la alarma (rechazo de H0). Hacerlo más sensible atrapa incendios pequeños antes (mayor potencia), pero dispara más falsas alarmas al cocinar (más errores tipo I); instalar cien detectores independientes en un edificio sin recalibrar el umbral vuelve casi seguro que alguno suene sin fuego (inflación de la FWER).",
+  "donde_falla": "Un detector de humo reacciona a una medición física continua y permite inspeccionar la cocina al instante para saber si hubo fuego; en estadística frecuentista nunca observamos directamente si H0 es verdadera o falsa, el p-valor no mide la probabilidad de que haya incendio y la tasa de error solo queda garantizada si el procedimiento de recogida de datos (como el tamaño muestral fijo) se respeta de principio a fin."
+ },
+ "para_pensar": [
+  "Si evalúas simultáneamente 20 variantes de una interfaz en un experimento A/B con α = 0,05 sin corregir por comparaciones múltiples y una sola obtiene p = 0,03, ¿por qué ese resultado no autoriza a afirmar que hay una mejora real, y en qué cambiaría tu decisión si usaras Bonferroni frente a Benjamini-Hochberg?",
+  "Supón que diseñas un experimento con tamaño muestral insuficiente (potencia baja) y obtienes p = 0,09. ¿Por qué añadir participantes hasta cruzar p < 0,05 invalida el control del error tipo I, incluso si el tamaño muestral final parece razonable?"
+ ],
+ "mirada_critica": "Interpretación: las dos fuentes se complementan desde ángulos distintos sobre el mismo armazón frecuentista. Herzog, Francis y Clarke abordan las pruebas clásicas desde la teoría de detección de señales (señal frente a ruido) y ponen el acento en la confusión entre tamaño del efecto y tamaño muestral, así como en las patologías de la práctica experimental (sesgo de publicación, parada opcional y HARKing). James et al., en cambio, formulan el contraste de hipótesis pensando en escenarios contemporáneos de alta dimensionalidad, donde el control clásico de la FWER pierde potencia y la tasa de falsos descubrimientos (FDR) mediante Benjamini-Hochberg o el remuestreo por permutaciones ofrecen herramientas más adaptadas al análisis exploratorio.",
+ "vacios": [
+  "No se tratan en esta ficha los intervalos de confianza ni la dualidad formal entre intervalos de confianza y pruebas de hipótesis.",
+  "No se cubren diseños secuenciales formales con corrección de gasto de alfa (alpha spending) ni pruebas de equivalencia.",
+  "Los métodos bayesianos de comparación de hipótesis (factores de Bayes) se abordan en la sección de inferencia bayesiana del mismo capítulo."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:james-2023-islp",
+   "loc": "cap. 13, secc. 13.5.2-13.5.3, pp. 579-582 (aproximación por remuestreo de la FDR y cuándo usar métodos de remuestreo)"
+  },
+  {
+   "ref": "SRC:herzog-2019-stats",
+   "loc": "cap. 10, secc. 10.2, pp. 114-116 (Test for Excess Success) y cap. 12, secc. 12.3-12.5, pp. 137-141 (alternativas estadísticas y foco en mecanismos)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada con Herzog, Francis y Clarke (2019) y James et al. (2023, ISLP) como fuentes de nivel A. 20 afirmaciones atómicas pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Probabilidad y estadística computacional) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 20 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

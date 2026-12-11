@@ -1,0 +1,397 @@
+{
+ "id": "ATL:00768",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "El descenso por gradiente y sus variantes de primer orden permiten optimizar funciones en dimensiones muy altas con complejidad de oráculo independiente de la dimensión. Las tasas de convergencia dependen decisivamente de las propiedades geométricas del objetivo (continuidad Lipschitz, β-suavidad y α-convexidad fuerte), y existen cotas inferiores de caja negra que muestran cómo el momento y la aceleración de Nesterov cierran la brecha hacia la tasa óptima.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "El descenso por gradiente (o descenso más pronunciado) es un esquema iterativo para minimizar una función diferenciable que, partiendo de un punto inicial, actualiza el vector de parámetros mediante un paso de tamaño η > 0 en la dirección del gradiente negativo (x_{t+1} = x_t − η∇f(x_t)), que corresponde localmente a la dirección de máximo descenso.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, p. 262"
+    },
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.2.4, p. 240"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bubeck: step in the direction that minimizes the local ﬁrst order Taylor approximation (steepest descent direction). Bishop: small step in the direction of the negative",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Cuando la función de error es una suma de contribuciones sobre un conjunto de datos de entrenamiento, el descenso por gradiente por lotes (batch) procesa todo el conjunto de entrenamiento en cada iteración para evaluar el gradiente, mientras que el descenso por gradiente en línea (también llamado secuencial o estocástico) actualiza el vector de parámetros utilizando un solo punto de datos cada vez.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.2.4, pp. 240-241"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Techniques that use the whole data set at once are called batch methods... On-line gradient descent, also known as sequential gradient descent or stochastic gradient",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Los métodos basados en el esquema de descenso por gradiente pueden lograr una complejidad de oráculo independiente de la dimensión n del espacio ambiente, lo que los hace especialmente atractivos para optimización en dimensiones muy altas, aunque su complejidad computacional sigue siendo al menos lineal en la dimensión porque requieren manipular gradientes.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, p. 262 y nota 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "methods of the type (3.1) can obtain an oracle complexity independent of the dimension. This feature makes them particularly attractive for optimization in very high",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Sea X ⊂ ℝⁿ un conjunto compacto y convexo contenido en una bola euclídea de radio R centrada en x₁ ∈ X, y sea f convexa con subgradientes acotados por ‖g‖ ≤ L para todo x ∈ X y g ∈ ∂f(x) (lo que implica que f es L-Lipschitz en X). El método de descenso por subgradiente proyectado itera y_{t+1} = x_t − ηg_t (con g_t ∈ ∂f(x_t)) y x_{t+1} = Π_X(y_{t+1}), y con tamaño de paso η = R / (L√t) garantiza f((1/t) ∑_{s=1}^t x_s) − f(x*) ≤ RL / √t, lo que implica una complejidad de oráculo de O(1/ε²), con constantes R y L que pueden depender de la dimensión n; en sentido estricto no es un método de descenso porque no garantiza f(x_{t+1}) ≤ f(x_t).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, secc. 3.1, pp. 263-265 (teorema 3.2 y nota 2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Thus to reach an epsilon-optimal point one needs Theta(1/eps^2) calls to the oracle ... quantities R and L may depend on the dimension",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En el descenso por subgradiente proyectado, el cuello de botella computacional suele ser el paso de proyección Π_X, que constituye un problema de optimización convexa por sí mismo (salvo conjuntos con solución analítica como la bola euclídea o con algoritmos combinatorios rápidos como la bola ℓ₁); además, el paso fijo recomendado por el teorema 3.2 depende del horizonte t, aunque con un paso variable η_s = R / (L√s) se obtiene la misma tasa salvo un factor log t.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, secc. 3.1, p. 266"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The computational bottleneck of the projected subgradient descent is often the projection step (3.3) which is a convex optimization problem by itself.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Una función continuamente diferenciable f se dice β-suave si su gradiente es β-Lipschitz, es decir, ‖∇f(x) − ∇f(y)‖ ≤ β‖x − y‖ (cuando f es dos veces diferenciable, equivale a que los autovalores de las hessianas sean menores que β). Toda función β-suave en ℝⁿ cumple |f(x) − f(y) − ∇f(y)ᵀ(x − y)| ≤ (β/2)‖x − y‖², y si f es además convexa satisface 0 ≤ f(x) − f(y) − ∇f(y)ᵀ(x − y) ≤ (β/2)‖x − y‖², desigualdad que caracteriza a las funciones convexas y β-suaves.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, secc. 3.2, pp. 266-268 (lemas 3.4 y 3.5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We say that a continuously diﬀerentiable function f is beta-smooth if the gradient is beta-Lipschitz... f is convex and beta-smooth if and only if (3.4)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Si f es convexa y β-suave en ℝⁿ, el descenso por gradiente con paso constante η = 1/β garantiza en cada paso una reducción f(x − (1/β)∇f(x)) − f(x) ≤ −(1/(2β))‖∇f(x)‖² y satisface f(x_t) − f(x*) ≤ 2β‖x₁ − x*‖² / (t − 1). En el caso restringido a un conjunto convexo compacto X, el descenso por gradiente proyectado con η = 1/β conserva la tasa O(1/t) con cota f(x_t) − f(x*) ≤ (3β‖x₁ − x*‖² + f(x₁) − f(x*)) / t.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, secc. 3.2, pp. 267 y 270 (teoremas 3.3 y 3.7)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theorem 3.3: f(xt) - f(x*) <= 2 beta ||x1-x*||^2/(t-1). Theorem 3.7: projected gradient descent with eta = 1/beta satisﬁes f(xt)-f(x*) <= (3 beta ||x1-x*||^2 +",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Para minimizar una función convexa y β-suave sobre un conjunto compacto y convexo X sin proyecciones, el descenso por gradiente condicional (o método de Frank-Wolfe) sustituye la proyección por una optimización lineal sobre X (y_t ∈ argmin_{y∈X} ∇f(x_t)ᵀy) y actualiza mediante x_{t+1} = (1 − γ_t)x_t + γ_t y_t. Si f es β-suave respecto a una norma arbitraria ‖·‖, con R = sup_{x,y∈X} ‖x − y‖ y γ_s = 2/(s + 1), entonces para todo t ≥ 2 se cumple f(x_t) − f(x*) ≤ 2βR² / (t + 1).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, secc. 3.3, pp. 271-272 (teorema 3.8)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "it replaces the projection step of projected gradient descent by a linear optimization over X... f(xt) - f(x*) <= 2 beta R^2/(t+1)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Una función f: X → ℝ se dice α-fuertemente convexa si satisface f(x) − f(y) ≤ gᵀ(x − y) − (α/2)‖x − y‖² para todo g ∈ ∂f(x) (sin exigir diferenciabilidad), lo que equivale a que x ↦ f(x) − (α/2)‖x‖² sea convexa y, cuando f es dos veces diferenciable, a que los autovalores de las hessianas sean mayores que α. Geométricamente, la α-convexidad fuerte aporta una cota inferior cuadrática convexa en cada punto mientras que la β-suavidad aporta una cota superior cuadrática convexa, cumpliéndose siempre β ≥ α.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, secc. 3.4, pp. 276-277"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "one always has beta >= alpha... strong convexity is a dual assumption to smoothness",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Cuando f es α-fuertemente convexa y L-Lipschitz sobre X (sin requerir suavidad), el descenso por subgradiente proyectado con paso decreciente η_s = 2 / (α(s + 1)) mejora la convergencia a f(∑_{s=1}^t (2s / (t(t + 1))) x_s) − f(x*) ≤ 2L² / (α(t + 1)), reduciendo la complejidad de oráculo de O(1/ε²) a O(1/(αε)).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, secc. 3.4.1, pp. 276-277 (teorema 3.9)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Let f be alpha-strongly convex and L-Lipschitz on X. Then projected subgradient descent with eta_s = 2/(alpha(s+1)) satisﬁes ... <= 2L^2/(alpha(t+1))",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Si f es simultáneamente α-fuertemente convexa y β-suave, con número de condición κ = β/α, el descenso por gradiente proyectado con paso η = 1/β logra convergencia lineal: ‖x_{t+1} − x*‖² ≤ exp(−t/κ)‖x₁ − x*‖² para t ≥ 0, con complejidad de oráculo O(κ log(1/ε)). En el caso sin restricciones sobre ℝⁿ, elegir el paso mayor η = 2/(α + β) mejora la constante en el exponente y garantiza f(x_{t+1}) − f(x*) ≤ (β/2) exp(−4t/(κ + 1))‖x₁ − x*‖².",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, secc. 3.4.2, pp. 276 y 278-279 (teoremas 3.10 y 3.12)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theorem 3.10: ||x_{t+1}-x*||^2 <= exp(-t/kappa)||x1-x*||^2. Theorem 3.12: gradient descent with eta = 2/(alpha+beta) satisﬁes f(x_{t+1}) - f(x*) <= (beta/2) exp(-4t/(kappa+1))||x1-x*||^2",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Para cualquier procedimiento de caja negra de primer orden con x₁ = 0 cuyas consultas satisfagan x_{t+1} ∈ Span(g₁, ..., g_t) y con número de iteraciones t ≤ n, existe una función convexa L-Lipschitz tal que min_{1≤s≤t} f(x_s) − min_{x∈B₂(R)} f(x) ≥ RL / (2(1 + √t)), y existe una función α-fuertemente convexa y L-Lipschitz tal que min_{1≤s≤t} f(x_s) − min_{x∈B₂(L/(2α))} f(x) ≥ L² / (8αt); la restricción t ≤ n es necesaria porque con más llamadas que la dimensión existen métodos con convergencia exponencial.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, secc. 3.5, pp. 279-280 (teorema 3.13)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "as we saw in Chapter 2 one can always obtain an exponential rate of convergence when the number of calls to the oracle is larger",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Bajo la misma hipótesis de caja negra (x_{t+1} ∈ Span(g₁, ..., g_t)), para t ≤ (n − 1)/2 existe una función convexa β-suave tal que min_{1≤s≤t} f(x_s) − f(x*) ≥ (3β/32) ‖x₁ − x*‖² / (t + 1)², y en el espacio ℓ₂ (límite n → ∞) para cualquier κ > 1 existe una función β-suave y α-fuertemente convexa con κ = β/α tal que f(x_t) − f(x*) ≥ (α/2)((√κ − 1)/(√κ + 1))^{2(t−1)}‖x₁ − x*‖² (aproximadamente exp(−4(t − 1)/√κ) cuando κ es grande).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, secc. 3.5, pp. 282-283 (teoremas 3.14 y 3.15)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theorem 3.14. Let t <= (n-1)/2... >= 3 beta/32 ||x1-x*||^2/(t+1)^2. Theorem 3.15: ... >= (alpha/2)((sqrt(kappa)-1)/(sqrt(kappa)+1))^{2(t-1)}||x1-x*||^2",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Los métodos de gradiente con momento combinan la dirección de máximo descenso con el desplazamiento del iterado anterior mediante w_{k+1} ← w_k − α_k∇F(w_k) + β_k(w_k − w_{k−1}) (con w₀ = w₁), esquema que discretiza una ecuación diferencial ordinaria de segundo orden con fricción y se reduce al descenso por gradiente cuando β_k = 0. Con α_k = α > 0 y β_k = β > 0 constantes se denomina método de la bola pesada (heavy ball), y al expandirlo cada paso se interpreta como un promedio con decaimiento exponencial de gradientes pasados que acumula direcciones persistentes y cancela oscilaciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 7.1, pp. 68-69"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "it represents a discretization of a certain second-order ordinary diﬀerential equation with friction. Of course, when beta_k = 0 for all k, it reduces to",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Cuando F es una cuadrática estrictamente convexa con autovalores mínimo c > 0 y máximo L ≥ c (número de condición κ = L/c ≥ 1), el descenso por gradiente con paso fijo y el método de la bola pesada convergen linealmente en distancia a la solución con constantes de contracción (κ − 1)/(κ + 1) y (√κ − 1)/(√κ + 1), respectivamente, si bien alcanzar esas tasas exige conocer c y L. Si en cambio (α_k, β_k) se elige de forma óptima en cada iteración minimizando F(w_k − α∇F(w_k) + β(w_k − w_{k−1})), el método coincide exactamente con el algoritmo de gradiente conjugado lineal.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 7.1, p. 69"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "if (alpha_k,beta_k) is chosen optimally for all k, in the sense that the pair is chosen to solve min F(...), then (7.1) is exactly the",
+    "problema": "Estatus: Bottou et al. enuncian estas tasas y la equivalencia con CG sin demostrarlas (citan otras referencias); encaja mejor Consenso de manuales que Demostrado.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "El método de gradiente acelerado de Nesterov se formula en dos pasos como w̃_k ← w_k + β_k(w_k − w_{k−1}) y w_{k+1} ← w̃_k − α_k∇F(w̃_k): invierte el orden respecto al método con momento estándar al aplicar primero el término de momento y evaluar el gradiente en el punto extrapolado w̃_k. Según Bottou, Curtis y Nocedal, aunque no existe una explicación intuitiva ampliamente aceptada de su mecanismo, para funciones convexas continuamente diferenciables con gradiente Lipschitz mejora la convergencia en valor objetivo de O(1/k) a la tasa óptima O(1/k²), siempre que se tome α_k = α > 0 y β_k creciente hacia 1, elegidos adecuadamente.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 7.2, p. 70"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "no intuitive explanation as to how Nesterov's method achieves this optimal rate has been widely accepted",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En la formulación de Bubeck, el gradiente acelerado de Nesterov alcanza las cotas inferiores óptimas de complejidad de oráculo para funciones suaves: si f es convexa y β-suave, con λ₀ = 0, λ_t = (1 + √(1 + 4λ_{t−1}²))/2 y γ_t = (1 − λ_t)/λ_{t+1}, satisface f(y_t) − f(x*) ≤ 2β‖x₁ − x*‖² / t²; y si f es además α-fuertemente convexa, con coeficiente de extrapolación (√κ − 1)/(√κ + 1), satisface f(y_t) − f(x*) ≤ ((α + β)/2)‖x₁ − x*‖² exp(−(t − 1)/√κ), mejorando la dependencia en el número de condición de κ a √κ.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 3, secc. 3.7, pp. 289-290 y 293-294 (teoremas 3.18 y 3.19)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theorem 3.19: f(yt)-f(x*) <= 2 beta ||x1-x*||^2/t^2. Theorem 3.18: f(yt)-f(x*) <= ((alpha+beta)/2)||x1-x*||^2 exp(-(t-1)/sqrt(kappa))",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Cuando los gradientes completos se sustituyen por gradientes estocásticos, los métodos con momento gozan de gran popularidad práctica en el entrenamiento de redes neuronales profundas, pero las garantías teóricas del momento en entornos estocásticos siguen siendo esquivas; en el caso de la aceleración de Nesterov aplicada con gradientes estocásticos, solo cabe esperar mejoras en las constantes y no en la tasa asintótica de convergencia.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 7.1-7.2, pp. 69-70"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theoretical guarantees about the inclusion of momentum in stochastic settings are elusive... one can only hope that acceleration might improve the constants... the rate itself",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Según Bishop, para optimización por lotes en redes neuronales el descenso por gradiente simple resulta un algoritmo deficiente frente a métodos como gradientes conjugados o quasi-Newton, que son más rápidos y robustos y garantizan disminuir la función de error en cada iteración salvo en un mínimo; además, para encontrar un mínimo suficientemente bueno puede ser necesario ejecutar el algoritmo varias veces desde puntos iniciales aleatorios distintos y comparar el rendimiento en un conjunto de validación independiente.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bishop-2006-prml",
+     "loc": "cap. 5, secc. 5.2.4, p. 240"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Bishop: in fact it turns out to be a poor algorithm... conjugate gradients and quasi-Newton methods, which are much more robust and much faster than",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Optimizar una función con descenso por gradiente y momento se parece a bajar un valle estrecho y alargado en la niebla: dar pasos siguiendo solo la pendiente inmediata hace que el caminante rebote de una ladera a otra cuando el valle está muy mal condicionado (κ grande), mientras que una bola con inercia amortigua los rebotes laterales y acumula velocidad a lo largo del fondo del valle.",
+  "donde_falla": "La analogía física de la bola con fricción ilustra el método heavy ball en valles cuadráticos suaves, pero no explica por qué el método de Nesterov (que evalúa el gradiente tras el paso de extrapolación) alcanza la tasa óptima O(1/t²) en toda función convexa β-suave, ni refleja las proyecciones sobre conjuntos restringidos ni la pérdida de garantías teóricas cuando el gradiente es estocástico."
+ },
+ "para_pensar": [
+  "Si una función convexa tiene número de condición κ = 10000, ¿cómo cambia el orden de magnitud del número de iteraciones necesarias al pasar del descenso por gradiente estándar (dependencia en κ) al gradiente acelerado de Nesterov (dependencia en √κ)?",
+  "¿Por qué sustituir la proyección sobre un conjunto convexo X por una optimización lineal en cada paso (Frank-Wolfe) puede ser preferible en ciertos problemas de alta dimensión aunque la tasa siga siendo O(1/t)?"
+ ],
+ "mirada_critica": "Interpretación: la teoría clásica de primer orden presenta un contraste nítido entre tres niveles de regularidad (Lipschitz, β-suave y α-fuertemente convexa) cuyas cotas inferiores de caja negra demuestran que el descenso por gradiente estándar no es óptimo en el caso suave y que la aceleración de Nesterov cierra exactamente esa brecha. Sin embargo, al leer juntas la monografía de Bubeck y las revisiones orientadas al aprendizaje automático de Bottou, Curtis y Nocedal y de Bishop, queda claro que esa optimalidad teórica depende de hipótesis fuertes (convexidad, gradientes exactos, conocimiento o estimación de α y β) que rara vez se cumplen de forma estricta al entrenar modelos no convexos con gradientes estocásticos.",
+ "vacios": [
+  "No se cubre el método de descenso geométrico (Bubeck, secc. 3.6) ni la interpretación en tiempo continuo de la aceleración mediante ecuaciones diferenciales ordinarias.",
+  "No se desarrollan las variantes adaptativas de tamaño de paso ni el análisis detallado de convergencia del descenso por gradiente estocástico (tratados en secciones posteriores del capítulo).",
+  "No se incluyen los métodos de descenso espejo (mirror descent) ni los métodos proximales para regularizadores no suaves."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bubeck-2015-convex",
+   "loc": "cap. 3, secc. 3.6 (descenso geométrico, pp. 284-289) y cap. 4 (descenso espejo y geometrías no euclídeas)"
+  },
+  {
+   "ref": "SRC:bottou-2018-optimization",
+   "loc": "secc. 4 (análisis de convergencia de SG y gradiente completo) y secc. 7.3 (descenso por coordenadas, pp. 70-71)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada con Bubeck (2015, cap. 3), Bottou, Curtis y Nocedal (2018, secc. 3.1-3.2 y 7.1-7.2) y Bishop (2006, secc. 5.2.4). 19 afirmaciones atómicas pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Optimización) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 19 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 3 afirmaciones."
+  }
+ ]
+}

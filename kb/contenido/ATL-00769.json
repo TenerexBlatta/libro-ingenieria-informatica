@@ -1,0 +1,400 @@
+{
+ "id": "ATL:00769",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Cuando la geometría del dominio no es euclídea o el objetivo no es suave en el modelo de caja negra, explotar la estructura del problema mejora sustancialmente las tasas de convergencia. Esta sección cubre el descenso espejo, el promediado dual y mirror prox mediante divergencias de Bregman; los métodos proximales (ISTA, FISTA y variantes de segundo orden) para sumas de un término suave y otro no suave; las formulaciones de punto de silla (SP-MD y SP-MP); y los métodos de punto interior basados en el camino central y barreras autoconcordantes.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Cuando la función objetivo convexa f y el conjunto de restricciones X ⊂ ℝⁿ no se comportan bien en la norma euclídea, el descenso por gradiente proyectado puede perder su tasa independiente de la dimensión; en un espacio de Banach general B, el gradiente ∇f(x) pertenece al espacio dual B* y la operación x − η∇f(x) carece de sentido directo, por lo que el descenso espejo de Nemirovski y Yudin mapea x al espacio dual, realiza allí la actualización de gradiente, vuelve al espacio primal y proyecta sobre X.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 4, pp. 296-297"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "gradient descent strategy does not even make sense: ... gradients ... are elements of the dual space B* and thus one cannot perform the computation x-η∇f(x)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En la presentación de Bubeck, dado un conjunto convexo abierto D ⊂ ℝⁿ tal que X está incluido en la clausura de D y X ∩ D ≠ ∅, una función Φ : D → ℝ es un mapa espejo si es estrictamente convexa y diferenciable, su gradiente toma todos los valores de ℝⁿ (∇Φ(D) = ℝⁿ) y ‖∇Φ(x)‖ diverge a +∞ cuando x tiende a la frontera ∂D; la divergencia de Bregman asociada es D_Φ(x, y) = Φ(x) − Φ(y) − ∇Φ(y)ᵀ(x − y), que induce una proyección única Π_X^Φ(y) = argmin_{x ∈ X ∩ D} D_Φ(x, y).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 4, pp. 297-298 (secc. 4.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Φ is strictly convex and differentiable. The gradient of Φ takes all possible values, ∇Φ(D) = R^n. The gradient of Φ diverges on the boundary of D",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Con un mapa espejo Φ que sea ρ-fuertemente convexo en X ∩ D respecto a una norma ‖·‖, R² = sup_{x ∈ X ∩ D} Φ(x) − Φ(x₁) con x₁ ∈ argmin_{x ∈ X ∩ D} Φ(x), y una función f convexa y L-Lipschitz respecto a ‖·‖, el descenso espejo con paso η = (R / L) √(2ρ / t) satisface f((1/t) ∑_{s=1}^t x_s) − f(x*) ≤ R L √(2 / (ρ t)); además, cada paso equivale a la forma proximal x_{t+1} = argmin_{x ∈ X ∩ D} {η g_tᵀ x + D_Φ(x, x_t)} con g_t ∈ ∂f(x_t).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 4, secc. 4.2, pp. 299-301 (teorema 4.2 y ec. 4.5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "mirror descent with η = (R/L)√(2ρ/t) satisfies f((1/t)Σ x_s) − f(x*) ≤ RL√(2/(ρt))",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "La elección del mapa espejo adapta el descenso espejo a la geometría del dominio: con Φ(x) = (1/2)‖x‖₂² en D = ℝⁿ la divergencia de Bregman es (1/2)‖x − y‖₂² y se recupera el descenso por subgradiente proyectado; con la entropía negativa Φ(x) = ∑_{i=1}^n x(i) log x(i) en ℝ₊₊ⁿ la divergencia de Bregman es la divergencia de Kullback-Leibler, la proyección sobre el símplex Δ_n es una renormalización y ↦ y / ‖y‖₁, y al minimizar una función con subgradientes acotados en norma ℓ_∞ sobre Δ_n se logra una tasa de orden √(log n / t) frente a √(n / t) del descenso por subgradiente habitual.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 4, secc. 4.3, pp. 301-302"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "mirror descent with the negative entropy achieves a rate of convergence of order √(log n / t). ... regular subgradient descent achieves only √(n/t)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En el descenso espejo perezoso, también conocido como promediado dual de Nesterov (dual averaging), los subgradientes se acumulan directamente en el espacio dual mediante ∇Φ(y_{t+1}) = ∇Φ(y_t) − η g_t con ∇Φ(y₁) = 0, lo que equivale a x_t = argmin_{x ∈ X ∩ D} {η ∑_{s=1}^{t-1} g_sᵀ x + Φ(x)}; bajo las mismas hipótesis que el descenso espejo y con η = (R / L) √(ρ / (2t)), alcanza la cota f((1/t) ∑_{s=1}^t x_s) − f(x*) ≤ 2 R L √(2 / (ρ t)).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 4, secc. 4.4, pp. 303-304 (teorema 4.3 y ec. 4.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "∇Φ(y_{t+1}) = ∇Φ(y_t) − ηg_t, and also y_1 is such that ∇Φ(y_1) = 0 ... dual averaging with η = (R/L)√(ρ/(2t)) satisfies ... ≤ 2RL√(2/(ρt))",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Para funciones convexas β-suaves respecto a ‖·‖ y un mapa espejo Φ que sea ρ-fuertemente convexo, el método mirror prox de Nemirovski ejecuta en cada iteración un paso preliminar de descenso espejo desde x_t hasta y_{t+1} y luego un segundo paso desde x_t usando el gradiente evaluado en y_{t+1} para obtener x_{t+1}; con η = ρ / β alcanza la tasa f((1/t) ∑_{s=1}^t y_{s+1}) − f(x*) ≤ β R² / (ρ t), y la misma estructura se generaliza a un campo vectorial arbitrario g : X → ℝⁿ que sea β-Lipschitz respecto a ‖·‖.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 4, secc. 4.5-4.6, pp. 305-308 (teorema 4.4 y ec. 4.11)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "mirror prox with η = ρ/β satisfies f((1/t)Σ y_{s+1}) − f(x*) ≤ βR²/(ρt)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En el modelo de caja negra, la ausencia de suavidad deteriora la tasa de convergencia de los métodos de primer orden de 1/t² a 1/√t, pero cuando la función objetivo se conoce como suma de una parte suave y una parte no suave sencilla es posible explotar esa estructura; un ejemplo central es el objetivo LASSO, suma de un ajuste suave por mínimos cuadrados y la norma ℓ₁.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 5, pp. 309-310 (secc. 5.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "non-smoothness dramatically deteriorates the rate of convergence of first order methods from 1/t² to 1/√t ... LASSO objective ... sum of a smooth part and a simple non-smooth part",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Para minimizar la suma de una función convexa diferenciable y un término convexo posiblemente no suave, la iteración proximal de primer orden aproxima únicamente el término diferenciable mediante su linealización de primer orden más una penalización cuadrática euclídea respecto al iterado actual, manteniendo explícito el término no suave; esto equivale a aplicar el operador proximal del término no suave tras un paso de descenso por gradiente, lo cual resulta práctico cuando dicho término es separable, como ocurre con la norma ℓ₁.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 5, secc. 5.1, pp. 310-311 (ec. 5.1)"
+    },
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 8.1, pp. 75-76 (ec. 8.3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "(Bottou) the iteration is equivalent to applying a proximal mapping to the result of a gradient descent step ... when it is the ℓ1-norm, or, more generally, when it is separable",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Cuando el término no suave es la penalización ℓ₁ dada por λ‖x‖₁ (con λ > 0), el subproblema proximal es separable por coordenadas y admite una solución analítica dada componente a componente por el operador de contracción o umbralización suave τ_{λη}(u_i) = (|u_i| − λη)_+ sgn(u_i) aplicado al resultado del paso de gradiente, lo que define el algoritmo ISTA.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 5, secc. 5.1, p. 311"
+    },
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 8.1.1, p. 77 (ecs. 8.7-8.9)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "(Bubeck) analytical solution given by τ_{λη}(x0), where τ is the shrinkage operator ... τ_α(x) = (|x|−α)+ sign(x)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Para una función f convexa y β-suave y un término convexo g, ISTA con paso η = 1/β logra la misma tasa de convergencia que el descenso por gradiente sobre f, f(x_t) + g(x_t) − (f(x*) + g(x*)) ≤ β‖x₁ − x*‖₂² / (2t), mientras que FISTA combina ISTA con el descenso por gradiente acelerado de Nesterov y obtiene la tasa 2β‖x₁ − x*‖₂² / t².",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 5, secc. 5.1, pp. 310-311"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "with η = 1/β one has f(x_t)+g(x_t) − (f(x*)+g(x*)) ≤ β‖x_1−x*‖²/(2t) ... FISTA ... ≤ 2β‖x_1−x*‖²/t²",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En el análisis de Bottou, Curtis y Nocedal para Φ(w) = F(w) + λΩ(w), si F es continuamente diferenciable, c-fuertemente convexa y con gradiente L-Lipschitz, el método de gradiente proximal con paso constante α ∈ (0, 1/L] converge globalmente a tasa lineal Φ(w_{k+1}) − Φ(w*) ≤ (1 − αc)^k (Φ(w₁) − Φ(w*)); en el caso de regularización ℓ₁, la iteración ISTA anula cualquier componente cuyo paso de gradiente tenga valor absoluto menor que α_k λ, induciendo dispersión en los iterados.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 8.1-8.1.1, pp. 75-77 (teorema 8.1 y ec. 8.8)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "α ∈ (0, 1/L] ... Φ(w_{k+1}) − Φ(w*) ≤ (1−αc)^k (Φ(w_1) − Φ(w*)) ... component with absolute value less than α_kλ, then that component is set to zero",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Para problemas con regularización ℓ₁, Bottou, Curtis y Nocedal distinguen dos clases de métodos de segundo orden de conjunto activo: los métodos de Newton proximales, que minimizan en cada iteración la suma de un modelo cuadrático de F (con su hessiano o una aproximación cuasi-Newton H_k) y la penalización λ‖w‖₁ (que puede resolverse por descenso por coordenadas, especialmente adecuado en algunas aplicaciones, y con criterios de parada inexactos basados en un paso ISTA), y los métodos basados en ortantes, que aprovechan que el objetivo es suave dentro de cada ortante para resolver un subproblema cuadrático suave sobre las variables libres y proyectar la búsqueda lineal sobre el ortante activo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 8.2, pp. 78-81 (ecs. 8.12-8.18)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "proximal Newton and orthant-based methods represent two efficient classes of second-order active-set methods for solving the l1-norm regularized problem",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Para conjuntos compactos y convexos X ⊂ ℝⁿ e Y ⊂ ℝᵐ y una función continua ϕ : X × Y → ℝ convexa en x y cóncava en y, el teorema minimax de Sion garantiza la existencia de un punto de silla (x*, y*) ∈ X × Y con ϕ(x*, y*) = min_{x ∈ X} max_{y ∈ Y} ϕ(x, y) = max_{y ∈ Y} min_{x ∈ X} ϕ(x, y); la calidad de un par candidato (x̃, ỹ) se mide por la brecha de dualidad max_{y ∈ Y} ϕ(x̃, y) − min_{x ∈ X} ϕ(x, ỹ), que puede acotarse mediante el campo vectorial g(z) = (g_X(x, y), g_Y(x, y)) con g_X ∈ ∂_x ϕ y g_Y ∈ ∂_y(−ϕ).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 5, secc. 5.2.1, pp. 312-313 (ec. 5.3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "By Sion's minimax theorem there exists a pair (x*,y*) ∈ X×Y such that φ(x*,y*) = min max φ = max min φ ... duality gap max φ(x~,y) − min φ(x,y~)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Al aplicar descenso espejo en el espacio producto Z = X × Y con mapa espejo Φ(z) = a Φ_X(x) + b Φ_Y(y), el método Saddle Point Mirror Descent (SP-MD) logra una brecha de dualidad de orden (R_X L_X + R_Y L_Y) √(2 / t) cuando ϕ es L_X-Lipschitz en x y L_Y-Lipschitz en y; si además ϕ es (β₁₁, β₁₂, β₂₂, β₂₁)-suave, el método Saddle Point Mirror Prox (SP-MP) acelera la cota de la brecha de dualidad a 4 max(β₁₁ R_X², β₂₂ R_Y², β₁₂ R_X R_Y, β₂₁ R_X R_Y) / t.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 5, secc. 5.2.2-5.2.3, pp. 314-316 (teoremas 5.1 y 5.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "SP-MD ... ≤ (R_X L_X + R_Y L_Y)√(2/t) ... SP-MP ... ≤ max(β11 R_X², β22 R_Y², β12 R_X R_Y, β21 R_X R_Y) 4/t",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "La representación de punto de silla mediante SP-MP permite minimizar el máximo de m funciones convexas L-Lipschitz y β-suaves f(x) = max_{1 ≤ i ≤ m} f_i(x) (reescrito como min_{x ∈ X} max_{y ∈ Δ_m} f⃗(x)ᵀ y) con precisión ε en O((β R_X² + L R_X √(log m)) / ε) iteraciones en lugar de Ω(1/ε²), y se aplica también a calcular equilibrios de Nash en juegos matriciales de suma cero (min_{x ∈ Δ_n} max_{y ∈ Δ_m} xᵀ A y) y a clasificación lineal de margen máximo.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 5, secc. 5.2.4, pp. 316-318 (ec. 5.4)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "ε-optimal point of f(x) = max f_i(x) in O((βR_X² + L R_X √log m)/ε) iterations ... black-box procedures would have required Ω(1/ε²)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Los métodos de punto interior (IPM) abordan problemas convexos de la forma min cᵀ x sujeto a x ∈ X (con X ⊂ ℝⁿ convexo y compacto, sin pérdida de generalidad al pasar al epigrafo) asumiendo que existe una barrera estrictamente convexa F : int(X) → ℝ que diverge a +∞ en la frontera ∂X; para cada t > 0 definen el minimizador x*(t) = argmin_{x ∈ ℝⁿ} (t cᵀ x + F(x)), cuya trayectoria (x*(t))_{t > 0} se denomina camino central y converge al óptimo x* cuando t → +∞.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 5, secc. 5.3-5.3.1, pp. 318-319"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "x*(t) ∈ argmin tc^T x + F(x). In IPM the path (x*(t)) is referred to as the central path ... x*(t) → x* as t → +∞",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "El método de Newton x_{k+1} = x_k − [∇²f(x_k)]⁻¹ ∇f(x_k) es invariante bajo transformaciones afines y converge cuadráticamente cerca de un mínimo local estricto; para analizarlo sin depender de un producto interno prefijado, una función convexa C³ en int(X) se llama autoconcordante estándar si ∇³f(x)[h, h, h] ≤ 2 ‖h‖_x³ con la norma local ‖h‖_x = √(hᵀ ∇²f(x) h), y en esa geometría el decremento de Newton λ_f(x) = ‖∇f(x)‖_x* delimita una región de convergencia cuadrática: si λ_f(x) ≤ 1/4, un paso de Newton satisface λ_f(x_+) ≤ 2 λ_f(x)².",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 5, secc. 5.3.2-5.3.3, pp. 320-324 (teoremas 5.3 y 5.4, definiciones 5.1 y 5.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Newton's method is affine invariant ... f is standard self-concordant if self-concordant with constant M = 2 ... λ_f(x) ≤ 1/4, then λ_f(x_+) ≤ 2λ_f(x)²",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Una barrera ν-autoconcordante es una función autoconcordante estándar que satisface ∇²F(x) ≽ (1/ν) ∇F(x)[∇F(x)]ᵀ (equivalente a que exp(−F(x)/ν) sea cóncava), como F(x) = −∑_{i=1}^n log x_i en ℝ₊ⁿ para programas lineales o F(X) = −log det(X) en S₊ⁿ para programas semidefinidos (ambas con ν = n); con ella, el esquema de seguimiento de camino que incrementa t_{k+1} = (1 + 1/(13√ν)) t_k y aplica un paso de Newton en cada etapa obtiene un punto ε-óptimo en O(√ν log(ν / (t₀ ε))) iteraciones.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 5, secc. 5.3.4-5.3.6, pp. 324-328 (definición 5.3 y teoremas 5.5 y 5.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "F is a ν-self-concordant barrier if it is a standard self-concordant function, and it is 1/ν-exp-concave ... t_{k+1} = (1 + 1/(13√ν)) t_k",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Aunque un método de punto interior puede aplicarse a la reformulación con restricciones de cota del problema regularizado con norma ℓ₁, Bottou, Curtis y Nocedal advierten que, al mantenerse alejado de la frontera de la región factible, no promueve la generación rápida de soluciones dispersas, a diferencia de los métodos de conjunto activo como Newton proximal o los métodos basados en ortantes.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 8.2, p. 79"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "by staying away from the boundary of the feasible region, it does not promote the fast generation of sparse solutions, which is in stark contrast with the methods described below",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Optimizar con estos métodos se parece a elegir el vehículo y el mapa adecuados al terreno en lugar de caminar siempre en línea recta con una brújula euclídea: el descenso espejo cambia la métrica del terreno para que el paso respete la forma del símplex o del dominio; los métodos proximales separan el tramo liso del tramo con aristas y resuelven las aristas en forma exacta; y un método de punto interior navega por el centro de un canal con paredes repulsivas hasta acercarse progresivamente a la salida óptima.",
+  "donde_falla": "La metáfora geográfica sugiere trayectorias en un plano de dos dimensiones y fuerzas físicas continuas; en realidad, las divergencias de Bregman no son distancias simétricas, el operador proximal de la norma ℓ₁ colapsa coordenadas exactamente a cero en alta dimensión y el camino central está gobernado por la geometría local del hessiano de una barrera ν-autoconcordante y su decremento de Newton."
+ },
+ "para_pensar": [
+  "Si tienes que minimizar una función convexa con subgradientes acotados en norma ℓ_∞ sobre el símplex de probabilidad Δ_n en dimensión muy alta (por ejemplo, n = 10⁶), ¿por qué el descenso espejo con entropía negativa escala mucho mejor que el descenso por subgradiente euclídeo?",
+  "En un problema de aprendizaje automático con regularización ℓ₁ donde buscas una solución dispersa, ¿qué ventaja práctica ofrecen ISTA o un método de Newton proximal frente a aplicar un método de punto interior a la reformulación con restricciones de cota?"
+ ],
+ "mirada_critica": "Interpretación: las dos fuentes coinciden en el núcleo de los métodos proximales para regularización ℓ₁, pero responden a prioridades distintas. Bubeck organiza estas técnicas según su complejidad de oráculo y las geometrías que permiten romper barreras de caja negra (de √(n/t) a √(log n / t) con descenso espejo, de 1/√t a 1/t² con FISTA, de 1/√t a 1/t con SP-MP y tasas logarítmicas en 1/ε con punto interior). Bottou, Curtis y Nocedal priorizan el coste computacional por iteración y la generación efectiva de dispersión en problemas a gran escala, por lo que añaden el análisis de convergencia lineal bajo convexidad fuerte y comparan métodos de segundo orden de conjunto activo frente a punto interior.",
+ "vacios": [
+  "El descenso espejo, dual averaging, mirror prox, las formulaciones de punto de silla (SP-MD y SP-MP) y la teoría de barreras autoconcordantes solo tienen a Bubeck (2015) como fuente directa en esta ficha; las fuentes primarias originales (Nemirovski y Yudin 1983, Nesterov y Nemirovski 1994, Beck y Teboulle 2009) no se han incorporado aún como fuentes independientes.",
+  "Los métodos de segundo orden para regularización ℓ₁ (Newton proximal y métodos basados en ortantes) y la comparación con punto interior sobre dispersión provienen únicamente de Bottou, Curtis y Nocedal (2018).",
+  "No se desarrollaron en detalle las variantes compuestas no euclídeas (CMD y RDA), las versiones estocásticas de los métodos proximales ni los algoritmos primal-duales de punto interior usados en implementaciones comerciales."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bubeck-2015-convex",
+   "loc": "cap. 4 (secc. 4.3, espectrahedro, pp. 302-303) y cap. 6 (optimización convexa estocástica y oráculos ruidosos)"
+  },
+  {
+   "ref": "SRC:bottou-2018-optimization",
+   "loc": "secc. 8.1.2 (métodos con restricciones de cota para ℓ₁, pp. 77-78) y secc. 8.2 (métodos de segundo orden, pp. 78-81)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada a partir de Bubeck (2015, caps. 4 y 5) y Bottou, Curtis y Nocedal (2018, secc. 8) con 19 afirmaciones atómicas pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Optimización) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 19 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "area": "ATL:00745",
+ "nodos": [
+  {
+   "id": "ATL:00745",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 20,
+   "titulo": {
+    "en": "Linear Algebra",
+    "es": "Álgebra lineal"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00746",
+   "tipo": "tema",
+   "padre": "ATL:00745",
+   "orden": 1,
+   "titulo": {
+    "en": "Vector Spaces, Bases and Dimension",
+    "es": "Espacios vectoriales, bases y dimensión"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00747",
+   "tipo": "tema",
+   "padre": "ATL:00745",
+   "orden": 2,
+   "titulo": {
+    "en": "Linear Maps, Matrices and Duality",
+    "es": "Aplicaciones lineales, matrices y dualidad"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00748",
+   "tipo": "tema",
+   "padre": "ATL:00745",
+   "orden": 3,
+   "titulo": {
+    "en": "Eigenvalues, Diagonalization, Trace and Jordan Form",
+    "es": "Autovalores, diagonalización, traza y forma de Jordan"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00749",
+   "tipo": "tema",
+   "padre": "ATL:00745",
+   "orden": 4,
+   "titulo": {
+    "en": "Inner Product Spaces, Orthogonality and Least Squares",
+    "es": "Espacios con producto interno, ortogonalidad y mínimos cuadrados"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00750",
+   "tipo": "tema",
+   "padre": "ATL:00745",
+   "orden": 5,
+   "titulo": {
+    "en": "Operators on Inner Product Spaces and Matrix Decompositions",
+    "es": "Operadores en espacios con producto interno y descomposiciones matriciales"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00751",
+   "tipo": "tema",
+   "padre": "ATL:00745",
+   "orden": 6,
+   "titulo": {
+    "en": "Bilinear Forms, Determinants and Tensor Products",
+    "es": "Formas bilineales, determinantes y productos tensoriales"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "capitulo": "probabilidad-y-estadistica",
+ "bloques": {
+  "probabilidad-y-estadistica#espacios-de-probabilidad-y-bayes#a9071a9e": {
+   "veredicto": "parcial",
+   "hash": "c4a9f44e78bf8281",
+   "fecha": "2026-12-11",
+   "problema": "El tercer enunciado ('Entre los ejemplos fundamentales de espacios de probabilidad') pierde la atribución a Axler ('Axler señala') y cambia 'ejemplos básicos de medidas de probabilidad' por 'fundamentales'."
+  },
+  "probabilidad-y-estadistica#espacios-de-probabilidad-y-bayes#5bf5dcaf": {
+   "veredicto": "parcial",
+   "hash": "5e09ced2333d79f2",
+   "fecha": "2026-12-11",
+   "problema": "'un resultado recíproco del lema de Borel-Cantelli' sobrestima el claim, que lo llama 'resultado emparentado con el lema de Borel-Cantelli'."
+  },
+  "probabilidad-y-estadistica#espacios-de-probabilidad-y-bayes#728c94a1": {
+   "veredicto": "fiel",
+   "hash": "c7b453b5c4655c43",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#espacios-de-probabilidad-y-bayes#0aa042ef": {
+   "veredicto": "fiel",
+   "hash": "776515617c6ef4e9",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#variables-aleatorias-distribuciones-y-teoremas-limite#6095379b": {
+   "veredicto": "parcial",
+   "hash": "b0402447b2ce8c82",
+   "fecha": "2026-12-11",
+   "problema": "Omite el calificativo del claim 'en algún espacio de probabilidad' en 'es la función de distribución de alguna variable aleatoria', que tras fijar (Ω, F, P) cambia el sentido."
+  },
+  "probabilidad-y-estadistica#variables-aleatorias-distribuciones-y-teoremas-limite#a3bb44fd": {
+   "veredicto": "fiel",
+   "hash": "4f469e8674434e43",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#variables-aleatorias-distribuciones-y-teoremas-limite#cd4e137d": {
+   "veredicto": "fiel",
+   "hash": "cecf8024a46404ce",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#variables-aleatorias-distribuciones-y-teoremas-limite#31d6e5af": {
+   "veredicto": "fiel",
+   "hash": "1a3fc53ab11cf603",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#variables-aleatorias-distribuciones-y-teoremas-limite#9a9a129d": {
+   "veredicto": "fiel",
+   "hash": "ea7d1e3281b73c99",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#variables-aleatorias-distribuciones-y-teoremas-limite#4d327451": {
+   "veredicto": "parcial",
+   "hash": "7946a57883910811",
+   "fecha": "2026-12-11",
+   "problema": "'Gran parte de estas distribuciones comparten una estructura común' generaliza (el claim solo nombra Bernoulli, multinomial y gaussiana) y 'toda la información relevante de la muestra queda resumida' extiende 'la estimación depende de los datos únicamente a través del estadístico suficiente'."
+  },
+  "probabilidad-y-estadistica#variables-aleatorias-distribuciones-y-teoremas-limite#8724c6cf": {
+   "veredicto": "fiel",
+   "hash": "5cf6567e41fdd6b5",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#variables-aleatorias-distribuciones-y-teoremas-limite#6bd2a2b0": {
+   "veredicto": "parcial",
+   "hash": "71c6654e12a13352",
+   "fecha": "2026-12-11",
+   "problema": "Añade hechos sobre el tema sin respaldo: 'La esperanza es el centro de gravedad', 'las variables discretas colocan montoncitos en puntos concretos' y, en 'Dónde falla', 'sin esperanza ni varianza finitas' (los claims solo dicen que la esperanza y varianza se definen para L¹ y L²)."
+  },
+  "probabilidad-y-estadistica#variables-aleatorias-distribuciones-y-teoremas-limite#85c24830": {
+   "veredicto": "fiel",
+   "hash": "2c36a33726493de4",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#inferencia-frecuentista-y-diseno-experimental#375b565e": {
+   "veredicto": "parcial",
+   "hash": "762a51d274264a6b",
+   "fecha": "2026-12-11",
+   "problema": "'Sobre esta variabilidad muestral se apoya el contraste de hipótesis nula (NHST)' añade una relación de dependencia que ningún claim afirma."
+  },
+  "probabilidad-y-estadistica#inferencia-frecuentista-y-diseno-experimental#a424da18": {
+   "veredicto": "fiel",
+   "hash": "5c47218375c37d48",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#inferencia-frecuentista-y-diseno-experimental#0d30dc75": {
+   "veredicto": "parcial",
+   "hash": "4c317ff79ebbdb91",
+   "fecha": "2026-12-11",
+   "problema": "\"en muchas disciplinas se emplea α = 0,05 por convención\" generaliza y endurece \"en varios campos suele usarse α = 0,05\": cambia \"varios\" por \"muchas\", pierde \"suele\" y añade el motivo \"por convención\"."
+  },
+  "probabilidad-y-estadistica#inferencia-frecuentista-y-diseno-experimental#3f90d269": {
+   "veredicto": "fiel",
+   "hash": "ba385d913587fdc9",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#inferencia-frecuentista-y-diseno-experimental#ceaf1383": {
+   "veredicto": "parcial",
+   "hash": "2547208b7fae1d58",
+   "fecha": "2026-12-11",
+   "problema": "\"desploma la potencia\" exagera \"reduce notablemente la potencia\", y \"por ello suele emplearse la tasa de falsos descubrimientos\" añade una frecuencia de uso que la afirmación no da (solo la presenta como alternativa menos restrictiva)."
+  },
+  "probabilidad-y-estadistica#inferencia-frecuentista-y-diseno-experimental#4708e940": {
+   "veredicto": "parcial",
+   "hash": "3198e187e6df2d05",
+   "fecha": "2026-12-11",
+   "problema": "\"Cuando ambas variables son continuas\" (condición para la correlación de Pearson) y \"sin multiplicar pruebas t por pares\" (motivación del ANOVA) no aparecen en las afirmaciones citadas."
+  },
+  "probabilidad-y-estadistica#inferencia-bayesiana-y-decision#5a166f03": {
+   "veredicto": "fiel",
+   "hash": "b58b74db98e61eba",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#inferencia-bayesiana-y-decision#7b07f41c": {
+   "veredicto": "parcial",
+   "hash": "8534e28ad162e1ce",
+   "fecha": "2026-12-11",
+   "problema": "\"su uso difiere de raíz\" y \"Un ejemplo cotidiano de por qué importa la información previa\" añaden valoración y un propósito que las afirmaciones no dan: a#4 solo dice que la posterior depende de sensibilidad, especificidad e incidencia."
+  },
+  "probabilidad-y-estadistica#inferencia-bayesiana-y-decision#ec3b55c1": {
+   "veredicto": "fiel",
+   "hash": "c6a6933e4f21b7a4",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#inferencia-bayesiana-y-decision#0eba7775": {
+   "veredicto": "parcial",
+   "hash": "e0bf3655db9e7400",
+   "fecha": "2026-12-11",
+   "problema": "\"Para que la actualización bayesiana resulte analíticamente manejable se emplean a menudo distribuciones a priori conjugadas\" y \"suele recurrirse a a prioris no informativas\" añaden un propósito y frecuencias de uso ausentes de las afirmaciones."
+  },
+  "probabilidad-y-estadistica#inferencia-bayesiana-y-decision#e26ada74": {
+   "veredicto": "parcial",
+   "hash": "fa0758e108aa285d",
+   "fecha": "2026-12-11",
+   "problema": "\"omitir un cáncer es mucho más grave que un falso positivo\" añade la dirección y magnitud de la gravedad (la afirmación solo habla de \"diagnóstico médico de cáncer frente a falsos positivos\" con consecuencias desiguales), y \"no basta por sí solo\" es un añadido no respaldado."
+  },
+  "probabilidad-y-estadistica#inferencia-bayesiana-y-decision#d572ce98": {
+   "veredicto": "fiel",
+   "hash": "a735c21861909116",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#inferencia-bayesiana-y-decision#21236b80": {
+   "veredicto": "fiel",
+   "hash": "1b677a010cf99bca",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#remuestreo-y-metodos-monte-carlo#722b2ed2": {
+   "veredicto": "fiel",
+   "hash": "5d1e75b14994f3c3",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#remuestreo-y-metodos-monte-carlo#a3145bd3": {
+   "veredicto": "parcial",
+   "hash": "85830c7005f318d7",
+   "fecha": "2026-12-11",
+   "problema": "\"La estrategia más sencilla de evaluación fuera de muestra\" es un hecho nuevo no respaldado por ninguna afirmación."
+  },
+  "probabilidad-y-estadistica#remuestreo-y-metodos-monte-carlo#15991803": {
+   "veredicto": "fiel",
+   "hash": "2a55cafae275e5e3",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#remuestreo-y-metodos-monte-carlo#b1ea139c": {
+   "veredicto": "fiel",
+   "hash": "0e2d461be77e2831",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#remuestreo-y-metodos-monte-carlo#aa0358f4": {
+   "veredicto": "parcial",
+   "hash": "5fe40095f6c1ed6a",
+   "fecha": "2026-12-11",
+   "problema": "\"Cuando no es viable invertir la función de distribución acumulada\" presenta como condición de uso del rechazo algo que a#10 no dice (solo habla de Z_p desconocida); además \"sigue siendo útil como subrutina\" endurece \"puede servir como subrutina\"."
+  },
+  "probabilidad-y-estadistica#remuestreo-y-metodos-monte-carlo#b17c91ac": {
+   "veredicto": "fiel",
+   "hash": "4b8c337326da367f",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "probabilidad-y-estadistica#remuestreo-y-metodos-monte-carlo#bee330b1": {
+   "veredicto": "parcial",
+   "hash": "a69263b382bbf9bf",
+   "fecha": "2026-12-11",
+   "problema": "\"resulta muy estructurado\" (Gibbs en modelos gráficos) y \"elimina el sesgo numérico\" no están en las afirmaciones: a#18 solo dice que la condicional depende del manto de Markov y a#19 que el paso de Metropolis \"corrige el error numérico\"."
+  },
+  "probabilidad-y-estadistica#remuestreo-y-metodos-monte-carlo#108da0d5": {
+   "veredicto": "parcial",
+   "hash": "c4749d5d0d48ec89",
+   "fecha": "2026-12-11",
+   "problema": "Atribuye el remuestreo a \"James et al. (2023)\" y los métodos de Monte Carlo a \"Bishop (2006)\", pero ninguna afirmación nombra a esos autores, y las afirmaciones de Monte Carlo citadas incluyen a Mana y Betancourt; además presenta \"se conoce la distribución objetivo\" y \"la población verdadera es desconocida\" como descripción de las fuentes."
+  },
+  "probabilidad-y-estadistica#remuestreo-y-metodos-monte-carlo#c0094f86": {
+   "veredicto": "parcial",
+   "hash": "96d32e29fb6ae2a9",
+   "fecha": "2026-12-11",
+   "problema": "\"MCMC envía a un caminante que ... recorre preferentemente las zonas donde se concentra la masa de probabilidad\" es un hecho nuevo y choca con a#20 (las propuestas de Metropolis con paseo aleatorio tienden a salir del conjunto típico o moverse muy despacio); y \"la moda ocupa un volumen despreciable\" no está en las afirmaciones."
+  },
+  "probabilidad-y-estadistica#remuestreo-y-metodos-monte-carlo#5fc09c0d": {
+   "veredicto": "fiel",
+   "hash": "378a22b40c5df5bf",
+   "fecha": "2026-12-11",
+   "problema": null
+  }
+ }
+}

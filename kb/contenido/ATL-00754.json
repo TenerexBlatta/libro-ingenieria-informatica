@@ -1,0 +1,394 @@
+{
+ "id": "ATL:00754",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "La regla de la cadena, la derivación implícita y la regla de la función inversa permiten derivar composiciones, potencias reales y funciones trascendentes (trigonométricas, exponenciales y logarítmicas). En informática, esas mismas reglas elementales combinadas por la regla de la cadena sobre trazas de evaluación fundamentan la diferenciación automática, cuyo modo directo e inverso superan los límites de la diferenciación numérica y simbólica.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Si y = f(x), el cociente de diferencias [f(x₀ + Δx) − f(x₀)] / Δx representa la tasa de cambio media de y respecto a x entre x₀ y x₀ + Δx, y su límite cuando Δx → 0 es la derivada f'(x₀), llamada tasa de cambio instantánea; la segunda derivada f''(x) (en notación de Leibniz, d²y/dx²) es la derivada de f'(x) y mide cómo cambia la pendiente de la recta tangente al aumentar x (en el movimiento rectilíneo, la aceleración respecto al tiempo).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 2, secc. 2.1, pp. 100-101 y 103-104"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the second derivative is denoted f''(x) and is defined to be the derivative of f'(x)... second derivative of position with respect to time is called acceleration",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Para la composición de funciones (f ∘ g)(x) = f(g(x)), la regla de la cadena establece que (f ∘ g)'(x) = f'(g(x)) · g'(x); en notación de Leibniz, con u = g(x) y y = f(u), se escribe dy/dx = (dy/du)(du/dx), multiplicando la derivada de g en x por la derivada de f evaluada en g(x).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 2, secc. 2.2, pp. 112-113"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "To differentiate a composition f(g(x)), differentiate g at x, differentiate f at g(x), and multiply the results: (f o g)'(x) = f'(g(x)) . g'(x).",
+    "problema": "Nota menor: en pp. 112-113 el texto solo da un argumento basico con un fallo reconocido (Δu puede ser cero) y remite a la prueba completa del cap. 11; el estatus Demostrado vale por el teorema, no por la prueba citada."
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Cuando x e y están relacionadas por una ecuación que define implícitamente a y como función de x, la derivación implícita calcula dy/dx derivando ambos miembros respecto a x mediante la regla de la cadena y despejando dy/dx; aplicada a yⁿ = x (suponiendo que la derivada existe), permite extender la regla de la potencia (d/dx) xʳ = r xʳ⁻¹ a todo exponente racional r = p/q en los valores de x donde el miembro derecho tiene sentido.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 2, secc. 2.3, pp. 118-120 y 122"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We conclude that differentiation of rational powers follows the same rule as integer powers.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Una antiderivada de f es una función F tal que F'(x) = f(x); a diferencia de la derivada, la antiderivada nunca es única porque si F lo es, también lo es F + C para cualquier constante arbitraria C, y la familia de todas las antiderivadas se denota mediante la integral indefinida ∫ f(x) dx = F(x) + C, con la regla de potencias ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C válida para n ≠ −1.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 2, secc. 2.5, pp. 128-130"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Unlike the derivative, the antiderivative of a function is never unique. Indeed, if F is an antiderivative of f, so is F + C",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "A partir de los límites lim_{Δθ→0} (sin Δθ)/Δθ = 1 y lim_{Δθ→0} (cos Δθ − 1)/Δθ = 0 junto con las fórmulas de adición trigonométricas, se demuestra que (d/dθ) sin θ = cos θ y (d/dθ) cos θ = −sin θ; aplicando la regla del cociente a estas dos derivadas se obtienen (d/dθ) tan θ = sec² θ, (d/dθ) cot θ = −csc² θ, (d/dθ) sec θ = tan θ sec θ y (d/dθ) csc θ = −cot θ csc θ.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 5, secc. 5.2, pp. 264-266 y 268"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the derivative of the sine function is the cosine and the derivative of the cosine is minus the sine",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Si f es continua en [a, b] y creciente (o decreciente) en cada punto de (a, b), entonces f es invertible en [a, b]; además, si f y su inversa g = f⁻¹ son diferenciables (o si f⁻¹ es continua y f'(x) ≠ 0), la regla de la función inversa establece que la derivada de f⁻¹ en y = f(x) es el recíproco de la derivada de f en x: (f⁻¹)'(y) = 1 / f'(x), es decir, dx/dy = 1 / (dy/dx) siempre que dy/dx ≠ 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 5, secc. 5.3, pp. 276-278"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Then f is invertible on [a, b]... the rule dx/dy = 1/(dy/dx) is valid as long as dy/dx != 0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Restringiendo cada función trigonométrica a un intervalo donde es monótona (como [−π/2, π/2] para sin x, [0, π] para cos x y (−π/2, π/2) para tan x) y aplicando la regla de la función inversa, las derivadas de las funciones trigonométricas inversas adoptan formas algebraicas: (d/dy) sin⁻¹ y = 1 / √(1 − y²) (no definida en y = ±1), (d/dy) cos⁻¹ y = −1 / √(1 − y²) y (d/dy) tan⁻¹ y = 1 / (1 + y²).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 5, secc. 5.4, pp. 281-284"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "sin x has an inverse on the interval [-π/2, π/2]... tan^-1 y is the unique number in (-π/2, π/2) whose tangent is y.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Marsden supone que, para una base b > 0, la función exponencial exp_b(x) = bˣ es diferenciable en 0; entonces es diferenciable en todo ℝ y satisface exp_b'(x) = exp_b'(0) exp_b(x); a partir de una tabla numérica presenta como plausible que existe un único número e (aproximadamente 2.718) para el cual exp_e'(0) = 1, de modo que (d/dx) eˣ = eˣ, y para una base general b > 0 se cumple (d/dx) bˣ = (ln b) bˣ.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 6, secc. 6.3, pp. 318-320"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If we assume that f is differentiable at zero, we can calculate f'(x) for all x... it is plausible that there is a unique number somewhere between 2 and 3 that will give a slope exactly equal to 1.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Como log_b es la función inversa de exp_b con dominio (0, ∞) para b > 0 (b ≠ 1), la regla de la función inversa da (d/dx) ln x = 1/x y (d/dx) log_b x = 1 / [(ln b) x] para x > 0; escribiendo xⁿ = eⁿ ln x la regla de la potencia (d/dx) xⁿ = n xⁿ⁻¹ se extiende a todo exponente real n (racional o irracional) con x > 0, ln |x| proporciona una antiderivada de 1/x para x ≠ 0, y tomar logaritmos antes de derivar (derivación logarítmica) facilita derivar potencias complejas como y = xˣ.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 6, secc. 6.2-6.3, pp. 313-314 y 320-323"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Now we are in a position to prove it for all n, rational or irrational, and x > 0.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según Baydin et al. (2018), los métodos para calcular derivadas en programas informáticos se clasifican en cuatro categorías: derivación manual seguida de codificación, diferenciación numérica mediante aproximaciones por diferencias finitas, diferenciación simbólica mediante manipulación de expresiones en sistemas de álgebra computacional, y diferenciación automática (AD, también llamada diferenciación algorítmica).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:baydin-2018-autodiff",
+     "loc": "secc. 1, p. 2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Methods for the computation of derivatives in computer programs can be classified into four categories",
+    "problema": "La afirmacion presenta la clasificacion propia de los autores (Segun Baydin et al.), asi que encaja como Convencion o estandar mas que como Consenso de manuales.",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "La diferenciación numérica aproxima derivadas evaluando la función original en puntos muestreados, por ejemplo mediante diferencias hacia adelante [f(x + h eᵢ) − f(x)] / h o centradas [f(x + h eᵢ) − f(x − h eᵢ)] / (2h); estas aproximaciones son intrínsecamente mal condicionadas e inestables (salvo métodos de variable compleja restringidos a funciones holomorfas) por el compromiso entre el error de truncamiento (que tiende a cero cuando h → 0) y el error de redondeo por precisión finita (que crece y domina cuando h se reduce demasiado), y además requieren O(n) evaluaciones de f para un gradiente en n dimensiones (2mn evaluaciones para un jacobiano de f: ℝⁿ → ℝᵐ con diferencias centradas).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:baydin-2018-autodiff",
+     "loc": "secc. 2.1, pp. 4 y 6-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Numerical approximations of derivatives are inherently ill-conditioned and unstable, with the exception of complex variable methods that are applicable to a limited set of holomorphic functions",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "La diferenciación simbólica manipula automáticamente árboles de expresiones aplicando reglas de derivación (como suma y producto) para producir expresiones derivadas exactas; sin embargo, requiere modelos definidos en forma cerrada (lo que descarta o limita severamente el flujo de control algorítmico) y, al duplicar subexpresiones comunes como sucede en la regla del producto, puede generar expresiones derivadas exponencialmente mayores que la original, un problema conocido como explosión de expresiones (expression swell).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:baydin-2018-autodiff",
+     "loc": "secc. 1, p. 2; secc. 2.2, pp. 7-8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "symbolic derivatives... can get exponentially larger than the expression whose derivative they represent... This problem is known as expression swell",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "La diferenciación automática no es ni diferenciación numérica ni simbólica: realiza una interpretación no estándar del programa que aplica reglas simbólicas de derivación a un conjunto finito de operaciones elementales (operaciones aritméticas binarias, cambio de signo unario y funciones trascendentes como exponencial, logaritmo y trigonométricas) acumulando valores numéricos intermedios mediante la regla de la cadena sobre una traza de evaluación (lista de Wengert) o grafo computacional; así produce evaluaciones numéricas exactas a precisión de máquina y admite flujo de control como ramificaciones, bucles, recursión y llamadas a procedimientos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:baydin-2018-autodiff",
+     "loc": "secc. 1, pp. 2-3; secc. 2, p. 3; secc. 3, pp. 8-9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "AD performs a non-standard interpretation of a given computer program... allowing branching, loops, and recursion.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En la diferenciación automática en modo directo (forward mode), cada variable intermedia vᵢ de la traza primal se acompaña de una derivada tangente v̇ᵢ = ∂vᵢ/∂xⱼ evaluada al paso mediante la regla de la cadena; para f: ℝⁿ → ℝᵐ, inicializar ẋ = eᵢ calcula una columna completa de la matriz jacobiana J_f en una sola pasada (por lo que el jacobiano completo exige n pasadas), y elegir ẋ = r calcula el producto jacobiano-vector J_f r (o la derivada direccional ∇f · r cuando m = 1) sin formar la matriz en una única pasada directa.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:baydin-2018-autodiff",
+     "loc": "secc. 3.1, pp. 9-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we can compute the Jacobian-vector product in just one forward pass... starting the AD computation with the values x-dot = r.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Matemáticamente, el modo directo equivale a evaluar el programa sobre números duales de la forma v + v̇ε, donde v, v̇ ∈ ℝ y ε es un elemento nilpotente que satisface ε² = 0 con ε ≠ 0; imponiendo la invariante f(v + v̇ε) = f(v) + f'(v)v̇ε en cada operación elemental, las composiciones respetan automáticamente la regla de la cadena y la derivada df/dx en v se extrae como el coeficiente de ε al evaluar la versión dual de f en v + 1ε.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:baydin-2018-autodiff",
+     "loc": "secc. 3.1.1, p. 11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "forward mode AD can be viewed as evaluating a function using dual numbers... v + v-dot ε, where v, v-dot in R and ε is a nilpotent number such that ε² = 0 and ε != 0",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En la diferenciación automática en modo inverso (reverse mode), el cálculo consta de dos fases: una pasada directa ejecuta el programa original, puebla las variables intermedias vᵢ y registra las dependencias del grafo computacional, y una pasada inversa propaga hacia atrás los adjuntos v̄ᵢ = ∂yⱼ/∂vᵢ desde las salidas hasta las entradas mediante la regla de la cadena; para f: ℝⁿ → ℝ, una sola pasada inversa basta para calcular el gradiente completo ∇f, y en general inicializar ȳ = r permite obtener sin matrices el producto jacobiano transpuesto-vector J_fᵀ r.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:baydin-2018-autodiff",
+     "loc": "secc. 3.2, pp. 12-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "only one application of the reverse mode is sufficient to compute the full gradient",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Para una función f: ℝⁿ → ℝᵐ cuyo coste de evaluación es ops(f), el tiempo de cómputo de la matriz jacobiana m × n es n · c · ops(f) en modo directo y m · c · ops(f) en modo inverso, donde la constante c está garantizada a cumplir c < 6 y suele situarse en [2, 3]; por tanto, el modo directo resulta más eficiente cuando n ≪ m (como f: ℝ → ℝᵐ) y el modo inverso cuando m ≪ n (como gradientes f: ℝⁿ → ℝ), aunque el modo inverso exige un almacenamiento que en el peor caso crece proporcionalmente al número de operaciones de la función evaluada.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:baydin-2018-autodiff",
+     "loc": "secc. 3.1, p. 10; secc. 3.2, pp. 12-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "where c is a constant guaranteed to be c < 6 and typically c ~ [2, 3] (Griewank and Walther, 2008)",
+    "problema": "La cota c < 6 y los tiempos n c ops(f) y m c ops(f) los toma Baydin de Griewank y Walther sin demostrarlos; Demostrado no encaja, mejor Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "El algoritmo de retropropagación (backpropagation) empleado para entrenar redes neuronales es un caso particular de la diferenciación automática en modo inverso aplicado a una función objetivo escalar de error compuesta con la evaluación de la red respecto a sus pesos; aunque el modo inverso generaliza la retropropagación a programas arbitrarios, históricamente ambas líneas se desarrollaron en comunidades en gran medida separadas (con antecedentes del modo inverso en Linnainmaa 1970 y 1976, Werbos 1974 y Speelpenning 1980, y la popularización de la retropropagación por Rumelhart et al. 1986).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:baydin-2018-autodiff",
+     "loc": "secc. 1, p. 3; secc. 3.2, p. 12; secc. 3.3, p. 14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The resulting algorithm is essentially equivalent to transforming the network evaluation function composed with the objective function under reverse mode AD",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En la evaluación empírica de Baydin et al. (2018) sobre la función de energía libre de Helmholtz para n entre 1 y 50 (promediada sobre mil ejecuciones en DiffSharp 0.5.7), el tiempo de calcular el gradiente ∇f relativo al de evaluar f en la misma dimensión n crece hasta 28.63 veces con diferenciación numérica (diferencia centrada) y 7.69 veces con AD en modo directo en n = 50, mientras que con AD en modo inverso permanece en torno al doble del coste de f (1.96 veces en n = 50).",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:baydin-2018-autodiff",
+     "loc": "secc. 4.1, pp. 15-16 (tabla 4 y fig. 5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Relative n in column: numerical diff. 28.63; forward AD 7.69; reverse AD 1.96 (n = 50); averaging a thousand runs... DiffSharp 0.5.7",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "La diferenciación automática puede verse como una cadena de montaje donde cada estación aplica una operación elemental (sumar, multiplicar, aplicar seno o exponencial) y pasa al siguiente puesto no solo la pieza terminada, sino también una etiqueta con su sensibilidad. En el modo directo, la etiqueta avanza junto con la pieza desde una única entrada; en el modo inverso, primero se fabrica la pieza completa anotando qué estaciones intervinieron y luego un inspector recorre la línea al revés repartiendo desde la salida final cuánta responsabilidad tuvo cada estación y cada materia prima.",
+  "donde_falla": "En una cadena de montaje real los componentes se procesan secuencialmente sin ramificaciones matemáticas complejas, y una etiqueta física no captura que una variable intermedia puede alimentar varios caminos a la vez cuyas derivadas parciales deben sumarse en la pasada inversa. Además, la analogía omite los costes reales de memoria del modo inverso y los problemas de aritmética en coma flotante presentes en cualquier implementación numérica."
+ },
+ "para_pensar": [
+  "Si necesitas calcular el gradiente de una función de pérdida f: ℝⁿ → ℝ con n = 10⁶ parámetros, ¿qué diferencia práctica hay entre usar diferencias finitas, diferenciación automática en modo directo y diferenciación automática en modo inverso, y qué coste adicional introduce el modo inverso?",
+  "¿Por qué la diferenciación automática necesita conocer de antemano las derivadas analíticas de funciones trascendentes como sin x, eˣ y ln x, y qué ocurriría si en lugar de usar la regla exacta de eˣ se diferenciara automáticamente una aproximación numérica por tramos?"
+ ],
+ "mirada_critica": "Interpretación: unir en una misma sección el cálculo diferencial clásico de Marsden y Weinstein con la diferenciación automática de Baydin et al. muestra que las reglas de derivación de una variable no son solo un repertorio algebraico para resolver ejercicios a mano, sino el conjunto mínimo de primitivas sobre el que operan los sistemas modernos de optimización y aprendizaje automático. Sin embargo, el paso del cálculo simbólico ideal a la ejecución en computador no es gratuito: las fórmulas de Marsden y Weinstein asumen números reales exactos, mientras que Baydin et al. recuerdan que incluso la diferenciación automática trabaja en coma flotante, exige memoria proporcional a la traza en modo inverso y depende de elegir correctamente entre modo directo e inverso según las dimensiones de entrada y salida.",
+ "vacios": [
+  "Cada bloque temático se apoya en una única fuente principal: el cálculo diferencial clásico en Marsden y Weinstein (1985) y la diferenciación automática en Baydin et al. (2018), por lo que la ficha queda en estado fuente-unica hasta contrastar con segundas fuentes independientes.",
+  "No se detallan aquí las técnicas de implementación de AD (sobrecarga de operadores, transformación de código fuente y bibliotecas elementales) ni las estrategias avanzadas de reducción de memoria como checkpointing o el cálculo de hessianas, tratadas en secciones posteriores de Baydin et al. (2018).",
+  "No se incluyen las demostraciones completas basadas en límites de la regla de la cadena (remitida por Marsden y Weinstein al capítulo 11) ni la existencia de exp_b'(0) (remitida por los autores a Calculus Unlimited)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:marsden-1985-calculo",
+   "loc": "cap. 2, secc. 2.4 (tasas relacionadas y curvas paramétricas, pp. 123-127) y cap. 6, secc. 6.4 (gráficas y problemas de crecimiento exponencial, pp. 326-331)"
+  },
+  {
+   "ref": "SRC:baydin-2018-autodiff",
+   "loc": "secc. 4.1-4.2 (productos hessiana-vector y grafos computacionales dinámicos, pp. 17-19) y secc. 5 (implementación de AD, sobrecarga de operadores y transformación de código fuente, pp. 21-28)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada a partir de Marsden y Weinstein (1985, Caps. 2, 5 y 6) y Baydin et al. (2018, Seccs. 1-4.1). Las 19 afirmaciones quedan pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Cálculo diferencial e integral) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 19 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 1 afirmaciones."
+  }
+ ]
+}

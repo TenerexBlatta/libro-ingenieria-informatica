@@ -1,0 +1,411 @@
+{
+ "id": "ATL:00770",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "El descenso por gradiente estocástico (SGD) permite optimizar riesgos esperados y empíricos a gran escala usando estimaciones ruidosas de bajo coste por iteración, aunque el ruido impone tasas sublineares. Para superar estas limitaciones existen dos grandes vías: los métodos de reducción de varianza (muestreo dinámico, SVRG, SAGA, SAG y promediado de iterados) y los métodos de segundo orden o reescalado (Newton inexacto sin hessiana, quasi-Newton/L-BFGS, Gauss-Newton, gradiente natural y reescalado diagonal), junto con el descenso por coordenadas aleatorio para problemas estructurados.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Un oráculo estocástico de primer orden para una función convexa f : X → ℝ recibe un punto x ∈ X y devuelve una variable aleatoria g̃(x) tal que 𝔼[g̃(x) | x] ∈ ∂f(x). En aprendizaje automático aparecen dos casos canónicos: minimizar la pérdida esperada f(x) = 𝔼_ξ[ℓ(x, ξ)], donde un conjunto de m muestras i.i.d. limita el acceso a una sola pasada sobre los datos para preservar las esperanzas condicionales, y minimizar la pérdida empírica f(x) = (1/m) ∑_{i=1}^m f_i(x) eligiendo un índice I uniformemente al azar en [m], caso en el que pueden realizarse tantas pasadas como se desee.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 6, pp. 329-330"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a stochastic oracle ... outputs a random variable g~(x) such that E g~(x) ∈ ∂f(x). ... E(g~(x)|x) ∈ ∂f(x)",
+    "problema": "Contenido fiel; solo el estatus no encaja: el nucleo es una definicion (oraculo estocastico) mas dos ejemplos de presentacion, mas cercano a Convencion o estandar que a Consenso de manuales.",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En optimización estocástica no suave, si f es convexa y el oráculo estocástico cumple 𝔼‖g̃(x)‖_*² ≤ B², el descenso espejo estocástico (S-MD) con un mapa espejo Φ 1-fuertemente convexo respecto a ‖·‖ y paso η = (R/B)√(2/t) satisface 𝔼f((1/t) ∑_{s=1}^t x_s) - min_{x∈X} f(x) ≤ RB√(2/t), donde R² = sup_{x∈X∩D} Φ(x) - Φ(x_1). Si además f es α-fuertemente convexa, el descenso por gradiente estocástico proyectado (SGD) con paso η_s = 2/(α(s+1)) alcanza una brecha de suboptimidad en el promedio ponderado ∑_{s=1}^t (2s/(t(t+1))) x_s acotada por 2B²/(α(t+1)).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 6, secc. 6.1, p. 331 (teoremas 6.1 y 6.2)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "S-MD with η = (R/B)√(2/t) satisfies E f((1/t)Σ x_s) − min f ≤ RB√(2/t) ... SGD with η_s = 2/(α(s+1)) ... ≤ 2B²/(α(t+1))",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Para un oráculo estocástico general, la suavidad de f no aporta aceleración frente a la tasa 1/√t de optimización no suave, en contraste con el oráculo exacto (donde se alcanza 1/t con gradiente y 1/t² con aceleración de Nesterov). Si f es convexa y β-suave y el oráculo satisface 𝔼‖∇f(x) - g̃(x)‖_*² ≤ σ², el descenso espejo estocástico logra una brecha esperada acotada por Rσ√(2/t) + βR²/t; promediar m consultas independientes en mini-batch SGD reduce la varianza por un factor 1/m, lo que resulta útil al paralelizar entre múltiples procesadores o reutilizar cálculos en un mismo punto.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 6, secc. 6.2, pp. 332-334 (teorema 6.3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "smoothness does not bring any acceleration for a general stochastic oracle ... mini-batch SGD can be a better option than basic SGD in at least two situations",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Bajo gradiente L-Lipschitz continuo, cotas de primer y segundo momento sobre la dirección estocástica (con varianza acotada por M + M_V‖∇F(w_k)‖₂² y constante M_G := M_V + μ_G²) y convexidad fuerte de F con parámetro c > 0, el método SGD con paso fijo 0 < ᾱ ≤ μ/(LM_G) converge linealmente en esperanza a una vecindad del valor óptimo F_*, con cota asintótica 𝔼[F(w_k) - F_*] → ᾱLM/(2cμ). Cuando persiste ruido en el gradiente (M > 0), un paso fijo no permite converger al mínimo exacto: reducir ᾱ acerca el límite asintótico a F_*, pero empeora la constante de contracción (1 - ᾱcμ).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 4.2, pp. 26-27 (teorema 4.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "selecting a smaller stepsize worsens the contraction constant in the convergence rate, but allows one to arrive closer to the optimal value",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Bajo las mismas hipótesis de suavidad L-Lipschitz, cotas de momentos y convexidad fuerte con parámetro c > 0, si SGD utiliza pasos decrecientes que cumplen las condiciones de Robbins y Monro (∑_{k=1}^∞ α_k = ∞ y ∑_{k=1}^∞ α_k² < ∞), en particular α_k = β/(γ + k) con β > 1/(cμ), γ > 0 y α_1 ≤ μ/(LM_G), entonces la brecha de optimalidad esperada decae de forma sublinear como 𝔼[F(w_k) - F_*] ≤ ν/(γ + k), es decir, O(1/k). El requisito β > 1/(cμ) es crítico: sobreestimar c y elegir un β demasiado pequeño puede frenar gravemente el avance práctico.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 4.2, pp. 28-29 (teorema 4.7)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "α_k = β/(γ+k) for some β > 1/(cμ) and γ > 0 such that α_1 ≤ μ/(LM_G) ... E[F(w_k) − F*] ≤ ν/(γ+k)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Para objetivos no convexos F que tienen gradiente L-Lipschitz continuo, están acotados inferiormente por F_inf y cumplen las cotas de primer y segundo momento de la dirección estocástica, SGD con paso fijo 0 < ᾱ ≤ μ/(LM_G) acota el promedio de las normas cuadradas esperadas del gradiente con límite asintótico ᾱLM/μ. Con pasos decrecientes que satisfacen ∑ α_k = ∞ y ∑ α_k² < ∞, el promedio ponderado por α_k de 𝔼[‖∇F(w_k)‖₂²] converge a cero incluso con ruido (M > 0), de donde se sigue lim inf_{k→∞} 𝔼[‖∇F(w_k)‖₂²] = 0.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 4.3, pp. 32-34 (teoremas 4.8, 4.9 y 4.10)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the weighted average norm of the squared gradients converges to zero even if the gradients are noisy ... lim inf E[‖∇F(w_k)‖²] = 0",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En el análisis de complejidad de trabajo de Bottou, Curtis y Nocedal para aprendizaje a gran escala con presupuesto de tiempo limitado T_max y suministro ilimitado de ejemplos (bajo la equivalencia asintótica de error E(n, ϵ) ∼ 1/n + ϵ), el tiempo de un método por lotes crece con el número de muestras como T_batch(n, ϵ) ∼ n log(1/ϵ), mientras que el tiempo de SGD simple es independiente de n y satisface T_stoch(n, ϵ) ∼ 1/ϵ. En consecuencia, dentro del presupuesto T_max, SGD alcanza un error esperado óptimo proporcional a 1/T_max, frente a log(T_max)/T_max + 1/T_max del método de gradiente por lotes.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 4.4, pp. 35-36"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "T_stoch(n,ε) ∼ 1/ε ... T_batch(n,ε) ∼ n log(1/ε) ... optimal error is proportional to log(T_max)/T_max + 1/T_max",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En objetivos L-suaves y c-fuertemente convexos, si la varianza de las direcciones estocásticas decrece a tasa geométrica (𝕍_{ξ_k}[g(w_k, ξ_k)] ≤ M ζ^{k-1} con ζ ∈ (0, 1)), SGD con paso fijo suficientemente pequeño alcanza convergencia lineal en esperanza al valor óptimo exacto F_*. Un método de muestreo dinámico que aumenta geométricamente el tamaño del mini-lote (n_k = ⌈τ^{k-1}⌉ con τ > 1) y usa estimadores insesgados satisface dicha condición y, eligiendo τ ≤ (1 - ᾱcμ/2)⁻¹, mantiene una complejidad total de O(ϵ⁻¹) evaluaciones de gradientes individuales para lograr 𝔼[F(w_k) - F_*] ≤ ϵ.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 5.1 y 5.2, pp. 41-44 (teorema 5.1, corolario 5.2 y teorema 5.3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "τ ∈ (1, (1 − ᾱcμ/2)^{-1}] ... the total number of evaluations of a stochastic gradient ... is O(ε^{-1})",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Al minimizar sin restricciones una suma finita f(x) = (1/m) ∑_{i=1}^m f_i(x) donde cada f_i es convexa y β-suave y f es α-fuertemente convexa (con número de condición κ = β/α), el descenso por gradiente básico requiere O(mκ log(1/ε)) evaluaciones de gradiente y SGD (con un promediado apropiado) requiere O(1/(αε)), mientras que métodos de reducción de varianza como SAG, SDCA y SVRG solo requieren O((m + κ) log(1/ε)). SVRG opera por épocas centrando el oráculo con la dirección ∇f_{i_t}(x_t) - ∇f_{i_t}(y) + ∇f(y) y, con paso constante η = 1/(10β) y longitud de época k = 20κ, satisface 𝔼f(y^{(s+1)}) - f(x_*) ≤ 0,9^s (f(y^{(1)}) - f(x_*)).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 6, secc. 6.3, pp. 334-337 (teorema 6.5)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theorem 6.5 ... SVRG with eta = 1/(10 beta) and k = 20 kappa satisfies E f(y(s+1)) - f(x*) <= 0.9^s (f(y(1)) - f(x*))",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "El método SAGA evita los ciclos de cálculo de gradientes completos de SVRG manteniendo almacenado el último gradiente evaluado ∇f_i(w_{[i]}) de cada componente i ∈ {1, …, n} y formando en cada paso el estimador insesgado g_k = ∇f_j(w_k) - ∇f_j(w_{[j]}) + (1/n) ∑_{i=1}^n ∇f_i(w_{[i]}), lo que conserva el coste por iteración de SGD básico y alcanza convergencia lineal en riesgo empírico fuertemente convexo, a costa de almacenar n vectores gradiente (o solo n escalares cuando f_i(w) = f̂(x_iᵀw)). Su predecesor SAG usa una actualización análoga dividida por n que es sesgada pero también converge linealmente.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 5.3.2, pp. 47-48"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "g_k ← ∇f_j(w_k) − ∇f_j(w_[j]) + (1/n)Σ∇f_i(w_[i]) ... per-iteration cost of Algorithm 5.2 is the same as in a basic SG method",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Aunque SVRG, SAGA y SAG alcanzan convergencia lineal en problemas fuertemente convexos, su tiempo de cálculo escala como T(n, ϵ) ∼ (n + κ) log(1/ϵ) y crece con el número de ejemplos n. Según el análisis de Bottou, Curtis y Nocedal, cuando n es muy grande y κ es cercano a 1, SGD sigue siendo más eficiente (pudiendo alcanzar el error de prueba óptimo en una sola época), mientras que los métodos de agregación de gradientes pueden ser superiores en el régimen con κ ≫ n o cuando se busca alta precisión sobre el riesgo empírico, aunque los autores señalan que no se sabe cuán útiles resultarán en la práctica.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 5.3.1 y 5.3.3, pp. 47 y 49"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "At present, it is not known how useful gradient aggregation methods will prove to be in the future of large-scale machine learning.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En los métodos de promediado de iterados de Polyak y Juditsky, se ejecuta SGD con pasos que decrecen más lentamente, como O(1/k^a) con a ∈ (1/2, 1), y se mantiene la media acumulada w̃_{k+1} = (1/(k+1)) ∑_{j=1}^{k+1} w_j sin alterar la secuencia base {w_k}. En objetivos fuertemente convexos, aunque los iterados {w_k} satisfacen 𝔼[‖w_k - w_*‖₂²] = O(1/k^a), la secuencia promediada logra 𝔼[‖w̃_k - w_*‖₂²] = O(1/k) y, en ciertos casos, alcanza una constante asintótica óptima que no puede mejorarse mediante reescalado por matrices definidas positivas, eliminando asintóticamente el efecto del mal condicionamiento.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 5.4, p. 49"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "stepsizes diminishing at a slower rate of O(1/k^a), a ∈ (1/2,1) ... E‖w_k−w*‖² = O(1/k^a) while E‖w~_k−w*‖² = O(1/k)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Los métodos de primer orden no son invariantes a transformaciones lineales de las variables, mientras que el método de Newton minimiza en cada iteración el modelo cuadrático exacto de Taylor de segundo orden, es invariante a transformaciones lineales y alcanza convergencia cuadrática local cerca de un mínimo fuerte en régimen determinista. En el régimen estocástico, sin embargo, ningún reescalado con una matriz definida positiva puede lograr una tasa superior a la sublinear, pero si las aproximaciones H_k convergen a (∇²F(w_*))⁻¹, la constante de la tasa sublinear deja de depender del condicionamiento de la hessiana.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 6 y 6.2.1, pp. 50-51 y 56"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "if the sequence of Hessian approximations satisfies {H_k} → ∇²F(w*)^{-1}, then the constant is independent of the conditioning of the Hessian",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Los métodos de Newton inexactos sin hessiana (Hessian-free Newton-CG) resuelven de forma aproximada el sistema lineal ∇²F(w_k) s_k = -∇F(w_k) mediante gradiente conjugado usando únicamente productos hessiana-vector, evitando formar y almacenar la hessiana de tamaño O(d²). Dado que la iteración tolera más ruido en la hessiana que en el gradiente, puede submuestrearse la hessiana con una muestra S_k^H menor que la muestra del gradiente S_k (cuando |S_k| es grande); en problemas no convexos suele emplearse región de confianza y detener CG si aparece una dirección de curvatura negativa (s_kᵀ ∇²f_{S_k^H} s_k < 0).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 6.1, 6.1.1 y 6.1.2, pp. 52-55"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the iteration is more tolerant to noise in the Hessian estimate than it is to noise in the gradient estimate ... terminate CG if ... negative curvature",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "El método quasi-Newton BFGS actualiza dinámicamente una aproximación simétrica definida positiva H_k de (∇²F(w_k))⁻¹ a partir de desplazamientos de iterados s_k = w_{k+1} - w_k y de gradientes v_k = ∇F(w_{k+1}) - ∇F(w_k) imponiendo la ecuación secante H_{k+1}⁻¹ s_k = v_k, con convergencia superlinear local en el caso determinista sin resolver sistemas lineales. Para alta dimensión, L-BFGS guarda solo los últimos m pares (s_k, v_k) con coste O(d) (4md operaciones por producto) y convergencia determinista lineal; en su extensión estocástica (como online L-BFGS o SQN) resulta esencial usar mini-lotes y evitar diferenciar gradientes ruidosos independientes, reutilizando la misma semilla ξ_k o desacoplando la actualización con productos hessiana-vector submuestreados.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 6.2, 6.2.1 y 6.2.2, pp. 55-58"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "ensures that the secant equation H_{k+1}^{-1} s_k = v_k holds ... local superlinear rate of convergence ... only provably linear [L-BFGS]",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En problemas de mínimos cuadrados con pérdida f(w; ξ) = (1/2)‖h(x_ξ; w) - y_ξ‖₂², el método de Gauss-Newton sustituye la función de predicción h por su aproximación afín y obtiene la aproximación de la hessiana G_{S_k^H} = (1/|S_k^H|) ∑_{i∈S_k^H} J_hᵀ J_h, que solo emplea derivadas de primer orden y es siempre semidefinida positiva incluso cuando la hessiana real es indefinida, a costa de ignorar las derivadas segundas de h. Su forma generalizada sustituye la identidad por la hessiana H_ℓ de cualquier pérdida convexa ℓ(h, y) (resultando J_hᵀ H_ℓ J_h), y en la práctica suele regularizarse sumando un múltiplo positivo de la identidad para evitar singularidad.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 6.3, pp. 59-61"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "approximation is guaranteed to be positive semidefinite, even when the full Hessian itself may be indefinite ... regularizing it by adding ... a positive multiple of the identity",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Mientras que el método de Newton es invariante a transformaciones lineales de los parámetros, el método del gradiente natural busca invarianza ante todas las transformaciones diferenciables e invertibles formulando el descenso en el espacio de funciones de densidad h_w con una métrica riemanniana local definida por la expansión de segundo orden de la divergencia de Kullback-Leibler: D_KL(h_w ‖ h_{w+δw}) ≈ (1/2) δwᵀ G(w) δw, donde G(w) es la matriz de información de Fisher (simétrica y semidefinida positiva). Su iteración toma la forma w_{k+1} = w_k - α_k G⁻¹(w_k) ∇F(w_k), y al minimizar la log-verosimilitud negativa G(w_k) se aproxima a la hessiana ∇²F(w_k) conforme h_{w_k} se acerca a la distribución verdadera P.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 6.4, pp. 61-64"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "D_KL(h_w‖h_{w+δw}) ≈ ½ δw^T G(w) δw ... w_{k+1} = w_k − α_k G^{-1}(w_k)∇F(w_k) ... G(w_k) approaches the Hessian matrix ∇²F(w_k)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Los métodos de reescalado diagonal reducen el coste adicional por iteración escalando cada coordenada del gradiente por separado, ya sea estimando la diagonal de la hessiana o de Gauss-Newton, o mediante esquemas sin curvatura explícita que buscan equilibrar el avance por eje. En esta última familia, RMSprop divide cada componente del gradiente estocástico por la raíz cuadrada de una media móvil de sus cuadrados (más una constante μ > 0), mientras que Adagrad sustituye la media móvil por la suma acumulada de cuadrados, generando pasos decrecientes por coordenada α/√([R_k]_i + μ); ambos son eficaces en redes neuronales profundas, aunque en Adagrad los pasos suelen decrecer con demasiada agresividad al inicio.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 6.5, pp. 64-67"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Adagrad ... replaces the running average by a sum ... its stepsizes decrease too aggressively early in the optimization",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Si f : ℝⁿ → ℝ es convexa y satisface suavidad direccional con constantes β_1, …, β_n tales que |∇_i f(x + ue_i) - ∇_i f(x)| ≤ β_i |u| para todo i ∈ [n], el descenso por coordenadas aleatorio RCD(γ) de Nesterov muestrea la coordenada i_s con probabilidad p_γ(i) = β_i^γ / ∑_{j=1}^n β_j^γ y aplica el paso x_{s+1} = x_s - (1/β_{i_s}) ∇_{i_s} f(x_s) e_{i_s}. Este esquema alcanza 𝔼f(x_t) - f(x_*) ≤ 2 R_{1-γ}²(x_1) (∑_{i=1}^n β_i^γ)/(t - 1) para t ≥ 2 en el caso convexo, y convergencia lineal 𝔼f(x_{t+1}) - f(x_*) ≤ (1 - 1/κ_γ)^t (f(x_1) - f(x_*)) con κ_γ = (∑_{i=1}^n β_i^γ)/α si f es además α-fuertemente convexa respecto a la norma ponderada ‖·‖_{[1-γ]}.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bubeck-2015-convex",
+     "loc": "cap. 6, secc. 6.4.1 y 6.4.2, pp. 339-341 (teoremas 6.7 y 6.8)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Ef(x_t) − f(x*) ≤ 2R²_{1−γ}(x_1) Σβ_i^γ/(t−1) ... (1 − 1/κ_γ)^t (f(x_1) − f(x*)), κ_γ = Σβ_i^γ/α",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En funciones no convexas continuamente diferenciables, el descenso por coordenadas cíclico con minimización exacta unidimensional puede ciclar sin converger a ningún punto estacionario (ejemplo de Powell en tres variables), mientras que en funciones fuertemente convexas con parámetro c > 0 y suavidad coordenada a coordenada L̂ = max_i L_i, el descenso por coordenadas aleatorio uniforme con paso 1/L̂ converge linealmente con cota 𝔼[F(w_{k+1})] - F_* ≤ (1 - c/(dL̂))^k (F(w_1) - F_*). Este enfoque resulta competitivo frente al gradiente completo cuando d actualizaciones de coordenada cuestan aproximadamente lo mismo que una evaluación del gradiente entero (como en objetivos dispersos o separables por bloques) y se extiende al ámbito estocástico en el dual mediante SDCA.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:bottou-2018-optimization",
+     "loc": "secc. 7.3, pp. 71-73 (teorema 7.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Powell gives an example of a nonconvex ... function of three variables for which a cyclic CD method ... cycles without converging",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Optimizar a gran escala con gradientes estocásticos se parece a bajar una montaña con niebla consultando en cada paso a un solo guía local en lugar de esperar a que un equipo completo levante el mapa topográfico entero. Los métodos de reducción de varianza (como SVRG o SAGA) equivalen a cruzar las indicaciones locales con una referencia reciente del mapa para no dar bandazos; los métodos de segundo orden y reescalado (Newton, L-BFGS, Gauss-Newton, gradiente natural o RMSprop) equivalen a adaptar la longitud y dirección de la zancada según la curvatura del terreno en cada eje, y el descenso por coordenadas equivale a corregir primero la altitud en dirección norte-sur y luego este-oeste cuando moverse en un solo eje es casi gratuito.",
+  "donde_falla": "En la montaña física el espacio tiene dos o tres dimensiones y la curvatura es fácil de visualizar, mientras que en aprendizaje automático el espacio de parámetros tiene millones de dimensiones, el paisaje suele ser no convexo con puntos de silla y, en el régimen estocástico, incluso conocer la curvatura exacta no elimina la barrera asintótica sublinear impuesta por el ruido de muestreo."
+ },
+ "para_pensar": [
+  "Si tienes un conjunto de datos masivo (n muy grande) y un problema bien condicionado (κ cercano a 1), ¿por qué un algoritmo con convergencia sublinear como SGD puede entregar mejor error esperado dentro de un tiempo fijo que un método con convergencia lineal como gradiente por lotes, SVRG o SAGA?",
+  "¿Por qué una aproximación de Gauss-Newton o de gradiente natural evita algunos problemas de curvatura indefinida de la hessiana exacta en redes neuronales, y qué información de segundo orden se sacrifica al hacerlo?"
+ ],
+ "mirada_critica": "Interpretación: las dos fuentes coinciden en el núcleo matemático pero iluminan tensiones complementarias. Bubeck organiza el capítulo desde el modelo de oráculo estocástico y la complejidad convexa exacta (S-MD, mini-batch, SVRG y RCD con suavidad direccional), mientras que Bottou, Curtis y Nocedal sitúan la elección de algoritmo en el presupuesto real de cómputo del aprendizaje a gran escala, mostrando que la convergencia lineal en riesgo empírico de los métodos de reducción de varianza o la curvatura de los métodos de segundo orden no sustituyen sin más a SGD en todos los regímenes. En particular, la frontera práctica entre mini-lotes moderados, reescalados diagonales heurísticos (RMSprop, Adagrad) y métodos de segundo orden sigue dependiendo de la arquitectura, el hardware paralelo y el balance entre coste por paso y condicionamiento.",
+ "vacios": [
+  "No se cubrieron en esta ficha las variantes aceleradas de reducción de varianza (como Katyusha o Catalyst) ni el análisis detallado de optimizadores adaptativos con momento como Adam, que Bottou, Curtis y Nocedal solo referencian brevemente como mejoras empíricas de RMSprop.",
+  "Tampoco se incluyeron el muestreo por importancia para sumas finitas ni los métodos aleatorizados de relajación convexa y caminatas aleatorias que Bubeck trata en las secciones 6.5 a 6.7.",
+  "Todas las afirmaciones quedan pendientes de verificación independiente contra los pasajes extraídos."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bubeck-2015-convex",
+   "loc": "cap. 6, secc. 6.5-6.7, pp. 342-348 (puntos de silla aleatorizados, relajación convexa con redondeo aleatorio y caminatas aleatorias)"
+  },
+  {
+   "ref": "SRC:bottou-2018-optimization",
+   "loc": "secc. 7.1 y 8, pp. 68-70 y 74-82 (métodos con momento, aceleración de Nesterov y métodos para regularización no suave)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada con Bubeck 2015 (cap. 6, pp. 329-341) y Bottou, Curtis y Nocedal 2018 (secc. 4-6 y 7.2, pp. 26-73). 20 afirmaciones atómicas pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Optimización) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 20 afirmaciones."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 3 afirmaciones."
+  }
+ ]
+}

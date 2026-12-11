@@ -1,0 +1,375 @@
+{
+ "id": "ATL:00756",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "La integral definida formaliza el área con signo y la acumulación mediante sumas inferiores y superiores sobre particiones de un intervalo cerrado y acotado. Toda función continua en [a, b] es integrable, y el teorema fundamental del cálculo vincula integración y derivación como operaciones inversas; las limitaciones de la integral de Riemann frente a discontinuidades, funciones no acotadas y límites puntuales motivan la teoría de Lebesgue.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Dados a, b ∈ ℝ con a < b, una partición del intervalo cerrado y acotado [a, b] es una lista finita x₀, x₁, ..., xₙ tal que a = x₀ < x₁ < ... < xₙ = b, lo que permite descomponer [a, b] como la unión de subintervalos cerrados [x₀, x₁] ∪ [x₁, x₂] ∪ ... ∪ [xₙ₋₁, xₙ].",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 1, secc. 1A, p. 2 (definición 1.1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Suppose a, b in R with a < b. A partition of [a, b] is a finite list of the form x0, x1, ..., xn, ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "La notación de sumatorio ∑_{i=m}ⁿ aᵢ (donde ∑ es la letra griega sigma mayúscula e i es un índice mudo que puede sustituirse por cualquier otra letra sin alterar el valor) abrevia la suma de los números reales aᵢ para todos los enteros i con m ≤ i ≤ n, y permite extraer constantes multiplicativas fuera del sumatorio: ∑_{i=m}ⁿ c aᵢ = c ∑_{i=m}ⁿ aᵢ.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 4, secc. 4.1, pp. 203-204"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Here sigma is the capital Greek letter sigma ... a dummy index; we can replace it everywhere by any other letter without changing the value.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Para una función acotada f : [a, b] → ℝ y una partición P dada por x₀, ..., xₙ de [a, b], la suma inferior de Riemann L(f, P, [a, b]) = ∑_{j=1}ⁿ (xⱼ − xⱼ₋₁) inf_{[xⱼ₋₁, xⱼ]} f y la suma superior de Riemann U(f, P, [a, b]) = ∑_{j=1}ⁿ (xⱼ − xⱼ₋₁) sup_{[xⱼ₋₁, xⱼ]} f aproximan el área bajo la gráfica de una función no negativa o, más en general, el área con signo correspondiente a una función real.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 1, secc. 1A, pp. 2-3 (definición 1.3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The lower and upper Riemann sums ... approximate the area under the graph of a nonnegative function (or, more generally, the signed area corresponding to ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Si f : [a, b] → ℝ es una función acotada y P, P' son particiones de [a, b] tales que la lista que define P es una sublista de la de P', añadir puntos aumenta la suma inferior y disminuye la suma superior: L(f, P, [a, b]) ≤ L(f, P', [a, b]) ≤ U(f, P', [a, b]) ≤ U(f, P, [a, b]). En consecuencia, para cualesquiera dos particiones P y P' de [a, b], toda suma inferior es menor o igual que toda suma superior: L(f, P, [a, b]) ≤ U(f, P', [a, b]).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 1, secc. 1A, pp. 3-4 (proposiciones 1.5 y 1.6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "adjoining more points to a partition increases the lower Riemann sum and decreases the upper Riemann sum ... L(f,P,[a,b]) <= U(f,P',[a,b]).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Para una función acotada f : [a, b] → ℝ, la integral inferior de Riemann es L(f, [a, b]) = sup_P L(f, P, [a, b]) y la superior es U(f, [a, b]) = inf_P U(f, P, [a, b]), tomados sobre todas las particiones P de [a, b], y siempre satisfacen L(f, [a, b]) ≤ U(f, [a, b]). La función f es integrable según Riemann si L(f, [a, b]) = U(f, [a, b]), en cuyo caso la integral de Riemann ∫_a^b f (también escrita ∫_a^b f(x) dx, con x como variable muda) se define como ese valor común; Axler señala que esta formulación es en realidad una modificación debida a Gaston Darboux.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 1, secc. 1A, pp. 4-6 (definiciones 1.7 y 1.9, proposición 1.8 y nota al margen)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Our definition of Riemann integration is actually a small modification of Riemann's definition that was proposed by Gaston Darboux (1842-1917).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "En la presentación de Marsden y Weinstein mediante funciones escalonadas, una función f definida en [a, b] es integrable si existen sumas inferiores (áreas con signo de funciones escalonadas g ≤ f) y sumas superiores (de funciones escalonadas h ≥ f) arbitrariamente próximas entre sí, es decir, sucesiones Lₙ y Uₙ con lim_{n→∞} (Uₙ − Lₙ) = 0. El único número I tal que L ≤ I ≤ U para todas las sumas inferiores L y superiores U es la integral ∫_a^b f(x) dx, que representa el área con signo de la región entre la gráfica de f y el eje x (el área sobre el eje menos el área bajo el eje).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 4, secc. 4.3, pp. 215-217"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If we can find L's and U's arbitrarily close together, lying on either side of a number A, then A must be the signed area ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En el método de las sumas de Riemann, dada una partición (x₀, x₁, ..., xₙ) de [a, b] y un punto cᵢ elegido en cada subintervalo [xᵢ₋₁, xᵢ], la suma ∑_{i=1}ⁿ f(cᵢ) Δxᵢ (con Δxᵢ = xᵢ − xᵢ₋₁) queda entre todas las sumas inferiores y superiores construidas con esa misma partición. Si se elige una sucesión de particiones cuya longitud máxima de subintervalo tiende a cero cuando n → ∞, las sumas de Riemann tienden a la integral ∫_a^b f(x) dx.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 4, secc. 4.3, pp. 220-221"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "It lies above all the lower sums and below all the upper sums constructed using the same partition ... Riemann sums approach the integral.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Toda función real continua definida en un intervalo cerrado y acotado [a, b] es integrable según Riemann.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 4, secc. 4.3, p. 219"
+    },
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 1, secc. 1A, p. 6 (proposición 1.11)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Existence: If f is continuous on [a, b], then it has an integral. / Every continuous real-valued function on each closed bounded interval is Riemann ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "La demostración de Axler de que toda función continua f : [a, b] → ℝ es integrable según Riemann se apoya en que f es acotada y uniformemente continua en [a, b], lo que permite acotar U(f, [a, b]) − L(f, [a, b]) ≤ (b − a) ε para todo ε > 0 mediante una partición uniforme suficientemente fina. Además, toda función f : [a, b] → ℝ integrable según Riemann satisface las cotas (b − a) inf_{[a, b]} f ≤ ∫_a^b f ≤ (b − a) sup_{[a, b]} f.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 1, secc. 1A, pp. 6-7 (proposiciones 1.11 y 1.13)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "U(f,[a,b]) - L(f,[a,b]) <= (b - a)epsilon for all epsilon > 0 ... (b - a) inf f <= integral of f <= (b - ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Para funciones integrables f y g, la integral definida cumple la regla de la suma ∫_a^b [f(x) + g(x)] dx = ∫_a^b f(x) dx + ∫_a^b g(x) dx, la aditividad respecto al intervalo ∫_a^c f(x) dx = ∫_a^b f(x) dx + ∫_b^c f(x) dx cuando a < b < c, y la monotonía: si f(x) ≤ g(x) para todo x en [a, b], entonces ∫_a^b f(x) dx ≤ ∫_a^b g(x) dx. Por convención, cuando a = b se define ∫_a^b f(x) dx = 0, y cuando b < a la integral se define de modo que siga valiendo ∫_a^b F'(x) dx = F(b) − F(a).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 4, secc. 4.5, pp. 234-235"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "These properties hold for all functions f and g that have integrals. / if b < a ... we define integral = - integral; if ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Una integral definida ∫_a^b f(x) dx con extremos especificados es un número, mientras que una integral indefinida ∫ f(x) dx es una función (una antiderivada de f, determinada salvo una constante aditiva arbitraria C). Una fórmula de integral indefinida ∫ f(x) dx = F(x) + C puede comprobarse derivando el miembro derecho para verificar que se obtiene el integrando f(x).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 4, secc. 4.5, pp. 232-233"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a definite integral is a number, while an indefinite integral is a function (determined up to an additive constant).",
+    "problema": "Estatus: la distinción definida/indefinida es terminología y definición del autor (más que consenso sin prueba); encaja mejor como Convención o estándar. Contenido fiel a la fuente.",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según la versión habitual del teorema fundamental del cálculo en Marsden y Weinstein, si una función F es derivable en todo [a, b] y su derivada F' es integrable en [a, b], entonces ∫_a^b F'(x) dx = F(b) − F(a). Todas las antiderivadas de una misma función en [a, b] dan el mismo resultado porque difieren en una constante C que se cancela al restar; la demostración aplica el teorema del valor medio en cada subintervalo de una partición para encerrar F(b) − F(a) entre cualquier suma inferior y cualquier suma superior mediante una suma telescópica.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 4, secc. 4.4, pp. 225-228"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Suppose that the function F is differentiable everywhere on [a, b] and that F' is integrable on [a, b]. Then integral F' = F(b) - ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Si f es continua en [a, b], la versión alternativa del teorema fundamental del cálculo establece que derivar la integral de f respecto al límite superior devuelve la función original: (d/dx) ∫_a^x f(s) ds = f(x). Para f ≥ 0, esto significa geométricamente que la tasa de cambio del área expuesta A(x) = ∫_a^x f(s) ds al desplazar x hacia la derecha es igual a la altura f(x).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 4, secc. 4.5, pp. 236-237"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Alternative Version: d/dx of integral_a^x f(s) ds = f(x) ... the rate of change of exposed area A with respect to x, dA/dx, equals f(x).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Si una partícula se mueve sobre el eje x con velocidad v = f(t) y posición x = F(t), la integral ∫_a^b f(t) dt proporciona el desplazamiento neto F(b) − F(a) entre t = a y t = b; cuando la velocidad toma valores negativos, obtener la distancia total recorrida exige cambiar el signo de la integral en los intervalos donde v < 0. De forma análoga, el paso de funciones escalonadas a funciones generales permite modelar acumulaciones continuas, como el cambio de energía almacenada a partir de una intensidad luminosa variable en el tiempo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:marsden-1985-calculo",
+     "loc": "cap. 4, secc. 4.3 (pp. 216, 220, 222) y secc. 4.4 (p. 230)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The integral is always the displacement; to get the actual distance travelled, we must change the sign of the integral over the periods when the ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "La integral de Riemann no maneja funciones con muchas discontinuidades: la función f : [0, 1] → ℝ que vale 1 en los números racionales y 0 en los irracionales tiene inf_{[a, b]} f = 0 y sup_{[a, b]} f = 1 en todo subintervalo [a, b] ⊆ [0, 1] con a < b, por lo que L(f, [0, 1]) = 0 ≠ 1 = U(f, [0, 1]) y no es integrable según Riemann.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 1, secc. 1B, p. 9 (ejemplo 1.14)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "inf f = 0 and sup f = 1 ... L(f,[0,1]) = 0 and U(f,[0,1]) = 1. Because L != U, we conclude that f ...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "La definición de la integral de Riemann tampoco abarca funciones no acotadas: para f(x) = 1/√x en 0 < x ≤ 1 (con f(0) = 0), toda partición P de [0, 1] produce U(f, P, [0, 1]) = ∞, aunque exista el límite lim_{a↓0} ∫_a^1 f = 2. Además, el recurso de tomar límites sobre subdominios puede fallar en funciones más complejas, como una serie ponderada de singularidades situadas en todos los racionales de (0, 1), que es no acotada en todo subintervalo abierto no vacío de [0, 1].",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 1, secc. 1B, pp. 9-10 (ejemplos 1.15 y 1.16)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we would have U(f,P,[0,1]) = infinity for every partition P ... the idea of taking Riemann integrals over subdomains and then taking limits can fail.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "La integral de Riemann se comporta mal frente a límites puntuales: si r₁, r₂, ... enumera los números racionales de [0, 1] y fₖ vale 1 en {r₁, ..., rₖ} y 0 fuera, cada fₖ es integrable según Riemann con ∫_0^1 fₖ = 0 y está acotada por 1, pero su límite puntual es la función indicadora de los racionales en [0, 1], que no es integrable según Riemann. Por ello, incluso el resultado de intercambio de límite e integral para sucesiones uniformemente acotadas (|fₖ(x)| ≤ M) exige como hipótesis adicional que la función límite f sea integrable según Riemann, lo que motiva la teoría de medida e integración de Lebesgue.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 1, secc. 1B, pp. 10-11 (ejemplo 1.17 y proposición 1.18)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "f is not Riemann integrable even though f is the pointwise limit of a sequence of integrable functions bounded by 1.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En el marco de la integral de Lebesgue, si f ∈ L¹(ℝ) y se define g(x) = ∫_{-∞}^x f, el teorema fundamental del cálculo garantiza que g es derivable en todo punto b ∈ ℝ donde f sea continua, con g'(b) = f(b). Más aún, el teorema de diferenciación de Lebesgue extiende esta relación sin requerir continuidad en ningún punto: para toda f ∈ L¹(ℝ), se cumple g'(b) = f(b) para casi todo b ∈ ℝ.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:axler-2020-mira",
+     "loc": "cap. 4, secc. 4B, pp. 110-111 (teoremas 4.17 y 4.19)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Fundamental Theorem of Calculus: f in L1(R) ... f continuous at b ... g'(b) = f(b). / Lebesgue Differentiation Theorem: g'(b) = f(b) for almost ...",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Calcular una integral definida mediante sumas inferiores y superiores se parece a medir el volumen de agua que entra en un depósito usando primero caudalímetros que subestiman el flujo y otros que lo sobreestiman en intervalos cada vez más cortos; cuando ambas lecturas convergen al mismo valor, conocemos la cantidad exacta acumulada. El teorema fundamental del cálculo equivale a comprobar que, en lugar de sumar cada gota segundo a segundo, basta restar el nivel final del depósito menos el nivel inicial.",
+  "donde_falla": "En un depósito físico el nivel siempre es una función suave y el caudal está acotado, mientras que la teoría matemática de la integral debe precisar qué ocurre con áreas con signo negativo, discontinuidades densas, funciones no acotadas y límites puntuales de sucesiones de funciones, casos donde la integral de Riemann fracasa y hace falta la integral de Lebesgue."
+ },
+ "para_pensar": [
+  "Si una función es positiva en una parte de [a, b] y negativa en otra, ¿por qué su integral definida puede ser cero aunque el área geométrica encerrada con el eje x no sea nula?",
+  "¿Por qué la existencia de una antiderivada convierte el cálculo de un límite de sumas en una sola resta F(b) − F(a), y qué falla cuando una función tiene demasiadas discontinuidades como la indicadora de los números racionales?"
+ ],
+ "mirada_critica": "Interpretación: las dos fuentes abordan la misma integral desde dos niveles complementarios. Marsden y Weinstein introducen la integral en un curso de cálculo mediante funciones escalonadas, áreas con signo y el teorema fundamental del cálculo como herramienta operativa para calcular integrales y desplazamientos. Axler parte de la formulación de Darboux con ínfimos y supremos para demostrar con rigor la integrabilidad de las funciones continuas y exhibir las tres deficiencias estructurales de Riemann (discontinuidades, funciones no acotadas y límites puntuales) que justifican pasar a la integral de Lebesgue y al teorema de diferenciación casi en todas partes.",
+ "vacios": [
+  "Solo la integrabilidad de las funciones continuas (a8) cuenta con respaldo independiente de las dos fuentes en el mismo enunciado; el resto de afirmaciones reflejan formulaciones o extensiones específicas de cada manual.",
+  "No se desarrollan aquí las técnicas de integración (sustitución, integración por partes, fracciones parciales) ni las integrales impropias en detalle, que corresponden a secciones posteriores.",
+  "La construcción formal de la medida y la integral de Lebesgue que resuelve las deficiencias de a15-a17 solo se introduce en su resultado de diferenciación (a18) y queda fuera del alcance de esta sección."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:marsden-1985-calculo",
+   "loc": "cap. 4, secc. 4.6, pp. 240-249 (aplicaciones de la integral)"
+  },
+  {
+   "ref": "SRC:axler-2020-mira",
+   "loc": "cap. 2, secc. 2A, pp. 14-23 (medida exterior en ℝ) y cap. 3 (medidas e integración de Lebesgue)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha creada a partir de Marsden y Weinstein (1985, cap. 4) y Axler (2020, cap. 1 y secc. 4B). Afirmaciones a1-a18 pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambio": "Ficha redactada por Antigravity (esquema de Cálculo diferencial e integral) e integrada por Claude con su ID definitivo. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 18 afirmaciones."
+  }
+ ]
+}

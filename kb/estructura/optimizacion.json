@@ -1,0 +1,90 @@
+{
+ "area": "ATL:00765",
+ "nodos": [
+  {
+   "id": "ATL:00765",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 23,
+   "titulo": {
+    "en": "Optimization",
+    "es": "Optimización"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00766",
+   "tipo": "tema",
+   "padre": "ATL:00765",
+   "orden": 1,
+   "titulo": {
+    "en": "Convexity, Lagrange Multipliers and Oracle Models",
+    "es": "Convexidad, multiplicadores de Lagrange y modelos de oráculo"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00767",
+   "tipo": "tema",
+   "padre": "ATL:00765",
+   "orden": 2,
+   "titulo": {
+    "en": "Finite-Dimensional Methods, Cutting Planes and Conjugate Gradient",
+    "es": "Métodos en dimensión finita, planos de corte y gradiente conjugado"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00768",
+   "tipo": "tema",
+   "padre": "ATL:00765",
+   "orden": 3,
+   "titulo": {
+    "en": "Gradient Descent, Smoothness, Strong Convexity and Acceleration",
+    "es": "Descenso por gradiente, suavidad, convexidad fuerte y aceleración"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00769",
+   "tipo": "tema",
+   "padre": "ATL:00765",
+   "orden": 4,
+   "titulo": {
+    "en": "Mirror Descent, Proximal Methods, Saddle Points and Interior Point",
+    "es": "Descenso espejo, métodos proximales, puntos de silla y punto interior"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00770",
+   "tipo": "tema",
+   "padre": "ATL:00765",
+   "orden": 5,
+   "titulo": {
+    "en": "Stochastic Optimization, Variance Reduction and Second-Order Methods",
+    "es": "Optimización estocástica, reducción de varianza y métodos de segundo orden"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}
