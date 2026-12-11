@@ -1,0 +1,557 @@
+{
+ "id": "ATL:00787",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Un arreglo asociativo guarda elementos con clave sobre un conjunto de índices enorme y las tablas hash lo implementan aplicando una función hash a cada clave. Mehlhorn y Sanders estudian el encadenamiento, las familias universales de funciones hash, el sondeo lineal, su comparación y el hashing perfecto, y sus cotas de tiempo esperado dependen siempre de supuestos sobre la función hash. El SWEBOK define el hashing y enumera propiedades de las funciones hash y técnicas para las colisiones.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según Mehlhorn y Sanders, un arreglo asociativo es un arreglo con un conjunto de índices potencialmente infinito, o al menos muy grande, del que solo se usa un número pequeño de índices; las tablas hash son una de sus implementaciones (también llamados diccionarios).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 4, introducción, p. 81"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Formalmente, según Mehlhorn y Sanders, un arreglo asociativo S guarda un conjunto de elementos, cada uno con una clave key(e) que se supone única, y admite las operaciones `insert(e)`, que añade e a S, `remove(k)`, que quita de S el único elemento con clave k, y `find(k)`, que devuelve el elemento de S con clave k si existe y un valor especial en caso contrario.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 4, introducción, p. 82"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Una función hash asigna a cada clave un valor hash que sirve como índice de una tabla hash.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 4, introducción, p. 82"
+    },
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.9, p. 16-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según el SWEBOK, el hashing convierte datos de tamaño arbitrario (valores de clave) en valores de tamaño fijo, que indexan una tabla hash para que los registros puedan localizarse con facilidad; la función usada se llama función hash y los valores que devuelve se llaman valores hash, códigos hash, resúmenes (digests) o claves hash.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.9, p. 16-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según el SWEBOK, al diseñar o elegir una función hash hay que entender y considerar sus propiedades, como la uniformidad, la eficiencia, la universalidad, la aplicabilidad, el determinismo, el rango definido o variable, la normalización de los datos, las pruebas y la medición.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.9, p. 16-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Idealmente, según Mehlhorn y Sanders, cada elemento e se guardaría en la entrada t[h(e)] de la tabla, con lo que `insert`, `remove` y `find` tardarían tiempo constante (suponiendo, como en todo el capítulo, que evaluar la función hash y mover elementos cuesta tiempo constante); pero eso no siempre funciona, porque varios elementos pueden colisionar, es decir, aplicarse a la misma entrada de la tabla.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 4, introducción, p. 82"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "El encadenamiento y el sondeo lineal figuran entre las técnicas de tablas hash para tratar los elementos cuyas claves colisionan.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 4, introducción, p. 82-83"
+    },
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.9, p. 16-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En el hashing con encadenamiento de Mehlhorn y Sanders, cada entrada de la tabla t guarda un conjunto de elementos implementado con listas simplemente enlazadas: para insertar un elemento e se lo inserta en algún punto de la secuencia t[h(e)], y para quitar o buscar la clave k se recorre la secuencia t[h(k)].",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.1, p. 82-83"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según Mehlhorn y Sanders, en el hashing con encadenamiento las inserciones tardan tiempo constante y el consumo de espacio es O(n + m), siendo n el número de elementos y m el número de entradas de la tabla.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.1, p. 83"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Con encadenamiento, para quitar o buscar una clave hay que recorrer la secuencia correspondiente; en el peor caso (por ejemplo, si `find` busca un elemento ausente) debe recorrerse la lista entera, y si todos los elementos caen en la misma entrada el tiempo es Θ(n), de modo que, en el peor caso, el hashing con encadenamiento no es mejor que las listas lineales.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.1, p. 83-84"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según Mehlhorn y Sanders, ninguna función hash garantiza que todas las secuencias sean cortas: para toda función hash hay un conjunto de N/m claves que se aplican a la misma entrada (con N el tamaño del conjunto de claves posibles y m el de la tabla), y en la mayoría de las aplicaciones n < N/m, por lo que el hashing siempre puede degradarse a una búsqueda lineal.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.1, p. 84"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Teorema 4.1 de Mehlhorn y Sanders: si se guardan n elementos en una tabla hash con m entradas y se usa una función hash aleatoria, elegida al azar entre todas las funciones del conjunto de claves en 0..m - 1, el tiempo esperado de `remove` o `find` es O(1 + n/m), para cualquier conjunto fijo S de n claves.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.1, p. 84"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Mehlhorn y Sanders advierten que suponer una función hash elegida al azar entre todas las funciones es completamente irreal: hay m^N funciones y especificar una exige N log m bits, lo que anula el objetivo de reducir el espacio de N a n.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.1, p. 84 (nota 3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Tras el teorema 4.1, Mehlhorn y Sanders indican que garantizar m = Θ(n) en todo momento, mediante reasignación adaptativa como la descrita para los arreglos no acotados, permite lograr un requisito de espacio lineal y un tiempo esperado constante para las tres operaciones.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.1, p. 85"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según Mehlhorn y Sanders, el teorema 4.1 es insatisfactorio porque presupone que la función hash se elige al azar entre todas las funciones de las claves a las posiciones de la tabla, una clase demasiado grande para ser útil; afirman que el mismo rendimiento puede obtenerse con clases mucho más pequeñas, cuyos miembros se especifican en espacio constante y son fáciles de evaluar.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.2, p. 85"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Definición 4.2 de Mehlhorn y Sanders: sea c una constante positiva; una familia H de funciones del conjunto de claves en 0..m - 1 es c-universal si dos claves distintas cualesquiera colisionan con probabilidad como máximo c/m, es decir, para todo par x, y de claves distintas, el número de funciones h de H con h(x) = h(y) es como máximo c|H|/m; dicho de otro modo, para h elegida al azar en H, prob(h(x) = h(y)) <= c/m.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.2, p. 86"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Teorema 4.3 de Mehlhorn y Sanders: si se guardan n elementos en una tabla hash con m entradas con encadenamiento y se usa una función hash aleatoria de una familia c-universal, el tiempo esperado de `remove` o `find` es O(1 + cn/m).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.2, p. 86"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Mehlhorn y Sanders describen en detalle una familia 1-universal bajo dos supuestos: las claves son cadenas de bits de cierta longitud fija y el tamaño m de la tabla es un número primo. Cada clave se divide en k trozos de w bits, que se interpretan como enteros del rango 0..2^w - 1, de modo que una clave es una k-tupla x = (x1, ..., xk); para cada a = (a1, ..., ak) de {0..m - 1}^k se define h_a(x) = a·x mod m, donde a·x es el producto escalar de a y x.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.2, p. 86-87"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Teorema 4.4 de Mehlhorn y Sanders: la familia de funciones h_a, con a en {0..m - 1}^k, es 1-universal si m es primo; en otras palabras, el producto escalar módulo m entre la representación en tupla de una clave y un vector aleatorio define una buena función hash.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.2, p. 87"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En el sondeo lineal de Mehlhorn y Sanders, todos los elementos se guardan directamente en la tabla: las entradas sin usar contienen un elemento especial, y un elemento e se guarda en la entrada t[h(e)] o más a la derecha; si e está en t[i] con i > h(e), las posiciones de h(e) a i - 1 están ocupadas por otros elementos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.3, p. 90"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "En el sondeo lineal, para insertar un elemento e se recorre linealmente la tabla a partir de t[h(e)] hasta encontrar una entrada libre, donde se guarda e; para buscar e se recorre la tabla a partir de t[h(e)] hasta encontrarlo, y la búsqueda se aborta al hallar una entrada vacía.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.3, p. 90"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Según Mehlhorn y Sanders, quitar un elemento en el sondeo lineal no es trivial: sobrescribirlo con el elemento especial de las entradas vacías puede destruir el invariante y volver inaccesibles otros elementos. Proponen tres soluciones: prohibir las eliminaciones; marcar el elemento sin quitarlo (las búsquedas pueden detenerse en una entrada vacía pero no en elementos marcados), con el inconveniente de que el número de celdas no vacías crece y las búsquedas acaban haciéndose lentas salvo que se reorganice la tabla periódicamente; o restaurar activamente el invariante.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.3, p. 90"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Según Mehlhorn y Sanders, una obra que citan analiza el sondeo lineal suponiendo funciones hash aleatorias: con n elementos guardados y una tabla de tamaño m, el número esperado de accesos a la tabla en una búsqueda fallida y en una exitosa se vuelve muy grande cuando n se acerca a m, de modo que no es buena idea llenar casi por completo una tabla de sondeo lineal.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.7, p. 97"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Según Mehlhorn y Sanders, una ventaja del encadenamiento es la integridad referencial: búsquedas sucesivas del mismo elemento devuelven la misma posición de memoria, de modo que pueden establecerse referencias a los resultados de `find`, mientras que el sondeo lineal mueve elementos al quitar otros e invalida esas referencias.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.4, p. 92"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Según Mehlhorn y Sanders, una ventaja del sondeo lineal es que cada acceso a la tabla toca un trozo contiguo de memoria, un patrón para el que están optimizados los subsistemas de memoria de los procesadores modernos, que son bastante lentos al seguir punteros cuando los datos no caben en la memoria caché.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.4, p. 92"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Según Mehlhorn y Sanders, una desventaja del sondeo lineal es que los tiempos de búsqueda se vuelven altos cuando el número de elementos se acerca al tamaño de la tabla, mientras que con encadenamiento el tiempo de acceso esperado sigue siendo pequeño; en cambio, el encadenamiento desperdicia en punteros espacio que el sondeo lineal podría usar para una tabla mayor, por lo que una comparación justa debe basarse en el consumo de espacio y no solo en el tamaño de la tabla.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.4, p. 92"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Mehlhorn y Sanders implementaron ambos enfoques y realizaron experimentos extensos: ambas técnicas rindieron casi igual con la misma cantidad de memoria, con diferencias tan pequeñas que los detalles de la implementación, el compilador, el sistema operativo y la máquina podían invertir el resultado; encontraron además el encadenamiento más difícil de implementar, y solo las optimizaciones de la secc. 4.6 lo hicieron competitivo con el sondeo lineal.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.4, p. 92"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Según Mehlhorn y Sanders, los esquemas de hashing vistos hasta ese punto garantizan solo tiempo constante esperado para `find`, `insert` y `remove`, lo que los hace inadecuados para aplicaciones de tiempo real que exigen una garantía en el peor caso; el hashing perfecto garantiza tiempo constante en el peor caso para `find`, y lo estudian solo en el caso estático, con un conjunto fijo S de n elementos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.5, p. 92"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Lema 4.5 de Mehlhorn y Sanders: sea H_m una familia c-universal de funciones hash con rango 0..m - 1 y sea C(h) el número de pares de claves distintas de S que h aplica a la misma posición; entonces E[C(h)] <= cn(n - 1)/m, y para al menos la mitad de las funciones h de H_m se cumple C(h) <= 2cn(n - 1)/m.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.5, p. 93"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "Lema 4.6 de Mehlhorn y Sanders: si m >= cn(n - 1) + 1, al menos la mitad de las funciones de H_m operan de forma inyectiva sobre S; por tanto, eligiendo una h al azar y repitiendo si no es inyectiva, se tiene éxito tras dos intentos en promedio, con una tabla de tamaño cuadrático.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.5, p. 93"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Para reducir el tamaño de la tabla a uno lineal, Mehlhorn y Sanders usan una asignación de claves en dos etapas: la primera aplica las claves a cubetas (buckets) de tamaño medio constante y la segunda usa una cantidad cuadrática de espacio para cada cubeta; las subtablas se apilan en una sola tabla grande.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.5, p. 93-94"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "Teorema 4.8 de Mehlhorn y Sanders: para cualquier conjunto de n claves puede construirse, en tiempo esperado lineal, una función hash perfecta cuyo rango es de tamaño lineal en n (de 0 a un múltiplo constante de n).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 4.5, p. 94"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una tabla hash se parece a un archivador con cajones rotulados: la etiqueta de cada documento dice en qué cajón buscarlo, y si dos documentos comparten cajón hay que revisar su contenido uno por uno.",
+  "donde_falla": "En un archivador una persona reparte los documentos a su criterio; en una tabla hash es la función hash la que fija la entrada, y si muchas claves caen en la misma, el tiempo de `remove` o `find` puede llegar a ser Θ(n) en el peor caso. Las cotas de tiempo esperado de Mehlhorn y Sanders valen solo bajo supuestos sobre la función: elegida al azar entre todas (teorema 4.1) o de una familia c-universal (teorema 4.3)."
+ },
+ "para_pensar": [
+  "En una tabla con sondeo lineal, si dos claves distintas colisionan y luego se quita la primera que se insertó, ¿por qué no basta con dejar vacía su entrada, y qué costo trae cada una de las alternativas que describen Mehlhorn y Sanders?"
+ ],
+ "mirada_critica": "Interpretación: el SWEBOK y Mehlhorn y Sanders parecen tratar el hashing con propósitos distintos. El SWEBOK nombra propiedades de las funciones hash, como la uniformidad o la universalidad, y técnicas para las colisiones, entre ellas el encadenamiento y el sondeo lineal; Mehlhorn y Sanders precisan bajo qué supuestos se cumplen las cotas de tiempo esperado (una función aleatoria entre todas, o una elegida de una familia universal) y muestran que, sin garantía sobre la función, el peor caso de una operación es lineal. Quizá por eso convenga leer cualquier afirmación de tiempo constante sobre una tabla hash junto con el supuesto que la sostiene.",
+ "vacios": [
+  "El SWEBOK (cap. 16, secc. 3.9) define el hashing y enumera propiedades de las funciones hash, tipos de funciones y técnicas para las colisiones, pero no define el arreglo asociativo ni da cotas de tiempo; esas definiciones y cotas tienen solo a Mehlhorn y Sanders como fuente.",
+  "No se trataron el procedimiento de restauración del invariante al quitar elementos con sondeo lineal (secc. 4.3), las tablas hash no acotadas, las notas de implementación (secc. 4.6: tablas delgadas y gruesas, bibliotecas de C++ y Java), el hashing perfecto dinámico, las funciones k-independientes, el hashing con cuco ni las funciones hash perfectas mínimas (secc. 4.7).",
+  "El SWEBOK nombra el sondeo cuadrático, el doble hashing y el hashing extensible; Mehlhorn y Sanders no los tratan en este capítulo y no se incluyeron."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:mehlhorn-2008-toolbox",
+   "loc": "secc. 4.6 (notas de implementación) y secc. 4.7 (notas históricas)"
+  },
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 16, secc. 3.8 (técnicas de búsqueda) y secc. 3.9 (hashing)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con Mehlhorn y Sanders 2008 (cap. 4) y el SWEBOK v4.0a (cap. 16, secc. 3.9). Afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}

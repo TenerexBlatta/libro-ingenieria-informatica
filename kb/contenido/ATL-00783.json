@@ -1,0 +1,513 @@
+{
+ "id": "ATL:00783",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Un árbol de expansión mínima conecta todos los nodos de un grafo no dirigido y conexo con el menor costo total. Mehlhorn y Sanders derivan de las propiedades del corte y del ciclo dos algoritmos voraces: el de Jarník-Prim, que hace crecer un solo árbol desde un nodo y se parece al de Dijkstra, y el de Kruskal, que recorre las aristas por costo creciente y usa la estructura union-find. El capítulo muestra aplicaciones a los problemas del árbol de Steiner y del viajante, y recoge en las notas históricas el algoritmo de Boruvka, el agrupamiento y los MST euclídeos.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Dado un grafo no dirigido conexo G = (V, E) con costos reales de arista c : E → R+, un árbol de expansión mínima (MST) de G queda definido por un conjunto T ⊆ E de aristas tal que el grafo (V, T) es un árbol y el costo c(T), la suma de los costos de las aristas de T, es mínimo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 11, p. 217"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según Mehlhorn y Sanders, los árboles de expansión mínima son quizá la variante más simple de una familia de problemas de diseño de redes. Por ser un concepto tan simple, aparecen en problemas en apariencia no relacionados, como el agrupamiento (clustering), la búsqueda de caminos que minimizan el costo máximo de arista usado y la obtención de aproximaciones para problemas más difíciles.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 11, p. 217"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Un corte en un grafo conexo es un subconjunto E' de las aristas tal que G \\ E' no es conexo. Si S es un conjunto de nodos con ∅ ≠ S ≠ V, el conjunto de aristas con exactamente un extremo en S forma un corte.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.1, p. 218"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Lema 11.1 (propiedad del corte): sea E' un corte y e una arista de costo mínimo en E'. Entonces hay un MST T de G que contiene a e. Además, si T' es un conjunto de aristas contenido en algún MST y T' no contiene ninguna arista de E', entonces T' ∪ {e} también está contenido en algún MST.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.1, p. 218"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Lema 11.2 (propiedad del ciclo): sea C ⊆ E un ciclo y e ∈ C una arista de costo máximo entre las de C. Entonces cualquier MST de G = (V, E \\ {e}) es también un MST de G.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.1, p. 219"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "La propiedad del corte da un algoritmo voraz simple para hallar un MST: se parte de un conjunto T de aristas vacío y, mientras T no sea un árbol de expansión, se toma un corte E' que no contenga ninguna arista de T y se añade a T una arista de costo mínimo de E'. Elecciones distintas del corte llevan a algoritmos específicos distintos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.1, p. 219"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "La propiedad del ciclo también lleva a un algoritmo simple: se toma como T el conjunto de todas las aristas y, mientras T no sea un árbol de expansión, se busca un ciclo en T y se elimina de T una arista de costo máximo. Según Mehlhorn y Sanders, no se conoce una implementación eficiente de este enfoque.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.1, p. 219"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "El algoritmo de Jarník-Prim (JP) para MST es muy parecido al algoritmo de Dijkstra para caminos mínimos. Partiendo de un nodo origen s arbitrario, hace crecer un MST añadiendo un nodo tras otro: en cada iteración, S es el conjunto de nodos ya añadidos al árbol, el corte es el conjunto de aristas con exactamente un extremo en S, y se añade al árbol una arista de costo mínimo que sale de S.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.2, p. 219"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Para hallar esa arista de forma eficiente, el algoritmo JP mantiene en una cola de prioridad Q la conexión más corta entre cada nodo de V \\ S y S, y el elemento más pequeño de Q da la arista buscada. Cuando se añade un nodo a S, se revisan sus aristas incidentes para ver si dan conexiones mejores a nodos de V \\ S.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.2, p. 219"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según Mehlhorn y Sanders, la única diferencia importante entre el algoritmo JP y el de Dijkstra es que la cola de prioridad guarda costos de aristas en lugar de longitudes de caminos. El análisis del algoritmo de Dijkstra se traslada al algoritmo JP, de modo que con una cola de prioridad de montículo de Fibonacci el tiempo de ejecución es O(n log n + m).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.2, p. 220"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Dijkstra también describió el algoritmo JP en su artículo de 1959 sobre caminos más cortos. Como Prim describió el mismo algoritmo dos años antes, suele llevar su nombre, pero el algoritmo se remonta a un artículo de Jarník de 1930.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.2, p. 219, nota 2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según Mehlhorn y Sanders, el algoritmo JP es probablemente el mejor algoritmo de propósito general para MST.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.3, p. 221"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según Mehlhorn y Sanders, el algoritmo de Kruskal tiene sus méritos: no necesita una representación de grafo sofisticada, pues funciona incluso cuando el grafo se representa por su secuencia de aristas, y para grafos ralos con m = O(n) su tiempo de ejecución es competitivo con el del algoritmo JP.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.3, p. 221"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "El algoritmo de Kruskal recorre las aristas de G en orden de costo creciente y mantiene un MST parcial T, inicialmente vacío, con el invariante de que T puede extenderse a un MST. Cuando se considera una arista e, o se descarta o se añade al MST.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.3, p. 221"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Los extremos de una arista e que considera el algoritmo de Kruskal pertenecen o no a la misma componente conexa de (V, T). En el primer caso, T ∪ {e} contiene un ciclo y e es una arista de costo máximo en ese ciclo; como las aristas se consideran en orden de costo creciente, e se descarta por la propiedad del ciclo. Si e conecta componentes distintas, e es una arista de costo mínimo en el corte formado por todas las aristas que conectan componentes distintas de (V, T), y se añade a T por la propiedad del corte; en ambos casos es esencial que las aristas se consideren en orden de costo creciente.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.3, p. 221"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Una implementación del algoritmo de Kruskal debe averiguar si una arista conecta dos componentes de (V, T). Según Mehlhorn y Sanders, en la sección siguiente se ve que esto puede hacerse con tanta eficiencia que el principal factor de costo es ordenar las aristas, lo que toma tiempo O(m log m) con un algoritmo de ordenamiento por comparaciones eficiente. Como la constante es bastante pequeña, para m = O(n) se puede esperar mejorar el tiempo O(m + n log n) del algoritmo JP.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.3, p. 221"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En el algoritmo de Kruskal, el bosque T particiona V, y los bloques de la partición son las componentes conexas de (V, T). El algoritmo realiza dos operaciones sobre la partición: comprobar si dos elementos están en el mismo subconjunto (subárbol) y unir dos subconjuntos en uno (insertar una arista en T). La estructura union-find mantiene una partición del conjunto 1..n y admite esas dos operaciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.4, p. 222"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En el problema del árbol de Steiner se dan un grafo no dirigido G = (V, E) con pesos no negativos y un conjunto S de nodos, y se busca un subconjunto de aristas de costo mínimo que conecte los nodos de S; ese subconjunto se llama árbol de Steiner mínimo. El problema del árbol de expansión mínima es el caso especial en que S contiene todos los nodos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.6.1, pp. 228-229"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Según Mehlhorn y Sanders, el problema del árbol de Steiner es NP-completo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.6.1, p. 229"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Mehlhorn y Sanders construyen una solución del problema del árbol de Steiner a un factor de dos del óptimo: se forma un grafo auxiliar completo con el conjunto de nodos S, donde el costo de la arista (u, v) es la distancia de camino más corto entre u y v en G; se toma un MST T_A del grafo auxiliar; se reemplaza cada arista de T_A por el camino que representa en G, y se eliminan aristas de los ciclos hasta que el subgrafo queda sin ciclos. El costo del árbol de Steiner resultante es a lo sumo el de T_A.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.6.1, p. 229"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Teorema 11.7: el algoritmo anterior construye un árbol de Steiner cuyo costo es a lo sumo el doble del de un árbol de Steiner óptimo.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.6.1, p. 229"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "El problema del viajante pide, dado un grafo completo no dirigido sobre un conjunto de nodos V con costos de arista c(e), hallar el ciclo simple de peso mínimo que pasa por todos los nodos. En esa sección se supone que los costos cumplen la desigualdad triangular, c(u, v) + c(v, w) ≥ c(u, w) para todos los nodos u, v y w, y entonces siempre hay un viaje redondo óptimo que no visita ningún nodo dos veces.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.6.2, p. 230"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Teorema 11.8: bajo la desigualdad triangular, si C_opt y C_MST son los costos de un viaje óptimo y de un MST, respectivamente, entonces C_MST ≤ C_opt ≤ 2 · C_MST.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.6.2, p. 230"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Según Mehlhorn y Sanders, los algoritmos de MST del capítulo son tan rápidos que el tiempo de ejecución suele estar dominado por el tiempo de generar los grafos y sus representaciones. El algoritmo JP funciona bien para todo m y n si se dispone de una representación del grafo como arreglo de adyacencia, y los montículos de apareamiento son una elección robusta para la cola de prioridad.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.7, p. 231"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Según Mehlhorn y Sanders, el algoritmo de Kruskal puede ser más rápido para grafos ralos, en particular si solo se dispone de una lista o un arreglo de aristas o si se sabe ordenar las aristas de forma muy eficiente.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.7, p. 231"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "El algoritmo de Boruvka, de 1926, es el algoritmo de MST más antiguo; se basa en la propiedad del corte y usa contracción de aristas. Opera por fases: en cada fase, cada nodo identifica su arista incidente más ligera, esas aristas se añaden al MST (suponiendo costos de arista distintos dos a dos) y se contraen. Cada fase puede implementarse en tiempo O(m) y al menos reduce a la mitad el número de nodos restantes, así que queda un solo nodo tras O(log n) fases y el tiempo total es O(m log n).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.8, pp. 231-232"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Un MST define un único camino entre cada par de nodos, y ese camino es un camino de cuello de botella (bottleneck shortest path): minimiza el costo máximo de arista entre todos los caminos que conectan los nodos en el grafo original. Según Mehlhorn y Sanders, hallar un MST equivale por tanto a resolver el problema de caminos de cuello de botella de todos los pares en mucho menos tiempo que el necesario para el problema de caminos mínimos de todos los pares.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.8, p. 232"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Una aplicación relacionada es el agrupamiento (clustering) basado en el MST: al eliminar k − 1 aristas del MST, este se parte en k subárboles. Los nodos de un subárbol T' quedan lejos de los demás nodos en el sentido de que todos los caminos hacia nodos de otros subárboles usan aristas al menos tan pesadas como las usadas para separar T' del MST.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.8, p. 232"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Muchas aplicaciones llevan a problemas de MST en grafos completos, por ejemplo cuando los nodos son puntos del plano y los costos de arista son distancias euclídeas (MST euclídeos). Según Mehlhorn y Sanders, se puede demostrar que los MST euclídeos están contenidos en la triangulación de Delaunay del conjunto de puntos, que tiene tamaño lineal y se calcula en tiempo O(n log n), lo que da un algoritmo del mismo tiempo para los MST euclídeos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.8, p. 232"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "En el SWEBOK, entre los algoritmos estándar y los conceptos relevantes que un ingeniero de software tiene que conocer figuran las representaciones de grafos, los algoritmos de grafos, la búsqueda en anchura y en profundidad, el orden topológico, el árbol de expansión mínima y los algoritmos de Kruskal y de Prim.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.6, pp. 16-8 y 16-9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Construir una red de caminos entre pueblos con presupuesto limitado se parece a elegir qué tramos abrir: se puede empezar en un pueblo y extender la red siempre con el tramo más barato hacia un pueblo aún sin conectar, o ir mirando los tramos posibles del más barato al más caro y abrir el que une dos zonas todavía separadas.",
+  "donde_falla": "En la analogía basta mirar el mapa para saber si dos pueblos ya están unidos; en el algoritmo de Kruskal, según Mehlhorn y Sanders, esa comprobación la hace la estructura union-find, que mantiene una partición del conjunto de nodos y admite comprobar si dos elementos están en el mismo subconjunto y unir dos subconjuntos."
+ },
+ "para_pensar": [
+  "¿Qué podría fallar en el algoritmo de Kruskal si las aristas se consideraran en un orden cualquiera en lugar de en orden de costo creciente?"
+ ],
+ "mirada_critica": "Interpretación: la fuente es una sola (Mehlhorn y Sanders); el SWEBOK solo nombra el árbol de expansión mínima y los algoritmos de Kruskal y de Prim en una lista de temas. Los tiempos de los algoritmos dependen de la cola de prioridad y de la representación del grafo que supone la fuente, y las afirmaciones sobre qué algoritmo es mejor son valoraciones de los autores.",
+ "vacios": [
+  "No se encontró una segunda fuente independiente de nivel A o B entre las del bloque: el SWEBOK solo menciona el árbol de expansión mínima, Kruskal y Prim, sin definirlos.",
+  "La estructura union-find (secc. 11.4) no se desarrolla aquí; la trata el capítulo 8 del libro.",
+  "No se trataron el algoritmo de memoria externa de Sibeyn (secc. 11.5), la cota inferior de Held-Karp (secc. 11.6.2) ni los algoritmos de tiempo lineal aleatorizado y el mejor determinista de la secc. 11.8."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:mehlhorn-2008-toolbox",
+   "loc": "cap. 11, secc. 11.4 (union-find) y secc. 11.5 (memoria externa)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con Mehlhorn y Sanders 2008 (cap. 11; fe de erratas revisada: la corrección de la p. 222 es de notación y no afecta a las afirmaciones) y el SWEBOK v4.0a (cap. 16, secc. 3.6). Afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}

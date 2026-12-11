@@ -1063,5 +1063,108 @@
   "idioma": "en",
   "uso": "Complemento de nivel D (siempre rotulado como preprint) para tasas de convergencia de descenso por gradiente y SGD.",
   "admision": "Capa 1 de PROTOCOLO.md §2: alojado en arxiv.org. Nivel D: preprint sin revision editorial confirmada; solo complementa."
+ },
+ {
+  "id": "SRC:sundnes-2020-python",
+  "etiqueta": "Sundnes 2020 (programación científica con Python)",
+  "nivel": "A",
+  "tipo": "libro de texto universitario",
+  "cita": "Sundnes, J. (2020). Introduction to Scientific Programming with Python. Simula SpringerBriefs on Computing, vol. 6. Cham: Springer. ISBN 978-3-030-50356-7.",
+  "titulo": "Introduction to Scientific Programming with Python",
+  "autores": [
+   "Joakim Sundnes"
+  ],
+  "editorial": "Springer",
+  "anio": 2020,
+  "edicion": "Edición publicada, Open Access CC BY 4.0",
+  "doi": "10.1007/978-3-030-50356-7",
+  "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-50356-7.pdf",
+  "uso": "Esquema del capítulo 6 (Fundamentos de programación). Se cita por sección y página impresa.",
+  "admision": "Capa 1 directa: link.springer.com.",
+  "consultada": "2026-12-11",
+  "idioma": "en"
+ },
+ {
+  "id": "SRC:linge-2020-programming",
+  "etiqueta": "Linge y Langtangen 2020 (Programming for Computations)",
+  "nivel": "A",
+  "tipo": "libro de texto universitario",
+  "cita": "Linge, S. y Langtangen, H. P. (2020). Programming for Computations - Python (2.ª ed.). Texts in Computational Science and Engineering, vol. 15. Cham: Springer. ISBN 978-3-030-16877-3.",
+  "titulo": "Programming for Computations - Python: A Gentle Introduction to Numerical Simulations with Python 3.6",
+  "autores": [
+   "Svein Linge",
+   "Hans Petter Langtangen"
+  ],
+  "editorial": "Springer",
+  "anio": 2020,
+  "edicion": "2.ª edición publicada, Open Access CC BY 4.0",
+  "doi": "10.1007/978-3-030-16877-3",
+  "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16877-3.pdf",
+  "uso": "Segunda fuente para las definiciones del capítulo 6. Se cita por sección y página impresa.",
+  "admision": "Capa 1 directa: link.springer.com.",
+  "consultada": "2026-12-11",
+  "idioma": "en"
+ },
+ {
+  "id": "SRC:parnas-1972-modulos",
+  "etiqueta": "Parnas 1972 (criterios de modularización)",
+  "nivel": "A",
+  "tipo": "artículo seminal",
+  "cita": "Parnas, D. L. (1972). On the Criteria To Be Used in Decomposing Systems into Modules. Communications of the ACM, 15(12), 1053-1058.",
+  "titulo": "On the Criteria To Be Used in Decomposing Systems into Modules",
+  "autores": [
+   "David L. Parnas"
+  ],
+  "editorial": "ACM",
+  "anio": 1972,
+  "edicion": "Versión publicada (reproducción)",
+  "doi": "10.1145/361598.361623",
+  "url": "https://wstomv.win.tue.nl/edu/2ip30/references/criteria_for_modularization.pdf",
+  "uso": "Módulos y ocultamiento de información. Se cita por página de la revista (1053-1058).",
+  "admision": "Excepción de copias legales de artículos de venues admitidos (PROTOCOLO §2): copia de la versión publicada en Communications of the ACM alojada por la Eindhoven University of Technology; la página 1053 lleva el permiso general de reimpresión sin fines de lucro.",
+  "consultada": "2026-12-11",
+  "idioma": "en"
+ },
+ {
+  "id": "SRC:mehlhorn-2008-toolbox",
+  "etiqueta": "Mehlhorn y Sanders 2008 (The Basic Toolbox)",
+  "nivel": "A",
+  "tipo": "libro de texto universitario (versión de autor)",
+  "cita": "Mehlhorn, K. y Sanders, P. (2008). Algorithms and Data Structures: The Basic Toolbox. Berlin/Heidelberg: Springer.",
+  "titulo": "Algorithms and Data Structures: The Basic Toolbox",
+  "autores": [
+   "Kurt Mehlhorn",
+   "Peter Sanders"
+  ],
+  "editorial": "Springer",
+  "anio": 2008,
+  "edicion": "Copia de los autores (\"FREE COPY\", agosto de 2008), un PDF por capítulo, más fe de erratas (Corrections.pdf)",
+  "doi": null,
+  "url": "https://people.mpi-inf.mpg.de/~mehlhorn/ftp/Toolbox/",
+  "uso": "Esquema de los capítulos 7 (Algoritmos) y 8 (Estructuras de datos). Se cita por sección y página impresa de la copia de los autores.",
+  "admision": "Excepción de versiones de autor (PROTOCOLO §2): copia de los autores alojada en su página del Max Planck Institute for Informatics, de un libro publicado por Springer. La copia lleva la marca \"FREE COPY\"; la fe de erratas de los autores se publica aparte.",
+  "consultada": "2026-12-11",
+  "idioma": "en"
+ },
+ {
+  "id": "SRC:cardelli-1985-tipos",
+  "etiqueta": "Cardelli y Wegner 1985 (tipos, abstracción y polimorfismo)",
+  "nivel": "B",
+  "tipo": "survey en revista revisada",
+  "cita": "Cardelli, L. y Wegner, P. (1985). On Understanding Types, Data Abstraction, and Polymorphism. ACM Computing Surveys, 17(4), 471-522.",
+  "titulo": "On Understanding Types, Data Abstraction, and Polymorphism",
+  "autores": [
+   "Luca Cardelli",
+   "Peter Wegner"
+  ],
+  "editorial": "ACM",
+  "anio": 1985,
+  "edicion": "Versión de autor reformateada en A4 (paginación propia, distinta de la publicada)",
+  "doi": "10.1145/6041.6042",
+  "url": "https://lucacardelli.name/Papers/OnUnderstanding.A4.pdf",
+  "uso": "Tipos, abstracción de datos, polimorfismo y herencia en el capítulo 9. Se cita por sección y página de la copia A4.",
+  "admision": "Excepción de versiones de autor (PROTOCOLO §2): versión del autor alojada en su página personal, de un artículo publicado en ACM Computing Surveys. Su paginación no coincide con la de la revista.",
+  "consultada": "2026-12-11",
+  "idioma": "en"
  }
 ]

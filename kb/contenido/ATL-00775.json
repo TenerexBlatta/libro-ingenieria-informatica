@@ -1,0 +1,626 @@
+{
+ "id": "ATL:00775",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Esta sección trata de la función como unidad básica de un programa en Python: cómo se define y se llama, qué es un argumento o un valor de retorno, qué variables son locales y cuáles globales, los argumentos por defecto y los doc strings, las funciones que se pasan a otras funciones y las funciones lambda, y cómo escribir funciones de prueba para verificar que un programa hace lo que debe. Sundnes y Linge y Langtangen son las fuentes principales; el SWEBOK respalda solo dos ideas generales sobre subprogramas.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "En programación, una función es un trozo de código que toma una o más variables como entrada, realiza operaciones con ellas y produce una salida; según Sundnes, el concepto es más general que en matemáticas y no se limita a números ni a expresiones matemáticas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "cap. 4 (introducción), p. 35"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Las funciones (subprogramas) permiten dividir un programa en partes más pequeñas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, p. 36"
+    },
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Las funciones permiten reutilizar un mismo código.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, p. 36"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1, p. 79"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según el SWEBOK, los subprogramas que devuelven un valor por su nombre, que puede usarse como una variable en una sentencia, se llaman funciones, y los diseñados para no devolver ningún valor se llaman procedimientos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En Python, la primera línea de una definición de función, por ejemplo def amount(n):, se llama cabecera y define la interfaz de la función: empieza con la palabra def, seguida del nombre de la función y de unos paréntesis con los argumentos (a veces llamados parámetros), separados por comas, y los paréntesis son obligatorios aunque la función no tenga argumentos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, p. 36-37"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "En Python, las líneas indentadas que siguen a la cabecera forman el cuerpo de la función; las variables que se asignan dentro del cuerpo son locales, y la palabra return indica la salida de la función, que se pasa de vuelta al código que la llamó y no debe confundirse con print, que solo escribe algo en pantalla.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, p. 37"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En Python, definir una función no ejecuta su código: el cuerpo de la función solo se ejecuta cuando se llama a la función.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, p. 37"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.1, p. 80"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "El programa principal (main) es, en esencia, el código que está fuera de las funciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, p. 37"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.3, p. 82"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Cuando una función devuelve un valor, la llamada se sustituye por ese valor en el código que la llamó, de modo que puede usarse allí donde se use un valor de ese tipo o asignarse a una variable.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, p. 38"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.1, p. 80"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según Linge y Langtangen, las variables de entrada que se indican en la definición de una función se llaman parámetros, y los valores que se dan al llamar a la función, argumentos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.5, p. 83"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En una llamada a una función de Python que mezcla argumentos posicionales y argumentos con nombre, todos los posicionales deben ir antes que los de nombre.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, p. 39"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.5, p. 84"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En Python, un argumento posicional se asigna al parámetro que ocupa su posición y un argumento con nombre, al parámetro con ese nombre, y si todos los argumentos de una llamada llevan nombre, el orden en que se escriben es arbitrario.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, p. 38-39"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.5, p. 84"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En Python, las variables definidas dentro de una función y los parámetros de su cabecera son variables locales, que solo se conocen dentro de la función, y usarlas fuera de ella produce un error.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, p. 38"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.4, p. 83"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En Python, una variable global también puede usarse dentro de una función, pero si dentro de la función hay una variable local con el mismo nombre, se usa la local y la global no resulta afectada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, p. 39-40"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.4, p. 83"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En Python, para que una función cambie el valor de una variable global hay que declarar esa variable como global dentro de la función con la palabra global.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, p. 40"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.4, p. 83"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según Sundnes y según Linge y Langtangen, conviene evitar, o reducir al mínimo, el uso de variables globales dentro de una función.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, p. 41"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.4, p. 83 (nota 4)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En Python, una función puede devolver varios valores separándolos por comas en la sentencia return, y quien la llama los recibe con una asignación cuyas variables también van separadas por comas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, p. 41-42"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.6, p. 85"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En Python, una función no necesita tener una sentencia return; si no la tiene, devuelve automáticamente el valor None.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, p. 43"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.2, p. 82 (nota 3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En Python, un parámetro con un valor por defecto es opcional en la llamada y, si no se da otro valor, toma el valor por defecto; en la cabecera de la función, los parámetros sin valor por defecto deben ir antes que los que lo tienen.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.3, p. 44"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.2, p. 81"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En Python, un doc string es una cadena entre comillas triples escrita inmediatamente después de la cabecera de una función, que se usa para documentar su propósito, sus argumentos y sus valores de retorno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.3, p. 45"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.2, p. 82"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "En Python, una función puede pasarse como argumento a otra función, que la llama dentro de su cuerpo como cualquier otra función.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.5, p. 48-49"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.8, p. 86"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "En Python, una función lambda es una forma compacta de definir una función en una sola línea: lambda a1, a2, ...: expresión equivale a una definición con def de una función con esos parámetros que devuelve esa expresión.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.5, p. 49"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.9, p. 87"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "En Python, una función lambda puede escribirse directamente en la lista de argumentos de otra función, sin definir antes la función por separado.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.5, p. 50"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 4.1.9, p. 87"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Se llama prueba unitaria (unit testing) a la que verifica por separado una pequeña unidad del programa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.7, p. 53"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 6.6.1, p. 150"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Según Sundnes, una función de prueba (test function) se escribe eligiendo argumentos para los que se pueda calcular a mano el resultado de la función, llamando a la función con ellos dentro de la prueba y comparando el resultado devuelto con el esperado.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.7, p. 53"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "En Python, para que las herramientas de prueba automática la reconozcan, una función de prueba debe tener un nombre que empiece por test_, no recibir argumentos y comprobar expresiones booleanas con una sentencia assert.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.7, p. 54"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 6.6.4, p. 155"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "En una función de prueba de Python, assert b, msg no hace nada si la expresión booleana b es verdadera y, si es falsa, señala el fallo con un error que muestra el mensaje msg, que es opcional.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.7, p. 53-54 y 56"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 6.6.4, p. 155"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "En una prueba, los números en coma flotante deben compararse con una tolerancia en lugar de con ==, porque tienen precisión finita.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.7, p. 55"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 6.6.3, p. 153-154"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "En Python, 0.1 + 0.2 == 0.3 es falso: escritos con 17 decimales, 0.1 + 0.2 da 0.30000000000000004 y 0.3 se representa como 0.29999999999999999, porque los números reales no pueden representarse exactamente en un ordenador, sino mediante números de punto flotante que solo guardan una cantidad finita de información.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 6.6.3, p. 153"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "En Python existen herramientas de prueba automática, como py.test, que reconocen las funciones de prueba y las ejecutan.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.7, p. 55-56"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 6.6.4, p. 155"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Según Linge y Langtangen, hay tres formas serias de probar con pruebas unitarias la implementación de métodos numéricos: comparar con resultados calculados a mano, resolver un problema sin errores numéricos y demostrar tasas de convergencia correctas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 6.6.2, p. 151"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una función se parece a una receta de cocina que se escribe una vez y se prepara muchas veces con ingredientes distintos; una función de prueba, a preparar la receta con una cantidad cuyo resultado ya conoces para comprobar que sale como se espera.",
+  "donde_falla": "Una receta escrita ya existe y se puede consultar, pero en Python definir una función no ejecuta su código: el cuerpo solo se ejecuta cuando se llama a la función. Tampoco hay en la receta nada parecido a las variables locales: en Python, los parámetros de una función y las variables que se definen dentro son locales y solo se conocen dentro de ella."
+ },
+ "para_pensar": [
+  "Una función devuelve 0.30000000000000004 y tu prueba espera 0.3. ¿Qué comparación escribirías dentro de la función de prueba, y qué tolerancia elegirías?"
+ ],
+ "mirada_critica": "Interpretación: las fuentes no usan los términos de la misma manera. Según el SWEBOK, los subprogramas que devuelven un valor se llaman funciones y los que no devuelven ninguno, procedimientos, pero en Python una función sin return devuelve None, así que quizá el contraste entre función y procedimiento no se traduzca directamente a Python. Además, Sundnes habla de argumentos, a veces llamados parámetros, mientras que Linge y Langtangen distinguen los parámetros de la definición de los argumentos de la llamada, de modo que conviene leer cada término según el autor que lo usa.",
+ "vacios": [
+  "No se trataron las funciones anidadas, que Linge y Langtangen mencionan de pasada, ni los parámetros en número variable (*args y **kwargs), ni la recursión.",
+  "El SWEBOK (cap. 16, secc. 4.3) también describe corrutinas, tipos de paso de parámetros y recursión, que no se desarrollaron aquí.",
+  "Sundnes menciona el desarrollo guiado por pruebas (test-driven development) y Linge y Langtangen otras estrategias de prueba para métodos numéricos; solo se recogieron las ideas comunes sobre la función de prueba.",
+  "Las afirmaciones sobre Python salen de dos libros de cálculo científico; no se contrastaron con la documentación oficial del lenguaje."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:sundnes-2020-python",
+   "loc": "secc. 4.6, p. 50-52 (resolución de ecuaciones con funciones de Python)"
+  },
+  {
+   "ref": "SRC:linge-2020-programming",
+   "loc": "secc. 4.2, p. 88 (programación como estrategia paso a paso)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con Sundnes 2020 (secc. 4.1 a 4.3, 4.5 y 4.7), Linge y Langtangen 2020 (secc. 4.1 y 6.6) y SWEBOK v4.0a (cap. 16, secc. 4.3). Afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}

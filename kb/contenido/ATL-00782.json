@@ -1,0 +1,513 @@
+{
+ "id": "ATL:00782",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "El problema de caminos mínimos busca los caminos de menor costo en un grafo con costos de arista. Mehlhorn y Sanders lo organizan alrededor de la relajación de aristas y de una pregunta: en qué orden relajarlas según el tipo de grafo. En grafos acíclicos basta el orden topológico; con costos no negativos sirve el algoritmo de Dijkstra, cuyo tiempo depende de la cola de prioridad; con costos arbitrarios se usa Bellman-Ford, que además detecta los nodos afectados por ciclos negativos. Los potenciales de nodo permiten reducir el problema de todos los pares a un Bellman-Ford y varias ejecuciones de Dijkstra, y para consultas entre dos nodos hay técnicas como la parada temprana, la búsqueda bidireccional y la búsqueda dirigida.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según Mehlhorn y Sanders, el problema de caminos mínimos de un solo origen consiste en calcular los caminos más rápidos desde una ubicación s hasta todas las demás, y el problema de todos los pares pide una tabla completa de distancias de cualquier lugar a cualquier lugar.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 10, p. 191"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En su formulación más general, el problema de caminos mínimos considera un grafo dirigido G = (V, E) y una función de costos c que asigna a cada arista un costo real arbitrario. Según Mehlhorn y Sanders, ese problema general resulta bastante caro de resolver, así que también interesan restricciones que permiten algoritmos más simples y eficientes: costos no negativos, costos enteros y grafos acíclicos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 10, pp. 191-192"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "El costo de un camino es la suma de los costos de sus aristas, y el camino vacío cuesta cero. Para un par de nodos s y v puede haber más de un camino más corto.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.1, p. 192"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Si un camino de s a v contiene un ciclo C, se puede recorrer el ciclo un número arbitrario de veces y seguir teniendo un camino de s a v. Si C es un ciclo negativo, es decir, de costo c(C) < 0, cada vuelta adicional reduce el costo, y por tanto no existe un camino más corto de s a v.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.1, p. 192"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Lema 10.1: si G no contiene ciclos negativos y v es alcanzable desde s, existe un camino más corto P de s a v, y además P puede elegirse simple.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.1, p. 193"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "La distancia de camino más corto μ(s, v) de s a v vale +∞ si no hay camino de s a v, vale −∞ si no hay camino más corto de s a v, y en otro caso es el costo de un camino más corto de s a v. Si v es alcanzable desde s pero no hay camino más corto, hay caminos de costo negativo arbitrariamente grande, y por eso se define μ(v) = −∞ en ese caso.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.1, p. 193"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Para buscar caminos más cortos desde un nodo origen s, Mehlhorn y Sanders mantienen dos arreglos de nodos, d y parent: d[v] contiene lo que se sabe de la distancia de s a v, y se llama distancia tentativa, y parent[v] guarda el predecesor de v en el camino más corto actual. Inicialmente d[s] = 0 y parent[s] = s, y todos los demás nodos tienen distancia infinita y ningún padre.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.1, pp. 193-194"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Si hay un camino de s a u de costo d[u] y e = (u, v) es una arista que sale de u, hay un camino de s a v de costo d[u] + c(e). Si ese costo es menor que la mejor distancia conocida d[v], se actualizan d[v] y parent[v] (d[v] := d[u] + c(e) y parent[v] := u); este proceso se llama relajación de la arista.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.1, p. 194"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Lema 10.2: después de cualquier secuencia de relajaciones de aristas, si d[v] < ∞, existe un camino de longitud d[v] de s a v.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.1, p. 194"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Lema 10.3 (criterio de corrección): después de una secuencia R de relajaciones de aristas, d[v] = μ(v) si, para algún camino más corto p = e1, e2, ..., ek de s a v, p es una subsecuencia de R, es decir, si las aristas e1, ..., ek se relajan en ese orden, quizá con otras relajaciones entre ellas.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.1, pp. 194-195"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En un grafo dirigido acíclico (DAG) no hay ciclos dirigidos y, por tanto, tampoco ciclos negativos. Los nodos de un DAG pueden ordenarse topológicamente en tiempo lineal O(m + n) con búsqueda en profundidad o en anchura, y los nodos de cualquier camino aparecen en ese orden. Por el lema 10.3, si se relajan primero las aristas que salen de v1, luego las de v2, y así sucesivamente, se obtienen distancias correctas; cada arista se relaja una sola vez y el tiempo total es O(m + n), que es el resultado del teorema 10.4.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.2, pp. 195-196"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Con costos de arista no negativos no hay ciclos negativos y existen caminos más cortos hasta todos los nodos alcanzables desde s. A lo largo de un camino más corto las distancias de camino más corto no disminuyen, lo que sugiere escanear los nodos, es decir, relajar todas las aristas que salen de ellos, en orden de distancia creciente; según el lema 10.3, ese orden de relajación asegura el cálculo de los caminos más cortos. Según Mehlhorn y Sanders, para un nodo no escaneado de distancia tentativa mínima, las distancias verdadera y tentativa coinciden.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.3, p. 196"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Teorema 10.5: el algoritmo de Dijkstra resuelve el problema de caminos mínimos de un solo origen para grafos con costos de arista no negativos.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.3, p. 196"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En la implementación de Mehlhorn y Sanders del algoritmo de Dijkstra, los nodos alcanzados y aún no escaneados se guardan en una cola de prioridad direccionable, con su distancia tentativa como clave, y el siguiente nodo por escanear se extrae con deleteMin. Se necesita una variante de la cola en la que decreaseKey direccione los elementos por nodo y no por manejador; con una cola de prioridad ordinaria, se logra con un arreglo de nodos adicional que traduce nodos en manejadores.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.3, p. 198"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En el peor caso, el algoritmo de Dijkstra hace como máximo n operaciones deleteMin e insert, porque cada nodo alcanzable se inserta y se extrae de la cola exactamente una vez, y como máximo m operaciones decreaseKey, porque cada nodo se escanea a lo sumo una vez y cada arista se relaja a lo sumo una vez. Con la inicialización y el control del bucle en O(n), el tiempo total es O(m · T_decreaseKey(n) + n · (T_deleteMin(n) + T_insert(n))), donde cada T es el tiempo de la operación indicada.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.3, pp. 198-199"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En su artículo original de 1959, Dijkstra propuso implementar la cola de prioridad con el número de nodos alcanzados y no escaneados y con dos arreglos indexados por nodos, uno con las distancias tentativas y otro que indica si cada nodo está no escaneado o alcanzado. Así insert y decreaseKey toman tiempo O(1), deleteMin toma O(n) porque recorre los arreglos, y el tiempo total es O(m + n²).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.3, p. 199"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Según Mehlhorn y Sanders, con el montículo binario y el montículo de Fibonacci como colas de prioridad, el algoritmo de Dijkstra toma tiempo O((m + n) log n) y O(m + n log n), respectivamente. Asintóticamente, la versión con montículo de Fibonacci es superior salvo en grafos ralos con m = O(n).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.3, p. 199"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según Mehlhorn y Sanders, en la práctica los montículos de Fibonacci suelen no ser la implementación más rápida, porque tienen factores constantes mayores y porque el número real de operaciones decreaseKey tiende a ser mucho menor que lo que predice el peor caso. Presentan esto como una observación experimental que, anuncian, se respaldará con un análisis teórico en la sección siguiente.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.3, p. 199"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En el modelo de aleatoriedad de Mehlhorn y Sanders, el grafo y el origen son arbitrarios, y para cada nodo v los costos de un conjunto arbitrario de indegree(v) números reales no negativos se asignan al azar a las aristas que entran en v. Bajo ese modelo, el número esperado de operaciones decreaseKey en el algoritmo de Dijkstra es O(n log(m/n)) (teorema 10.6), y con la cola de montículo binario el tiempo de ejecución esperado es O(m + n log(m/n) log n), que es lineal en el tamaño de la entrada para grafos suficientemente densos (m > n log n log log n).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.4, pp. 199-200"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Si los costos de arista son enteros en el rango 0..C, con C conocido al inicializar la cola, basta una cola de prioridad monótona, porque el algoritmo de Dijkstra escanea los nodos en orden no decreciente de distancia. Una cola de cubetas, un arreglo circular de C + 1 listas doblemente enlazadas, hace que insert y decreaseKey tomen tiempo constante y que el costo total de todos los deleteMin sea O(nC), de modo que el algoritmo de Dijkstra toma tiempo O(m + nC).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.5, p. 201"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Los montículos de base (radix heaps) mejoran la cola de cubetas usando cubetas de anchos distintos, estrechas para las distancias tentativas cercanas a min y anchas para las lejanas. Con costos enteros en 0..C, y suponiendo que msd (el índice distinguidor más significativo) se evalúa en tiempo constante, el algoritmo de Dijkstra con un montículo de base toma tiempo O(m + n log C), calculado con análisis amortizado.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.5.2, pp. 201-202"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Para costos de arista arbitrarios no se conoce un resultado que garantice solo m relajaciones, pero es fácil asegurar el criterio del lema 10.3 con O(n · m) relajaciones: el algoritmo de Bellman-Ford hace n − 1 rondas y en cada una relaja todas las aristas. Como los caminos simples tienen como máximo n − 1 aristas, cada camino más corto es una subsecuencia de esa secuencia de relajaciones; por eso, al terminar, d[v] = μ(v) para todos los v con −∞ < d[v] < ∞, parent codifica los caminos más cortos hasta esos nodos y los nodos inalcanzables desde s siguen con d[v] = ∞.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.6, p. 205"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Para hallar los nodos con μ(v) = −∞, Bellman-Ford hace un posprocesamiento: si, terminadas las rondas, una arista e = (u, v) cumple d[u] + c(e) < d[v], se fija d[v] := −∞, porque, si hubiera un camino más corto de s a v, ya se habría encontrado y relajar e no lo mejoraría. Después se fija d[w] = −∞ para todo nodo w alcanzable desde v, con la función recursiva infect(v), que corta la recursión cuando llega a un nodo que ya tiene −∞.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.6, p. 206"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Una función de potencial asigna un número pot(v) a cada nodo v, y el costo reducido de una arista e = (v, w) es c'(e) = pot(v) + c(e) − pot(w). Lema 10.9: para caminos p y q de v a w, c'(p) = pot(v) + c(p) − pot(w) y c'(p) ≤ c'(q) si y solo si c(p) ≤ c(q); en particular, los caminos más cortos respecto de c' son los mismos que respecto de c.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.7, p. 207"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Teorema 10.11: el problema de caminos mínimos de todos los pares para un grafo sin ciclos negativos puede resolverse en tiempo O(nm + n² log n). El algoritmo añade un nodo auxiliar s y aristas de costo cero (s, v) a todos los nodos, calcula μ(v) con Bellman-Ford y fija pot(v) = μ(v), calcula los costos reducidos (no negativos, por el lema 10.10) y resuelve el problema de un origen desde cada nodo con el algoritmo de Dijkstra, y por último traduce las distancias al costo original.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.7, p. 208"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "En una consulta de camino más corto de un origen s a un destino t concretos, la técnica de parada temprana ejecuta el algoritmo de Dijkstra desde s y se detiene en cuanto t sale de la cola de prioridad, porque en ese momento ya se conoce el camino más corto hasta t. Según Mehlhorn y Sanders, en promedio ahorra un factor de dos en nodos escaneados en cualquier aplicación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.8, p. 209"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "En la búsqueda bidireccional se ejecutan a la vez dos copias del algoritmo de Dijkstra, una desde s y otra desde t sobre el grafo invertido, cada una con su propia cola, y se hacen crecer las regiones de búsqueda a velocidad parecida. Según Mehlhorn y Sanders, no basta detenerse cuando el primer nodo u ha salido de ambas colas y afirmar que μ(t) = μ(s, u) + μ(u, t), pero sí se tiene información suficiente una vez que algún nodo ha salido de ambas colas: hay que inspeccionar todos los nodos v de una de las colas y tomar el mínimo de ds[v] + dt[v].",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.8, pp. 209-210"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "En la búsqueda dirigida a la meta (algoritmo A*), con una función f que estima la distancia μ(v, t) al destino, se ejecuta el algoritmo de Dijkstra con el costo modificado c'(e) = c(e) + f(v) − f(u) para cada arista e = (u, v); equivale a sacar de la cola el nodo con valor mínimo de d[v] + f(v). Según Mehlhorn y Sanders, f debe ser consistente, es decir, c(e) + f(v) ≥ f(u) para toda arista e = (u, v), para que los costos modificados sean no negativos, y debe ser una cota inferior de la distancia al destino para poder detener la búsqueda cuando t sale de la cola.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.8.1, pp. 210-211"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "En redes viales existe una jerarquía de carreteras. Según Mehlhorn y Sanders, restringir la búsqueda a las carreteras de más categoría, salvo en vecindades del origen y del destino, es una heurística que sacrifica la optimalidad; en cambio, la jerarquía de autopistas (highway hierarchies), definida algorítmicamente, es exacta y la planificación de rutas con ella puede ser varios miles de veces más rápida que el algoritmo de Dijkstra.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 10.8.2, p. 212"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "En el SWEBOK, entre los algoritmos estándar y los conceptos relevantes que un ingeniero de software tiene que conocer figuran las representaciones de grafos, los algoritmos de grafos, la búsqueda en anchura y en profundidad, el orden topológico y los caminos mínimos de un solo origen (algoritmos de Bellman-Ford y de Dijkstra).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.6, pp. 16-8 y 16-9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Escanear los nodos en orden de distancia creciente se parece a lanzar una piedra a un estanque: las ondas llegan a cada orilla en orden de lejanía respecto del punto de impacto.",
+  "donde_falla": "Las ondas se propagan por sí solas en todas direcciones; el algoritmo de Dijkstra, en cambio, solo se ha demostrado correcto, según Mehlhorn y Sanders, para grafos con costos de arista no negativos."
+ },
+ "para_pensar": [
+  "Si un grafo tiene un ciclo negativo alcanzable desde s, ¿qué valor tendría la distancia a un nodo que se puede alcanzar desde ese ciclo, y cómo podría un algoritmo encontrar esos nodos?"
+ ],
+ "mirada_critica": "Interpretación: la fuente es una sola (Mehlhorn y Sanders), con el SWEBOK solo como lista de temas, así que no hay contraste independiente de las definiciones ni de los costos asintóticos. Los costos de Dijkstra con cada cola se enuncian bajo el modelo de la fuente (peor caso, caso esperado o amortizado según el caso) y no deben leerse como garantías generales. Parece, además, que el capítulo ordena los algoritmos por la restricción impuesta a los costos, y que cada restricción permite una secuencia de relajaciones más corta que en el caso general.",
+ "vacios": [
+  "No se encontró una segunda fuente independiente de nivel A o B entre las del bloque: el SWEBOK solo nombra los algoritmos de Bellman-Ford y de Dijkstra en una lista de temas, sin definirlos.",
+  "No se trataron la cola de prioridad en sí (capítulo 6 de Mehlhorn y Sanders), la redistribución detallada del montículo de base, el algoritmo ALD de tiempo esperado lineal con costos aleatorios ni el transit node routing.",
+  "No se trataron los refinamientos de Bellman-Ford de las notas de implementación ni los resultados de la secc. 10.10."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:mehlhorn-2008-toolbox",
+   "loc": "cap. 10, secc. 10.4 y 10.5 (análisis del caso promedio y colas monótonas) y secc. 10.8.3 (transit node routing)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con Mehlhorn y Sanders 2008 (cap. 10; fe de erratas revisada: las correcciones de las pp. 211 y 222 son de notación y no afectan a las afirmaciones) y el SWEBOK v4.0a (cap. 16, secc. 3.6). Afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}

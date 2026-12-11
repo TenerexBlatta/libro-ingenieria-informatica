@@ -1,0 +1,262 @@
+{
+ "id": "ATL:00630",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Depurar es encontrar y corregir los errores de un programa. El SWEBOK distingue errores de sintaxis, de tiempo de ejecución y lógicos, y Linge y Langtangen, en un curso de Python, describen cómo aprender de los mensajes de error y cómo localizar fallos imprimiendo información o probando el programa por partes.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según el SWEBOK, se espera que los programas funcionen correctamente y generen la salida esperada, pero los programadores suelen enfrentarse, en distintas etapas del desarrollo de software, a tres tipos de errores: errores de sintaxis, errores de tiempo de ejecución y errores lógicos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.6, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según el SWEBOK, los errores de sintaxis son desviaciones del formato estándar que especifican los lenguajes de programación; los compiladores los identifican explícitamente y son fáciles de corregir.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.6, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Según el SWEBOK, los errores de tiempo de ejecución aparecen cuando un programa se encuentra con una condición o situación inesperada, como dividir por cero, un desbordamiento de memoria o el acceso a una ubicación de memoria o a un dispositivo equivocados o no autorizados, o cuando intenta realizar una operación ilegítima o no autorizada o acceder a una biblioteca.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.6, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según el SWEBOK, para identificar los errores de tiempo de ejecución hay que probar a fondo los programas con distintos tipos de entradas (conjuntos de datos válidos, inválidos y de valores límite) y condiciones; una vez identificados, son fáciles de corregir.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.6, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según el SWEBOK, los errores lógicos son descuidos al implementar la lógica para obtener la salida deseada, y deben rastrearse y resolverse con datos variados para cada funcionalidad.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.6, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según el SWEBOK, varios depuradores sofisticados de gama alta ayudan a rastrear cada variable o elemento de datos y permiten fijar varios tipos de puntos de interrupción.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.6, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según Linge y Langtangen, todos los programadores experimentan mensajes de error, en buena medida durante el aprendizaje inicial; a veces los mensajes se entienden y a veces no, pero es importante acostumbrarse a ellos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.7, p. 33"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Linge y Langtangen sugieren partir de un programa que funciona e introducir errores deliberadamente, uno por uno (guardando antes una copia del original), y ejecutar el programa para ver la respuesta de Python; así se entiende de qué trata el mensaje de error, lo que ayudará cuando aparezca más adelante un mensaje de error o un aviso parecido.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.7, p. 33"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según Linge y Langtangen, es muy frecuente que haya errores en el programa que se ha escrito: hay que encontrar el problema, intentar corregirlo y ejecutar de nuevo, y normalmente, al corregir un error, aparece otro. Llaman depuración (debugging) al proceso de encontrar y corregir errores, y dicen que es muy importante aprenderlo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.7, p. 33"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según Linge y Langtangen, se puede usar un programa especial (depurador) para comprobar y hacer distintas cosas en el programa que se quiere corregir, y un procedimiento más sencillo, que a menudo lleva lejos, es imprimir información en pantalla desde distintos puntos del programa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.7, p. 33"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En su libro, que usa Python, Linge y Langtangen proponen, si el programa final sigue dando mensajes de error, guardar una copia y probar sobre ella: quitar, por ejemplo, la segunda mitad del programa insertando signos de comentario # e insertar órdenes de impresión en lugares bien elegidos; cuando la primera mitad parece correcta, se reinsertan partes de lo quitado y se repite el proceso. Añaden que suele ser buena idea usar números simples y hacerlo en paralelo con cálculos a mano en papel para comparar.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.7, p. 33"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según Linge y Langtangen, Python ofrece medios para que el propio programa detecte y maneje errores: el programador debe prever que hay un punto con posibilidad de error (por ejemplo, que el usuario escriba la palabra «five» en lugar del número 5), y en Python se pueden intentar unas instrucciones y, si fallan, ejecutar otras líneas de código, de modo que se maneja la excepción y se evita una parada no prevista del programa (un «crash»).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.7, pp. 33-34"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En un ejemplo de integración numérica de Linge y Langtangen, se introduce a propósito un error en la función de aplicación que llama a trapezoidal (se escribe 3t³e^(t³) en lugar de 3t²e^(t³), conservando la misma antiderivada para calcular el error): con n = 4 el error es 0,1 con el error y 0,2 sin él, y es imposible saber si 0,1 es el valor correcto; en cambio, al aumentar n el error se mantiene en torno a 0,3 en el programa con el error, lo que señala un problema en el código.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 6.6.1, p. 150"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En otro error deliberado del mismo ejemplo de Linge y Langtangen, en el algoritmo matemático se «olvida» el segundo factor 1/2 de la regla del trapecio y se escribe 0.5*f(a) + f(b); el error se reduce al crecer n tanto en el código con el error como en el correcto, aunque en el correcto debería reducirse más rápido, de modo que se podría dejar de probar y creer que todo está bien implementado.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 6.6.1, p. 150"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Depurar un programa se parece a averiguar qué bombilla de una cadena de luces está fundida: se prueba por tramos, se da por buena la primera mitad cuando funciona y se van añadiendo las demás partes hasta dar con el fallo.",
+  "donde_falla": "Una bombilla fundida es el fallo de un único componente, mientras que, según el SWEBOK, un error lógico es un descuido al implementar la lógica y debe rastrearse con datos variados para cada funcionalidad."
+ },
+ "para_pensar": [
+  "Linge y Langtangen recomiendan provocar errores a propósito en un programa que funciona. ¿Qué tipo de error del SWEBOK (de sintaxis, de tiempo de ejecución o lógico) provocarías primero, y qué esperarías aprender del mensaje de error que obtengas?"
+ ],
+ "mirada_critica": "Interpretación: el SWEBOK clasifica los errores por su naturaleza (de sintaxis, de tiempo de ejecución y lógicos) y dice que los de sintaxis y los de ejecución son fáciles de corregir una vez identificados, mientras que los lógicos hay que rastrearlos con datos; Linge y Langtangen, desde un curso de Python, parecen ofrecer técnicas concretas para ese rastreo (imprimir información, probar el programa por mitades, comparar con cálculos a mano). Esa correspondencia es una inferencia de quien escribe, no de las fuentes.",
+ "vacios": [
+  "No se trató la subsección 4.7 del SWEBOK (estándares y guías), que corresponde a otro nodo (ATL:00631).",
+  "No se describió el uso concreto de un depurador (puntos de interrupción, ejecución paso a paso) más allá de lo que dice el SWEBOK; el pasaje de Linge y Langtangen solo lo menciona.",
+  "Los pasajes de Linge y Langtangen hablan de Python y de aprendizaje inicial; no se buscó si otras fuentes recomiendan las mismas técnicas en otros lenguajes. Sundnes 2020 no se revisó para este nodo.",
+  "La sección 6.6 de Linge y Langtangen trata de pruebas más que de depuración; solo se recogió el ejemplo de errores deliberados (6.6.1) y no sus procedimientos de prueba (6.6.2)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:linge-2020-programming",
+   "loc": "secc. 5.2 (manejo de excepciones) y secc. 6.6.2 (procedimientos de prueba adecuados, desde la p. 151)"
+  },
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 16, secc. 4.7 (estándares y guías), p. 16-13"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con el SWEBOK v4.0a (cap. 16, secc. 4.6) y Linge y Langtangen 2020 (secc. 1.7 y 6.6.1). Afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "id": "ATL:00773",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Los bucles automatizan operaciones repetitivas: el while repite mientras una condición sea verdadera y el for recorre los elementos de una lista. Las condiciones son expresiones booleanas, que se construyen con comparaciones y con and, or y not. Las decisiones se expresan con if, elif y else, que ejecutan un bloque según la condición que se cumpla.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Muchos cálculos son repetitivos, y los bucles sirven para automatizar esas operaciones repetitivas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "cap. 3, p. 19"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.1, p. 59"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Un bucle while ejecuta repetidamente un bloque de instrucciones mientras se cumpla una condición.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.1, p. 20"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.2, p. 65"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En Python, el cuerpo de un bucle son las líneas con sangría (indentación) que siguen a su encabezado, y el bucle termina cuando la sangría vuelve atrás.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.1, p. 20"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.1.2, p. 60"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según Sundnes, para escribir un bucle while hay que responder cuatro preguntas: dónde empieza el bucle (los valores iniciales de las variables), qué instrucciones se repiten, cuándo se detiene (qué condición debe volverse falsa) y cómo se actualizan las variables en cada pasada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.1, p. 20-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En un bucle while, la condición se vuelve a evaluar al terminar cada pasada por el cuerpo, y cuando resulta falsa la ejecución continúa en la primera línea posterior al bucle.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.1, p. 21"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.2.2, p. 67"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según Linge y Langtangen, si la condición de un while es falsa la primera vez que se evalúa, las instrucciones del cuerpo no se ejecutan ni una vez.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.2.2, p. 67"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según Sundnes, un error muy común en los bucles while es olvidar actualizar las variables dentro del bucle, lo que produce un bucle infinito que repite la misma línea para siempre; si el programa se ejecuta desde la terminal, puede detenerse con Ctrl+C.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.1, p. 21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según Linge y Langtangen, un while cuya condición nunca se evalúa como falsa es un bucle infinito; a veces es lo que se necesita, por ejemplo en sistemas de cámaras de vigilancia, pero más a menudo es involuntario.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.2.2, p. 67"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según Linge y Langtangen, al programar un while no hay que especificar el número de iteraciones, y una variable que haga de variable del bucle hay que actualizarla explícitamente dentro del bucle, a diferencia de la actualización automática en un for.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.2.2, p. 67"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En un bucle for, la variable del bucle toma uno a uno los valores de una lista y el cuerpo se ejecuta una vez para cada valor.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.4, p. 25"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.1.1, p. 60"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según Sundnes, un bucle for no necesita una condición de parada ni actualizar una variable dentro del bucle, pero es algo menos flexible que el while porque la lista debe estar definida de antemano; suele ser la mejor opción cuando se sabe de antemano cuántas veces se repetirá la operación, y el while cuando ese número no se conoce.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.4, p. 25"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En el encabezado de un for en Python, las palabras for e in y los dos puntos del final son obligatorios; las líneas sangradas que siguen son el cuerpo, y una pasada por el cuerpo se llama iteración.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.1.2, p. 60"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según Linge y Langtangen, el nombre de la variable del bucle lo elige el programador y no es obligatorio que aparezca en el cuerpo: si no aparece, el cuerpo se ejecuta igualmente una vez por cada valor.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.1.2, p. 60-61"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según Linge y Langtangen, en un bucle for anidado, por cada valor de la variable del bucle exterior el bucle interior recorre todos sus valores antes de que la variable exterior se actualice.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.1.2, p. 61"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Todo bucle for puede reescribirse como un bucle while, pero no todo bucle while puede expresarse como un for.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.4, p. 26"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.2.2, p. 67"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según Sundnes, el bucle for element in somelist se traduce a un while con un índice: index = 0, luego while index < len(somelist), tomar element = somelist[index], procesarlo y hacer index += 1.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.4, p. 26"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Una expresión booleana es una expresión cuyo valor es verdadero o falso.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.2, p. 21"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.10, p. 46"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En Python hay operadores de comparación como == (igual), != (distinto), >= (mayor o igual), > (mayor) y < (menor), que producen expresiones booleanas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.2, p. 22"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.10, p. 46"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Según Sundnes, para comprobar la igualdad se usa el doble ==, porque el signo igual simple es una asignación: t == 40 es una comparación y t = 40 es una asignación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.2, p. 22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En Python, las expresiones booleanas se pueden combinar con and y or, y anteponer not cambia True por False y viceversa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.2, p. 22"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.10, p. 46-47"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Según Sundnes, C1 and C2 es True si C1 y C2 son True, y C1 or C2 es True si al menos una de las dos condiciones es True.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.2, p. 22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "En Python, una comparación encadenada, del tipo a < x < b, equivale a combinar con and las dos comparaciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.2, p. 22"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.10, p. 47"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "La condición de un bucle while puede ser una expresión compuesta con and o con or.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.2, p. 22"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.2.2, p. 67"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Una decisión en el código, en la que la acción que sigue depende de una condición, se llama ramificación (branching), y en Python se logra con if.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.4, p. 46"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.3, p. 68"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "En Python, un if va seguido de una expresión booleana y de un bloque de código que se ejecuta solo si la condición es verdadera; si es falsa, el programa pasa directamente a la línea siguiente al bloque.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.4, p. 46-47"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.3.1, p. 68"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Según Sundnes, con un bloque else se garantiza que se ejecuta exactamente uno de los dos bloques de código: el del if si la condición es verdadera y el del else si es falsa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.4, p. 47"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Según Linge y Langtangen, en el ejemplo de la temperatura del agua, con dos if separados la segunda condición se evalúa de forma superflua cuando la primera es falsa, aunque en general los if separados pueden ser justo lo que se necesita; un if-else evita esa prueba innecesaria y corresponde mejor a la lógica de que, si la primera condición es falsa, la otra tiene que ser verdadera.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.3.1, p. 68-69"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "En una cadena if-elif-else de Python (elif es la abreviatura de else if), las condiciones se comprueban una por una; en cuanto una resulta verdadera se ejecuta su bloque y se omiten las condiciones restantes, y si ninguna lo es se ejecuta el bloque else.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.4, p. 47"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 3.3.2, p. 70"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Según Sundnes, un if-else que asigna un valor a una variable puede escribirse en una sola línea como variable = (value1 if condition else value2).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.4, p. 48"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un bucle for se parece a repasar una lista de la compra artículo por artículo y hacer lo mismo con cada uno hasta llegar al final de la lista; un bucle while, a seguir con una tarea mientras se cumpla una condición, sin saber de antemano cuántas veces habrá que repetirla.",
+  "donde_falla": "Quien sigue una tarea mientras se cumple una condición ve por sí mismo cuándo cambia la situación, mientras que en un while el programa solo cambia de situación si el cuerpo actualiza explícitamente las variables de la condición, y olvidarlo puede producir un bucle infinito."
+ },
+ "para_pensar": [
+  "Si tuvieras que recorrer una lista de datos que ya está definida y, en otro caso, repetir una operación hasta que se cumpla una condición cuyo momento no conoces, ¿qué bucle elegirías en cada caso y por qué?"
+ ],
+ "mirada_critica": "Interpretación: ambas fuentes presentan los bucles y las decisiones con la sintaxis de Python (sangría, dos puntos, palabras reservadas), de modo que lo que dicen del encabezado, del cuerpo y de la sangría es específico de ese lenguaje. Sundnes pone el for sobre listas y el while como el bucle más general; Linge y Langtangen presentan primero el for y recurren mucho a range y a arreglos, que aquí no se tratan. Las dos coinciden en que el for puede traducirse a while pero no al revés.",
+ "vacios": [
+  "No se tratan range, break ni continue, ni las comprensiones de listas, que aparecen en las mismas secciones de las fuentes.",
+  "Las funciones con varios return, que Sundnes usa en su ejemplo de if-else, no se tratan aquí porque las funciones tienen su propia sección.",
+  "Las listas y sus operaciones (índices, append, copias) solo se usan como lo que recorre el for; su tratamiento está en otra sección."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:linge-2020-programming",
+   "loc": "secc. 3.1.4 (la función range) y secc. 3.1.5 (break y continue)"
+  },
+  {
+   "ref": "SRC:sundnes-2020-python",
+   "loc": "cap. 3, secc. 3.4 (range y comprensiones de listas) y secc. 4.4"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con Sundnes 2020, Linge y Langtangen 2020. 29 afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}

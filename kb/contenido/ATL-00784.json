@@ -1,0 +1,619 @@
+{
+ "id": "ATL:00784",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Mehlhorn y Sanders presentan en su capítulo 12 varios enfoques genéricos de optimización, que ilustran con el problema de la mochila: solvers de caja negra como la programación lineal, algoritmos voraces, programación dinámica, búsqueda sistemática con ramificación y acotación, búsqueda local (escalada de colinas y recocido simulado) y algoritmos evolutivos. El SWEBOK, en su sección sobre diseño de algoritmos, enumera tipos comunes de algoritmos sin desarrollarlos.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según Mehlhorn y Sanders, un problema de optimización puede describirse con un conjunto U de soluciones potenciales, un conjunto L de soluciones factibles y una función objetivo f definida sobre L con valores reales. En un problema de maximización se busca una solución factible que maximice el valor de la función objetivo entre todas las factibles; en uno de minimización, una que lo minimice; y en un problema de existencia f es arbitraria y la pregunta es si el conjunto de soluciones factibles es no vacío.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, p. 233"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In a maximization problem, we are looking for a feasible solution x* in L that maximizes the value of the objective function",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Mehlhorn y Sanders ilustran los enfoques genéricos de optimización con el problema de la mochila: un contrabandista tiene n objetos en su sótano; si vende el objeto i al otro lado de la frontera obtiene un beneficio p_i, el objeto i pesa w_i y la mochila admite un peso máximo M; la pregunta es qué objetos debe meter para maximizar el beneficio de su próximo viaje.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, p. 233"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "what items should he pack into the knapsack to maximize the profit from his next trip?",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En el problema de la mochila con n objetos, según Mehlhorn y Sanders, una solución potencial es un vector x = (x_1, ..., x_n) con x_i ∈ {0, 1}, donde x_i = 1 indica que el objeto i se mete en la mochila, de modo que U = {0, 1}^n. Una solución potencial es factible si su peso w·x no supera la capacidad M, y la función objetivo es f(x) = p·x.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, pp. 233-234"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a potential solution is simply a vector x = (x1,...,xn) with xi in {0,1}... Thus U = {0,1}^n",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Mehlhorn y Sanders presentan primero solvers de caja negra, aplicables a cualquier problema que pueda formularse en el lenguaje de especificación del solver, de modo que la única tarea del usuario es esa formulación; sus ejemplos son la programación lineal y la programación lineal entera. Después presentan el enfoque voraz, la programación dinámica, la búsqueda sistemática (de la que la programación con restricciones, los solvers SAT y los de programación lineal entera son casos especiales), la búsqueda local, que modifica una única solución hasta que alcanza la calidad deseada, y los algoritmos evolutivos, que simulan una población de soluciones candidatas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, p. 234"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "black-box solvers that can be applied to any problem that can be formulated in the problem specification language of the solver",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según Mehlhorn y Sanders, un programa lineal con n variables y m restricciones es un problema de maximización definido sobre un vector x de n variables de valor real, con una función objetivo lineal f(x) = c·x y m restricciones lineales de la forma a_i·x ⋈_i b_i, donde cada ⋈_i es ≤, ≥ o =. El conjunto de soluciones factibles exige además x_j ≥ 0 para todo j.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.1, p. 235"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A linear program (LP) with n variables and m constraints is a maximization problem defined on a vector x of real-valued variables",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según Mehlhorn y Sanders, en el problema de la dieta se supone que puede comprarse cualquier cantidad arbitraria de cualquier alimento, por ejemplo 3,7245 kg y no solo 3 o 4 kg. En cambio, el problema de la mochila probablemente no pueda formularse como programa lineal, porque cada objeto entra o no entra en la mochila y no cabe añadirlo parcialmente; para este problema, los programas lineales enteros son la herramienta adecuada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.1, p. 236"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "it is assumed in the diet problem that any arbitrary amount of any food can be purchased, for example 3.7245 kg",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Los programas lineales pueden resolverse en tiempo polinómico. Según Mehlhorn y Sanders, el tiempo de ejecución en el peor caso del mejor algoritmo conocido es O((max(m, n))^(7/2) L), suponiendo que todos los coeficientes c_j, a_ij y b_i son enteros de valor absoluto acotado por 2^L, con n variables y m restricciones; añaden que el peor caso rara vez se da y que la mayoría de los programas lineales se resuelven con relativa rapidez con varios procedimientos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.1, p. 237 (teorema 12.3)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Linear programs can be solved in polynomial time. The worst-case running time of the best algorithm known is O(max(m,n)^{7/2} L)",
+    "problema": "El texto enuncia el teorema 12.3 citando a Khachiyan y Karmarkar [110,106] sin demostrarlo; el estatus Demostrado no se sostiene con la fuente.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Si todas las variables de una formulación se restringen a valores enteros, la formulación se llama programa lineal entero (ILP); si solo algunas, programa lineal entero mixto (MILP). Mehlhorn y Sanders formulan el problema de la mochila como un ILP 0-1, en el que las variables están restringidas a los valores 0 y 1: maximizar p·x sujeto a w·x ≤ M y x_i ∈ {0, 1} para i en 1..n.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.1.1, p. 238"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If all variables are constrained to be integral, the formulation of the problem is called an integer linear program (ILP)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según Mehlhorn y Sanders, resolver ILP y MILP es NP-difícil, e incluso el problema de la mochila lo es; no obstante, los ILP a menudo pueden resolverse en la práctica con paquetes de programación lineal.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.1.1, p. 238"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Unfortunately, solving ILPs and MILPs is NP-hard. Indeed, even the knapsack problem is NP-hard.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "La relajación lineal de un ILP es el programa lineal que se obtiene omitiendo las restricciones de integralidad de las variables. Para problemas de maximización, el valor objetivo de la relajación es al menos tan grande como el del ILP, porque toda solución factible del ILP es también una solución factible de la relajación. En el problema de la mochila se sustituye la restricción x_i ∈ {0, 1} por x_i ∈ [0, 1], lo que permite tomar cualquier fracción de un objeto.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.1.1, p. 238"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the objective value of the relaxation is at least as large as the objective value of the underlying ILP. This claim is trivial",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según Mehlhorn y Sanders, el problema de la mochila fraccionaria se resuelve en tiempo O(n log n) sin necesidad de un solver de programación lineal de propósito general: se ordenan los objetos por densidad de beneficio decreciente, p_1/w_1 ≥ p_2/w_2 ≥ ... ≥ p_n/w_n; se busca el menor índice j tal que w_1 + ... + w_j > M (si no existe, se pueden tomar todos los objetos); y se fija x_1 = ... = x_{j-1} = 1, x_j = (M − (w_1 + ... + w_{j-1}))/w_j y x_{j+1} = ... = x_n = 0.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.1.1, p. 239"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The fractional knapsack problem is easy to solve in time O(n log n); there is no need to use a general-purpose LP solver.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según Mehlhorn y Sanders, un algoritmo voraz es una estrategia de resolución en la que los elementos se inspeccionan en algún orden, normalmente escogido con cuidado, y la decisión sobre cada elemento (por ejemplo, incluirlo o no en la solución) se toma cuando se considera; las decisiones nunca se revierten. Siguen esta estrategia el algoritmo de la mochila fraccionaria, que considera los objetos en orden decreciente de densidad de beneficio, y los algoritmos de caminos mínimos y de árboles de expansión mínima de los capítulos 10 y 11; para esos problemas, el enfoque voraz llevó a una solución óptima.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.2, p. 239"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Decisions are never reversed.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según Mehlhorn y Sanders, los algoritmos voraces normalmente solo dan soluciones subóptimas. Para la mochila, el algoritmo greedy recorre los objetos en orden decreciente de densidad de beneficio e incluye los que aún caben; da siempre soluciones al menos tan buenas como roundDown, el algoritmo que redondea a cero la única variable fraccionaria de la solución del problema fraccionario, porque roundDown se detiene al encontrar un objeto que no puede incluir y greedy sigue buscando.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.2, pp. 239-240"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Observe that greedy always gives solutions at least as good as roundDown gives. Once roundDown encounters an item that it cannot include, it stops.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Con p = (4, 4, 1), w = (2, 2, 1) y M = 3, el algoritmo greedy incluye el primer y el tercer objeto, con beneficio 5, mientras que roundDown incluye solo el primero y obtiene beneficio 4. Con p = (1, M − 1) y w = (1, M), para cualquier capacidad M, ambos incluyen solo el primer objeto, que tiene una densidad de beneficio alta pero un beneficio absoluto muy pequeño, y resultaría mucho mejor incluir solo el segundo.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.2, p. 240"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "greedy includes the first and third items yielding a profit of 5, whereas roundDown includes just the first item and obtains only a profit of 4",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según Mehlhorn y Sanders, en muchos problemas de optimización se cumple el principio de optimalidad: una solución óptima se compone de soluciones óptimas de subproblemas, y si un subproblema tiene varias soluciones óptimas no importa cuál se use. La programación dinámica construye una tabla exhaustiva de soluciones óptimas: empieza por subproblemas triviales y construye soluciones óptimas de problemas cada vez mayores a partir de las soluciones tabuladas de los menores.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.3, p. 243"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "an optimal solution is composed of optimal solutions to subproblems. If a subproblem has several optimal solutions, it does not matter which one is used.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Para la mochila, Mehlhorn y Sanders definen P(i, C) como el máximo beneficio posible cuando solo pueden meterse en la mochila los objetos 1 a i y el peso total es como mucho C; el objetivo es calcular P(n, M). Los casos triviales son P(0, C) = 0 para todo C y P(i, 0) = 0. Para i > 0 y C > 0, P(i, C) = max(P(i−1, C), P(i−1, C−w_i) + p_i) si w_i ≤ C, y P(i, C) = P(i−1, C) si w_i > C. Para calcular P(n, M) se rellena una tabla con una columna por cada capacidad C posible y una fila por cada objeto i.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.3, p. 243"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We define P(i,C) as the maximum profit possible when only items 1 to i can be put in the knapsack and the total weight is at most C.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En lugar de calcular P(i, C) para todo i y todo C, el algoritmo de Nemhauser y Ullmann calcula solo las soluciones óptimas de Pareto. Según Mehlhorn y Sanders, una solución x es óptima de Pareto si ninguna solución la domina, es decir, tiene mayor beneficio y no mayor coste, o el mismo beneficio y menor coste. Como P(i, C) es una función creciente de C, solo hacen falta los pares (C, P(i, C)) con P(i, C) > P(i, C−1), que se guardan en una lista L_i ordenada por C.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.3, p. 244"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "computes only Pareto-optimal solutions. A solution x is Pareto-optimal if there is no solution that dominates it",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según Mehlhorn y Sanders, el algoritmo básico de programación dinámica para la mochila y su optimización requieren tiempo Θ(nM) en el peor caso; como el tiempo es polinómico en n y M, el algoritmo se llama pseudopolinómico, lo que significa que no es necesariamente polinómico en el tamaño de la entrada medido en bits, pero sí en los parámetros naturales n y M. El enfoque básico tiene tiempo Θ(nM) en el mejor caso y el refinado O(n); la complejidad en el caso medio del algoritmo refinado es polinómica en n e independiente de M, incluso si se promedia solo sobre perturbaciones de una instancia arbitraria con una pequeña cantidad de ruido aleatorio.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.3, p. 245"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Since the running time is polynomial in n and M, the algorithm is called pseudo-polynomial.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En muchos problemas de optimización el universo U de soluciones posibles es finito, de modo que en principio se pueden probar todas; según Mehlhorn y Sanders, la aplicación ingenua de esta idea no lleva muy lejos, pero a menudo se puede restringir la búsqueda a candidatos prometedores. Explican la búsqueda sistemática con la mochila y con el enfoque llamado ramificación y acotación (branch-and-bound). La ramificación (branching) es el ingrediente más fundamental: se prueban todos los valores sensatos de una parte de la solución y, para cada uno, se resuelve recursivamente el problema resultante, con el valor elegido fijo. La rutina bbKnapsack prueba primero x_i := 1 y luego x_i := 0, fija las variables por orden de densidad de beneficio decreciente y no prueba x_i := 1 si excediera la capacidad restante.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.4, p. 246"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Branching is the most fundamental ingredient of systematic-search routines.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En la presentación de Mehlhorn y Sanders, el acotamiento (bounding) es un método para podar subárboles que no pueden contener soluciones óptimas. Un algoritmo de ramificación y acotación guarda en una variable global la mejor solución factible encontrada, llamada solución incumbente x^, que se inicializa con una solución obtenida por una heurística y da en todo momento una cota inferior p·x^ del valor objetivo alcanzable. Esa cota se complementa con una cota superior u del valor objetivo que se puede obtener al extender la solución parcial actual a una solución factible completa; en el ejemplo de la mochila, u puede ser el beneficio del problema fraccionario con los objetos i..n y la capacidad restante. La rama actual deja de expandirse cuando u ≤ p·x^, es decir, cuando no hay esperanza de mejorar la solución en ese subárbol.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.4, pp. 246-247"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Según Mehlhorn y Sanders, la búsqueda local es un procedimiento iterativo ampliamente aplicable: parte de una solución factible y se mueve de solución factible en solución factible mediante modificaciones locales. Mantiene la solución actual x y la mejor solución vista hasta el momento x^, y en cada paso pasa de la actual a una solución vecina, es decir, una que se obtiene de ella con pequeños cambios. El vecindario N(x) depende de la aplicación y de quien diseña el algoritmo; otras decisiones de diseño son qué solución del vecindario se elige y qué heurística decide cuándo parar. Para la mochila, se podrían quitar hasta dos objetos y sustituirlos por hasta otros dos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.5, pp. 249-250"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Local search is a widely applicable iterative procedure. It starts with some feasible solution and then moves from feasible solution to feasible solution",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Según Mehlhorn y Sanders, la escalada de colinas (hill climbing) es la versión voraz de la búsqueda local: solo se mueve a vecinos mejores que la mejor solución actual, de modo que x^ y x son la misma variable, y se detiene cuando no hay soluciones mejores en el vecindario N. Lo único no trivial de la escalada de colinas es la elección del vecindario.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.5.1, p. 250"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Hill climbing is the greedy version of local search. It moves only to neighbors that are better than the currently best solution.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Según Mehlhorn y Sanders, en programación lineal la escalada de colinas lleva a una solución óptima, pero en general no encuentra una solución óptima ni siquiera una casi óptima. Lo ilustran buscando el punto más alto de la Tierra con un vecindario de 10 km: desde la casa del primer autor (206 m de altitud) el primer paso lleva a 350 m y ahí el algoritmo se detiene. La razón que dan es que la Tierra tiene muchos óptimos locales, mientras que un programa lineal tiene un único óptimo local, que además es global. Aumentar el tamaño de los vecindarios no resuelve realmente el problema, salvo que cubran toda la Tierra, pero entonces encontrar el óptimo en el vecindario es tan difícil como el problema completo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.5.1, p. 252"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In the case of linear programming, hill climbing leads to an optimal solution. In general, however, hill climbing will not find an optimal solution.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Según Mehlhorn y Sanders, para escapar de los óptimos locales hay que aceptar a veces movimientos que empeoran el valor objetivo, y el recocido simulado (simulated annealing) lo hace trabajando en fases controladas por un parámetro T, la temperatura. En cada movimiento se elige un vecino x' de N(x) ∩ L uniformemente al azar y se pasa a él con cierta probabilidad: uno si x' mejora a x, menor que uno si es una solución peor. Si T es grande, el movimiento a una solución peor es relativamente probable; si T está cerca de cero, es relativamente improbable. La probabilidad exacta para una solución peor es exp((f(x') − f(x))/T), que también disminuye con la pérdida absoluta de valor objetivo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.5.2, pp. 252-253"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If T is large, we make the move to an inferior solution relatively likely; if T is close to zero, we make such a move relatively unlikely.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Un algoritmo de recocido simulado necesita, según Mehlhorn y Sanders, un programa de enfriamiento (cooling schedule) que decida cómo varía la temperatura T con el tiempo. Uno simple elige una temperatura inicial T_0 que se supone justo lo bastante grande para que se acepten todos los vecinos y un número fijo N de iteraciones por temperatura; tras cada N iteraciones, T se multiplica por una constante α menor que uno, normalmente entre 0,8 y 0,99. Cuando T es comparable a la menor diferencia de valor objetivo entre dos soluciones factibles cualesquiera, los movimientos a soluciones peores son muy improbables, y entonces T se fija en 0, de modo que el recocido concluye con una búsqueda de escalada de colinas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.5.2, p. 254"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A simple schedule chooses a starting temperature T0 that is supposed to be just large enough so that all neighbors are accepted.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "En el estudio de Johnson y otros sobre coloreado de grafos que resumen Mehlhorn y Sanders, el rendimiento relativo de los distintos enfoques de recocido simulado dependía fuertemente de la clase de entradas y del tiempo de cómputo disponible. Según Mehlhorn y Sanders, no se puede predecir el rendimiento en una clase de instancias a partir de la experiencia con otras; el recocido simulado es una heurística, y no deben hacerse afirmaciones sobre su rendimiento en una clase de instancias sin haberlo probado extensamente en ella.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.5.2, p. 258"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The relative performance of the simulated-annealing approaches depends strongly on the class of inputs and the available computing time.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Mehlhorn y Sanders trasladan a la optimización los mecanismos que la teoría de la evolución señala como responsables de la adaptación: mutación, recombinación y supervivencia del más apto. El genoma de un individuo corresponde a la descripción de una solución factible, y las soluciones infactibles pueden interpretarse como individuos muertos o enfermos. En lugar de una sola solución, como en la búsqueda local, se trabaja con un conjunto de soluciones factibles; se evalúan con una función de aptitud f, las más aptas tienen más probabilidad de sobrevivir y producir descendencia, y los algoritmos evolutivos suelen usar un conjunto de tamaño limitado N, de modo que la supervivencia del más apto puede implementarse conservando solo las N mejores soluciones. Los cambios locales en una solución son la analogía de las mutaciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.6, p. 259"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The theory of evolution tells us that the mechanisms leading to this performance are mutation, recombination, and survival of the fittest.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "En el algoritmo evolutivo genérico de Mehlhorn y Sanders se crea una población inicial de tamaño N y, mientras no se termine, en cada iteración se decide de forma probabilística si el descendiente se produce por recombinación (mate) de dos individuos de alta aptitud o por mutación (mutate) de uno; el descendiente se añade a la población y se conservan solo los individuos suficientemente aptos. Según los autores, la operación más crítica es mate, que produce nuevos descendientes a partir de dos ancestros.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.6, pp. 259-260"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The most critical operation is mate, which produces new offspring from two ancestors.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "La operación de recombinación canónica se llama cruce (crossover). Si los individuos se representan como cadenas de n bits, se elige un entero k y el nuevo individuo toma sus primeros k bits de un progenitor y los últimos n − k bits del otro; como alternativa, se pueden elegir k posiciones aleatorias del primer progenitor y tomar los bits restantes del otro. Según Mehlhorn y Sanders, para la mochila el cruce es una elección bastante natural, porque cada bit decide si el objeto correspondiente está en la mochila.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.6, p. 260"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "For our knapsack example, crossover is a quite natural choice. Each bit decides whether the corresponding item is in the knapsack or not.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "Como reglas prácticas ante un problema nuevo, Mehlhorn y Sanders proponen: estudiarlo, relacionarlo con problemas conocidos y buscarlo en la Web; buscar enfoques que hayan funcionado en problemas relacionados; considerar solvers de caja negra; si las instancias son pequeñas, la búsqueda sistemática o la programación dinámica pueden permitir hallar soluciones óptimas; y, si nada de lo anterior parece prometedor, implementar un prototipo con un enfoque voraz u otra heurística simple y rápida. Después sugieren desarrollar un algoritmo de búsqueda local, centrándose en una buena representación de las soluciones, y considerar los algoritmos evolutivos si se tiene una idea prometedora para el operador de apareamiento, usando aleatorización y reinicios para que los resultados sean más robustos.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 12, secc. 12.7, pp. 261-262"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If none of the above looks promising, implement a simple prototype solver using a greedy approach or some other simple, fast heuristic",
+    "problema": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Según el SWEBOK, para elegir un algoritmo apropiado el ingeniero de software debe tener en cuenta el propósito de la aplicación concreta y sus requisitos de rendimiento, y la eficiencia de un algoritmo se mide por los recursos que consume, principalmente tiempo de cómputo y memoria.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.6, p. 16-8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The efficiency of an algorithm is measured by the resources it consumes, primarily computing time and memory.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "Según el SWEBOK, el ingeniero de software debe conocer unos pocos algoritmos estándar y conceptos relevantes, entre ellos los tipos comunes de algoritmos: de fuerza bruta, recursivos, de divide y vencerás, de programación dinámica, voraces, de retroceso (backtracking) y aleatorizados.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.6, pp. 16-8 y 16-9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A software engineer has to know a few standard algorithms and relevant concepts, including... Common types of algorithms: Brute force algorithm, Recursive algorithm",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "La escalada de colinas se parece a subir una montaña con niebla dando siempre el paso que más sube: se llega a una cima, pero no necesariamente a la más alta.",
+  "donde_falla": "En la montaña hay muchas cimas locales; según Mehlhorn y Sanders, un programa lineal tiene un único óptimo local, que además es global, y por eso en programación lineal la escalada de colinas sí lleva a una solución óptima."
+ },
+ "para_pensar": [
+  "Si en la instancia p = (4, 4, 1), w = (2, 2, 1), M = 3 el algoritmo greedy obtiene beneficio 5, ¿cómo podrías comprobar, con la recurrencia de P(i, C), si existe una solución mejor?"
+ ],
+ "mirada_critica": "Interpretación: las dos fuentes parecen situar las ideas a distinto nivel. Mehlhorn y Sanders desarrollan en detalle cada enfoque sobre un mismo problema, mientras que el SWEBOK solo nombra tipos de algoritmos. Coinciden en nombrar la programación dinámica y los algoritmos voraces; la fuerza bruta del SWEBOK quizá se parezca a la búsqueda sistemática de Mehlhorn y Sanders, pero el texto no lo dice. La búsqueda local, el recocido simulado y los algoritmos evolutivos no aparecen en la lista del SWEBOK, y el divide y vencerás y el retroceso, que sí aparecen en ella, no se desarrollan en el capítulo 12 de Mehlhorn y Sanders.",
+ "vacios": [
+  "Mehlhorn y Sanders es la única fuente de la tabla que desarrolla los enfoques; el SWEBOK solo da una lista de nombres, de modo que ninguna afirmación tiene dos fuentes.",
+  "El texto anuncia «siete enfoques genéricos», pero las secciones del capítulo desarrollan seis (caja negra, voraz, programación dinámica, búsqueda sistemática, búsqueda local, algoritmos evolutivos); no se resolvió cómo cuenta el autor.",
+  "En la p. 253 el texto dice que la probabilidad de aceptar un movimiento a una solución peor «disminuye con T», lo que contradice la frase anterior (T grande hace el movimiento más probable) y la fórmula exp((f(x') − f(x))/T); la afirmación a24 no reproduce esa frase.",
+  "La fe de erratas corrige la p. 247 (la instancia de la figura 12.6 no cumple el orden por densidad de beneficio); no se usa esa instancia ni esa figura.",
+  "No se trataron la programación lineal entera con ramificación y corte (secc. 12.4.1), el algoritmo round y su razón de aproximación, los problemas de planificación, SAT, el coloreado de grafos, las listas tabú, los reinicios ni la programación con restricciones.",
+  "El SWEBOK menciona el divide y vencerás, el retroceso y los algoritmos aleatorizados sin definirlos; no hay en las fuentes de la tabla una exposición de ellos."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:mehlhorn-2008-toolbox",
+   "loc": "cap. 12, secc. 12.4.1 (resolución de programas lineales enteros) y secc. 12.5.3 (aceptación por umbral, listas tabú y reinicios)"
+  },
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 16, secc. 3.6, p. 16-9 (resto de la lista de algoritmos estándar)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con Mehlhorn y Sanders 2008 (cap. 12, pp. 233-262) y el SWEBOK v4.0a (cap. 16, secc. 3.6). Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 32 afirmaciones."
+  }
+ ]
+}

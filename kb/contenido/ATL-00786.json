@@ -1,0 +1,549 @@
+{
+ "id": "ATL:00786",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Una secuencia es una colección de elementos en orden lineal que puede representarse con arreglos o con listas enlazadas. Mehlhorn y Sanders comparan ambas representaciones: las listas (dobles y simples) facilitan modificar la secuencia en posiciones arbitrarias, los arreglos no acotados dan acceso por índice y crecen con costo amortizado constante, y las pilas y colas son usos restringidos de las secuencias. El SWEBOK ubica estas estructuras entre los tipos de datos lineales y nombra las operaciones generales sobre ellas.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según Mehlhorn y Sanders, matemáticamente lo único importante de una secuencia s = e0, ..., e(n-1) es que sus elementos están dispuestos en un orden lineal, a diferencia de los árboles y los grafos o de las tablas hash sin orden.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 3, introducción, p. 59"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según Mehlhorn y Sanders, aunque el acceso relativo a los elementos (sucesor, predecesor, subsecuencia) puede simularse con índices de arreglo, una representación de las secuencias basada en listas es más flexible; en particular, resulta más fácil insertar o quitar trozos arbitrarios de una secuencia.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 3, introducción, p. 60"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En una lista doblemente enlazada cada ítem apunta a su sucesor y a su predecesor, y en una lista simplemente enlazada cada ítem apunta solo a su sucesor. Según Mehlhorn y Sanders, las listas enlazadas se modifican con facilidad (pueden insertarse o borrarse ítems o sublistas y concatenarse listas), pero no admiten acceso aleatorio con el operador [·].",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.1, p. 60"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "En las listas doblemente enlazadas de Mehlhorn y Sanders, un ítem guarda un elemento y punteros a su sucesor y a su predecesor, un puntero a un ítem se llama manejador (handle), y la lista es consistente si, para cada ítem, el sucesor de su predecesor y el predecesor de su sucesor son ese mismo ítem.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.1.1, p. 60-61"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En esa representación, una secuencia de n elementos es un anillo de n + 1 ítems: un ítem ficticio h que no guarda ningún elemento y un ítem por cada elemento; el sucesor de h guarda el primer elemento y el predecesor de h guarda el último. La secuencia vacía se representa con un anillo formado solo por h, que es su propio sucesor y su propio predecesor.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.1.1, p. 61"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Mehlhorn y Sanders implementan las operaciones básicas de la lista doblemente enlazada a partir de una sola operación, `splice`, que corta de una lista la sublista delimitada por los manejadores a y b (su primer y su último ítem) y la inserta tras un ítem destino t, que puede estar en la misma lista o en otra.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.1.1, p. 61"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según Mehlhorn y Sanders, con esas convenciones (el ítem ficticio y una lista freeList de ítems no usados) muchas operaciones útiles de la lista doblemente enlazada se escriben como funciones de una línea que tardan tiempo constante, y gracias a `splice` incluso pueden manipularse sublistas arbitrariamente largas en tiempo constante.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.1.1, p. 61"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En las listas simplemente enlazadas de Mehlhorn y Sanders, un ítem guarda solo el puntero a su sucesor, lo que las hace más eficientes en espacio y a menudo más rápidas que las doblemente enlazadas; pero algunas operaciones dejan de ejecutarse en tiempo constante o de poder admitirse con toda generalidad: por ejemplo, un ítem solo puede quitarse si se conoce su predecesor.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.1.2, p. 65"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según el SWEBOK, los tipos de datos lineales incluyen los arreglos unidimensionales y multidimensionales, las cadenas, las listas enlazadas (simples, dobles y circulares), las pilas, las colas y las tablas hash.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.1, p. 16-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según el SWEBOK, las estructuras de datos se agrupan principalmente según el orden físico y lógico de sus elementos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.1, p. 16-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según el SWEBOK, las operaciones básicas sobre las estructuras de datos son crear, leer, actualizar y borrar (CRUD).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.2, p. 16-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según el SWEBOK, entre las operaciones adicionales sobre las estructuras de datos están ordenar los elementos en un orden específico, buscar y localizar un elemento y mezclar dos o más conjuntos de datos en uno solo sin alterar la política en que se basa el conjunto.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.2, p. 16-7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Un arreglo no acotado admite, además del indexado [·], las operaciones `pushBack` (añadir un elemento al final), `popBack` (quitar el último) y `size`. Según Mehlhorn y Sanders, importan porque en muchas situaciones no se sabe de antemano cuán grande debe ser un arreglo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.2, p. 66"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Mehlhorn y Sanders emulan un arreglo no acotado u de n elementos con un arreglo acotado b de w entradas, asignado dinámicamente, con w >= n: las primeras n entradas de b guardan los elementos de u y las demás quedan sin usar. Mientras w > n, `pushBack` incrementa n y usa la primera entrada libre; cuando w = n, el siguiente `pushBack` asigna un arreglo mayor en un factor constante (por ejemplo, dos), copia en él el contenido y libera el arreglo anterior.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.2, p. 66"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según Mehlhorn y Sanders, quitar el último elemento con `popBack` es aún más fácil porque no hay peligro de que el arreglo quede pequeño, y el espacio desperdiciado puede mantenerse reducido achicando el arreglo cuando n se vuelve demasiado pequeño.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.2, p. 66"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Lema 3.1 de Mehlhorn y Sanders: dado un arreglo no acotado u que está inicialmente vacío, cualquier secuencia de m operaciones `pushBack` o `popBack` sobre u se ejecuta en tiempo O(m).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.2.1, p. 66"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Mehlhorn y Sanders explican que, aunque una operación individual pueda ser costosa, el costo de una secuencia de m operaciones es O(m); al dividir el costo total entre el número de operaciones se obtiene una constante, y entonces dicen que el costo amortizado de cada operación es constante.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.2.1, p. 68"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Corolario 3.2 de Mehlhorn y Sanders: los arreglos no acotados implementan el operador [·] en tiempo constante en el peor caso y las operaciones `pushBack` y `popBack` en tiempo constante amortizado.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.2.1, p. 68"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Para demostrar el lema 3.1, Mehlhorn y Sanders usan el método de la cuenta bancaria o del potencial: asocian una cuenta a la estructura de datos y obligan a que cada `pushBack` y cada `popBack` ingresen cierta cantidad de fichas (tokens), de modo que el saldo baste cuando se llama a `reallocate`. Una ficha paga el movimiento de un elemento de un arreglo al otro, `reallocate` se llama siempre con un tamaño nuevo de 2n y por tanto copia n elementos, de modo que por cada llamada se retiran n fichas, y se cobran dos fichas por cada `pushBack` y una por cada `popBack`.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.2.1, p. 68"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Según la demostración de Mehlhorn y Sanders, tras una llamada a `reallocate` el arreglo tiene w entradas, de las que n = w/2 están ocupadas; la siguiente llamada ocurre cuando n = w o cuando 4n <= w. En el primer caso se han añadido al menos w/2 elementos desde la anterior y cada uno ingresó dos fichas, así que hay al menos w fichas; en el segundo se han quitado al menos w/4 elementos, cada uno con una ficha, y la llamada necesita como máximo w/4 fichas, de modo que en ambos casos el saldo cubre el costo.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.2.1, p. 68-69"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Teorema 3.3 (método del potencial) de Mehlhorn y Sanders: sea S el conjunto de estados de una estructura de datos, s0 su estado inicial y pot una función no negativa de S en los reales no negativos; para una operación X que lleva el estado s al estado s', la función A_X(s) = pot(s') - pot(s) + T_X(s), donde T_X(s) es el costo real, da una familia de cotas de tiempo amortizado.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.3.1, p. 72"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Mehlhorn y Sanders analizan los arreglos no acotados con el potencial max(3n - w, w/2) en el estado (n, w): el costo amortizado de `pushBack` queda acotado por 4, el de `popBack` por 1 y el de `reallocate` es cero o menor, de modo que una secuencia de m operaciones tiene costo O(m).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.3.1, p. 72-73"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Según Mehlhorn y Sanders, una pila es una secuencia que admite solo las operaciones `pushBack`, `popBack` y `last`, a las que llaman `push`, `pop` y `top`; según su fe de erratas, las pilas, las colas y las deques admiten también la operación `isEmpty`.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.4, p. 74 (con la fe de erratas, p. 74/75)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Según Mehlhorn y Sanders, una cola FIFO (primero en entrar, primero en salir) usa solo las operaciones `first`, `pushBack` y `popFront` de la clase List, y una deque (cola de doble extremo) admite `first`, `last`, `pushFront`, `pushBack`, `popFront` y `popBack`.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.4, p. 74-75"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Mehlhorn y Sanders dan tres razones para usar tipos de secuencia especializados aunque la lista admita todas sus operaciones en tiempo constante. La primera es que los programas son más legibles y fáciles de depurar si los patrones de uso especiales se hacen explícitos; la segunda, que las interfaces simples admiten una gama más amplia de implementaciones, en particular algunas más eficientes en espacio que las listas generales.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.4, p. 75"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "La tercera razón de Mehlhorn y Sanders es que las listas no son adecuadas para la memoria externa, porque cualquier acceso a un ítem de una lista puede causar una operación de entrada y salida; en cambio, los patrones de acceso secuencial de las pilas y las colas se traducen en un buen reuso de los bloques de caché cuando se representan con arreglos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.4, p. 75"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Según Mehlhorn y Sanders, las pilas acotadas se implementan con arreglos acotados y las no acotadas con arreglos no acotados; las pilas también pueden representarse con listas simplemente enlazadas, donde la cima de la pila corresponde al frente de la lista.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.4, p. 75"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Según Mehlhorn y Sanders, las colas FIFO se realizan con facilidad con listas simplemente enlazadas que tienen un puntero al último elemento, pero las deques no pueden representarse eficientemente con listas simplemente enlazadas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.4, p. 75"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Para implementar una cola FIFO acotada con un arreglo, Mehlhorn y Sanders ven el arreglo como una estructura cíclica en la que la entrada cero sigue a la última (índices módulo n + 1), mantienen dos índices h y t que delimitan las entradas válidas (la cola comprende las entradas h..t - 1) y dejan siempre libre al menos una entrada, porque de otro modo sería difícil distinguir una cola llena de una vacía.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.4, p. 75-76"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "Según Mehlhorn y Sanders, los arreglos son mejores en el acceso por índice, mientras que las listas enlazadas destacan en las manipulaciones de secuencias en posiciones arbitrarias; ambos enfoques realizan eficientemente las operaciones necesarias para pilas y colas, aunque en ese caso los arreglos hacen mejor uso de la caché y las listas ofrecen garantías de rendimiento en el peor caso.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.5, p. 77"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Según Mehlhorn y Sanders, las listas simplemente enlazadas pueden competir con las doblemente enlazadas en la mayoría de los aspectos, pero no en todos, y la única ventaja de los arreglos cíclicos sobre los arreglos no acotados es que implementan eficientemente `pushFront` y `popFront`.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.5, p. 77"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "Según Mehlhorn y Sanders, las listas enlazadas son muy compactas si los elementos son mucho mayores que los punteros, mientras que para tipos de elemento pequeños los arreglos suelen ser más compactos porque no tienen la sobrecarga de los punteros, algo cierto sobre todo si se conocen de antemano los tamaños y pueden usarse arreglos acotados; los arreglos no acotados tienen un compromiso entre eficiencia de espacio y costo de copiado al reasignar.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 3.5, p. 77"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un arreglo se parece a una fila de casilleros numerados en una pared, donde ir al casillero 17 es inmediato; una lista enlazada se parece a una cadena de fichas en que cada una indica cuál es la siguiente, de modo que quitar o añadir una ficha solo afecta a sus vecinas, pero llegar a la ficha 17 exige recorrer la cadena.",
+  "donde_falla": "Los casilleros de una pared no pueden crecer, mientras que el arreglo no acotado de Mehlhorn y Sanders sí puede, a costa de asignar un arreglo mayor y copiar su contenido cuando se llena; por eso `pushBack` cuesta tiempo constante amortizado (no en cada llamada) y el operador [·] cuesta tiempo constante en el peor caso."
+ },
+ "para_pensar": [
+  "Si una aplicación solo añade y quita elementos por un extremo, ¿qué diferencias de costo y de uso de la memoria esperarías entre representar esa pila con un arreglo no acotado y con una lista simplemente enlazada, según lo que has leído sobre tiempos amortizados y sobre la caché?"
+ ],
+ "mirada_critica": "Interpretación: el SWEBOK y Mehlhorn y Sanders parecen situarse en niveles distintos. El SWEBOK agrupa los arreglos, las listas enlazadas, las pilas y las colas como tipos de datos lineales y nombra operaciones generales (crear, leer, actualizar, borrar, ordenar, buscar, mezclar), mientras que Mehlhorn y Sanders comparan, operación por operación, qué representación conviene a cada patrón de uso. Quizá por eso la elección entre arreglo y lista no se decida con la clasificación general, sino con el tipo de operaciones que predominen, como sugiere la comparación de los segundos entre el acceso por índice y las manipulaciones en posiciones arbitrarias.",
+ "vacios": [
+  "El SWEBOK (cap. 16, secc. 3.1 y 3.2) solo nombra las listas enlazadas, las pilas y las colas como tipos lineales y enumera operaciones generales; no las define, de modo que las definiciones y los costos de esta sección tienen solo a Mehlhorn y Sanders como fuente.",
+  "No se incluyó la tabla 3.1 de Mehlhorn y Sanders (tiempos de cada operación en listas, arreglos no acotados y arreglos cíclicos), cuya extracción de texto es ilegible; se usaron solo las frases de la secc. 3.5.",
+  "No se trataron el análisis amortizado de los contadores binarios (secc. 3.2.3), la universalidad del método del potencial (teorema 3.4), las notas de implementación en C++ y Java (secc. 3.6) ni los ejercicios."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:mehlhorn-2008-toolbox",
+   "loc": "secc. 3.2.3 (contadores binarios) y secc. 3.6 (notas de implementación)"
+  },
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 16, secc. 3.3 a 3.8 (algoritmos, complejidad, ordenamiento y búsqueda)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con Mehlhorn y Sanders 2008 (cap. 3) y el SWEBOK v4.0a (cap. 16, secc. 3.1 y 3.2). Afirmaciones pendientes de verificación independiente. La afirmación sobre pilas incorpora la fe de erratas de los autores (isEmpty, p. 74/75)."
+  }
+ ]
+}

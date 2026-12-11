@@ -1,0 +1,484 @@
+{
+ "id": "ATL:00627",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Según el SWEBOK, un subprograma (o función) es un bloque que realiza una parte concreta de un proyecto, con un punto de entrada, parámetros locales y distintas formas de pasarlos; puede ser recursivo, y una corrutina es un subprograma con varios puntos de entrada que se reanuda donde se dejó. Sundnes muestra cómo se escriben y usan las funciones en Python: cabecera, cuerpo, variables locales y globales, y varios valores de retorno.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según el SWEBOK, los subprogramas o funciones son programas o bloques de construcción que realizan funciones específicas (parciales) dentro del alcance de un proyecto completo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Subprograms or functions are programs or building blocks that perform specific (part) functions in the scope of a complete project.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Los subprogramas o funciones permiten dividir un programa en partes más pequeñas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-11"
+    },
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, p. 36"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Subprograms provide for breaking the larger program into smaller modules. / Functions let us... split a program into smaller tasks",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Según el SWEBOK, los subprogramas reducen el espacio de memoria, mejoran la legibilidad y la facilidad de mantenimiento del programa y permiten ejecutar partes del programa con valores distintos en lugares y momentos distintos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "reduce memory space, improve readability and maintainability of the program, and execute parts of the program with different values at different places and times.",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según el SWEBOK, los subprogramas tienen un punto de entrada y normalmente varios parámetros de entrada sobre los que actúan y producen una salida; el ámbito de los parámetros de entrada es local al subprograma.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The subprograms have an entry point and typically have multiple input parameters... The scope of input parameters is local",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según el SWEBOK, los subprogramas que devuelven un valor por su nombre (que puede usarse como variable en un enunciado) se llaman funciones, y los diseñados para no devolver ningún valor se llaman procedimientos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Subprograms that return value by their name... are called functions, and subprograms designed not to return any value are called procedures.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según el SWEBOK, por defecto el ámbito de los parámetros de un subprograma es dinámico y local al subprograma, pero si el subprograma tiene que recordar su historia o valores anteriores, debe declararse estático o como especifique el lenguaje de programación elegido.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "By default, the scope of subprogram parameters is dynamic and local to the subprogram.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según el SWEBOK, los distintos lenguajes de programación admiten uno o más tipos de paso de parámetros, entre ellos el paso por valor, por referencia, por nombre, por resultado y por resultado-valor, y los ingenieros de software deben conocer las diferencias entre ellos y usarlos de forma adecuada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, pp. 16-11 y 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "pass-by-value, pass-by-reference, pass-by-name, pass-by-result and pass-by-result-value. Software engineers should know the differences",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según el SWEBOK, muchos lenguajes de alto nivel admiten el anidamiento de subrutinas y la recursión, en la que una subrutina se llama a sí misma.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Many high-end languages support the nesting of subroutines and recursions, where a subroutine calls itself.",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según el SWEBOK, entre los tipos de recursión están la recursión cíclica o directa (la subrutina se llama a sí misma) y la acíclica o indirecta (la subrutina A llama a la B, que a su vez llama a la A), y es importante establecer los criterios de salida en los subprogramas recursivos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "cyclic or direct recursion... acyclic or indirect recursion... It is important to establish the exit criteria in recursive subprograms.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según el SWEBOK, se anima a los ingenieros de software a entender, con casos de estudio, cómo se almacenan en memoria (en la pila de ejecución) la dirección de retorno y los parámetros de un subprograma, cómo se usan dentro de él y para volver al subprograma llamante, y el ámbito de las variables (globales y locales).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software engineers are encouraged to understand, using case studies, how the subprogram return address and parameters are stored in memory (runtime stack)",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según el SWEBOK, un subprograma con varios puntos de entrada, en el que se recuerda el punto de salida anterior para reanudarlo más adelante, se llama corrutina.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A subprogram with multiple entry points, where the previous exit point is remembered for resumption at a later point, is called a Coroutine.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según el SWEBOK, una llamada a una corrutina se suele llamar llamada de reanudación (resume): la primera llamada de reanudación entra en la subrutina desde el principio, y las siguientes entran en el punto donde se salió por última vez.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The first resume call enters the subroutine from the beginning, and subsequent resume calls enter the subroutine at the point where it was exited last.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según el SWEBOK, entre los lenguajes de alto nivel que admiten corrutinas están C++20, C#, Java, JavaScript, Kotlin, Perl, .NET Framework, Python, Ruby y muchos lenguajes ensambladores.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "High-end languages that support Coroutines include C++20, C#, Java, JavaScript, Kotlin, Perl, .NET Framework, Python, Ruby and many assembly languages.",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según el SWEBOK, se anima a los ingenieros de software a entender las aplicaciones concretas en las que las corrutinas son útiles y a usarlas, y el SWEBOK considera un ejercicio interesante implementarlas en C, porque C no las admite de forma nativa.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.3, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "It is an interesting exercise to implement coroutines in C, as C does not support coroutines natively.",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según Sundnes, en Python una ventaja de las funciones es que pueden usarse sin saber nada de cómo están implementadas: basta saber qué entra y qué sale, de modo que la función puede usarse como una caja negra.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, p. 36"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we can use them without knowing anything about how they are implemented. All we need to know is what goes in and what comes out",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según Sundnes, dividir un programa en funciones también resulta cómodo para probar y verificar que funciona como debe: se pueden escribir pequeños trozos de código que prueban cada función por separado antes de unirlas en un programa completo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, p. 36"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "splitting a program into smaller functions is also convenient for testing and verifying that a program works as it should.",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En Python, según Sundnes, toda definición de función empieza con la palabra def; la cabecera (por ejemplo, «def amount(n):») define la interfaz de la función con su nombre y, entre paréntesis, sus argumentos o parámetros; el cuerpo va indentado, y la palabra return especifica la salida que devuelve la función.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, pp. 36 y 37"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "All function definitions in Python start with the word def... The lines following the function header are the function body, which need to be indented.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En Python, según Sundnes, una definición de función esencialmente no hace nada hasta que se la llama: el código dentro de la definición no se ejecuta hasta que el programa principal incluye una llamada a la función, aunque definirla sí crea un objeto función.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, p. 37"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a function definition does essentially nothing before it is called. Code inside function definitions is not run until we include a call",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En Python, según Sundnes, a diferencia de muchos otros lenguajes, no se exige especificar el tipo de los argumentos de una función.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.1, p. 38"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "unlike many other programming languages, Python does not require the type of function arguments to be specified.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En Python, según Sundnes, las variables definidas en el programa principal son globales y las definidas dentro de una función son locales, y los argumentos de la función también pasan a ser variables locales; las variables locales solo existen dentro de la función, mientras que las globales pueden usarse en todo el programa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, p. 38"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Variables defined in the main program become global variables, whereas variables defined inside functions are local.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "En Python, según Sundnes, los nombres de variables locales tienen siempre precedencia sobre los globales: Python busca primero en el espacio de nombres local, después en el global, y si no encuentra el nombre en ninguno, el programa termina con un mensaje de error.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, pp. 39 y 40"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Local variable names always take precedence over the global names.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "En Python, según Sundnes, una asignación a un nombre dentro de una función define una nueva variable local y no cambia una global del mismo nombre, y para cambiar una global dentro de una función hay que declararlo explícitamente con la palabra clave global.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, p. 40"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Python will treat this as the definition of a new local variable... we must explicitly state so by using the keyword global.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Según Sundnes, como regla general conviene minimizar el uso de variables globales dentro de las funciones, pasando los valores como argumentos y devolviéndolos con return; Sundnes afirma que cuesta pensar en un ejemplo en que usar global sea la mejor solución y que en la práctica no debería usarse nunca.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, p. 41"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "As a general rule, one should minimize the use of global variables inside functions... in practice it should never be used.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "En Python, según Sundnes, una función puede devolver varios valores separados por comas, y en realidad devuelve una tupla; el valor devuelto puede desempaquetarse en varias variables si su número coincide con la longitud de la tupla, y si no coincide se obtiene un mensaje de error.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 4.2, pp. 41 y 42"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "When a function returns multiple values like this, it actually returns a tuple... the number of variables must match the length of the tuple",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una corrutina se parece a un marcapáginas: al volver a un libro no se empieza otra vez por la primera página, sino por donde se dejó la última vez.",
+  "donde_falla": "Un marcapáginas solo recuerda un lugar; en la definición del SWEBOK, una corrutina es además un subprograma con varios puntos de entrada, y su primera llamada de reanudación sí entra desde el principio."
+ },
+ "para_pensar": [
+  "¿Qué diferencia esperarías entre llamar dos veces a una función y reanudar dos veces una corrutina?"
+ ],
+ "mirada_critica": "Interpretación: el SWEBOK trata los subprogramas y las corrutinas en unas pocas líneas y con vocabulario variable (subprograma, subrutina, función, procedimiento), y mezcla lo que sería general con lo que depende del lenguaje (por ejemplo, el ámbito «dinámico» de los parámetros). Sundnes escribe sobre Python y, en lo que dice de las funciones, sus afirmaciones valen para ese lenguaje; su consejo de no usar global es una recomendación suya, no una regla de Python.",
+ "vacios": [
+  "La lista de lenguajes con corrutinas la da el SWEBOK sin matizar cómo las admite cada uno; no se contrastó con la documentación de cada lenguaje.",
+  "El SWEBOK anuncia una figura de corrutinas (figura 16.3), pero su texto extraído no permite leerla como flujo de control y no se usa en ninguna afirmación.",
+  "Linge y Langtangen (secc. 4.1) tratan también las funciones en Python; no se usaron porque lo que cubren se solapa con Sundnes y no hacía falta para estas afirmaciones."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:linge-2020-programming",
+   "loc": "secc. 4.1 (funciones: cómo escribirlas)"
+  },
+  {
+   "ref": "SRC:sundnes-2020-python",
+   "loc": "secc. 4.2, p. 42 en adelante, y secc. 4.3"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con el SWEBOK v4.0a (cap. 16, secc. 4.3) y Sundnes 2020 (secc. 4.1 y 4.2). Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 24 afirmaciones."
+  }
+ ]
+}

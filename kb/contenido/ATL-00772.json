@@ -1,0 +1,645 @@
+{
+ "id": "ATL:00772",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Un programa es un conjunto de instrucciones que, en Python, ejecuta un intérprete línea por línea desde arriba. Las variables son nombres de objetos, cada objeto tiene un tipo, y las expresiones siguen reglas de precedencia que los paréntesis permiten cambiar. La salida se da formato con f-strings, y hay dos trampas conocidas: el redondeo de los flotantes (que obliga a comparar con una tolerancia) y la división entera de Python 2.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Un programa de computador es un conjunto de instrucciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.1, p. 2"
+    },
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4, p. 16-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según Linge y Langtangen, un programa propio es un conjunto de instrucciones guardado en un archivo y escrito, según ciertas reglas, en un lenguaje muy especializado que ha tomado palabras y expresiones del inglés; esos lenguajes se conocen como lenguajes de programación (o de computador).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.1, p. 2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En Python, un programa escrito como texto se ejecuta mediante un intérprete.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.2.2, p. 6"
+    },
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.1, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "En Python, un programa se ejecuta línea por línea, empezando por la de arriba.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.2.2, p. 6"
+    },
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.2, p. 7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según Sundnes, como el programa se ejecuta línea por línea desde arriba, todas las variables deben estar definidas en una línea anterior a aquella donde se usan.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.2, p. 7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "La sintaxis de un lenguaje de programación es su gramática.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.1, p. 6"
+    },
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.2, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Las reglas de un lenguaje de programación hay que seguirlas con mucha exactitud.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.1, p. 6"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.1, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Usar variables facilita cambiar un valor, porque basta modificarlo en un solo lugar del programa.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.2, p. 7"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.2.3, p. 9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "En Python, el nombre de una variable puede contener letras, dígitos del 0 al 9 y guiones bajos, pero no puede empezar por un dígito, y las mayúsculas y las minúsculas se distinguen.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.2, p. 7-8"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.1, p. 41"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En Python hay palabras reservadas que no pueden usarse como nombres de variables.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.5, p. 16"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.2, p. 41"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En Python, en una asignación se calcula primero la expresión del lado derecho con los valores actuales y el resultado pasa a ser el nuevo valor de la variable de la izquierda.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.2, p. 8"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.2.2, p. 8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En Python, el signo igual (=) es el operador de asignación y no equivale al signo igual de las matemáticas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.2, p. 8"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.2.4, p. 10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según Sundnes, una variable es un nombre para un objeto de Python, y todos los objetos tienen un tipo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.2, p. 9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En Python, el tipo de un objeto lo decide el valor que se asigna: un entero como 7 da el tipo int, un número real como 5.0 da el tipo float (número de punto flotante) y un texto entre comillas da el tipo str.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.2, p. 9"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.4, p. 42"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según Sundnes, una variable definida con comillas es un texto aunque contenga un número: si x2 = \"2\", entonces x2 + x2 da 22, mientras que con el entero 2 la suma da 4.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.2, p. 10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En Python, funciones integradas como float y int convierten un objeto a otro tipo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.2, p. 10-11"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.4, p. 43"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Python es un lenguaje de tipado dinámico: el tipo asociado a una variable puede cambiar durante la ejecución del programa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.5, p. 44"
+    },
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.2, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "En Python, en una expresión aritmética la exponenciación (**) se evalúa antes que la multiplicación y la división.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.1, p. 6"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.6, p. 44"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Según Linge y Langtangen, Python interpreta una expresión de izquierda a derecha, un término (la parte entre dos + o - sucesivos) cada vez; así, x = 1*5**2 + 10*3 - 1.0/4 vale 54.75.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.6, p. 44"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En Python, los paréntesis permiten controlar el orden de evaluación de una expresión, agrupando partes de ella.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.1, p. 6"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.8, p. 45"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Según Sundnes, olvidar o colocar mal un paréntesis de cierre es probablemente la fuente de error más común al programar fórmulas matemáticas, y puede producir un mensaje de error o un programa que corre pero da resultados inesperados.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.1, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "En Python, los operadores // (división entera) y % (módulo) dan el cociente y el resto de una división; tienen la misma precedencia que * y el signo del resto sigue al signo del denominador.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.7, p. 45"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "En Python, funciones matemáticas como la raíz cuadrada (sqrt) o la arcotangente (atan) están en el módulo math y hay que importarlas antes de usarlas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.4, p. 13"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.3, p. 13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "En Python hay dos formas básicas de importar: import math, que obliga a escribir el prefijo math delante de lo importado, y from math import ..., que permite usar lo importado sin prefijo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.4, p. 13"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.3, p. 13-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Importar todo con from math import * puede causar conflictos, porque módulos distintos pueden tener funciones con el mismo nombre.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.4, p. 14"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.4.1, p. 15-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "En Python 3.6 y posteriores, una f-string (una cadena con el prefijo f) puede contener expresiones o variables entre llaves; Python las evalúa e inserta el resultado en el texto, un proceso que se llama interpolación de cadenas o de variables.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.3, p. 11-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Según Sundnes, dentro de las llaves de una f-string se puede poner un especificador de formato: con t = 1.234567, {t:.2} da 1.2, {t:.2f} da 1.23 y {t:8.2f} da dos decimales en un espacio de ocho caracteres.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.3, p. 12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "La mayoría de los números reales solo puede representarse de forma aproximada en un computador, lo que da lugar a errores de redondeo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.5, p. 15"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.9, p. 45"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Según Sundnes, la mayoría de los números reales se representan de forma inexacta, normalmente con una precisión de 17 dígitos y un error de aproximadamente 10^-16; así, 1/49.0*49 da 0.9999999999999999 y 1/51.0*51 da 1.0000000000000000 con 16 decimales.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.5, p. 15"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "Según Sundnes, con v1 = 1/49.0*49 y v2 = 1/51.0*51, la comparación v1 == 1 da False y v2 == 1 da True; es un problema general al comparar flotantes, y la solución es compararlos siempre con una tolerancia, como en abs(v1-1) < tol.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.5, p. 15-16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Según Sundnes, no hay una regla estricta para fijar la tolerancia: debe ser lo bastante pequeña para considerarse insignificante en la aplicación, pero mayor que la precisión típica de la máquina, 10^-16.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.5, p. 16"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "En Python 2, el operador / hace una división entera cuando los dos operandos son enteros, y una división normal si alguno de ellos es un flotante.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.5, p. 16"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.2.7, p. 45 (nota 6)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a33",
+   "texto": "Según Sundnes, en Python 3 la división entera inesperada ya no es un problema, pero conviene definir como flotantes las variables de los cálculos (r = 5.0 en lugar de r = 5) para evitar problemas al programar en otros lenguajes.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 2.5, p. 16-17"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un programa se parece a una receta de cocina: una lista de pasos que se siguen de arriba abajo, uno tras otro, y en la que cada ingrediente lleva un nombre para poder referirse a él más adelante.",
+  "donde_falla": "Una receta escrita con descuido todavía suele entenderse, mientras que las reglas de un lenguaje de programación hay que seguirlas con mucha exactitud."
+ },
+ "para_pensar": [
+  "Si Python ejecuta un programa línea por línea desde arriba, ¿qué esperarías que ocurriera con un programa que usa una variable en la línea 2 y la define en la línea 5?"
+ ],
+ "mirada_critica": "Interpretación: las dos fuentes enseñan Python con ejemplos de cálculo científico, así que lo que dicen de tipos, división y comparación de flotantes está dicho de Python, y se apoya en ejemplos numéricos. Sundnes escribe sobre Python 3 y contrasta con Python 2 (la división entera y el print); Linge y Langtangen usan Python 3.6, de modo que algunas formas (como las f-strings, desde Python 3.6) dependen de la versión. El SWEBOK solo da definiciones generales de programa, sintaxis y tipado dinámico, sin entrar en variables ni en aritmética de flotantes.",
+ "vacios": [
+  "La noción de programa solo tiene en común, entre las fuentes, que es un conjunto de instrucciones: Linge y Langtangen añaden el archivo y el lenguaje de programación, y el SWEBOK las entradas y salidas.",
+  "No se tratan el redondeo de flotantes ni el modelo de números en coma flotante en detalle (Linge remite a su secc. 6.6.3, que no se ha leído) ni las otras formas de dar formato a la salida (el método format de cadenas, que Linge cubre en su secc. 1.6).",
+  "Los tipos de datos compuestos (listas, tuplas, arreglos, diccionarios) y las funciones tienen su propia sección y no se tratan aquí."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:sundnes-2020-python",
+   "loc": "cap. 2, secc. 2.3 (formato de salida) y secc. 2.5"
+  },
+  {
+   "ref": "SRC:linge-2020-programming",
+   "loc": "secc. 6.6.3 (representación de números en el computador)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con Linge y Langtangen 2020, SWEBOK v4.0a, Sundnes 2020. 33 afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "id": "ATL:00774",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Esta sección reúne las estructuras con las que un programa en Python guarda y manipula datos en grupo: listas, con las listas anidadas y las porciones, tuplas, arrays de NumPy y el cálculo vectorizado, diccionarios y cadenas. Sundnes presenta cada una con ejemplos, y Linge y Langtangen completan las listas, las tuplas y los arrays. Todo lo afirmado se refiere a Python.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "En Python, una lista puede contener elementos de tipos distintos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.3, p. 23"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 5.1, p. 103"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En Python, una lista se escribe con corchetes y valores separados por comas; sus elementos se obtienen por índice, que empieza en cero y llega a n-1 en una lista de n elementos, y la función len devuelve el número de elementos de una lista y también el de otros objetos con una longitud natural, como las cadenas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.3, p. 23-24"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En Python, append añade un elemento al final de una lista, el operador + une dos listas, la expresión 9 in n comprueba si la lista n contiene el valor 9 y del elimina un elemento de la lista.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.3, p. 24"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "En Python, asignar una lista a una nueva variable no copia la lista, sino que crea una referencia a la misma lista, de modo que cambiar una de las dos variables cambia también la otra; para obtener una copia hay que pedirla de forma explícita, por ejemplo con b = a.copy().",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.3, p. 24"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En Python, una lista puede contener cualquier objeto, incluida otra lista, y el resultado se llama lista anidada; si amounts es una lista que contiene listas, amounts[0] es también una lista que se indexa de la forma habitual, de modo que amounts[0][0] es el primer elemento de la primera lista contenida en amounts.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.5, p. 31"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "En Python, A[start:stop:step] extrae de una lista A los elementos desde el índice start hasta stop, sin incluirlo, con paso step, y, como con range, pueden omitirse argumentos y se usan valores por defecto; las porciones son copias de la lista original, de modo que b = a[:] copia la lista entera y los cambios posteriores en b no cambian a.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.5, p. 32"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En Python, una tupla se parece mucho a una lista, pero no puede modificarse.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.6, p. 33"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 5.1, p. 105"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En Python, una tupla se define como una lista pero con paréntesis en lugar de corchetes, o sin paréntesis con una secuencia de valores separados por comas, y admite indexación, porciones, la suma de tuplas y la comprobación de pertenencia con in.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.6, p. 33"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "En Python, como las tuplas son inmutables, no admiten asignar un valor a un elemento, ni append, ni del sobre un elemento, y Python lo señala con un mensaje de error.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.6, p. 33-34"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En Python, que una tupla sea constante la protege frente a cambios accidentales o no intencionados.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 3.6, p. 34"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 5.1, p. 105"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Un array de NumPy tiene longitud fija y todos sus elementos son del mismo tipo, mientras que una lista puede cambiar de longitud y admite elementos de tipos distintos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 6.1, p. 82"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 5.1, p. 103"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En NumPy, linspace(a, b, n) crea un array de n valores uniformemente espaciados en el intervalo de a a b.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 6.1, p. 83"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.5, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En NumPy, zeros(n) crea un array de n ceros que después suele rellenarse con los valores deseados, normalmente mediante un bucle.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 6.1, p. 83-84"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.3.1, p. 48-49"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En NumPy, zeros((3,4)) crea un array de dos dimensiones, porque su argumento es una tupla con el número de filas y de columnas, y pasando una tupla de la longitud adecuada se crea un array de cualquier dimensión; sus elementos se indexan con dos índices, como en A[0,0], o, igual que en las listas anidadas, como en A[2][3].",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 6.5, p. 100"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En un array de NumPy, la indexación empieza en cero, de modo que un array de n elementos tiene n-1 como último índice; con índices negativos se cuenta desde el final (x[-1] es el último elemento), y usar un índice fuera de rango produce un error.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.3.1 a 2.3.3, p. 48 y 50"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En NumPy, la asignación y = x no copia el array, sino que crea otra referencia al mismo objeto, de modo que cambiar y cambia también x; lo mismo ocurre con una porción como x[1:5], y para obtener una copia independiente hay que usar la función copy de numpy.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 2.3.4 y 2.3.5, p. 50-52"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En NumPy, las porciones a[f:t:i] de un array funcionan igual que en las listas, y además se puede indexar un array con una lista o un array de enteros o con un array de expresiones booleanas, por ejemplo a[a < 0] para elegir los elementos negativos; según Sundnes, muchas operaciones que se escriben de forma natural como bucles pueden sustituirse por porciones e indexación, con mejoras de eficiencia potencialmente sustanciales.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 6.5, p. 99"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "La vectorización consiste en calcular con todo un array a la vez, en lugar de recorrer sus elementos con un bucle, lo que acorta el código y reduce el tiempo de cálculo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 6.1, p. 84"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 1.5, p. 21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En Python, las funciones del módulo math solo admiten números sueltos y dan un error si se les pasa un array de más de un elemento, mientras que las funciones de numpy admiten tanto números como arrays; según Sundnes, las de math están más optimizadas para números sueltos y por eso son más rápidas con ellos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 6.1, p. 85"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "En matemáticas, una aplicación (mapping) es una regla que asigna un valor único a cada entrada, y una lista de Python puede verse como una aplicación entre los índices enteros y los objetos que contiene; para las aplicaciones más generales, Python ofrece una estructura de datos llamada diccionario, y estructuras parecidas reciben en otros lenguajes nombres como array asociativo, tabla de símbolos, hash map o simplemente map.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 7.1, p. 101-102"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Un diccionario de Python puede verse como una generalización de una lista cuyos índices, llamados claves, no tienen que ser enteros, sino cualquier tipo de datos inmutable de Python; los valores se consultan con la clave, como en d['Norway'], y para ampliar un diccionario basta con asignar una clave nueva, porque no tiene método append.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 7.1, p. 102"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Un diccionario de Python puede inicializarse con llaves, escribiendo pares clave: valor, o con la función dict, que recibe los pares como argumentos con nombre y convierte los nombres en claves de tipo cadena; en ambos casos se define un conjunto de pares clave-valor, y un diccionario es simplemente una colección sin orden de esos pares.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 7.1, p. 102-103"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Recorrer un diccionario de Python recorre sus claves, no sus valores, y para procesarlas en un orden concreto hay que ordenar antes las claves, por ejemplo con sorted; según Sundnes, el orden de un diccionario suele ser irrelevante, y en la mayoría de las aplicaciones en que el orden importa es más cómodo usar una lista o un array.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 7.1, p. 103"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "En Python, la expresión key in dict comprueba si un diccionario tiene una clave, del elimina un par clave-valor, len da el número de pares y los métodos keys y values devuelven iteradores, objetos parecidos a listas que pueden recorrerse o convertirse en una lista.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 7.1, p. 103-104"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "En Python, asignar un diccionario existente a una nueva variable no lo copia, sino que crea una referencia al mismo diccionario, y para obtener una copia hay que usar copy(); las listas se comportan del mismo modo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 7.1, p. 104"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Las claves de un diccionario de Python pueden ser cualquier objeto inmutable, como enteros, números de punto flotante o tuplas, pero no listas, porque son mutables; según Sundnes, las cadenas son el tipo de clave más obvio y habitual.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 7.1, p. 105"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "En Python, una cadena es una secuencia de caracteres que se comporta como otras secuencias, como las listas y las tuplas: se puede indexar (s[0], s[-1]), cortar en porciones (s[8:12], con el índice final excluido) e iterar con un bucle.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 7.4, p. 108"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "En Python, el método find de una cadena devuelve el índice donde empieza una subcadena y -1 si no la encuentra, el método index hace casi lo mismo pero termina con un mensaje de error si la subcadena no existe, y la expresión in comprueba si una subcadena de longitud cualquiera forma parte de la cadena.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 7.4, p. 108-109"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "En Python, las cadenas son objetos inmutables, como las tuplas, y asignar un valor nuevo a una parte de una cadena da un error; para sustituir una parte se puede construir otra cadena con trozos de la original o usar replace: s.replace(s1, s2) sustituye s1 por s2 en toda la cadena s, pero no cambia s, sino que devuelve una cadena nueva.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 7.4, p. 109 y 111-112"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "En Python, el método split(sep) separa una cadena en una lista de subcadenas según sep, y si se omite sep separa según los espacios en blanco; join es su inverso y une una lista de cadenas con un delimitador entre ellas, como en ', '.join(strings), y según Sundnes, como split y join son operaciones inversas, aplicarlas en secuencia devuelve la cadena original.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 7.4, p. 109-110"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una lista se parece a una estantería de casilleros numerados desde cero, en la que puedes cambiar lo que guardas; una tupla, a la misma estantería cerrada con candado; un diccionario, a un archivador en el que cada carpeta se busca por una etiqueta en lugar de por un número.",
+  "donde_falla": "La imagen no refleja que, en Python, asignar una lista a otra variable no copia la lista, sino que crea una referencia a la misma lista, ni que las claves de un diccionario tienen que ser objetos inmutables, mientras que las etiquetas de un archivador pueden ser cualquier cosa."
+ },
+ "para_pensar": [
+  "Quieres guardar las coordenadas (x, y) de varios puntos y buscar luego cada punto en un diccionario por sus coordenadas. ¿Representarías las coordenadas con una lista o con una tupla, y por qué?"
+ ],
+ "mirada_critica": "Interpretación: las estructuras de esta sección se distinguen, según las propias afirmaciones, por dos rasgos: si pueden ampliarse o cambiarse después de creadas (las listas y los diccionarios admiten añadir elementos; las tuplas y las cadenas son inmutables) y si priorizan la flexibilidad o el cálculo eficiente (la lista, que admite tipos distintos y longitud variable, frente al array de NumPy, de longitud fija y tipo único, que permite vectorizar). Quizá, ante un dato nuevo, convenga preguntarse primero esas dos cosas antes de elegir con cuál representarlo.",
+ "vacios": [
+  "No se tratan los costes asintóticos de las operaciones sobre listas, diccionarios y cadenas, ni cómo se representan por dentro; las dos fuentes usadas no los dan.",
+  "No se trataron los bucles ni la comprensión de listas (otra sección), ni los gráficos con Matplotlib, que quedan fuera del alcance de esta sección.",
+  "Las afirmaciones sobre Python salen de dos libros de cálculo científico y no se contrastaron con la documentación oficial del lenguaje; el SWEBOK no se usó en esta sección.",
+  "Solo se citan las operaciones básicas de cada estructura; ni Sundnes ni Linge y Langtangen pretenden agotar los métodos disponibles."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:sundnes-2020-python",
+   "loc": "secc. 7.2 y 7.3, p. 105-107 (un diccionario para polinomios y lectura de datos de un archivo en un diccionario)"
+  },
+  {
+   "ref": "SRC:linge-2020-programming",
+   "loc": "secc. 5.5, p. 122 (lectura y escritura de archivos)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con Sundnes 2020 (secc. 3.3, 3.5, 3.6, 6.1, 6.5, 7.1 y 7.4) y Linge y Langtangen 2020 (secc. 1.5, 2.3 y 5.1). Afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}

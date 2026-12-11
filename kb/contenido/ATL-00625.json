@@ -1,0 +1,337 @@
+{
+ "id": "ATL:00625",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "El SWEBOK distingue cuatro tipos básicos de lenguajes de programación (microprogramación, lenguaje máquina, ensamblador y alto nivel) y, dentro del alto nivel, varios paradigmas, y recuerda que los lenguajes se traducen con compilador o con intérprete. Cardelli y Wegner aportan otra clasificación: la de los universos sin tipos y con tipos, y la de los lenguajes estática y fuertemente tipados.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según el SWEBOK, los programas informáticos son pasos o instrucciones secuenciales que trabajan sobre entradas dadas y generan las salidas deseadas o específicas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4, p. 16-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Computer programs are sequential steps or instructions that work on provided inputs and generate desired or specific outputs.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según el SWEBOK, los ingenieros de software deben considerar con cuidado varios aspectos antes de elegir el lenguaje de programación con el que resolver un problema concreto.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4, p. 16-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software engineers must carefully consider various aspects before selecting a programming language to solve a specific problem.",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Según el SWEBOK, se han desarrollado y se usan distintos tipos de lenguajes de programación según el hardware, el sistema operativo y la aplicación, y los tipos básicos son la microprogramación, los lenguajes máquina, la programación en ensamblador y los lenguajes de alto nivel.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.1, p. 16-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Basic types of programming languages include microprogramming, machine languages, assembly programming and high-level programming.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según el SWEBOK, la microprogramación se ejecuta dentro de los chips de microcontroladores o microprocesadores para ejecutar las instrucciones del lenguaje ensamblador.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.1, p. 16-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Microprogramming is executed within the microcontroller or microprocessor chips to execute the assembly language instructions.",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según el SWEBOK, los programas en ensamblador usan el mnemónico que especifica el microcontrolador o microprocesador, y normalmente estos se diseñan para atender aplicaciones específicas (procesadores de señal digital, chips gráficos, controladores de entrada y salida, coprocesadores matemáticos, procesadores genéricos, etc.).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.1, p. 16-10"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Typically, the microcontrollers or microprocessors are designed to address specific applications (DSP processors, graphics chips, I/O controllers...)",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según el SWEBOK, los lenguajes de alto nivel permiten escribir los programas con instrucciones parecidas al inglés, lo que facilita a quien desarrolla y a quien mantiene escribirlos y mantenerlos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.1, pp. 16-10 y 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "High-level languages enable programs to be written in instructions similar to English, which makes it easy for the developer and maintainer to write and maintain the programs.",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "El SWEBOK enumera como tipos de lenguajes de alto nivel los lenguajes funcionales, los procedimentales, los orientados a objetos, los de scripting y los de programación lógica.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.1, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Functional... Procedural... Object-oriented... Scripting... Logic programming languages.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según el SWEBOK, un lenguaje de programación puede apoyar más de un paradigma de programación, y los ingenieros de software necesitan estudiar varios lenguajes para elegir el adecuado para una aplicación concreta.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.1, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A programming language can support more than one programming paradigms. Software engineers need to study multiple programming languages to choose the right one",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según el SWEBOK, muchos lenguajes, como C, C++ y Java, usan compiladores para construir ejecutables, mientras que otros, como JavaScript, Ruby y Python, usan intérpretes.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.1, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Many programming languages, such as C, C++ and Java, use compilers to build executables, whereas other... JavaScript, Ruby and Python, use interpreters.",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según Cardelli y Wegner, en un universo sin tipos solo hay un tipo; en el universo de las cadenas de bits de la memoria de un computador, ese único tipo es la palabra de memoria, una cadena de bits de tamaño fijo. En ese universo, ante un trozo de memoria en bruto no hay en general manera de saber qué representa, y su significado lo determina una interpretación externa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.1, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the only type is the memory word, which is a bit string of fixed size... no way of telling what is being represented",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según Cardelli y Wegner, las S-expresiones de Lisp forman otro universo sin tipos, normalmente construido sobre el de las cadenas de bits: no se distinguen programas y datos y todo es en última instancia una S-expresión, es decir, hay un solo tipo, aunque algo más estructurado, pues se distinguen átomos y celdas cons.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.1, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Programs and data are not distinguished, and ultimately everything is an S-expression of some kind.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En la terminología de Cardelli y Wegner, los lenguajes de programación en los que el tipo de toda expresión puede determinarse mediante análisis estático del programa se llaman lenguajes estáticamente tipados.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.2, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Programming languages in which the type of every expression can be determined by static program analysis are said to be statically typed.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En la terminología de Cardelli y Wegner, los lenguajes en los que todas las expresiones son coherentes en tipos se llaman lenguajes fuertemente tipados, y si un lenguaje es fuertemente tipado su compilador puede garantizar que los programas que acepta se ejecutarán sin errores de tipo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.2, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Languages in which all expressions are type-consistent are called strongly typed languages. If a language is strongly typed its compiler can guarantee...",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según Cardelli y Wegner, todo lenguaje estáticamente tipado es fuertemente tipado, pero lo contrario no es necesariamente cierto.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.2, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "every statically typed language is strongly typed but the converse is not necessarily true.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según Cardelli y Wegner, ya en 1954 Fortran consideró conveniente distinguir entre enteros y números de coma flotante, en parte porque las diferencias de representación en el hardware hacían más económico el cálculo con enteros y en parte porque el uso de enteros para iterar y para recorrer vectores era lógicamente distinto del de los números de coma flotante para el cálculo numérico.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.4 (rotulada 1.3 en la copia), p. 7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "as early as 1954, Fortran found it convenient to distinguish between integers and floating-point numbers",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según Cardelli y Wegner, Algol 60 fue el primer lenguaje significativo con una noción explícita de tipo y con requisitos de comprobación de tipos en tiempo de compilación.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.4 (rotulada 1.3 en la copia), p. 7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Algol 60 was the first significant language to have an explicit notion of type and associated requirements for compile time type checking.",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Escribir en un lenguaje de alto nivel se parece a dar instrucciones a un cocinero en un idioma cercano al tuyo, mientras que la cocina las traduce a sus propios gestos; el ensamblador sería indicar cada gesto con el vocabulario de esa cocina concreta.",
+  "donde_falla": "La imagen supone una escala única de cercanía, pero según el SWEBOK un lenguaje puede apoyar más de un paradigma de programación, de modo que los lenguajes de alto nivel no se ordenan en una sola escala."
+ },
+ "para_pensar": [
+  "Si el lenguaje que más usas se ejecuta con intérprete, ¿qué crees que cambia para quien programa respecto de uno que se compila?"
+ ],
+ "mirada_critica": "Interpretación: el SWEBOK da en este apartado una enumeración breve de tipos de lenguajes sin criterio explícito de clasificación, y la lista de paradigmas de alto nivel no es exclusiva, como el propio texto admite. Cardelli y Wegner escriben en 1985 y su clasificación (sin tipos, estática, fuerte) atiende a los tipos y no a la cercanía al hardware, así que las dos fuentes no se contradicen: responden a preguntas distintas.",
+ "vacios": [
+  "Ninguna afirmación tiene dos fuentes: el SWEBOK y Cardelli y Wegner clasifican con ejes distintos y no formulan lo mismo.",
+  "No se trató la historia de los lenguajes ni la distinción entre lenguajes compilados e interpretados más allá de lo que dice el SWEBOK.",
+  "La copia de Cardelli y Wegner rotula dos secciones como 1.3; aquí se cita como 1.4 la de la evolución de los tipos, que es la numeración de su índice."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:cardelli-1985-tipos",
+   "loc": "secc. 1.4 y 1.5 (evolución de los tipos y sublenguajes de expresiones de tipos)"
+  },
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 16, secc. 4.2 y 4.4"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con el SWEBOK v4.0a (cap. 16, secc. 4 y 4.1) y Cardelli y Wegner 1985 (secc. 1.1, 1.2 y 1.4). Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 16 afirmaciones."
+  }
+ ]
+}

@@ -1,0 +1,590 @@
+{
+ "id": "ATL:00790",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Una representación de grafo se elige según las operaciones que se quieran soportar: acceder a información asociada, navegar por las aristas de un nodo, consultar aristas, convertir y actualizar. Mehlhorn y Sanders comparan la secuencia de aristas, los arreglos de adyacencia para grafos estáticos, las listas de adyacencia para grafos dinámicos, la matriz de adyacencia y las representaciones implícitas, y presentan la estructura union-find, que mantiene una partición con unión por rango y compresión de caminos.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Mehlhorn y Sanders ilustran con un ejemplo de citas entre artículos que el costo de una operación elemental sobre un grafo, como encontrar todas las aristas que entran en un nodo, depende mucho de la representación. En su modelo, un grafo dirigido con un nodo por artículo y una arista (u, v) cuando u cita a v, cada nodo guarda sus aristas salientes pero no las entrantes; si las aristas entrantes se guardan explícitamente la operación es fácil, y si no se guardan es nada trivial.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 8, p. 167"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If the incoming edges are stored explicitly, the operation is easy; if the incoming edges are not stored, the operation is nontrivial.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Mehlhorn y Sanders se centran sobre todo en grafos dirigidos y suponen que un grafo no dirigido G = (V, E) se representa como el grafo (bi)dirigido correspondiente, que contiene las aristas (u, v) y (v, u) por cada arista {u, v} de E.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 8, p. 167"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We focus mostly on directed graphs and assume that an undirected graph G = (V,E) is represented as the corresponding (bi)directed graph",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Una de las operaciones que Mehlhorn y Sanders quieren que soporte una representación de grafo es acceder a la información asociada a un nodo o a una arista, por ejemplo el peso de una arista o la distancia a un nodo. Si no se dice otra cosa, suponen que V = 1..n, de modo que la información asociada a los nodos puede guardarse en arreglos; cuando todo lo demás falla, puede guardarse en una tabla hash, de modo que los accesos pueden implementarse en tiempo constante. En el resto de su libro abstraen estas opciones con los tipos NodeArray y EdgeArray, estructuras tipo arreglo indexables por nodos y por aristas, respectivamente.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 8, p. 167-168"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If not otherwise mentioned, we assume that V = 1..n so that information associated with nodes can be stored in arrays.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Otra operación que Mehlhorn y Sanders consideran es la navegación: dado un nodo, acceder a sus aristas salientes. Según ellos, esta operación está en el corazón de la mayoría de los algoritmos de grafos, y a veces también se quieren conocer las aristas entrantes.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 8, p. 168"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Given a node, we may want to access its outgoing edges. It turns out that this operation is at the heart of most graph algorithms.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Mehlhorn y Sanders incluyen entre las operaciones las consultas de aristas: dado un par de nodos (u, v), saber si esa arista está en el grafo, algo que siempre puede implementarse con una tabla hash aunque se pueda querer algo más rápido. Una consulta más especializada pero importante es hallar, si existe, la arista inversa (v, u) de una arista dirigida (u, v) de E, lo que puede implementarse guardando punteros adicionales que conecten cada arista con su inversa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 8, p. 168"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This operation can be implemented by storing additional pointers connecting edges with their reversals.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Entre las operaciones, Mehlhorn y Sanders incluyen la construcción, conversión y salida: la representación más adecuada para el problema algorítmico no siempre es la que se da inicialmente, pero esto no es un gran problema, porque la mayoría de las representaciones de grafos pueden traducirse unas en otras en tiempo lineal.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 8, p. 168"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "most graph representations can be translated into each other in linear time.",
+    "problema": "El estatus 'Convención o estándar' no encaja: es una afirmación de costo/propiedad que los autores presentan sin demostrar (consenso de manuales), no una definición.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Mehlhorn y Sanders incluyen también la actualización, es decir, añadir o quitar nodos o aristas. Como ejemplo, indican que la descripción de algunos algoritmos se simplifica si se añade un nodo desde el que se pueden alcanzar todos los demás.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "cap. 8, p. 168"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the description of some algorithms is simplified if a node is added from which all other nodes can be reached",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "La representación de un grafo más sencilla, quizá, según Mehlhorn y Sanders, es una secuencia no ordenada de aristas. Cada arista contiene un par de índices de nodos y, posiblemente, información asociada como un peso; que esos pares representen aristas dirigidas o no dirigidas es solo cuestión de interpretación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 8.1, p. 168"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Perhaps the simplest representation of a graph is as an unordered sequence of edges.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según Mehlhorn y Sanders, la representación como secuencia de aristas se usa a menudo para la entrada y la salida, y añadir aristas o nodos es fácil en tiempo constante. Muchas otras operaciones, en particular la navegación, toman tiempo Θ(m), lo que ellos califican de prohibitivamente lento, y solo unos pocos algoritmos de grafos funcionan bien con esta representación porque la mayoría necesita acceso fácil a las aristas incidentes en cada nodo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 8.1, p. 168"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "many other operations, in particular navigation, take time Θ(m), which is forbiddingly slow.",
+    "problema": "El estatus 'Convención o estándar' no encaja: es una afirmación de costo/propiedad que los autores presentan sin demostrar (consenso de manuales), no una definición.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según Mehlhorn y Sanders, el algoritmo de Kruskal para árboles de expansión mínima no necesita una representación de grafo sofisticada, sino que funciona incluso cuando el grafo se representa mediante su secuencia de aristas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.3, p. 221"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "it does not need a sophisticated graph representation, but works even when the graph is represented by its sequence of edges.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Para dar acceso fácil a las aristas que salen de un nodo, Mehlhorn y Sanders proponen guardar las aristas salientes de cada nodo en un arreglo; si no se guarda información adicional con las aristas, ese arreglo solo contiene los índices de los nodos destino. Si el grafo es estático, es decir, no cambia con el tiempo, se pueden concatenar todos esos arreglos pequeños en un único arreglo de aristas E.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 8.2, p. 168-169"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "If the graph is static, i.e., does not change over time, we can concatenate all these little arrays into a single edge array E.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En los arreglos de adyacencia de Mehlhorn y Sanders, un arreglo adicional V guarda las posiciones iniciales de los subarreglos: para cada nodo v, V[v] es el índice en E de la primera arista que sale de v. Es cómodo añadir una entrada ficticia V[n + 1] = m + 1, de modo que las aristas que salen de un nodo v son E[V[v]], ..., E[V[v + 1] − 1], y la entrada ficticia garantiza que esto también valga para el nodo n.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 8.2, p. 169 (con la corrección de la fe de erratas: «out of v»)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the edges out of any node v are then easily accessible as E[V[v]], ..., E[V[v + 1] − 1]; the dummy entry ensures that this also holds true for node n.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según Mehlhorn y Sanders, el consumo de memoria de un grafo dirigido con arreglos de adyacencia es n + m + Θ(1) palabras, más compacto que las 2m palabras que necesita la representación como secuencia de aristas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 8.2, p. 169"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The memory consumption for storing a directed graph using adjacency arrays is n + m + Θ(1) words.",
+    "problema": "El estatus 'Convención o estándar' no encaja: es una afirmación de costo/propiedad que los autores presentan sin demostrar (consenso de manuales), no una definición.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según Mehlhorn y Sanders, la principal desventaja de los arreglos de aristas es que añadir o quitar aristas es caro. Por ejemplo, para insertar una arista nueva (u, v), aunque haya sitio en el arreglo E, hay que mover una posición a la derecha las aristas asociadas a los nodos u + 1 a n, lo que toma tiempo O(m).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 8.3, p. 170"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Their main disadvantage is that it is expensive to add or remove edges.",
+    "problema": "El estatus 'Convención o estándar' no encaja: es una afirmación de costo/propiedad que los autores presentan sin demostrar (consenso de manuales), no una definición.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Para obtener un grafo dinámico, Mehlhorn y Sanders representan, para cada nodo v, la secuencia E_v de sus aristas salientes (o entrantes, o salientes y entrantes) con un arreglo no acotado o con una lista enlazada (simple o doble), y heredan las ventajas y desventajas de cada representación de secuencias: los arreglos no acotados son más eficientes en el uso de la caché, y las listas enlazadas permiten insertar y borrar aristas en posiciones arbitrarias en tiempo constante.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 8.3, p. 170"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Unbounded arrays are more cache-efficient. Linked lists allow constant-time insertion and deletion of edges at arbitrary positions.",
+    "problema": "El estatus 'Convención o estándar' no encaja: es una afirmación de costo/propiedad que los autores presentan sin demostrar (consenso de manuales), no una definición.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Para los grafos bidirigidos, en los que se quiere guardar una sola vez la información de una arista no dirigida (o de una arista dirigida y su inversa) y tener acceso fácil de una arista a su inversa, Mehlhorn y Sanders describen dos soluciones. La primera asocia dos punteros adicionales a cada arista dirigida: uno apunta a la inversa y el otro a la información asociada a la arista.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 8.3, p. 170"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The first solution simply associates two additional pointers with every directed edge. One points to the reversal, and the other points to the information",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "La segunda solución de Mehlhorn y Sanders para los grafos bidirigidos tiene un solo elemento por cada arista no dirigida (o par de aristas dirigidas) y lo hace miembro de dos listas de adyacencia: el elemento de una arista {u, v} pertenece a las listas E_u y E_v. Si se quiere información de adyacencia doblemente enlazada, el objeto de la arista guarda cuatro punteros, dos para la lista doblemente enlazada E_u y dos para la de E_v, y cada nodo guarda un puntero a alguna arista incidente en él, desde la cual se pueden recorrer todas las aristas incidentes.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 8.3, pp. 170-171"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the edge object for any edge {u,v} stores four pointers: two are used for the doubly linked list representing Eu, and two ... Ev.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según Mehlhorn y Sanders, un grafo de n nodos puede representarse con una matriz de adyacencia A de n × n, donde A_ij vale 1 si (i, j) está en E y 0 en caso contrario. Insertar o quitar aristas y consultar aristas toman tiempo constante, y obtener las aristas que entran en un nodo o salen de él toma tiempo O(n).",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 8.4, p. 171"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Edge insertion or removal and edge queries work in constant time. It takes time O(n) to obtain the edges entering or leaving a node.",
+    "problema": "El estatus 'Convención o estándar' no encaja: es una afirmación de costo/propiedad que los autores presentan sin demostrar (consenso de manuales), no una definición.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Según Mehlhorn y Sanders, la matriz de adyacencia solo es eficiente para grafos muy densos, con m = Ω(n²), y requiere n² bits de almacenamiento. Para grafos muy densos esto puede ser mejor que las n + m + O(1) palabras de los arreglos de adyacencia, pero incluso en grafos densos la ventaja es pequeña si se necesita información adicional sobre las aristas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 8.4, p. 171"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This is only efficient for very dense graphs with m = Ω(n²). The storage requirement is n² bits.",
+    "problema": "El estatus 'Convención o estándar' no encaja: es una afirmación de costo/propiedad que los autores presentan sin demostrar (consenso de manuales), no una definición.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Según Mehlhorn y Sanders, muchas aplicaciones trabajan con grafos de estructura especial, y con frecuencia esa estructura puede aprovecharse para obtener representaciones más simples y más eficientes. Un ejemplo es el grafo de cuadrícula G_kℓ, que queda completamente definido por los dos parámetros k y ℓ; sus pesos de arista podrían guardarse en dos arreglos bidimensionales, uno para las aristas verticales y otro para las horizontales.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 8.5, p. 172"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Frequently, this structure can be exploited to obtain simpler and more efficient representations.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Mehlhorn y Sanders definen una partición de un conjunto M como una colección M_1, ..., M_k de subconjuntos disjuntos que cubren M, y llaman bloques a esos subconjuntos. En el algoritmo de Kruskal, el bosque T particiona V y los bloques son las componentes conexas de (V, T); el algoritmo realiza dos operaciones sobre la partición: comprobar si dos elementos están en el mismo subconjunto y unir dos subconjuntos en uno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.4, p. 222"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The subsets Mi are called the blocks of the partition. For example, in Kruskal's algorithm, the forest T partitions V.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "Según Mehlhorn y Sanders, la estructura union-find mantiene una partición del conjunto 1..n y soporta esas dos operaciones. Inicialmente cada elemento es un bloque por sí solo, y cada bloque elige uno de sus elementos como representante; la elección la hace la estructura de datos y no el usuario. La función find(i) devuelve el representante del bloque que contiene a i, de modo que comprobar si dos elementos están en el mismo bloque equivale a comparar sus representantes, y la operación link(i, j), aplicada a representantes de bloques distintos, une los bloques.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.4, p. 222"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the choice is made by the data structure and not by the user. The function find(i) returns the representative of the block containing i.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "En la solución simple de Mehlhorn y Sanders para union-find, cada bloque se representa como un árbol con raíz, cuya raíz es el representante del bloque, y cada elemento guarda su padre en el arreglo parent, con autobucles en las raíces. find(i) sigue los punteros de padre hasta encontrar un autobucle, y link(i, j) hace que un representante sea el padre del otro. Esta solución es correcta pero ineficiente: las referencias de padre pueden formar cadenas largas que se recorren una y otra vez, y en el peor caso cada operación puede tomar tiempo lineal.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.4, p. 222"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The parent references could form long chains that are traversed again and again during find operations. In the worst case, each operation may take linear time.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "La primera optimización de Mehlhorn y Sanders, la unión por rango, limita la profundidad máxima de los árboles que representan los bloques. Cada representante guarda un entero no negativo, su rango, que es cero al principio. Al enlazar dos representantes con rangos distintos, el de menor rango pasa a ser hijo del de mayor rango; si los rangos son iguales, la elección del padre es arbitraria, pero se incrementa el rango de la nueva raíz.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.4, p. 223"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we make the representative of smaller rank a child of the representative of larger rank. When their ranks are the same, the choice of the parent is arbitrary",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Según el teorema 11.3 de Mehlhorn y Sanders, la unión por rango garantiza que la profundidad de ningún árbol supere log n.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.4, teorema 11.3, p. 223"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theorem 11.3. Union by rank ensures that the depth of no tree exceeds log n.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "La segunda optimización de Mehlhorn y Sanders, la compresión de caminos, asegura que una cadena de referencias de padre nunca se recorra dos veces: todos los nodos visitados durante una operación find(i) redirigen sus punteros de padre directamente al representante de i. En su figura 11.6 la regla se formula como un procedimiento recursivo; alternativamente, se puede recorrer el camino dos veces hacia delante, hallando el representante en el primer recorrido y redirigiendo los punteros de padre en el segundo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.4, pp. 223-224"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "all nodes visited during an operation find(i) redirect their parent pointers directly to the representative of i.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Según Mehlhorn y Sanders, la unión por rango y la compresión de caminos hacen que la estructura union-find sea extraordinariamente eficiente: el costo amortizado de cualquier operación es casi constante.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.4, p. 224"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the amortized cost of any operation is almost constant.",
+    "problema": "El estatus 'Convención o estándar' no encaja: es una afirmación de costo/propiedad que los autores presentan sin demostrar (consenso de manuales), no una definición.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Según el teorema 11.4 de Mehlhorn y Sanders, la estructura union-find de su figura 11.6 realiza m operaciones find y n − 1 operaciones link en tiempo O(m α_T(m, n)), donde α_T(m, n) = min{i ≥ 1 : A(i, ⌈m/n⌉) ≥ log n} y A es una función definida por recurrencia (A(1, j) = 2^j para j ≥ 1, A(i, 1) = A(i − 1, 2) para i ≥ 2, y A(i, j) = A(i − 1, A(i, j − 1)) para i ≥ 2 y j ≥ 2). Los autores no demuestran el teorema, sino que remiten a la bibliografía.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.4, teorema 11.4, p. 224"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The proof of this theorem is beyond the scope of this introductory text. We refer the reader to [186, 177].",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Según Mehlhorn y Sanders, la función A crece extremadamente rápido, y para todo n práctico se tiene α_T(m, n) ≤ 5, de modo que union-find con unión por rango y compresión de caminos garantiza esencialmente un costo amortizado constante por operación.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.4, p. 224"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "For all practical n, we have αT(m,n) ≤ 5, and union–find with union by rank and path compression essentially guarantees constant amortized cost per operation.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "Según el teorema 11.5 de Mehlhorn y Sanders, la estructura union-find con compresión de caminos pero sin unión por rango procesa m operaciones find y n − 1 operaciones link en tiempo O((m + n) log n).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 11.4, teorema 11.5, p. 224"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theorem 11.5 ... path compression but without union by rank processes m find and n −1 link operations in time O((m+n) log n).",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una secuencia de aristas se parece a un montón de fichas sueltas de préstamo de una biblioteca: añadir una ficha más es inmediato, pero para saber qué fichas hay de un lector hay que revisar todo el montón. Union-find se parece a repartir a un grupo de personas en equipos, cada uno con un delegado: para saber si dos personas están en el mismo equipo basta comparar a sus delegados.",
+  "donde_falla": "Según Mehlhorn y Sanders, navegar por una secuencia de aristas toma tiempo Θ(m), una cota precisa y no una impresión de «revisar todo». Además, en union-find el representante lo elige la estructura de datos y no el usuario, mientras que en un equipo de personas el delegado puede elegirse."
+ },
+ "para_pensar": [
+  "Si un algoritmo solo necesita recorrer las aristas que salen de cada nodo y el grafo no cambia mientras se ejecuta, ¿qué representación elegirías entre la secuencia de aristas, los arreglos de adyacencia y la matriz, y qué operación de la lista inicial te lleva a esa decisión?"
+ ],
+ "mirada_critica": "Interpretación: las representaciones parecen ordenarse según qué operación domine. La secuencia de aristas permite añadir en tiempo constante pero navegar cuesta Θ(m); los arreglos de adyacencia dan acceso a las aristas salientes con poca memoria pero actualizarlos cuesta O(m); las listas toleran mejor los cambios; la matriz da consultas en tiempo constante pero navegar cuesta O(n). Quizá por eso Mehlhorn y Sanders no declaran una representación mejor que las demás. Del mismo modo, union-find parece un caso en que dos optimizaciones sencillas, unión por rango y compresión de caminos, mejoran mucho la solución simple, cuyo peor caso es lineal por operación. Todo el contenido sale de una sola obra: los resultados sobre el costo de cada operación son los que enuncian los autores (algunos con prueba remitida a la bibliografía) y no se contrastaron con una segunda fuente.",
+ "vacios": [
+  "Solo hay una fuente (Mehlhorn y Sanders 2008). El SWEBOK v4.0a (cap. 16, secc. 3.1) solo nombra los grafos entre los tipos de datos compuestos o no lineales, sin tratar su representación ni union-find, así que no respalda ninguna definición central de esta sección.",
+  "No se trataron las notas de implementación (secc. 8.6), los grafos de intervalos de la secc. 8.5, los grafos planares, los hipergrafos ni los grafos de Cayley (secc. 8.7), ni las bibliotecas LEDA, Boost y JDSL.",
+  "La prueba del teorema 11.4 no está en el texto (se remite a la bibliografía) y la del teorema 11.5 continúa en la p. 225, fuera de las páginas citadas; no se verificaron.",
+  "No se trató cómo se traducen unas representaciones en otras (ejercicio 8.1) ni el uso de union-find dentro de Kruskal más allá de lo citado."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:mehlhorn-2008-toolbox",
+   "loc": "cap. 8, secc. 8.6 (notas de implementación) y cap. 9 (recorridos de grafos)"
+  },
+  {
+   "ref": "SRC:mehlhorn-2008-toolbox",
+   "loc": "cap. 11, secc. 11.3 (algoritmo de Kruskal)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con Mehlhorn y Sanders 2008 (cap. 8, secc. 11.3 y 11.4). Las 30 afirmaciones están pendientes de verificación independiente. Se aplicó la fe de erratas en p. 169 («out of v»)."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 30 afirmaciones."
+  }
+ ]
+}

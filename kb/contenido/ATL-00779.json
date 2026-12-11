@@ -1,0 +1,677 @@
+{
+ "id": "ATL:00779",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Analizar un algoritmo es dar garantías de rendimiento sobre su tiempo de ejecución, agrupando las entradas por tamaño y usando la notación asintótica sobre una máquina abstracta, el modelo RAM. Mehlhorn y Sanders desarrollan este marco con pseudocódigo, aserciones e invariantes, recurrencias y el teorema maestro, análisis del caso promedio, algoritmos aleatorizados y las clases P y NP; el SWEBOK aporta una definición breve de complejidad y una tabla de notaciones que las asocia con el peor, el mejor y el caso promedio.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "El comportamiento de un algoritmo se considera en tres escenarios: el peor caso, el mejor caso y el caso promedio.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.1, p. 20"
+    },
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.5, p. 16-8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "complexity ... measured by asymptotic notations for best-case, worst-case and average-case scenarios",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según Mehlhorn y Sanders, la agrupación más útil de las entradas es por tamaño, y el tamaño de una instancia es siempre un número natural (por ejemplo, el número de dígitos de un entero o el número de elementos de un conjunto). Para las entradas de tamaño n, el tiempo del peor caso T(n) es el máximo de los tiempos T(i), el del mejor caso es el mínimo y el del caso promedio es (1/|I_n|) Σ T(i), donde I_n es el conjunto de las instancias de tamaño n.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.1, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The size of an instance is always a natural number.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Mehlhorn y Sanders se interesan sobre todo por el tiempo de ejecución en el peor caso, porque da la garantía de rendimiento más fuerte. Si la diferencia entre el mejor y el peor caso es grande, el caso promedio puede dar más información sobre el rendimiento real del algoritmo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.1, p. 20"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We are interested most in the worst-case execution time, since it gives us the strongest performance guarantee.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según Mehlhorn y Sanders, dos funciones f(n) y g(n) tienen la misma tasa de crecimiento si existen constantes positivas c y d tales que c ≤ f(n)/g(n) ≤ d para todo n suficientemente grande, y f(n) crece más rápido que g(n) si, para toda constante positiva c, se cumple f(n) ≥ c·g(n) para todo n suficientemente grande.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.1, pp. 20-21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "c ≤ f(n)/g(n) ≤ d for all sufficiently large n ... f(n) grows faster than g(n) if, for all positive constants c",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Mehlhorn y Sanders se interesan por el comportamiento para n grande porque el propósito de diseñar algoritmos eficientes es poder resolver instancias grandes, y para n grande es superior el algoritmo cuyo tiempo de ejecución tiene menor tasa de crecimiento. Además, su modelo de máquina es una abstracción de las máquinas reales y solo puede predecir los tiempos reales hasta un factor constante, lo que sugiere no distinguir entre algoritmos cuyos tiempos tienen la misma tasa de crecimiento. Los autores advierten que, al usar uno de sus algoritmos, siempre hay que preguntarse si la visión asintótica está justificada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.1, p. 21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "you should always ask yourself whether the asymptotic view is justified.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Para funciones f y g que van de los enteros no negativos a los reales no negativos, Mehlhorn y Sanders definen O(f(n)) como el conjunto de las g(n) para las que existen c > 0 y n0 tales que g(n) ≤ c·f(n) para todo n ≥ n0, y Ω(f(n)) como el conjunto de las g(n) para las que existen c > 0 y n0 tales que g(n) ≥ c·f(n) para todo n ≥ n0. Definen Θ(f(n)) como la intersección de O(f(n)) y Ω(f(n)). Definen o(f(n)) como el conjunto de las g(n) tales que, para todo c > 0, existe n0 con g(n) ≤ c·f(n) para todo n ≥ n0, y ω(f(n)) de la misma manera pero con g(n) ≥ c·f(n).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.1, p. 21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Θ(f(n)) = O(f(n)) ∩ Ω(f(n))",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Mehlhorn y Sanders leen O(f(n)) como el conjunto de las funciones que no crecen más rápido que f(n), Ω(f(n)) como el de las que crecen al menos tan rápido como f(n) y o(f(n)) como el de las que crecen estrictamente más despacio. Según ellos, ω(f(n)) se usa rara vez y solo se muestra por completitud.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.1, p. 21"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Its twin ω(f(n)) is rarely used, and is only shown for completeness.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según el lema 2.1 de Mehlhorn y Sanders, si p(n) = Σ_{i=0}^{k} a_i·n^i es un polinomio cualquiera con a_k > 0, entonces p(n) ∈ Θ(n^k).",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.1, lema 2.1, p. 22"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Lemma 2.1. Let p(n) = Σ a_i n^i denote any polynomial and assume a_k > 0. Then p(n) ∈ Θ(n^k).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según el SWEBOK, la complejidad de un algoritmo es una medida de los recursos que consume (capacidad de cómputo o memoria) para un problema específico y un conjunto de datos dado.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.4, p. 16-8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The complexity of an algorithm is a measure of the resources it consumes (computing power or memory) for a specific problem and given data set.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según el SWEBOK, los atributos de los algoritmos son muchos e incluyen funcionalidad, corrección, robustez, modularidad, mantenibilidad, facilidad para el programador (integración en el proyecto y facilidad de uso), facilidad para el usuario (qué tan fácilmente lo entienden las personas), tiempo de programador necesario, simplicidad y extensibilidad. Un atributo que se destaca con frecuencia es el rendimiento o la eficiencia.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.3, pp. 16-7 y 16-8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "functionality, correctness, robustness, modularity, maintainability, programmer-friendliness ... user-friendliness ... need for programmer time, simplicity, and extensibility.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En la tabla 16.1 del SWEBOK, la notación O grande da la cota superior de las operaciones (escenario del peor caso) de una función f(n), la omega grande se usa para cotas inferiores (escenarios del mejor caso) y la theta acota la función por arriba y por abajo, lo que según la tabla da la complejidad del caso promedio de un algoritmo. La tabla describe la o pequeña como la notación para escenarios en los que la cota superior no es ajustada, y la omega pequeña como la de escenarios del mejor caso con cota laxa.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.5, tabla 16.1, p. 16-8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theta notation bounds the function from above and below (provides average-case complexity of an algorithm).",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según el SWEBOK, la complejidad de un algoritmo puede ser constante, lineal, cuadrática, cúbica, exponencial o logarítmica, y la tabla 16.2 las describe; por ejemplo, en la complejidad logarítmica el algoritmo toma del orden de log(n) pasos, con una base del logaritmo que normalmente es 2.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 3.5, pp. 16-8 y 16-9"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The complexity of an algorithm can be constant, linear, quadratic, cubic, exponential or logarithmic.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según Mehlhorn y Sanders, la variante del modelo de von Neumann que se usa en el análisis de algoritmos se llama modelo RAM (máquina de acceso aleatorio) y fue introducida por Sheperdson y Sturgis. Es una máquina secuencial con memoria uniforme: hay una sola unidad de procesamiento y todos los accesos a memoria tardan lo mismo. La memoria consta de infinitas celdas S[0], S[1], S[2], ..., de las que solo un número finito estará en uso en cada momento.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.2, p. 23"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "It is a sequential machine with uniform memory, i.e., there is a single processing unit, and all memory accesses take the same amount of time.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En el modelo RAM, las celdas guardan enteros pequeños, llamados palabras; la suposición por defecto de Mehlhorn y Sanders es que los enteros acotados por un polinomio en el tamaño de los datos que se procesan caben en una sola celda, y que tales enteros se representan con un número de bits logarítmico en el tamaño de la entrada. Según los autores, esa suposición es razonable porque el contenido de una celda se podría repartir en logarítmicamente muchas celdas con una sobrecarga logarítmica en tiempo y espacio, es conveniente porque permite guardar índices de arreglos en una celda, y es necesaria porque permitir que las celdas guarden números arbitrarios llevaría a algoritmos absurdamente optimistas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.2, p. 23"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The assumption is necessary because allowing cells to store arbitrary numbers would lead to absurdly overoptimistic algorithms.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Cada instrucción de la RAM de Mehlhorn y Sanders tarda un paso de tiempo, y el tiempo total de ejecución de un programa es el número de instrucciones ejecutadas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.2, p. 24"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Each instruction takes one time step to execute. The total execution time of a program is the number of instructions executed.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Mehlhorn y Sanders subrayan que el modelo RAM es una abstracción que no hay que confundir con las máquinas físicas: las máquinas reales tienen memoria finita y un número fijo de bits por registro (por ejemplo, 32 o 64), mientras que el tamaño de palabra y la memoria de una RAM crecen con el tamaño de la entrada. Reconocen además que su modelo de complejidad es una simplificación gruesa: los procesadores modernos intentan ejecutar muchas instrucciones en paralelo, por lo que una operación no tiene un costo fijo, y el tiempo de acceso a la memoria principal en el peor caso puede ser cientos de veces el del mejor caso, porque los procesadores guardan datos de uso frecuente en cachés.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.2, p. 24"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The worst-case time for a memory access to the main memory can be hundreds of times higher than the best-case time.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En lugar de un modelo de costos muy preciso, que daría una fórmula enorme dependiente de muchos parámetros que cambian con cada generación de procesadores, Mehlhorn y Sanders eliminan todos los parámetros suponiendo que cada instrucción tarda exactamente una unidad de tiempo. Según ellos, el resultado es que los factores constantes en su modelo tienen poco sentido, una razón más para ceñirse la mayor parte del tiempo al análisis asintótico.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.2, p. 25"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we eliminate all model parameters by assuming that each instruction takes exactly one unit of time.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según Mehlhorn y Sanders, el modelo RAM es demasiado de bajo nivel para formular algoritmos complejos, así que los formulan en pseudocódigo, una abstracción y simplificación de lenguajes imperativos como C, C++, Java, C# y Pascal combinada con un uso liberal de notación matemática. El modelo de tiempo del pseudocódigo es simple: las instrucciones básicas tardan tiempo constante, y las llamadas a procedimientos y funciones tardan tiempo constante más el tiempo de ejecutar su cuerpo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.3, p. 26"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "basic pseudocode instructions take constant time, and procedure and function calls take constant time plus the time to execute their body.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Según Mehlhorn y Sanders, un algoritmo es un método general para resolver problemas de cierto tipo, que se describe con lenguaje natural y notación matemática y que, como tal, no puede ser ejecutado por un computador. La formulación de un algoritmo en un lenguaje de programación se llama programa, y diseñar algoritmos correctos y traducir un algoritmo correcto a un programa correcto son tareas no triviales y propensas a errores.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.4, p. 31"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Algorithms, as such, cannot be executed by a computer. The formulation of an algorithm in a programming language is called a program.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Según Mehlhorn y Sanders, las aserciones y los invariantes describen propiedades del estado del programa, es decir, propiedades de variables individuales y relaciones entre los valores de varias variables. Una precondición es una aserción sobre cuyo incumplimiento no se afirma nada respecto del comportamiento del programa; si se cumple la precondición (y el programa es correcto), al terminar el programa se cumple una postcondición. Se pueden ver precondición y postcondición como un contrato entre quien llama y la rutina llamada: si quien llama pasa parámetros que satisfacen la precondición, la rutina produce un resultado que satisface la postcondición.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.4.1, p. 32"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "One can view preconditions and postconditions as a contract between the caller and the called routine",
+    "problema": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Según Mehlhorn y Sanders, los invariantes son propiedades de consistencia particularmente importantes que deben cumplirse en muchos puntos de un programa, y los invariantes de bucle y los de estructuras de datos son de especial importancia. Un invariante de bucle se cumple antes y después de cada iteración del bucle; una vez entendido, basta comprobar que es cierto inicialmente y después de cada iteración, algo particularmente fácil si el cuerpo del bucle tiene pocas instrucciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.4.1 y 2.4.2, pp. 32-33"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Loop invariants and data structure invariants are of particular importance.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "En la función power(a, n0) de Mehlhorn y Sanders, que calcula a^{n0} para un real a y un entero no negativo n0 (con la precondición de que n0 ≥ 0 y de que a y n0 no sean ambos cero), el invariante p^n·r = a^{n0} se cumple antes de la primera iteración por la inicialización de las variables y se restablece en cada iteración, tanto si n es impar como si es par. Al terminar el bucle se cumplen el invariante y n = 0, de modo que r = a^{n0} y queda establecida la postcondición.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.4.2, pp. 32-33"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "When the loop terminates, we have p^n r = a^n0 by the invariant, and n = 0 by the condition of the loop. Thus r = a^n0",
+    "problema": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Según Mehlhorn y Sanders, agrupar las entradas por tamaño, centrarse en el peor caso y usar la notación asintótica para ignorar factores constantes y términos de orden inferior tiene como efecto total que el tiempo de ejecución del pseudocódigo se puede analizar directamente, sin traducir antes el programa a código de máquina. Si T(I) es el tiempo de ejecución en el peor caso de un fragmento de programa I, sus reglas son T(I; I′) = T(I) + T(I′), T(if C then I else I′) = O(T(C) + max(T(I), T(I′))) y, para repeat I until C, O(Σ_{i=1}^{k} T(i)), donde k es el número de iteraciones y T(i) el tiempo de la i-ésima, incluida la prueba C.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.6, p. 36"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The total effect of these simplifications is that the running time of pseudocode can be analyzed directly.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Según el teorema maestro (forma simple) de Mehlhorn y Sanders, para constantes positivas a, b, c y d y n = b^k para algún entero k, sea r(n) = a si n = 1 y r(n) = c·n + d·r(n/b) si n > 1. Entonces r(n) = Θ(n) si d < b, r(n) = Θ(n log n) si d = b y r(n) = Θ(n^{log_b d}) si d > b.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.6.2, teorema 2.5, pp. 37-38"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Theorem 2.5 (master theorem (simple form)). For positive constants a, b, c, and d, and n = b^k for some integer k",
+    "problema": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Según Mehlhorn y Sanders, el primer paso de un análisis del caso promedio es siempre definir el modelo de aleatoriedad, es decir, el espacio de probabilidad subyacente.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.7.1, p. 41"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The first step in an average-case analysis is always to define the model of randomness, i.e., to define the underlying probability space.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Mehlhorn y Sanders consideran un arreglo de n elementos distintos en el que cualquier orden es igualmente probable (n! permutaciones, cada una con probabilidad 1/n!) y demuestran que el número esperado de máximos de izquierda a derecha, es decir, de elementos mayores que todos los anteriores, es el n-ésimo número armónico H_n = Σ_{k=1}^{n} 1/k. Se sabe que ln n ≤ H_n ≤ 1 + ln n, y los autores concluyen que el número promedio de máximos de izquierda a derecha es mucho menor que en el peor caso.",
+   "estatus": "Demostrado",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.7.2, pp. 42-43"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We conclude that the average number of left-to-right maxima is much smaller than in the worst case.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Para formalizar los algoritmos aleatorizados, Mehlhorn y Sanders equipan la RAM con la instrucción Ri := randInt(C), que asigna a Ri un entero aleatorio entre 0 y C − 1; hacer una elección aleatoria cuesta una unidad de tiempo. Los algoritmos que no usan aleatorización se llaman deterministas, y el tiempo de ejecución de un algoritmo aleatorizado sobre una instancia deja de ser un número y pasa a ser una variable aleatoria que depende de las elecciones aleatorias.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.8.1, p. 46"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we equip our RAM with an additional instruction: Ri := randInt(C) assigns a random integer between 0 and C − 1 to Ri.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "En el ejemplo del concurso de las cajas, Mehlhorn y Sanders señalan que el análisis matemático es el mismo en el caso promedio y en el algoritmo aleatorizado, pero las conclusiones son muy distintas: en el caso promedio, quien juega está a merced del presentador, pues el análisis solo vale si este abre las cajas en orden aleatorio y no hay manera de saberlo salvo con la experiencia de muchos programas. En cambio, en el algoritmo aleatorizado quien juega controla los dados y genera la permutación aleatoria, de modo que el análisis es válido haga lo que haga el presentador.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.8, p. 46"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The situation is completely different in the randomized-algorithms scenario. You control the dice, and you generate the random permutation.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Según Mehlhorn y Sanders, los algoritmos aleatorizados vienen en dos variedades principales: un algoritmo de Las Vegas siempre calcula la respuesta correcta, pero su tiempo de ejecución es una variable aleatoria. Un algoritmo de Monte Carlo siempre tiene el mismo tiempo de ejecución, pero hay una probabilidad no nula de que dé una respuesta incorrecta, que en su presentación es como mucho 1/4.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.8.2, p. 48"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A Monte Carlo algorithm always has the same run time, but there is a nonzero probability that it gives an incorrect answer.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "Según Mehlhorn y Sanders, un algoritmo corre en tiempo polinomial si existe un polinomio p(n) tal que su tiempo de ejecución sobre entradas de tamaño n es O(p(n)); si no se dice otra cosa, el tamaño de la entrada se mide en bits. Un problema se puede resolver en tiempo polinomial si existe un algoritmo de tiempo polinomial que lo resuelve, y los autores equiparan ser resoluble de forma eficiente con ser resoluble en tiempo polinomial.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.10, p. 53"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We equate “efficiently solvable” with “polynomial-time solvable”.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a31",
+   "texto": "Según Mehlhorn y Sanders, como es habitual en teoría de la complejidad, se supone que las entradas están codificadas en un alfabeto finito Σ; un problema de decisión es un subconjunto L ⊆ Σ*, y P es la clase de los problemas de decisión resolubles en tiempo polinomial, que son aquellos cuya función característica es calculable en tiempo polinomial.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.10, p. 54"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A decision problem is a subset L ⊆ Σ*. ... We use P to denote the class of polynomial-time-solvable decision problems.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a32",
+   "texto": "Según Mehlhorn y Sanders, un problema de decisión L está en NP si existen un predicado Q(x, y) y un polinomio p tales que (1) para todo x ∈ Σ*, x ∈ L si y solo si existe y ∈ Σ* con |y| ≤ p(|x|) y Q(x, y), y (2) Q es calculable en tiempo polinomial. A y lo llaman testigo o prueba de pertenencia; en el problema del ciclo hamiltoniano, por ejemplo, el testigo es un ciclo hamiltoniano del grafo de entrada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.10, pp. 54-55"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We call y a witness or proof of membership. ... In case of the Hamiltonian cycle problem, the witness is a Hamiltonian cycle",
+    "problema": null
+   }
+  },
+  {
+   "id": "a33",
+   "texto": "Según Mehlhorn y Sanders, un problema de decisión L es reducible en tiempo polinomial a un problema de decisión L′ si existe una función g calculable en tiempo polinomial tal que, para todo x ∈ Σ*, x ∈ L si y solo si g(x) ∈ L′. Un problema de decisión es NP-difícil si todo problema de NP es reducible en tiempo polinomial a él, y es NP-completo si es NP-difícil y está en NP.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.10, p. 55"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A decision problem L is NP-hard if every problem in NP is polynomial-time reducible to it. A problem is NP-complete if it is NP-hard and in NP.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a34",
+   "texto": "Según Mehlhorn y Sanders, en 1971 Cook y Levin lograron, de forma independiente, demostrar para el problema de satisfacibilidad booleana que todo problema de NP es reducible a él. Para mostrar que un problema L es NP-completo basta mostrar que L está en NP y que algún problema NP-completo conocido se reduce a L, porque la reducibilidad es transitiva.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.10, p. 55"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "in 1971, Cook and Levin independently managed to do this for the Boolean satisfiability problem [44, 120].",
+    "problema": "El texto no demuestra el resultado de Cook y Levin, solo lo cita (refs. 44, 120); la transitividad se afirma como evidente. No es 'Demostrado en la fuente'.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a35",
+   "texto": "Según Mehlhorn y Sanders, para seis problemas que mencionan (ciclo hamiltoniano, satisfacibilidad booleana, clique, mochila, viajante y coloreado de grafos) no se conoce un algoritmo eficiente, pero eso no implica que no exista: no se sabe si existe y no hay prueba de que no exista, aunque la mayoría de los algoritmistas cree que no hay solución eficiente. Esos seis problemas son NP-completos, y se cree ampliamente que P es un subconjunto propio de NP, lo que implicaría que los problemas NP-completos no tienen un algoritmo eficiente.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.10, pp. 53-54"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "It is widely believed that P is a proper subset of NP. This would imply, in particular, that NP-complete problems have no efficient algorithm.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Decir que un algoritmo tarda un tiempo del orden de n² se parece a decir que un envío tarda del orden de días y no de horas: se resume el orden de magnitud y se renuncia a contar los minutos exactos.",
+  "donde_falla": "Los días y las horas son unidades fijas del mundo real; en el modelo RAM de Mehlhorn y Sanders cada instrucción cuesta una unidad de tiempo, y por eso los factores constantes tienen poco sentido en su modelo. Los propios autores advierten además que hay que preguntarse siempre si la visión asintótica está justificada."
+ },
+ "para_pensar": [
+  "Mehlhorn y Sanders reconocen que su modelo RAM solo puede predecir los tiempos reales hasta un factor constante y que un acceso a memoria puede costar cientos de veces más en el peor caso que en el mejor. ¿En qué situaciones concretas te preguntarías, como ellos aconsejan, si la visión asintótica está justificada para elegir entre dos algoritmos?"
+ ],
+ "mirada_critica": "Interpretación: las dos fuentes no usan la notación asintótica exactamente igual. En la tabla 16.1 del SWEBOK cada notación se asocia con un escenario (O grande con el peor caso, omega grande con el mejor caso, theta con el caso promedio), mientras que Mehlhorn y Sanders definen O, Ω, Θ, o y ω como conjuntos de funciones según su tasa de crecimiento y tratan el peor, el mejor y el caso promedio como funciones T(n) distintas, a las que luego aplican la notación (por ejemplo, O al tiempo del peor caso). Se sigue la regla de atribuir cada definición a su fuente y de dejar como núcleo común solo que se consideran los tres escenarios. Los resultados de Mehlhorn y Sanders (teorema maestro, número esperado de máximos de izquierda a derecha) son demostrados en su texto, pero dependen de su modelo RAM y de los modelos de aleatoriedad que postulan. La pregunta de si P es distinto de NP sigue abierta, y el texto solo recoge la creencia generalizada y su consecuencia.",
+ "vacios": [
+  "El modelo RAM, el pseudocódigo, las aserciones e invariantes, las recurrencias, los algoritmos aleatorizados y las clases P y NP solo tienen a Mehlhorn y Sanders como fuente: los apartados 3.3 a 3.5 del SWEBOK no los tratan; el SWEBOK los nombra solo en una lista de algoritmos y conceptos de la secc. 3.6, fuera del alcance de esta ficha.",
+  "No se tratan la convención de que O(h) = O(f) solo se lee de izquierda a derecha en cadenas de igualdades, las reglas del lema 2.2 ni los ejercicios del capítulo.",
+  "No se incluyen la búsqueda binaria (secc. 2.5), los algoritmos certificantes (secc. 2.4.4), las invariantes de estructuras de datos (secc. 2.4.3), las sumas y los argumentos globales (secc. 2.6.1 y 2.6.3), la extensión del teorema maestro a recurrencias con redondeos, la heurística de mover al frente (secc. 2.7.3), el protocolo aleatorizado para comparar dos números (secc. 2.8.1), los grafos (secc. 2.9) ni el ejemplo de reducción de la satisfacibilidad al clique.",
+  "El modelo de memoria externa y el procesamiento en paralelo (secc. 2.2.1 y 2.2.2) no se tratan; tampoco las notas de implementación y las notas históricas (secc. 2.11 y 2.12)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:mehlhorn-2008-toolbox",
+   "loc": "cap. 2, secc. 2.5 (búsqueda binaria como ejemplo completo de diseño y análisis) y secc. 2.11 (notas de implementación)"
+  },
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 16, secc. 3.6 (diseño de algoritmos: tipos de algoritmos, P y NP, aleatorización)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con Mehlhorn y Sanders 2008, cap. 2 (secc. 2.1 a 2.4, 2.6 a 2.8 y 2.10), y el SWEBOK cap. 16, secc. 3.3 a 3.5. Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 35 afirmaciones."
+  }
+ ]
+}

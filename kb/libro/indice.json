@@ -89,7 +89,9 @@
      "clave": "fundamentos-de-programacion",
      "numero": 6,
      "titulo": "Fundamentos de programación",
-     "cubre": [],
+     "cubre": [
+      "ATL:00771"
+     ],
      "antes": [],
      "llevaA": [
       "algoritmos",
@@ -100,7 +102,9 @@
      "clave": "algoritmos",
      "numero": 7,
      "titulo": "Algoritmos",
-     "cubre": [],
+     "cubre": [
+      "ATL:00778"
+     ],
      "antes": [
       "fundamentos-de-programacion",
       "fundamentos-matematicos"
@@ -114,7 +118,9 @@
      "clave": "estructuras-de-datos",
      "numero": 8,
      "titulo": "Estructuras de datos",
-     "cubre": [],
+     "cubre": [
+      "ATL:00785"
+     ],
      "antes": [
       "algoritmos"
      ],
@@ -128,7 +134,9 @@
      "clave": "programacion-avanzada",
      "numero": 9,
      "titulo": "Programación avanzada",
-     "cubre": [],
+     "cubre": [
+      "ATL:00624"
+     ],
      "antes": [
       "estructuras-de-datos"
      ],

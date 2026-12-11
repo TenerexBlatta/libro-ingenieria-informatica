@@ -1,0 +1,402 @@
+{
+ "id": "ATL:00626",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Según el SWEBOK, la sintaxis es la gramática de un lenguaje, la semántica es el significado de sus enunciados y un sistema de tipos asigna tipos a los datos y a las construcciones del programa, con tipado estático (tipo fijo, comprobado al compilar) o dinámico (comprobado al ejecutar). Cardelli y Wegner explican para qué sirven los tipos, qué ganan y qué pierden los lenguajes con tipado estático y cómo se clasifican las formas de polimorfismo.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según el SWEBOK, la sintaxis de un lenguaje de programación es su gramática, es decir, las distintas construcciones que usa el lenguaje; un compilador o intérprete comprueba la sintaxis de todas las declaraciones, enunciados y funciones o procedimientos, y notifica los errores que encuentra.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.2, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The syntax of a programming language is its grammar -- the various constructs the programming language uses.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según el SWEBOK, la semántica es el significado o la interpretación de un enunciado, y ese significado puede variar en tiempo de ejecución según los valores en ejecución.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.2, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Semantics refers to the meaning or interpretation of the statement. The meaning could vary at runtime",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Según el SWEBOK, un sistema de tipos asigna un tipo a un dato o a construcciones de un programa, como variables, expresiones y funciones.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.2, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A type system assigns a type to a data item or to constructs of a program, such as variables, expressions and functions.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según el SWEBOK, en el tipado estático el tipo es fijo: se define al crear el programa y se comprueba en tiempo de compilación; C, C++ y Java admiten el tipado estático.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.2, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In static typing, the type is fixed; it is defined during program creation and checked at compilation time.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según el SWEBOK, en el tipado dinámico el tipo de una variable puede cambiar en tiempo de ejecución según el contexto y por eso se comprueba en tiempo de ejecución; entre los lenguajes de tipado dinámico están Python, Perl, PHP y Ruby.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.2, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In dynamic typing, the type of a variable can change at runtime depending on the context and hence is checked at runtime.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "En la terminología del SWEBOK, el tipado dinámico también se llama tipado polimórfico.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.2, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Dynamic typing is also called polymorphic typing.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según el SWEBOK, los ingenieros de software deben saber cómo se traducen los lenguajes de alto nivel a lenguajes máquina, conocer los distintos tipos de compiladores y las diferencias entre compiladores, intérpretes, compiladores cruzados, ensambladores y ensambladores cruzados, y se les anima a aprender las fases del compilador, como el preprocesado, el análisis léxico, el análisis sintáctico, la generación de código intermedio, la optimización, el generador de código, los enlazadores, los cargadores y los depuradores.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.2, p. 16-11"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Software engineers are expected to know how high-level programming languages are translated into machine languages",
+    "problema": "Estatus: es una afirmación factual o recomendación del manual, no una definición ni la organización de la guía; encaja mejor en Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según Cardelli y Wegner, la finalidad principal de un sistema de tipos es evitar preguntas embarazosas sobre las representaciones y prohibir las situaciones en que podrían plantearse; tanto en matemáticas como en programación, los tipos imponen restricciones que ayudan a garantizar la corrección.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.2, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A type system has as its major purpose to avoid embarrassing questions about representations, and to forbid situations where these questions might come up.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según Cardelli y Wegner, la tipificación estática permite descubrir las incoherencias de tipos en tiempo de compilación y garantiza que los programas ejecutados son coherentes en tipos; facilita la detección temprana de errores de tipo, permite mayor eficiencia en ejecución e impone al programador una disciplina que hace los programas más estructurados y fáciles de leer.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.2, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "It facilitates early detection of type errors and allows greater execution-time efficiency.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según Cardelli y Wegner, la tipificación estática también puede llevar a una pérdida de flexibilidad y de poder expresivo, por restringir prematuramente el comportamiento de los objetos al asociado a un tipo concreto; los sistemas tradicionales de tipado estático excluyen, por ejemplo, procedimientos genéricos como la ordenación, que capturan la estructura de un algoritmo aplicable de modo uniforme a una gama de tipos.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.2, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "static typing may also lead to a loss of flexibility and expressive power by prematurely constraining the behavior of objects",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "En la terminología de Cardelli y Wegner, un lenguaje es monomórfico si cada valor y variable puede interpretarse como de uno y solo un tipo, y es polimórfico si algunos valores y variables pueden tener más de un tipo; como ejemplo de lenguaje convencional monomórfico citan Pascal.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.3, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "every value and variable can be interpreted to be of one and only one type.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "En la clasificación de Cardelli y Wegner, el polimorfismo se divide en universal, que incluye el polimorfismo paramétrico y el de inclusión, y ad hoc o no universal, que incluye la sobrecarga y la coerción; esa clasificación refina la de Strachey al añadir el polimorfismo de inclusión.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.3, pp. 4 y 5 (figura 1)"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Our classification of polymorphism in Figure 1 refines that of Strachey by introducing a new form of polymorphism called inclusion polymorphism",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Según Cardelli y Wegner, Strachey distinguió informalmente dos grandes clases de polimorfismo: el polimorfismo paramétrico se obtiene cuando una función trabaja de modo uniforme sobre una gama de tipos, que normalmente tienen una estructura común, y el ad hoc se obtiene cuando una función trabaja, o parece trabajar, sobre varios tipos distintos, que pueden no tener estructura común, y puede comportarse de modo no relacionado para cada tipo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.3, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Parametric polymorphism is obtained when a function works uniformly on a range of types",
+    "problema": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "En la presentación de Cardelli y Wegner, en el polimorfismo paramétrico una función polimórfica tiene un parámetro de tipo, implícito o explícito, que determina el tipo del argumento en cada aplicación de la función; en el polimorfismo de inclusión, un objeto puede verse como perteneciente a muchas clases distintas, que no tienen por qué ser disjuntas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.3, p. 5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In inclusion polymorphism an object can be viewed as belonging to many different classes which need not be disjoint",
+    "problema": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En la presentación de Cardelli y Wegner, en la sobrecarga un mismo nombre de variable designa funciones distintas y el contexto decide qué función designa cada aparición del nombre.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.3, p. 5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "In overloading the same variable name is used to denote different functions, and the context is used to decide",
+    "problema": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En la presentación de Cardelli y Wegner, una coerción es una operación semántica necesaria para convertir un argumento al tipo que espera una función, en una situación que de otro modo produciría un error de tipo; las coerciones pueden insertarse estáticamente en tiempo de compilación o tener que determinarse dinámicamente mediante pruebas de los argumentos en ejecución.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.3, p. 5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "A coercion is instead a semantic operation which is needed to convert an argument to the type expected by a function",
+    "problema": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Según Cardelli y Wegner, la sobrecarga no es polimorfismo verdadero: no es un valor el que tiene muchos tipos, sino un símbolo, y los valores que ese símbolo designa tienen tipos distintos y posiblemente incompatibles.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.3, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Overloading is not true polymorphism: instead of a value having many types, we allow a symbol to have many types",
+    "problema": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según Cardelli y Wegner, las coerciones tampoco logran un polimorfismo verdadero: un operador puede parecer aceptar valores de muchos tipos, pero los valores deben convertirse a alguna representación antes de que el operador pueda usarlos, de modo que ese operador en realidad funciona sobre (tiene) un solo tipo.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.3, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "coercions do not achieve true polymorphism... that operator really works on (has) only one type.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "Según Cardelli y Wegner, el subtipado es una instancia del polimorfismo de inclusión y, a diferencia de la sobrecarga y la coerción, un ejemplo de polimorfismo verdadero: los objetos de un subtipo pueden manipularse uniformemente como si pertenecieran a sus supertipos.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.3, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "subtyping is an example of true polymorphism: objects of a subtype can be uniformly manipulated as if belonging to their supertypes.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Según Cardelli y Wegner, el polimorfismo paramétrico es la forma más pura de polimorfismo: el mismo objeto o función puede usarse de modo uniforme en distintos contextos de tipo sin cambios, coerciones ni pruebas en ejecución, aunque esa uniformidad exige que todos los datos se representen, o se traten, de modo uniforme (por ejemplo, mediante punteros).",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.3, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-11",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Parametric polymorphism is the purest form of polymorphism... this uniformity of behavior requires that all data be represented... uniformly",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un tipo se parece a la etiqueta de un frasco en una cocina: indica qué hay dentro y qué se puede hacer con ello, y revisar las etiquetas antes de cocinar evita errores que de otro modo se descubrirían con la comida ya en la mesa.",
+  "donde_falla": "Una etiqueta solo informa, mientras que un tipo, según Cardelli y Wegner, impone restricciones a la interacción entre objetos; y comprobar los tipos antes de ejecutar, según esos autores, puede restar flexibilidad, porque los sistemas tradicionales de tipado estático excluyen procedimientos genéricos como la ordenación."
+ },
+ "para_pensar": [
+  "Piensa en el operador + de un lenguaje que conozcas: ¿lo describirías como sobrecarga, como coerción o como otra cosa, y qué te haría dudar entre esas opciones?"
+ ],
+ "mirada_critica": "Interpretación: las valoraciones de Cardelli y Wegner sobre qué es polimorfismo «verdadero» y qué es solo aparente son una postura de los autores en 1985, no una definición aceptada sin discusión, y por eso se marcan como disputadas. El SWEBOK define el tipado estático y el dinámico por el momento en que se fija y se comprueba el tipo; Cardelli y Wegner definen lo estático por lo que puede determinarse con análisis estático del programa y separan el tipado fuerte del estático. Son formulaciones distintas, y por eso ninguna afirmación se apoya en las dos fuentes.",
+ "vacios": [
+  "Ninguna afirmación tiene dos fuentes: el SWEBOK y Cardelli y Wegner formulan el tipado de forma distinta, y el SWEBOK no trata los tipos de polimorfismo en este apartado.",
+  "No se trató el cálculo lambda con tipos de Cardelli y Wegner (secc. 2 a 7), ni la inferencia de tipos que ellos mencionan.",
+  "La copia de Cardelli y Wegner rotula dos secciones como 1.3; aquí se cita como 1.3 la de los tipos de polimorfismo, que es la numeración de su índice."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:cardelli-1985-tipos",
+   "loc": "secc. 4 (cuantificación universal), secc. 6 (cuantificación acotada) y secc. 7 (comprobación e inferencia de tipos)"
+  },
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 16, secc. 4.4"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con el SWEBOK v4.0a (cap. 16, secc. 4.2) y Cardelli y Wegner 1985 (secc. 1.2 y 1.3). Afirmaciones pendientes de verificación independiente."
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Verificación independiente aplicada a 20 afirmaciones."
+  }
+ ]
+}

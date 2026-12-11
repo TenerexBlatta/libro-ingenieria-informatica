@@ -1,0 +1,542 @@
+{
+ "id": "ATL:00776",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "Un programa puede leer datos del usuario, leer y escribir archivos y manejar los errores con excepciones, y en Python un archivo .py puede importarse como módulo. Parnas (1972) discute con qué criterio dividir un sistema en módulos: compara dos modularizaciones de un sistema de índice KWIC y propone que cada módulo oculte una decisión de diseño.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "En Python, la función `input` hace que el programa se detenga y muestre un texto en el terminal, y que continúe cuando el usuario pulsa Enter.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.1, p. 58"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "En Python, `input` devuelve siempre una cadena de texto, que hay que convertir en un número antes de usarla en cálculos; como el usuario puede escribir cualquier cadena, o pulsar Enter y dejarla vacía, la conversión con `float` solo funciona si la cadena es un número.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.1, p. 59"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "En Python, las palabras que se escriben después del nombre del programa al ejecutarlo desde el terminal se guardan automáticamente en la lista `sys.argv` del módulo `sys`: su primer elemento, `sys.argv[0]`, es el nombre del archivo .py, el resto son las palabras escritas a continuación, separadas por espacios, y todas son cadenas que hay que convertir antes de usarlas como números.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.1, p. 59-60"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "En Python, `open(nombre, 'r')` abre un archivo para leerlo y `open(nombre, 'w')` lo abre para escribir en él.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.3, p. 66"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 5.5, p. 122"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "En Python, la alternativa con `with open(nombre, 'r') as archivo:` exige que toda la lectura y el procesamiento queden dentro de un bloque con sangría, y el archivo se cierra automáticamente al terminar ese bloque.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.3, p. 66"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "En Python, el método `split` de las cadenas devuelve una lista con las palabras de la cadena; por defecto asume que están separadas por espacios en blanco, y si se quiere otro separador se pasa como argumento.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.3, p. 67"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Para un archivo cuyas líneas mezclan texto y números, Sundnes usa `split` en cada línea para separar las palabras y las guarda, por ejemplo, en listas distintas, y presenta estos pasos, un bucle `for` y luego `split`, como la receta fundamental para procesar archivos en todo su libro.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.3, p. 68"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En Python, `write` no añade por defecto un salto de línea, a diferencia de `print`, y por eso hay que incluir `\\n` en la llamada si se quiere un archivo estructurado en líneas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.4, p. 69"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "En Python, `open(nombre, 'w')` crea un archivo nuevo si el nombre no existe, pero si ya existe lo borra y lo reemplaza por un archivo vacío; Sundnes señala que una forma más segura es `open(nombre, 'a')`, que añade los datos al final del archivo si ya existe y lo crea si no existe.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.4, p. 69-70"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "En Python, la estructura `try`/`except` ejecuta primero las instrucciones del bloque `try`; si algo falla en él, Python lanza una excepción y la ejecución salta al bloque `except`, y si no hay errores el bloque `except` no se ejecuta.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.5, p. 72"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 5.2, p. 106"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según Sundnes, comprobar con instrucciones `if` cada posible error puede dar programas bastante complejos; por eso, en Python y en muchos otros lenguajes es habitual intentar hacer lo que se pretende y, si falla, recuperarse del error, principio que usa el bloque `try`/`except`.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.5, p. 72"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según Linge y Langtangen, aunque parte del manejo de errores puede implementarse con construcciones `if`-`elif`-`else`, el manejo de excepciones permite programar mejor y es la forma preferida y moderna de manejar errores, y recomiendan a quienes empiezan adquirir el hábito de usar `try`-`except`.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 5.2, p. 111"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En Python, un `except` sin tipo trata del mismo modo todos los errores que ocurran en el bloque `try`; para dar una respuesta distinta a cada caso se escribe un `except` por cada tipo de excepción, por ejemplo `ValueError`.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.5, p. 72-73"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 5.2.1, p. 107-109"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según Linge y Langtangen, en su programa de las tablas de multiplicar un `except` sin tipo hace que ya no funcione detener el programa con Ctrl-c; al tratar por separado `KeyboardInterrupt`, que Python lanza con Ctrl-c, y `ValueError`, Ctrl-c recupera su función.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 5.2.1, p. 107-109"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "En Python, la sintaxis para lanzar o relanzar una excepción es `raise TipoDeExcepcion(mensaje)`; Sundnes la usa para capturar una excepción y lanzar otra con un mensaje a la medida, y para lanzar una excepción ante datos que se sabe que son incorrectos aunque Python los acepte.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.5, p. 74"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "En Python, un archivo `.py` que reúne funciones puede importarse como un módulo desde otros programas, igual que los módulos incorporados como `math`.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.6, p. 76"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 5.4, p. 113-114"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En Python, el bloque que sigue a `if __name__ == '__main__':` en un archivo se ejecuta cuando el archivo se corre como programa y no cuando se importa como módulo, porque `__name__` vale `'__main__'` solo en el primer caso.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:sundnes-2020-python",
+     "loc": "secc. 5.6, p. 77"
+    },
+    {
+     "ref": "SRC:linge-2020-programming",
+     "loc": "secc. 5.4.3, p. 119"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Parnas enumera tres beneficios esperados de la programación modular: de gestión (el tiempo de desarrollo debería acortarse porque grupos distintos trabajarían en cada módulo con poca necesidad de comunicación), de flexibilidad del producto (debería ser posible hacer cambios drásticos en un módulo sin cambiar otros) y de comprensibilidad (debería ser posible estudiar el sistema un módulo a la vez, de modo que el sistema completo se diseñe mejor porque se entiende mejor).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «Expected Benefits of Modular Programming», p. 1054"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En el artículo de Parnas, «módulo» se entiende como una asignación de responsabilidad y no como un subprograma, y las modularizaciones que describe incluyen las decisiones de diseño que deben tomarse antes de que pueda empezar el trabajo en módulos independientes.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «What Is Modularization?», p. 1054"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "El sistema de índice KWIC que Parnas usa como ejemplo acepta un conjunto ordenado de líneas, cada línea es un conjunto ordenado de palabras y cada palabra un conjunto ordenado de caracteres; una línea puede «desplazarse circularmente» quitando repetidamente la primera palabra y añadiéndola al final, y el sistema produce un listado, en orden alfabético, de todos los desplazamientos circulares de todas las líneas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «Example System 1: A KWIC Index Production System», p. 1054"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "La primera modularización de Parnas tiene cinco módulos: entrada (lee las líneas y las guarda en memoria, con los caracteres empaquetados de cuatro en cuatro por palabra), desplazamiento circular (prepara un índice con la dirección del primer carácter de cada desplazamiento circular y la línea original a la que corresponde), alfabetización (produce una lista de los desplazamientos en orden alfabético, con el mismo formato que la del módulo anterior), salida (produce el listado con formato) y control maestro (que apenas controla la secuencia entre los otros cuatro y puede encargarse de los mensajes de error y de la asignación de espacio).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «Modularization 1», p. 1054"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a22",
+   "texto": "La segunda modularización de Parnas tiene seis módulos: almacenamiento de líneas (ofrece funciones como CHAR(r,w,c), que da el carácter c de la palabra w de la línea r, y SETCHAR para fijarlo), entrada (lee las líneas y llama al módulo de almacenamiento para guardarlas), desplazador circular (con funciones análogas a las del almacenamiento, como si hubiera un contenedor con todos los desplazamientos circulares de las líneas), alfabetizador (con las funciones ALPH e ITH, donde ITH(i) da el índice del desplazamiento que ocupa el lugar i en el orden alfabético), salida y control maestro.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «Modularization 2», p. 1054-1055"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a23",
+   "texto": "Según Parnas, las dos descomposiciones podrían compartir todas las representaciones de datos y los métodos de acceso, y un sistema construido con una podría ser idéntico, una vez ensamblado, a uno construido con la otra; las diferencias están en cómo se reparte el trabajo y en las interfaces entre módulos, de modo que los sistemas son sustancialmente distintos aunque tengan la misma representación ejecutable, porque las otras representaciones, las que sirven para cambiar, documentar y entender el sistema, no serían idénticas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «Comparison of the Two Modularizations», p. 1055"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a24",
+   "texto": "Parnas considera que decisiones como guardar todas las líneas en memoria o empaquetar los caracteres cuatro por palabra pueden cambiar según las circunstancias; en la primera descomposición cambiar cualquiera de las dos obligaría a cambiar todos los módulos, porque todos usan el formato de almacenamiento de las líneas, mientras que en la segunda ese conocimiento queda oculto a todos los módulos salvo al de almacenamiento, y el cambio se confina a ese módulo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «Changeability», p. 1055"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a25",
+   "texto": "Según Parnas, en la primera modularización las interfaces son formatos y organizaciones de tablas bastante complejos, decisiones que no pueden tomarse a la ligera y cuyo desarrollo debe ser un esfuerzo conjunto de los grupos; en la segunda las interfaces son más abstractas, pues consisten sobre todo en los nombres de las funciones y en el número y tipo de sus parámetros, decisiones relativamente simples, por lo que el desarrollo independiente de los módulos debería empezar mucho antes.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «Independent Development», p. 1056"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a26",
+   "texto": "Según Parnas, para entender el módulo de salida de la primera modularización hay que entender algo del alfabetizador, del desplazador circular y del módulo de entrada, de modo que el sistema solo es comprensible como un todo; él afirma que, en su juicio subjetivo, esto no es cierto en la segunda modularización.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «Comprehensibility», p. 1056"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a27",
+   "texto": "Según Parnas, el criterio de la primera descomposición fue hacer de cada paso importante del procesamiento un módulo, es decir, obtenerla trazando un diagrama de flujo; lo describe como el enfoque más común, que nace de la formación de los programadores, y dice que el diagrama de flujo fue una abstracción útil para sistemas de entre 5.000 y 10.000 instrucciones, pero que más allá de ese tamaño no parece suficiente y hace falta algo adicional.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «The Criteria», p. 1056"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a28",
+   "texto": "Según Parnas, la segunda descomposición se hizo con la «ocultación de información» (information hiding) como criterio: los módulos ya no corresponden a pasos del procesamiento, cada módulo se caracteriza por conocer una decisión de diseño que oculta a todos los demás, y su interfaz o definición se eligió para revelar lo menos posible sobre su funcionamiento interno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «The Criteria», p. 1056"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a29",
+   "texto": "Parnas advierte que, si no se tiene cuidado, la segunda descomposición resultará mucho menos eficiente que la primera: si cada función se implementa como un procedimiento con una secuencia de llamada elaborada, habrá muchísimas llamadas por el cambio constante entre módulos, mientras que la primera descomposición tiene transferencias de control poco frecuentes entre módulos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «Efficiency and Implementation», p. 1057"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a30",
+   "texto": "Según Parnas, es casi siempre incorrecto empezar la descomposición de un sistema en módulos a partir de un diagrama de flujo; propone empezar con una lista de decisiones de diseño difíciles o que probablemente cambien, y diseñar cada módulo para ocultar una de ellas a los demás, y como en la mayoría de los casos las decisiones de diseño trascienden el tiempo de ejecución, los módulos no corresponderán a pasos del procesamiento.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «Conclusion», p. 1058"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una modularización se parece a repartir las tareas de una cocina entre varios cocineros: se puede repartir por pasos de la receta (uno corta, otro cocina, otro emplata) o por decisiones que cada cocinero se reserva (uno decide todo sobre cómo se guarda y se organiza la despensa), de modo que, si cambia el estante donde se guardan los ingredientes, solo el encargado de la despensa tiene que enterarse.",
+  "donde_falla": "Un cocinero no paga nada por consultar a otro, mientras que Parnas advierte que, si no se tiene cuidado, la segunda descomposición resultará mucho menos eficiente que la primera si cada función se implementa como un procedimiento con una secuencia de llamada elaborada, por el cambio constante entre módulos."
+ },
+ "para_pensar": [
+  "Si el formato en que un programa guarda sus datos cambiara mañana, ¿cuántos de sus módulos tendrían que enterarse, y qué decisión de diseño habría que ocultar para que fueran menos?"
+ ],
+ "mirada_critica": "Interpretación: Sundnes y Linge y Langtangen parecen usar «módulo» para un archivo `.py` que se importa, mientras que Parnas lo define como una asignación de responsabilidad y no como un subprograma; quizá por eso su criterio de ocultación de información diga qué decisión de diseño debe encargarse a cada módulo, y el archivo `.py` de Python sea solo uno de los lugares donde se puede guardar esa decisión.",
+ "vacios": [
+  "Las afirmaciones sobre entrada, archivos, excepciones y módulos de Python son de Sundnes y de Linge y Langtangen, y solo cubren Python; no se tratan otros lenguajes.",
+  "Solo se leyó la lectura y escritura de archivos de texto; no se trataron formatos binarios ni otros formatos de datos.",
+  "Parnas es la única fuente de las afirmaciones sobre las dos modularizaciones y la ocultación de información: no se encontró en el material leído una segunda fuente que las trate.",
+  "No se trataron eval y exec (Sundnes, secc. 5.2), la forma en que Python busca módulos fuera de la carpeta del programa ni la estructura jerárquica que Parnas discute al final de su artículo."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:parnas-1972-modulos",
+   "loc": "secc. «Hierarchical Structure», p. 1057-1058"
+  },
+  {
+   "ref": "SRC:sundnes-2020-python",
+   "loc": "secc. 5.2 (entrada flexible con eval y exec) y secc. 5.6, p. 78-79 (cómo encuentra Python los módulos)"
+  },
+  {
+   "ref": "SRC:linge-2020-programming",
+   "loc": "secc. 5.4.2 (un módulo para el movimiento vertical)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con Sundnes 2020 (secc. 5.1, 5.3 a 5.6), Linge y Langtangen 2020 (secc. 5.2, 5.4 y 5.5) y Parnas 1972 (p. 1053 a 1058). Afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}

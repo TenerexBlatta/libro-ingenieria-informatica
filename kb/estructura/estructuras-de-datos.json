@@ -1,0 +1,90 @@
+{
+ "area": "ATL:00785",
+ "nodos": [
+  {
+   "id": "ATL:00785",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 26,
+   "titulo": {
+    "en": "Data Structures",
+    "es": "Estructuras de datos"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00786",
+   "tipo": "tema",
+   "padre": "ATL:00785",
+   "orden": 1,
+   "titulo": {
+    "en": "Sequences: Arrays and Linked Lists",
+    "es": "Secuencias: arreglos y listas enlazadas"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00787",
+   "tipo": "tema",
+   "padre": "ATL:00785",
+   "orden": 2,
+   "titulo": {
+    "en": "Hash Tables and Associative Arrays",
+    "es": "Tablas hash y arreglos asociativos"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00788",
+   "tipo": "tema",
+   "padre": "ATL:00785",
+   "orden": 3,
+   "titulo": {
+    "en": "Priority Queues",
+    "es": "Colas de prioridad"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00789",
+   "tipo": "tema",
+   "padre": "ATL:00785",
+   "orden": 4,
+   "titulo": {
+    "en": "Sorted Sequences and Search Trees",
+    "es": "Secuencias ordenadas y árboles de búsqueda"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00790",
+   "tipo": "tema",
+   "padre": "ATL:00785",
+   "orden": 5,
+   "titulo": {
+    "en": "Graph Representation and Union-Find",
+    "es": "Representación de grafos y union-find"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "id": "ATL:00628",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "La programación orientada a objetos organiza el programa en torno a objetos que reúnen datos y las funciones que operan sobre ellos. El SWEBOK la describe con cuatro características (abstracción, encapsulación, herencia y polimorfismo); Cardelli y Wegner la definen con tres requisitos de tipos, y Parnas, hablando de módulos, propone ocultar decisiones de diseño.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según el SWEBOK, los lenguajes de programación orientada a objetos se basan en objetos, que normalmente tienen tanto datos como funciones que operan sobre esos datos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.4, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según el SWEBOK, los datos de un objeto suelen llamarse atributos o propiedades del objeto, y el código o las funciones que trabajan sobre los atributos se llaman operaciones desde fuera (por el cliente o usuario) y métodos desde dentro (en referencia a cómo las implementa el desarrollador).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.4, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Según el SWEBOK, una clase es un prototipo definido por el programador que define los atributos y los métodos, y los objetos son instancias reales de una clase; puede haber varios objetos de una clase con características distintas.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.4, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "En el ejemplo del SWEBOK, una clase puede definirse por las características y operaciones de un vehículo, y los objetos son instancias de la clase vehículo, como un coche, un autobús o un camión.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.4, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según el SWEBOK, las características importantes de la programación orientada a objetos son la abstracción, la encapsulación, la herencia y el polimorfismo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.4, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según el SWEBOK, la abstracción es una propiedad que expone al usuario solo la información y la funcionalidad necesarias o relevantes, y oculta los detalles y lo no esencial; así, la implementación queda oculta para el usuario de la superclase.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.4, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según el SWEBOK, uno de los principales beneficios de la encapsulación es la capacidad de ocultar o proteger los datos de usuarios no autorizados. El ingeniero de software puede dar distintos niveles de protección a datos y métodos declarándolos privados (locales a la clase) o públicos (disponibles para otras clases), y eso también protege los datos de la corrupción, intencional o accidental.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.4, p. 16-12"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según el SWEBOK, la herencia es una característica importante de la programación orientada a objetos: una subclase o clase derivada hereda las propiedades de una superclase o clase base. Los modos principales de herencia son el público, el protegido y el privado.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.4, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según el SWEBOK, el polimorfismo consiste en ofrecer una única interfaz a entidades de tipos distintos. Por ejemplo, forma podría ser una clase base con un método dibujar, y los objetos podrían ser un círculo, un triángulo o un rectángulo; la implementación del método dibujar, aunque el nombre sea el mismo, difiere para cada uno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.4, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según el SWEBOK, en el polimorfismo estático o de tiempo de compilación los métodos (funciones) u operadores se sobrecargan y se resuelven durante la compilación; por ejemplo, los métodos, aunque tengan el mismo nombre, tendrán tipos o números de parámetros distintos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.4, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según el SWEBOK, en el polimorfismo dinámico o de tiempo de ejecución el método sobrecargado que se ejecutará se resuelve en tiempo de ejecución; por ejemplo, cuando la clase base y la clase derivada tienen el mismo método, se dice que el método de la clase base está sobrescrito.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.4, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Según el SWEBOK, es importante reconocer que usar la programación orientada a objetos requiere una mentalidad distinta de la que exigen la programación tradicional, la procedimental o la estructurada.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.4, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Cardelli y Wegner proponen definir los lenguajes orientados a objetos como extensiones de los lenguajes orientados a procedimientos que admiten abstracciones de datos con tipo y herencia. Según ellos, un lenguaje es orientado a objetos si y solo si admite objetos que son abstracciones de datos con una interfaz de operaciones con nombre y un estado local oculto, los objetos tienen un tipo de objeto asociado y los tipos pueden heredar atributos de supertipos; lo resumen como: orientado a objetos = abstracciones de datos + tipos de objeto + herencia de tipos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.4 (The Evolution of Types in Programming Languages; numerada 1.3 en el cuerpo de la copia), p. 8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según Cardelli y Wegner, la herencia puede verse como un mecanismo de composición de tipos que permite reutilizar las propiedades de uno o más tipos en la definición de un tipo nuevo, y la especificación «B hereda de A» como una abreviatura que evita redefinir en B los atributos del tipo A. Añaden que la herencia es más que un atajo, porque impone una estructura entre una colección de tipos relacionados que puede reducir mucho la complejidad conceptual de la especificación de un sistema.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.4 (The Evolution of Types in Programming Languages; numerada 1.3 en el cuerpo de la copia), p. 8"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según Cardelli y Wegner, Simula es el primer lenguaje orientado a objetos: sus clases tienen instancias, los procedimientos y las declaraciones de datos de una clase constituyen su interfaz y son accesibles a los usuarios, y las subclases heredan las entidades declaradas en la interfaz de las superclases y pueden definir operaciones y datos adicionales que especializan su comportamiento.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.4 (The Evolution of Types in Programming Languages; numerada 1.3 en el cuerpo de la copia), p. 7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según Cardelli y Wegner, las instancias de una clase de Simula se parecen a las abstracciones de datos en tener una interfaz declarativa y un estado que persiste entre invocaciones de operaciones, pero carecen de su mecanismo de ocultación de información; lenguajes orientados a objetos posteriores, como Smalltalk y Loops, combinan el concepto de clase derivado de Simula con una noción más fuerte de ocultación de información.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.4 (The Evolution of Types in Programming Languages; numerada 1.3 en el cuerpo de la copia), p. 7"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "En el modelo de tipos de Cardelli y Wegner, el subtipado de tipos registro corresponde al concepto de herencia (subclases) en los lenguajes, sobre todo si los registros pueden tener componentes funcionales: una instancia de clase es un registro con funciones y variables locales, y una instancia de subclase es un registro con al menos esas funciones y variables, y posiblemente más.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 6.1, p. 29"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a18",
+   "texto": "Según Cardelli y Wegner, el subtipado es una instancia del polimorfismo de inclusión: todo objeto de un subtipo puede usarse en un contexto de supertipo, en el sentido de que todo Toyota es un vehículo y admite todas las operaciones aplicables a los vehículos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:cardelli-1985-tipos",
+     "loc": "secc. 1.3, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a19",
+   "texto": "En el ejemplo de descomposición de su artículo, Parnas usó la «ocultación de información» como criterio para la segunda descomposición en módulos: los módulos dejan de corresponder a pasos del procesamiento, cada módulo se caracteriza por conocer una decisión de diseño que oculta a todos los demás, y su interfaz o definición se eligió para revelar lo menos posible sobre su funcionamiento interno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «The Criteria», p. 1056"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a20",
+   "texto": "Entre los ejemplos de descomposición que Parnas considera aconsejables, una estructura de datos, sus enlaces internos y sus procedimientos de acceso y de modificación forman parte de un único módulo, en lugar de ser compartidos por muchos módulos como se hace convencionalmente.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «The Criteria», p. 1056"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a21",
+   "texto": "Parnas propone empezar la descomposición de un sistema en módulos con una lista de decisiones de diseño difíciles o que probablemente cambien, y diseñar cada módulo para ocultar una de esas decisiones a los demás; con sus ejemplos, sostiene que casi siempre es incorrecto empezar esa descomposición a partir de un diagrama de flujo.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:parnas-1972-modulos",
+     "loc": "secc. «Conclusion», p. 1058"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Una clase se parece al plano de una casa y los objetos a las casas levantadas con ese plano: el plano fija qué habitaciones tendrá cada casa, y cada casa puede acabar con características distintas.",
+  "donde_falla": "Un plano solo describe cómo es la casa, mientras que, según el SWEBOK, una clase define tanto los atributos como los métodos, es decir, también el código que trabaja sobre esos atributos."
+ },
+ "para_pensar": [
+  "El SWEBOK dice que usar programación orientada a objetos requiere una mentalidad distinta de la procedimental o la estructurada. ¿Qué crees que cambia en la forma de dividir un problema cuando la unidad de partida es un objeto con sus datos y sus operaciones, y no un procedimiento?"
+ ],
+ "mirada_critica": "Interpretación: los tres enfoques parecen describir la orientación a objetos desde ángulos distintos: el SWEBOK la presenta como una lista de características (abstracción, encapsulación, herencia y polimorfismo), Cardelli y Wegner la reducen a tres requisitos (abstracciones de datos, tipos de objeto y herencia de tipos) y Parnas, que habla de módulos y no de objetos, ofrece un criterio de diseño, ocultar una decisión de diseño a los demás módulos, que quizá se parece a lo que el SWEBOK llama encapsulación. Esa correspondencia es una inferencia de quien escribe, no una afirmación de Parnas ni del SWEBOK.",
+ "vacios": [
+  "El SWEBOK no trata la herencia múltiple en este pasaje, y la lista de lenguajes que menciona no se recogió.",
+  "Cardelli y Wegner formalizan los objetos con un cálculo tipado (la sección 6 de su artículo); esta ficha solo recoge su definición informal y su correspondencia con la herencia.",
+  "Parnas (1972) trabaja con módulos y su ejemplo es un programa de índices; no se buscó una fuente que relacione de forma explícita la ocultación de información con la encapsulación de los lenguajes orientados a objetos.",
+  "La sintaxis de clases en un lenguaje concreto (Python) se trata en otra sección del libro (ATL:00777)."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:cardelli-1985-tipos",
+   "loc": "secc. 6.1, p. 29 (inclusión de tipos, subrangos y herencia)"
+  },
+  {
+   "ref": "SRC:parnas-1972-modulos",
+   "loc": "pp. 1053-1058, secc. «Criteria» y «Conclusion»"
+  },
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 16, secc. 4.3 (subprogramas y corrutinas) y secc. 4.2 (sistemas de tipos)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con tres fuentes: SWEBOK v4.0a (cap. 16, secc. 4.4), Cardelli y Wegner 1985 (versión A4 del autor) y Parnas 1972. Afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}

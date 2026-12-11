@@ -1,0 +1,310 @@
+{
+ "id": "ATL:00629",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-11",
+ "resumen": "La programación distribuida reparte una tarea entre varios computadores conectados en red, y la paralela la reparte entre procesadores o núcleos que la ejecutan a la vez; el SWEBOK las compara en una tabla y las presenta como dos formas de acelerar el software. Mehlhorn y Sanders describen, desde las máquinas, los muchos niveles de paralelismo que existen hoy.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según el SWEBOK, en un sistema informático distribuido varias partes del software se ejecutan en varios computadores conectados mediante redes de computadores para lograr un objetivo común, y escribir esos programas se llama programación distribuida.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según el SWEBOK, la programación paralela es un tipo de computación en el que distintas partes del programa se ejecutan en paralelo para lograr el mismo objetivo o meta.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Según el SWEBOK, la computación de alto rendimiento (HPC) busca acelerar la ejecución del software; la programación distribuida y la paralela son dos formas de lograrlo, y se usan cada vez más juntas en software híbrido.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, p. 16-13"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según la Tabla 16.3 del SWEBOK, en la programación distribuida una tarea es compartida y ejecutada por varios computadores conectados en red, mientras que en la programación paralela dos o más procesadores de un computador comparten y ejecutan la tarea en paralelo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, Tabla 16.3, p. 16-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Según la Tabla 16.3 del SWEBOK, la programación distribuida usa varios computadores situados en lugares distintos pero conectados en red.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, Tabla 16.3, p. 16-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según la Tabla 16.3 del SWEBOK, en la programación distribuida cada computador tiene su propia memoria, mientras que en la programación paralela los computadores pueden tener memoria compartida o distribuida.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, Tabla 16.3, p. 16-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según la Tabla 16.3 del SWEBOK, en la programación distribuida los computadores se comunican a través de redes, mientras que en la programación paralela los procesos se comunican a través de un bus o de métodos de comunicación entre procesos (IPC).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, Tabla 16.3, p. 16-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según la Tabla 16.3 del SWEBOK, como beneficios de la programación distribuida, el fallo de un computador no afecta al funcionamiento de la tarea, porque esta se transfiere a otro computador, y ofrece escalabilidad y fiabilidad a los usuarios finales.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, Tabla 16.3, p. 16-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Según la Tabla 16.3 del SWEBOK, como beneficios de la programación paralela, al ejecutarse varios procesos en paralelo el rendimiento generalmente aumenta, y el fallo de un procesador no afecta al rendimiento de los demás procesadores o núcleos.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, Tabla 16.3, p. 16-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Según la Tabla 16.3 del SWEBOK, como desventajas de la programación distribuida, tener varios sistemas podría resultar caro y el coste debe sopesarse frente a la necesidad de disponibilidad de la aplicación que tengan los clientes; los retrasos de la red podrían afectar al funcionamiento global de la tarea; y diseñar un sistema de computación distribuida eficiente es relativamente difícil.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, Tabla 16.3, p. 16-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según la Tabla 16.3 del SWEBOK, como desventajas de la programación paralela, usar varios procesadores o núcleos podría resultar caro, y la dependencia de un proceso respecto de otro podría introducir latencia.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, Tabla 16.3, p. 16-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Como aplicaciones de ejemplo, la Tabla 16.3 del SWEBOK cita, para la programación distribuida, las redes de telefonía y de telefonía celular, Internet, las redes de la World Wide Web, los sistemas distribuidos de gestión de bases de datos, los sistemas de archivos en red, la computación en malla (grid) y la computación en la nube; y, para la programación paralela, las simulaciones 2D y 3D y el renderizado en gráficos por computador, y la computación científica.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, Tabla 16.3, p. 16-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "En su fila de ejemplos de lenguajes, bibliotecas, motores y marcos de trabajo, la Tabla 16.3 del SWEBOK lista, para la programación distribuida, Golang, Elixir, Scala, Fortran, C y C++, y, para la programación paralela, Apache Hadoop, Apache Spark, Apache Flink, Apache Beam, CUDA, OpenCL, OpenHMPP, MPP y OpenMP para C, C++ y Fortran.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:swebok-v4a",
+     "loc": "cap. 16, secc. 4.5, Tabla 16.3, p. 16-14"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Según Mehlhorn y Sanders, en las máquinas modernas hay muchas formas de procesamiento paralelo: muchos procesadores tienen registros SIMD de 128 a 512 bits de ancho que permiten la ejecución en paralelo de una sola instrucción sobre varios objetos de datos, y la multitarea simultánea permite a los procesadores aprovechar mejor sus recursos ejecutando varios hilos de actividad en un solo núcleo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.2.2, p. 25"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a15",
+   "texto": "Según Mehlhorn y Sanders, incluso los dispositivos móviles suelen tener varios núcleos de procesador que pueden ejecutar programas de forma independiente, la mayoría de los servidores tienen varios de estos procesadores multinúcleo que acceden a la misma memoria compartida, y los coprocesadores, en particular los usados para procesamiento gráfico, tienen aún más paralelismo en un solo chip.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.2.2, p. 25"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a16",
+   "texto": "Según Mehlhorn y Sanders, los computadores de alto rendimiento constan de varios sistemas de tipo servidor interconectados por una red rápida y dedicada, y computadores de todo tipo más débilmente conectados interactúan mediante distintas clases de red (Internet, redes de radio, etc.) en sistemas distribuidos que pueden constar de millones de nodos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.2.2, p. 25"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  },
+  {
+   "id": "a17",
+   "texto": "Según Mehlhorn y Sanders, ningún modelo simple puede describir los programas paralelos que se ejecutan en todos esos niveles de paralelismo, por lo que se limitan a argumentos informales ocasionales sobre por qué un algoritmo secuencial puede ser más o menos fácil de adaptar al procesamiento paralelo.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:mehlhorn-2008-toolbox",
+     "loc": "secc. 2.2.2, pp. 25-26"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "pendiente",
+    "fecha": null,
+    "metodo": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Preparar una cena entre varias personas se parece a la programación distribuida cuando cada cocinero trabaja en su propia cocina, con su propia despensa, y se coordinan por teléfono; se parece a la paralela cuando varios cocineros comparten una misma cocina.",
+  "donde_falla": "Según la Tabla 16.3 del SWEBOK, en la programación paralela los computadores pueden tener memoria compartida o distribuida, así que no todo caso paralelo se parece a cocineros que comparten una sola despensa."
+ },
+ "para_pensar": [
+  "La tabla del SWEBOK da ventajas y desventajas distintas para cada enfoque, y el texto dice que se usan cada vez más juntos en software híbrido. ¿Qué ventajas y desventajas de la tabla tendría que sopesar un equipo que quisiera combinarlos?"
+ ],
+ "mirada_critica": "Interpretación: el SWEBOK distingue las dos formas por el lugar donde corre el programa (varios computadores conectados en red frente a procesadores o núcleos de un computador), mientras que Mehlhorn y Sanders hablan de procesamiento paralelo en un sentido amplio, que va de los registros SIMD a sistemas distribuidos de millones de nodos; quizá por eso concluyen que no hay un único modelo simple para describirlo. Esa conexión es una inferencia de quien escribe, no de las fuentes.",
+ "vacios": [
+  "Las filas de la tabla del SWEBOK se leyeron con la maquetación a dos columnas y con la versión «raw» del PDF; la fila «Computers» de la programación paralela dice «Two computer with one or more processors or cores» y contradice en apariencia la fila anterior («two or more processors on a computer»), por lo que no se recogió.",
+  "En la fila de ejemplos de lenguajes, bibliotecas y marcos, el SWEBOK asigna Hadoop, Spark, Flink y Beam a la programación paralela y Golang, Elixir, Scala, Fortran, C y C++ a la distribuida; la ficha lo recoge tal como aparece, sin comprobar si esa asignación es la habitual.",
+  "No se trataron modelos concretos de programación paralela (hilos, paso de mensajes, sincronización) ni sus problemas, que el SWEBOK no desarrolla en esta subsección.",
+  "La segunda fuente (Mehlhorn y Sanders) no define programación distribuida o paralela como el SWEBOK; solo describe formas de paralelismo en las máquinas modernas, y por eso ninguna afirmación tiene dos fuentes."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:mehlhorn-2008-toolbox",
+   "loc": "secc. 2.2.2, pp. 25-26"
+  },
+  {
+   "ref": "SRC:swebok-v4a",
+   "loc": "cap. 16, secc. 4.5 y Tabla 16.3, pp. 16-13 y 16-14"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-11",
+   "cambio": "Ficha creada con el SWEBOK v4.0a (cap. 16, secc. 4.5 y Tabla 16.3) y Mehlhorn y Sanders 2008 (secc. 2.2.2). Afirmaciones pendientes de verificación independiente."
+  }
+ ]
+}
