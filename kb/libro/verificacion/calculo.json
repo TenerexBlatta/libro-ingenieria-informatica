@@ -294,6 +294,258 @@
    "hash": "78628fb5111895e0",
    "fecha": "2026-12-11",
    "problema": null
+  },
+  "calculo#limites-continuidad-y-derivada#d8dddf18": {
+   "veredicto": "fiel",
+   "hash": "3b2eaff61eb57e04",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#reglas-de-derivacion-y-diferenciacion-automatica#8f2d1058": {
+   "veredicto": "parcial",
+   "hash": "a9153dcd6d82084d",
+   "fecha": "2026-12-11",
+   "problema": "Nombra a \"Marsden y Weinstein\" cuando las afirmaciones solo mencionan a Marsden; presenta como hechos \"las fórmulas analíticas suponen aritmética real exacta\" y \"opera en coma flotante\", que no están en las afirmaciones; y \"consume memoria proporcional a la traza en modo inverso\" omite el \"en el peor caso\" de a17."
+  },
+  "calculo#extremos-concavidad-y-teorema-del-valor-medio#2f86c4c9": {
+   "veredicto": "fiel",
+   "hash": "6ad30470e9f56637",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#integral-y-teorema-fundamental#fddb5827": {
+   "veredicto": "fiel",
+   "hash": "324af9e01fb6aad4",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#sucesiones-series-y-aproximacion-de-taylor#4ee3e821": {
+   "veredicto": "fiel",
+   "hash": "9580715cca8063b5",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#sucesiones-series-y-aproximacion-de-taylor#2d3b1f71": {
+   "veredicto": "fiel",
+   "hash": "0773a48850078825",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#limites-continuidad-y-derivada#d742e381": {
+   "veredicto": "fiel",
+   "hash": "bb1476cbfae6421c",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#reglas-de-derivacion-y-diferenciacion-automatica#e957ac49": {
+   "veredicto": "fiel",
+   "hash": "362c37f493bc9a6e",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#reglas-de-derivacion-y-diferenciacion-automatica#9f4cbb5f": {
+   "veredicto": "parcial",
+   "hash": "e1918a67ff5299c8",
+   "fecha": "2026-12-11",
+   "problema": "En la sección \"Dónde falla\", 'una variable intermedia puede bifurcarse en varios caminos cuyas derivadas parciales deben sumarse durante la pasada inversa' y 'los problemas de aritmética en coma flotante presentes en cualquier implementación numérica' son afirmaciones sobre la diferenciación automática que ninguna afirmación citada respalda (a16 solo habla de propagar adjuntos y a13 dice que produce evaluaciones exactas a precisión de máquina)."
+  },
+  "calculo#extremos-concavidad-y-teorema-del-valor-medio#52ca9c1e": {
+   "veredicto": "fiel",
+   "hash": "167aa20c52bead65",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#tecnicas-de-integracion-y-ecuaciones-diferenciales#e35904c3": {
+   "veredicto": "fiel",
+   "hash": "95f40c65b4f5de56",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#sucesiones-series-y-aproximacion-de-taylor#96ca7eec": {
+   "veredicto": "fiel",
+   "hash": "341bc09326520d45",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#sucesiones-series-y-aproximacion-de-taylor#ddc5c380": {
+   "veredicto": "fiel",
+   "hash": "f0089d3d59421a43",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#limites-continuidad-y-derivada#6cf3a9da": {
+   "veredicto": "fiel",
+   "hash": "cada29f0139547f7",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#reglas-de-derivacion-y-diferenciacion-automatica#e6ab7e31": {
+   "veredicto": "parcial",
+   "hash": "43949b74298892ed",
+   "fecha": "2026-12-11",
+   "problema": "Presenta como hechos que 'para cualquier base b > 0 la función ... es diferenciable en todo ℝ' y que 'existe un único número e', cuando la afirmación atribuye a Marsden la suposición de diferenciabilidad en 0 y presenta la existencia de e solo 'como plausible' a partir de una tabla numérica; se pierden la atribución y el calificativo."
+  },
+  "calculo#reglas-de-derivacion-y-diferenciacion-automatica#2cdf5665": {
+   "veredicto": "fiel",
+   "hash": "e4b1664ef2283336",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#integral-y-teorema-fundamental#f8a6f69a": {
+   "veredicto": "fiel",
+   "hash": "4600083e5a22cc6d",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#tecnicas-de-integracion-y-ecuaciones-diferenciales#066ef1dd": {
+   "veredicto": "fiel",
+   "hash": "3e8d6244cecaaa74",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#sucesiones-series-y-aproximacion-de-taylor#6f872e50": {
+   "veredicto": "fiel",
+   "hash": "d3738678816a26ce",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#sucesiones-series-y-aproximacion-de-taylor#e2f71d3b": {
+   "veredicto": "fiel",
+   "hash": "2a856d59a7ee80ed",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#limites-continuidad-y-derivada#981ef5c2": {
+   "veredicto": "fiel",
+   "hash": "dfe7628dc5cc038b",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#reglas-de-derivacion-y-diferenciacion-automatica#6f016338": {
+   "veredicto": "fiel",
+   "hash": "c82ebf6b21870d3a",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#extremos-concavidad-y-teorema-del-valor-medio#59b30db5": {
+   "veredicto": "fiel",
+   "hash": "8edf258178d4d26f",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#integral-y-teorema-fundamental#a522a169": {
+   "veredicto": "parcial",
+   "hash": "897b41644c7435df",
+   "fecha": "2026-12-11",
+   "problema": "\"el último de ellos motiva la integral de Lebesgue y la diferenciación casi en todas partes\": la afirmación a17 solo dice que el ejemplo de límites puntuales motiva la teoría de medida e integración de Lebesgue; que motive la diferenciación casi en todas partes no figura en ninguna afirmación y se presenta como hecho."
+  },
+  "calculo#tecnicas-de-integracion-y-ecuaciones-diferenciales#e5ce4800": {
+   "veredicto": "parcial",
+   "hash": "632d9d64c73471ee",
+   "fecha": "2026-12-11",
+   "problema": "\"las ecuaciones de primer orden rara vez se resuelven de forma explícita\" omite el \"general\" de a12 (\"ecuación general de primer orden dy/dx = F(x, y)\") y contradice en apariencia a13, según la cual toda ecuación lineal de primer orden se resuelve explícitamente."
+  },
+  "calculo#sucesiones-series-y-aproximacion-de-taylor#a9e266a3": {
+   "veredicto": "fiel",
+   "hash": "1aa7249e01105fe6",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#sucesiones-series-y-aproximacion-de-taylor#ac82ac4d": {
+   "veredicto": "parcial",
+   "hash": "d9b2f28fd07e1318",
+   "fecha": "2026-12-11",
+   "problema": "En \"Dónde falla\", \"aunque la función no presente ninguna irregularidad en la recta real\" no está en las afirmaciones (a19 solo dice que 1/(1 + x²) coincide con su serie de Maclaurin solo para |x| < 1 y que es infinitamente derivable), y \"la convergencia puede quedar restringida\" a |x| < 1 reformula \"solo coincide con su serie\" como un hecho sobre convergencia que a19 no afirma."
+  },
+  "calculo#limites-continuidad-y-derivada#987401ab": {
+   "veredicto": "fiel",
+   "hash": "521957ad6bc2b2d3",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#reglas-de-derivacion-y-diferenciacion-automatica#ff205b4a": {
+   "veredicto": "fiel",
+   "hash": "ac0c4695b0454dc9",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#extremos-concavidad-y-teorema-del-valor-medio#e1635cef": {
+   "veredicto": "fiel",
+   "hash": "7ee1811174f17b18",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#integral-y-teorema-fundamental#553c05d0": {
+   "veredicto": "fiel",
+   "hash": "4eafde41a05295f5",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#tecnicas-de-integracion-y-ecuaciones-diferenciales#d0bb7979": {
+   "veredicto": "parcial",
+   "hash": "abdb5cbe3dc98dd7",
+   "fecha": "2026-12-11",
+   "problema": "\"una ecuación general de primer orden rara vez es resoluble de forma explícita, por lo que existe el método de Euler\" presenta como causa algo que la afirmación a12 solo enuncia en paralelo (rara vez resoluble explícitamente; el método de Euler aproxima numéricamente), y además omite \"salvo casos especiales como el separable\"."
+  },
+  "calculo#sucesiones-series-y-aproximacion-de-taylor#c9f0bb23": {
+   "veredicto": "parcial",
+   "hash": "3f5cceaf47d2bc3b",
+   "fecha": "2026-12-11",
+   "problema": "\"tanto el criterio de la razón como el criterio de la raíz comparan implícitamente la serie con una geométrica\" generaliza: a13 solo dice que Marsden demuestra el criterio de la razón por comparación con una geométrica y, del de la raíz, solo la parte de convergencia; también \"Otros tres criterios completan el repertorio clásico\" afirma una completitud que ninguna afirmación sostiene, y se pierde la atribución a Marsden."
+  },
+  "calculo#sucesiones-series-y-aproximacion-de-taylor#9d8995f0": {
+   "veredicto": "fiel",
+   "hash": "5c75a9e717c7fe1b",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#reglas-de-derivacion-y-diferenciacion-automatica#0fd837e1": {
+   "veredicto": "fiel",
+   "hash": "7b3464c1cd855d05",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#reglas-de-derivacion-y-diferenciacion-automatica#48f3b031": {
+   "veredicto": "fiel",
+   "hash": "f26342d554081605",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#reglas-de-derivacion-y-diferenciacion-automatica#39bd843d": {
+   "veredicto": "fiel",
+   "hash": "56cd14776ca5cb4e",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#integral-y-teorema-fundamental#da595c3a": {
+   "veredicto": "fiel",
+   "hash": "f6210c2fe9373b92",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#tecnicas-de-integracion-y-ecuaciones-diferenciales#0857acb7": {
+   "veredicto": "fiel",
+   "hash": "2aa6aaddac648286",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#tecnicas-de-integracion-y-ecuaciones-diferenciales#6d6cac68": {
+   "veredicto": "fiel",
+   "hash": "de201b3ef594bc19",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#sucesiones-series-y-aproximacion-de-taylor#a222998f": {
+   "veredicto": "fiel",
+   "hash": "8244e19ab38c214c",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "calculo#sucesiones-series-y-aproximacion-de-taylor#5fca8ce3": {
+   "veredicto": "fiel",
+   "hash": "e881ae6b4f270ba8",
+   "fecha": "2026-12-11",
+   "problema": null
   }
  }
 }

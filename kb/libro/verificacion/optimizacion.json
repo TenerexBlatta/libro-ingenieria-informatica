@@ -246,6 +246,312 @@
    "hash": "963b2a72f6c334b5",
    "fecha": "2026-12-11",
    "problema": null
+  },
+  "optimizacion#convexidad-y-modelos-de-oraculo#38d69ac6": {
+   "veredicto": "fiel",
+   "hash": "c954e645afb22d35",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#187f5317": {
+   "veredicto": "fiel",
+   "hash": "93814c597bca412c",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#06bdcddb": {
+   "veredicto": "fiel",
+   "hash": "e01ddc5a6ea7dfa5",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#bf4c98f2": {
+   "veredicto": "parcial",
+   "hash": "f305dbffb8e356d5",
+   "fecha": "2026-12-11",
+   "problema": "Omite la condición de a16 \"siempre que se tome α_k = α > 0 y β_k creciente hacia 1, elegidos adecuadamente\", de modo que \"mejora la convergencia ... a la tasa óptima O(1/k²)\" queda sin su salvedad."
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#0f969a97": {
+   "veredicto": "fiel",
+   "hash": "6495f92c659a41bb",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#a567e35c": {
+   "veredicto": "parcial",
+   "hash": "c6316e64c6859626",
+   "fecha": "2026-12-11",
+   "problema": "En \"Dónde falla\": \"las divergencias de Bregman no son distancias simétricas\" no figura en ninguna afirmación (a2 solo las define), y \"colapsa coordenadas exactamente a cero en alta dimensión\" añade \"en alta dimensión\", ausente de a9 y a11."
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#2a3804e8": {
+   "veredicto": "fiel",
+   "hash": "a81c9a00a0aecc62",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#246989fb": {
+   "veredicto": "parcial",
+   "hash": "4999a59ead52e188",
+   "fecha": "2026-12-11",
+   "problema": "La segunda pregunta presupone \"en redes neuronales\" para la curvatura indefinida de la hessiana exacta y para Gauss-Newton/gradiente natural; a16 y a17 hablan de mínimos cuadrados con una función de predicción h genérica y no mencionan redes neuronales."
+  },
+  "optimizacion#convexidad-y-modelos-de-oraculo#4f5dabac": {
+   "veredicto": "fiel",
+   "hash": "550d2619166d9ebf",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#664ed956": {
+   "veredicto": "fiel",
+   "hash": "b63c99b4a1473120",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#3bed4f3e": {
+   "veredicto": "parcial",
+   "hash": "e08da1b58234398f",
+   "fecha": "2026-12-11",
+   "problema": "'una complejidad de oráculo de Θ(1/ε²) independiente de n' sobrepasa a4, que dice O(1/ε²) 'con constantes R y L que pueden depender de la dimensión n' (cambia O por Θ y elimina la salvedad sobre la dependencia de n)."
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#09bb105e": {
+   "veredicto": "fiel",
+   "hash": "ab87b29ac1369853",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#993dc871": {
+   "veredicto": "parcial",
+   "hash": "a904fc41c859e514",
+   "fecha": "2026-12-11",
+   "problema": "'Para acelerar la resolución' añade una finalidad que a12 no menciona, y 'usando a menudo descenso por coordenadas' generaliza el 'puede resolverse por descenso por coordenadas' de la afirmación."
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#e387a5a8": {
+   "veredicto": "fiel",
+   "hash": "b63ee7fc804ebdd9",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#e29d5f89": {
+   "veredicto": "parcial",
+   "hash": "ef35bf6c5982f4b9",
+   "fecha": "2026-12-11",
+   "problema": "'tres familias de métodos de reducción de varianza' añade una clasificación que las afirmaciones no hacen (solo a9 llama así a SAG, SDCA y SVRG; muestreo dinámico y promediado de Polyak-Juditsky no se presentan como tales), y 'la agregación de gradientes sobresale cuando κ ≫ n' sobrepasa el 'pueden ser superiores' de a11, omitiendo la atribución a Bottou, Curtis y Nocedal y su salvedad de que 'no se sabe cuán útiles resultarán en la práctica'; además omite 'suficientemente pequeño' del paso fijo (a8)."
+  },
+  "optimizacion#convexidad-y-modelos-de-oraculo#2f96f196": {
+   "veredicto": "fiel",
+   "hash": "70a90bbe7d095b8a",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#1f919ab3": {
+   "veredicto": "fiel",
+   "hash": "c4c1a57bcc105421",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#41db583b": {
+   "veredicto": "fiel",
+   "hash": "128544ada8856dc0",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#31d88933": {
+   "veredicto": "parcial",
+   "hash": "7a418adaaac9e4bb",
+   "fecha": "2026-12-11",
+   "problema": "'al leer juntas la monografía de Bubeck y las revisiones ... de Bottou, Curtis y Nocedal y de Bishop, queda claro que' atribuye a las fuentes la inferencia misma y la presenta como establecida, y 'rara vez se cumplen de forma estricta' es un hecho no respaldado por las afirmaciones."
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#45885607": {
+   "veredicto": "fiel",
+   "hash": "a001db77745c5ed2",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#45d17c82": {
+   "veredicto": "fiel",
+   "hash": "175b125514ad252f",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#c93a382a": {
+   "veredicto": "fiel",
+   "hash": "4bd3219c7fcd6e24",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#convexidad-y-modelos-de-oraculo#9d79dacf": {
+   "veredicto": "fiel",
+   "hash": "92456d5e1f52e5a5",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#8c2842bf": {
+   "veredicto": "fiel",
+   "hash": "fe9f4bd57c01ec4e",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#2b31e1b6": {
+   "veredicto": "fiel",
+   "hash": "8127aec476da6131",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#e164420a": {
+   "veredicto": "fiel",
+   "hash": "287d6498ee681828",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#55fc3935": {
+   "veredicto": "fiel",
+   "hash": "e05f31e71b2fbb03",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#b8eb9e02": {
+   "veredicto": "fiel",
+   "hash": "7501b63e3bdb7ab3",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#97791c58": {
+   "veredicto": "parcial",
+   "hash": "8624d4a8857b3825",
+   "fecha": "2026-12-11",
+   "problema": "\"Bubeck organiza el capítulo desde...\" atribuye a Bubeck una estructura que ninguna afirmación de este bloque le adjudica; \"la curvatura de los métodos de segundo orden no sustituyen sin más a SGD\" se atribuye a Bottou, Curtis y Nocedal cuando a11 solo lo dice de los métodos de reducción de varianza; y la última frase (\"reescalados diagonales heurísticos\", \"sigue dependiendo de la arquitectura, el hardware paralelo...\") se afirma como hecho sin respaldo."
+  },
+  "optimizacion#convexidad-y-modelos-de-oraculo#d72b1807": {
+   "veredicto": "fiel",
+   "hash": "76492669d765c871",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#convexidad-y-modelos-de-oraculo#1283f13b": {
+   "veredicto": "fiel",
+   "hash": "dd2a7dc797ffe61d",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#metodos-en-dimension-finita-y-gradiente-conjugado#adce0f6c": {
+   "veredicto": "fiel",
+   "hash": "7cad24ce95c6113d",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#d72e1d56": {
+   "veredicto": "fiel",
+   "hash": "0cef7e5dc92d2ec6",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#58529e24": {
+   "veredicto": "fiel",
+   "hash": "4cfbc9108d22fc00",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#010d9377": {
+   "veredicto": "fiel",
+   "hash": "18eba5c882a9108e",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#d53ab670": {
+   "veredicto": "fiel",
+   "hash": "2f5d0f02500740e1",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#262a4d4e": {
+   "veredicto": "parcial",
+   "hash": "5817944a14744dbe",
+   "fecha": "2026-12-11",
+   "problema": "En \"Dónde falla\", \"millones de dimensiones\" y \"el paisaje suele ser no convexo con puntos de silla\" son hechos sobre el sujeto que ninguna afirmación enuncia; además, incluir RMSprop entre los métodos que adaptan la zancada \"según la curvatura del terreno\" choca con a18, que lo clasifica entre los esquemas \"sin curvatura explícita\"."
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#841c6ebf": {
+   "veredicto": "fiel",
+   "hash": "5034ce55c85dfa20",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#91f44cf7": {
+   "veredicto": "parcial",
+   "hash": "937758226a38eb65",
+   "fecha": "2026-12-11",
+   "problema": "\"modifica ese esquema ... invirtiendo el orden de cálculo\" omite que, según ATL:00768#a16, la inversión es respecto al método con momento estándar (no respecto al esquema de subgradiente que precede en el texto), de modo que el referente queda mal."
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#bf6389c5": {
+   "veredicto": "fiel",
+   "hash": "cf2a9170c54b3711",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#0ddf60b1": {
+   "veredicto": "fiel",
+   "hash": "63c65daa54be7c21",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#65775cd4": {
+   "veredicto": "parcial",
+   "hash": "4ece11c1bfa3a2c0",
+   "fecha": "2026-12-11",
+   "problema": "\"el camino central está gobernado por la geometría local del hessiano ... y su decremento de Newton\" no está en las afirmaciones: a16 define el camino central como el minimizador x*(t) de t·cᵀx + F(x), y a17 solo dice que el decremento de Newton delimita la región de convergencia cuadrática del paso de Newton."
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#1ed36b14": {
+   "veredicto": "parcial",
+   "hash": "f8a0b7b3e9c47e23",
+   "fecha": "2026-12-11",
+   "problema": "Se omiten condiciones del muestreo dinámico (\"n_k = ⌈τ^{k-1}⌉\" sin τ > 1 ni la restricción τ ≤ (1 - ᾱcμ/2)⁻¹ de la que depende O(ϵ⁻¹)), y \"como el tiempo de cálculo ... escala como (n + κ) log(1/ϵ), ... SGD sigue siendo más eficiente\" presenta como consecuencia directa y sin atribución lo que a11 da como resultado del análisis de Bottou, Curtis y Nocedal."
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#6e9794d1": {
+   "veredicto": "fiel",
+   "hash": "dd270635821c2888",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#183e023c": {
+   "veredicto": "fiel",
+   "hash": "e8262a8b4c2263a9",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#3f50c34b": {
+   "veredicto": "fiel",
+   "hash": "17a551a382b3afac",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-por-gradiente-y-aceleracion#12e9fa2a": {
+   "veredicto": "fiel",
+   "hash": "78a994d0b15dc478",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#descenso-espejo-y-optimizacion-estructurada#c97afb13": {
+   "veredicto": "fiel",
+   "hash": "0eec60c58acb3a20",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#eb420adb": {
+   "veredicto": "parcial",
+   "hash": "286299857f024179",
+   "fecha": "2026-12-11",
+   "problema": "La frase inicial \"Para superar el techo que impone el ruido del gradiente sin pagar en cada paso el coste de un gradiente completo, se han desarrollado varios enfoques\" atribuye a los tres métodos un propósito y un \"techo\" que ninguna afirmación citada establece; además se omiten calificadores como \"en esperanza\" (\"recupera la convergencia lineal\") y \"con un promediado apropiado\" (cota O(1/(αε)) de SGD)."
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#8677ae32": {
+   "veredicto": "parcial",
+   "hash": "37be3b8a53f777d0",
+   "fecha": "2026-12-11",
+   "problema": "La frase inicial \"Bottou, Curtis y Nocedal y Bubeck describen varios enfoques con SGD\" atribuye los tres enfoques a esos autores, pero ninguna afirmacion cita a Bubeck y solo ATL:00770#a11 menciona el analisis de Bottou, Curtis y Nocedal (a8, a9, a10 y a12 no atribuyen nada a ellos); ademas SAGA \"convergencia lineal\" omite el calificativo \"en riesgo empirico fuertemente convexo\" de a10, y \"aunque no se sabe cuan utiles resultarán en la practica\" pierde que son los autores quienes lo señalan."
+  },
+  "optimizacion#optimizacion-estocastica-y-segundo-orden#108f49d6": {
+   "veredicto": "fiel",
+   "hash": "8d1455ce801c1f52",
+   "fecha": "2026-12-11",
+   "problema": null
   }
  }
 }

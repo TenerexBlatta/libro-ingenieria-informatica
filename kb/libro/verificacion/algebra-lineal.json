@@ -360,6 +360,210 @@
    "hash": "ea0c65de298f22b1",
    "fecha": "2026-12-11",
    "problema": null
+  },
+  "algebra-lineal#espacios-vectoriales-y-bases#9afc95c2": {
+   "veredicto": "fiel",
+   "hash": "227d7eb86878c3e7",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#espacios-vectoriales-y-bases#75ff2e08": {
+   "veredicto": "fiel",
+   "hash": "1ddb1129123f56e7",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#aplicaciones-lineales-y-matrices#9f78f2b8": {
+   "veredicto": "fiel",
+   "hash": "2f1f062078d67870",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#bb462302": {
+   "veredicto": "fiel",
+   "hash": "93329bcd54b9baea",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#espacios-con-producto-interno#11df8c60": {
+   "veredicto": "fiel",
+   "hash": "37c6f37a734f3675",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#operadores-y-descomposiciones#5719f660": {
+   "veredicto": "fiel",
+   "hash": "e588d4ed694f8509",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#formas-bilineales-determinantes-y-tensores#5a91a878": {
+   "veredicto": "parcial",
+   "hash": "9927c9b660584da8",
+   "fecha": "2026-12-11",
+   "problema": "En el texto: \"factor de escala de volumen con signo\" y \"cubo unitario\" no aparecen en las afirmaciones (a16 solo dice que sobre ℝⁿ T escala volúmenes por |det T|); además \"omite el signo que en la fórmula por permutaciones pondera cada término\" confunde el signo de la permutación con un supuesto signo del volumen, algo que ninguna afirmación vincula."
+  },
+  "algebra-lineal#espacios-vectoriales-y-bases#8532b0c4": {
+   "veredicto": "fiel",
+   "hash": "aa9c57485f33cb05",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#espacios-vectoriales-y-bases#0ea0fcb0": {
+   "veredicto": "fiel",
+   "hash": "177444f79d2ac9f0",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#aplicaciones-lineales-y-matrices#e13e71f4": {
+   "veredicto": "fiel",
+   "hash": "2876179b92f66993",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#ef8a4a87": {
+   "veredicto": "fiel",
+   "hash": "6381f4d5e103a032",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#espacios-con-producto-interno#d5a956d9": {
+   "veredicto": "fiel",
+   "hash": "58da13c0ffd9c917",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#operadores-y-descomposiciones#06237825": {
+   "veredicto": "fiel",
+   "hash": "42daae7bf952d36d",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#espacios-vectoriales-y-bases#05c37677": {
+   "veredicto": "fiel",
+   "hash": "a2a295fffa712064",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#aplicaciones-lineales-y-matrices#df06b684": {
+   "veredicto": "fiel",
+   "hash": "dc5bef3cec2e436e",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#4e208cb8": {
+   "veredicto": "fiel",
+   "hash": "20594f0fa04a64c2",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#b221a094": {
+   "veredicto": "fiel",
+   "hash": "21092c9d238252ae",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#espacios-con-producto-interno#fadb40e3": {
+   "veredicto": "fiel",
+   "hash": "7c451715cb91852d",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#operadores-y-descomposiciones#143a5b6e": {
+   "veredicto": "fiel",
+   "hash": "67f34361adfe8731",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#espacios-vectoriales-y-bases#631d3b70": {
+   "veredicto": "fiel",
+   "hash": "96d4411f8c2748d8",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#aplicaciones-lineales-y-matrices#37e602fc": {
+   "veredicto": "fiel",
+   "hash": "a79766c87cdb41a9",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#18f98100": {
+   "veredicto": "parcial",
+   "hash": "af789bb9bb5fa433",
+   "fecha": "2026-12-11",
+   "problema": "\"En cualquier espacio de dimensión finita sobre ℝ o ℂ\" añade una restricción del cuerpo que la afirmación a5 no enuncia (solo dice \"Si V es de dimensión finita\" con 𝐅 genérico)."
+  },
+  "algebra-lineal#espacios-con-producto-interno#2c422af9": {
+   "veredicto": "fiel",
+   "hash": "2163ae1b6b3cfc01",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#operadores-y-descomposiciones#abeebb70": {
+   "veredicto": "fiel",
+   "hash": "57e4166662d24ee2",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#operadores-y-descomposiciones#93141da6": {
+   "veredicto": "fiel",
+   "hash": "ecd0d024170935f1",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#espacios-vectoriales-y-bases#82811d92": {
+   "veredicto": "fiel",
+   "hash": "37e7bfd2bcd481cd",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#aplicaciones-lineales-y-matrices#54c1a82e": {
+   "veredicto": "fiel",
+   "hash": "f5b52170bc35194b",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#2016ba11": {
+   "veredicto": "parcial",
+   "hash": "09dc0a8c69684408",
+   "fecha": "2026-12-11",
+   "problema": "\"En el cálculo matricial, aplicar repetidamente...\" omite que la afirmación a21 sitúa las identidades derivadas (∂/∂A Tr(AB) = Bᵀ, etc.) \"en el cálculo matricial que recopila Bishop\", de modo que la atribución se pierde y se presentan como hechos generales; además \"invariante numérico que relaciona matrices, operadores y autovalores\" es una caracterización que ninguna afirmación enuncia."
+  },
+  "algebra-lineal#espacios-con-producto-interno#d3114a43": {
+   "veredicto": "fiel",
+   "hash": "7b44c06f8f8af73c",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#operadores-y-descomposiciones#e70734f9": {
+   "veredicto": "fiel",
+   "hash": "da042e98d7cea7c0",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#formas-bilineales-determinantes-y-tensores#288f257f": {
+   "veredicto": "fiel",
+   "hash": "01587b60ab0f5408",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#c6ca6b9a": {
+   "veredicto": "fiel",
+   "hash": "b17449439895b412",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#valores-y-vectores-propios#c9dfd4d1": {
+   "veredicto": "fiel",
+   "hash": "a9b0e92444d0996f",
+   "fecha": "2026-12-11",
+   "problema": null
+  },
+  "algebra-lineal#formas-bilineales-determinantes-y-tensores#12d31482": {
+   "veredicto": "fiel",
+   "hash": "43beebb233aa848d",
+   "fecha": "2026-12-11",
+   "problema": null
   }
  }
 }
