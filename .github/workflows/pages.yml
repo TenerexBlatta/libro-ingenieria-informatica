@@ -30,6 +30,7 @@ jobs:
         run: |
           mkdir -p _site
           cp dist/libro.html _site/index.html
+          if [ -d dist/modelos ]; then cp -r dist/modelos _site/modelos; fi
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

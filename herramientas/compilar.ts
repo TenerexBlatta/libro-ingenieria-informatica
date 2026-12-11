@@ -17,6 +17,10 @@ export function construirHtml(raiz: string, salida = path.join(raiz, 'dist')): s
   if (!fs.existsSync(generado)) throw new Error(`vite build no produjo ${generado}`);
   const out = path.join(salida, 'libro.html');
   fs.renameSync(generado, out);
+  const modelosSrc = path.join(raiz, 'kb', 'libro', 'modelos');
+  if (fs.existsSync(modelosSrc)) {
+    fs.cpSync(modelosSrc, path.join(salida, 'modelos'), { recursive: true, force: true });
+  }
   return out;
 }
 
