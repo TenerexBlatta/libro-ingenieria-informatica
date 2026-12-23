@@ -1,0 +1,147 @@
+{
+ "id": "ATL:00772",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-23",
+ "resumen": "La ingeniería desplegada en el cliente (FDE) es un modelo de entrega en el que un ingeniero se integra con el cliente y responde del trabajo desde el descubrimiento hasta la entrega, y devuelve al producto lo aprendido. Las fuentes lo describen a partir de descripciones públicas de puestos, no de una definición normativa.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según Bhatnagar, en la ingeniería desplegada en el cliente (FDE) los ingenieros se integran con los clientes, traducen necesidades operativas ambiguas en sistemas de producción y devuelven al producto lo aprendido en el terreno.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bhatnagar-2026-requirements",
+     "loc": "resumen"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "engineers embed with customers, translate ambiguous operational needs into production systems, and feed field learning back into product.",
+    "problema": "El contenido es fiel; solo el estatus no encaja: es una caracterizacion del rol (definicion), no un dato empirico, y a5 recibe Convención por el mismo tipo de enunciado.",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Bhatnagar afirma que la ingeniería desplegada en el cliente ha surgido como modelo de entrega en proveedores de plataformas empresariales y en empresas de IA de frontera, y menciona entre ellas a Ramp, Rippling, Salesforce, Anthropic, OpenAI y Palantir.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:bhatnagar-2026-requirements",
+     "loc": "resumen"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "FDE has emerged as a delivery model across enterprise platform vendors and frontier AI companies such as Ramp, Rippling, Salesforce, Anthropic, OpenAI, and Palantir.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Según Bhatnagar, las descripciones públicas del puesto en empresas de software empresarial y de IA describen el mismo modelo operativo: ingenieros que se hacen cargo del descubrimiento, la delimitación del alcance, la integración, la construcción, el despliegue y la iteración posterior al lanzamiento para clientes estratégicos, y que además influyen en la dirección del producto.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:bhatnagar-2026-requirements",
+     "loc": "secc. I, párrafo 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "engineers who own discovery, scoping, integration, build, deployment, and post-launch iteration for strategic customers while also shaping product direction",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Bhatnagar señala que lo que comparten estos puestos es la responsabilidad de traducir entre la realidad operativa del cliente y la capacidad reutilizable de la plataforma.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:bhatnagar-2026-requirements",
+     "loc": "secc. I, párrafo 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "What these roles share is ownership of the translation between operational reality and reusable platform capability.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Liu et al. (preprint) describen a los ingenieros desplegados en el cliente como quienes se integran con los equipos del cliente y asumen el descubrimiento, el diseño técnico, la implementación y la entrega.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:liu-2026-fde",
+     "loc": "secc. 1, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "by embedding with customer teams and taking responsibility for discovery, technical design, implementation, and delivery (Vartabedian and Chernova, 2025)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Liu et al. (preprint) dicen que el rol fue pionero en Palantir y que combina ingeniería práctica con el juicio necesario para convertir un problema de negocio inicialmente incompleto en una solución que funciona.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:liu-2026-fde",
+     "loc": "secc. 1, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Pioneered at Palantir, the role combines hands-on engineering with the judgment needed to turn an initially incomplete business problem into a working solution.",
+    "problema": "El contenido es fiel; el estatus no encaja: es una afirmacion historica y descriptiva presentada sin prueba ni dato empirico, mas cercana a consenso generalmente aceptado.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un ingeniero desplegado en el cliente es como un arquitecto que se muda a la obra del cliente: no entrega planos desde la oficina, sino que decide en el sitio, descubre lo que el cliente no supo pedir y le cuenta a su estudio qué de lo aprendido sirve para el próximo cliente.",
+  "donde_falla": "Un arquitecto responde de una obra con planos y permisos definidos, mientras que las fuentes describen un trabajo en el que el problema mismo está incompleto al empezar; además, la analogía no dice nada sobre la parte de IA ni sobre influir en la dirección del producto."
+ },
+ "para_pensar": [
+  "Si dos empresas llaman «FDE» a puestos distintos, ¿qué rasgos de la definición de Bhatnagar usarías para decidir si en verdad describen el mismo rol?"
+ ],
+ "mirada_critica": "Las dos fuentes del rol son recientes y de naturaleza distinta: una es un paper de congreso que se apoya en descripciones públicas de puestos, y la otra es un preprint sin revisión. Ninguna es un estándar ni un manual, y el término no está fijado por un organismo. De Bhatnagar solo se leyeron el resumen y el primer párrafo, por lo que no se pudo ver su evidencia ni su viñeta.",
+ "vacios": [
+  "No hay una definición normativa del rol ni un manual universitario que lo trate.",
+  "No se leyó el texto completo de Bhatnagar (exige iniciar sesión en IEEE Xplore): faltan su viñeta de despliegue y sus referencias.",
+  "No se estudió con qué frecuencia existe el rol ni cuánta demanda tiene; las cifras de demanda que circulan en redes no tienen fuente admitida."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:bhatnagar-2026-requirements",
+   "loc": "texto completo, secc. II (convergencia entre empresas en torno al rol)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-23",
+   "cambio": "Ficha inicial del rol de FDE desde Bhatnagar 2026 (IEEE RE) y Liu et al. 2026 (preprint)."
+  },
+  {
+   "fecha": "2026-12-23",
+   "cambio": "Verificación independiente aplicada a 6 afirmaciones."
+  }
+ ]
+}

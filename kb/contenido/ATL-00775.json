@@ -1,0 +1,242 @@
+{
+ "id": "ATL:00775",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-23",
+ "resumen": "La generación aumentada por recuperación (RAG) hace que un modelo de lenguaje consulte una base de conocimiento externa antes de responder, para mitigar las alucinaciones y el conocimiento desactualizado. Un sistema básico indexa, recupera y genera, y las variantes más nuevas añaden pasos antes y después de la recuperación.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Fan et al. señalan que los modelos de lenguaje grandes siguen teniendo limitaciones inherentes, como las alucinaciones y un conocimiento interno desactualizado.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:fan-2024-rag",
+     "loc": "resumen, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "LLMs have demonstrated revolutionary abilities in language understanding and generation, while still facing inherent limitations, such as hallucinations and out-of-date internal knowledge.",
+    "problema": "El veredicto es respaldada, pero el estatus no encaja: el resumen solo afirma las limitaciones sin aportar evidencia propia en ese pasaje, así que es una afirmación de manual y no Evidencia empírica.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Según Fan et al., los modelos de lenguaje aumentados por recuperación (RA-LLM) recurren a bases de conocimiento externas y autorizadas en lugar de apoyarse solo en el conocimiento interno del modelo.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:fan-2024-rag",
+     "loc": "resumen, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "RA-LLMs have emerged to harness external and authoritative knowledge bases, rather than solely relying on the model's internal knowledge",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Fan et al. describen el marco RAG en la era de los modelos de lenguaje grandes como compuesto por los procesos de recuperación, generación y aumento, además de un mecanismo para decidir si hace falta recuperar.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:fan-2024-rag",
+     "loc": "secc. 3, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The RAG framework in the era of LLMs consists of several major processes: retrieval, generation, and augmentation, as well as the mechanism to determine whether the retrieval is needed.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Según Fan et al., los métodos de recuperación suelen clasificarse en dispersos y densos, según cómo codifican la información: la recuperación dispersa se basa en palabras y la densa incrusta la consulta y el conocimiento externo en espacios vectoriales.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:fan-2024-rag",
+     "loc": "secc. 3.1.1, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Retrieval methods can be generally categorized into two types: sparse and dense, based on the information encoding methods. Sparse retrieval is word-based",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Fan et al. señalan que la recuperación dispersa, como TF-IDF y BM25, suele apoyarse en un índice invertido y que, al no entrenarse, su rendimiento depende mucho de la calidad de la base de datos y de la consulta.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:fan-2024-rag",
+     "loc": "secc. 3.1.1, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "sparse retrieval, e.g., TF-IDF and BM25, usually relies on inverted index matching ... its no-training nature, which makes the retrieval performance heavily rely on the quality of the database and the query",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Gao et al. (preprint) describen un RAG básico (Naive RAG) que sigue los pasos de indexación, recuperación y generación, un esquema que llaman «Retrieve-Read».",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gao-2024-rag",
+     "loc": "secc. II-A, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The Naive RAG follows a traditional process that includes indexing, retrieval, and generation, which is also characterized as a \"Retrieve-Read\" framework",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según Gao et al. (preprint), la indexación limpia y extrae datos de formatos como PDF, HTML, Word y Markdown, los segmenta en fragmentos, los codifica como vectores con un modelo de embeddings y los guarda en una base de datos vectorial.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gao-2024-rag",
+     "loc": "secc. II-A, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "cleaning and extraction of raw data in diverse formats like PDF, HTML, Word, and Markdown ... Chunks are then encoded into vector representations using an embedding model and stored in vector database.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Según Gao et al. (preprint), en la recuperación el sistema codifica la consulta con el mismo modelo, calcula la similitud con los fragmentos indexados y recupera los K más similares, que se usan como contexto ampliado del prompt.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gao-2024-rag",
+     "loc": "secc. II-A, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "employs the same encoding model utilized during the indexing phase to transform the query into a vector representation ... retrieves the top K chunks ... used as the expanded context in prompt.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Gao et al. (preprint) señalan que el RAG básico tiene dificultades de recuperación, de generación y de aumento, entre ellas fragmentos no alineados o irrelevantes, alucinaciones y redundancia cuando se recupera información parecida de varias fuentes.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gao-2024-rag",
+     "loc": "secc. II-A, p. 3"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Retrieval Challenges ... misaligned or irrelevant chunks ... Generation Difficulties ... hallucination ... Augmentation Hurdles ... redundancy when similar information is retrieved from multiple sources",
+    "problema": "El veredicto es respaldada, pero el estatus no encaja: la fuente enumera inconvenientes de forma descriptiva, sin datos ni medición en ese pasaje, por lo que corresponde Consenso de manuales y no Evidencia empírica.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Gao et al. (preprint) describen un RAG avanzado que añade procesos de optimización antes de la recuperación, como la reescritura de consultas, y después de ella, como el reordenamiento de fragmentos y la compresión del contexto.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gao-2024-rag",
+     "loc": "secc. II-B, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Advanced RAG ... employs pre-retrieval and post-retrieval strategies ... Common methods include query rewriting ... rerank chunks and context compressing.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Según Gao et al. (preprint), el RAG modular incorpora módulos específicos, como uno de búsqueda, y no se limita a una recuperación y una generación en secuencia, sino que admite métodos iterativos y adaptativos.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:gao-2024-rag",
+     "loc": "secc. II-C y pie de la Fig. 3, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "adding a search module for similarity searches ... The overall process is not limited to sequential retrieval and generation; it includes methods such as iterative and adaptive retrieval.",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "RAG es como un examen a libro abierto bien organizado: el alumno (el modelo) no depende solo de lo que recuerda, sino que busca en un archivo ordenado las páginas pertinentes antes de escribir su respuesta.",
+  "donde_falla": "En un examen a libro abierto el alumno elige a mano las páginas que consulta, mientras que en el RAG básico la búsqueda puede traer fragmentos no alineados o irrelevantes; y la analogía no explica el índice vectorial ni la reescritura de consultas."
+ },
+ "para_pensar": [
+  "Si el modelo responde con confianza a partir de un fragmento irrelevante que la búsqueda trajo, ¿en qué paso del esquema de Gao et al. se produjo el error y cómo lo detectarías?",
+  "¿Qué decisión de diseño, de las que describe Fan et al., te parece más difícil de revertir una vez que el índice está construido?"
+ ],
+ "mirada_critica": "Fan et al. tienen el respaldo de un venue revisado (se leyó su versión larga de autor), pero Gao et al. es un preprint con la nota «Ongoing Work». Los detalles del flujo de indexación, recuperación y generación vienen solo de Gao et al., así que no están cruzados con una fuente de nivel A o B. Que RAG reduzca las alucinaciones es la expectativa de los autores, no una medición que estas fuentes hagan aquí.",
+ "vacios": [
+  "El flujo de indexación, recuperación y generación y los tres paradigmas solo tienen una fuente de nivel D.",
+  "No se leyó la versión de KDD 2024 de Fan et al., solo su versión larga de autor.",
+  "No se trató la evaluación de sistemas RAG ni las bases de datos vectoriales como tema propio."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:fan-2024-rag",
+   "loc": "secc. 3 a 6 (recuperación, generación, aumento y aplicaciones)"
+  },
+  {
+   "ref": "SRC:gao-2024-rag",
+   "loc": "secc. III a VI"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-23",
+   "cambio": "Ficha inicial desde Fan et al. 2024 (versión larga) y Gao et al. 2024 (preprint)."
+  },
+  {
+   "fecha": "2026-12-23",
+   "cambio": "Verificación independiente aplicada a 11 afirmaciones."
+  }
+ ]
+}

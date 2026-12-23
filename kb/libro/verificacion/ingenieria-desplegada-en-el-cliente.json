@@ -1,0 +1,173 @@
+{
+ "capitulo": "ingenieria-desplegada-en-el-cliente",
+ "bloques": {
+  "ingenieria-desplegada-en-el-cliente#rol-fde#8e81e1a3": {
+   "veredicto": "fiel",
+   "hash": "c011d5626c2a25a3",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#rol-fde#dbd04fdf": {
+   "veredicto": "fiel",
+   "hash": "6eeb3558669174e2",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#rol-fde#f94a33c1": {
+   "veredicto": "fiel",
+   "hash": "004704a757eb28c3",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#rol-fde#b3aa981f": {
+   "veredicto": "fiel",
+   "hash": "4066efcfe8e97968",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#rol-fde#8e7bbbf5": {
+   "veredicto": "fiel",
+   "hash": "0329f5b73938c001",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#rol-fde#717666b2": {
+   "veredicto": "fiel",
+   "hash": "55d888aaaa2d286a",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#requisitos-en-la-frontera#1fe9cad5": {
+   "veredicto": "fiel",
+   "hash": "94c7451118004df5",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#requisitos-en-la-frontera#8454c0b7": {
+   "veredicto": "fiel",
+   "hash": "d356c27977956ff7",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#requisitos-en-la-frontera#371ca8a3": {
+   "veredicto": "fiel",
+   "hash": "4aa3147adb7b4c47",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#requisitos-en-la-frontera#d9c7541d": {
+   "veredicto": "fiel",
+   "hash": "0f62aa9b9d61acd2",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#requisitos-en-la-frontera#69b51fcc": {
+   "veredicto": "fiel",
+   "hash": "445acec469109adb",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#requisitos-en-la-frontera#fd398223": {
+   "veredicto": "fiel",
+   "hash": "bf80215227589aaf",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#mcp#c5eaf2d0": {
+   "veredicto": "fiel",
+   "hash": "dfe8a22dce527fde",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#mcp#7b4f7a8a": {
+   "veredicto": "fiel",
+   "hash": "ad42141a536558aa",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#mcp#47e55f5c": {
+   "veredicto": "fiel",
+   "hash": "3939febf61cba2a1",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#mcp#9edf27d1": {
+   "veredicto": "fiel",
+   "hash": "2646af2decf8d1da",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#rag#a6ff1c63": {
+   "veredicto": "fiel",
+   "hash": "7523ac28fbe57b93",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#rag#65384ebc": {
+   "veredicto": "fiel",
+   "hash": "6e09583ae7e26379",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#rag#571d6a0d": {
+   "veredicto": "fiel",
+   "hash": "de44596ee90b80fb",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#rag#215fed0f": {
+   "veredicto": "fiel",
+   "hash": "5988843e40399b55",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#rag#4bdcb60f": {
+   "veredicto": "fiel",
+   "hash": "20b4b6e01fbec65e",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#requisitos-en-la-frontera#3b955702": {
+   "veredicto": "fiel",
+   "hash": "c854df127e8f084d",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#requisitos-en-la-frontera#8ea2a845": {
+   "veredicto": "fiel",
+   "hash": "15d999d19c55b145",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#mcp#62824a43": {
+   "veredicto": "fiel",
+   "hash": "4ada2554982ba94a",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#mcp#4e418679": {
+   "veredicto": "fiel",
+   "hash": "3ce859625509bdda",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#mcp#946e8475": {
+   "veredicto": "fiel",
+   "hash": "760bb566ae549cbd",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#rag#f22074da": {
+   "veredicto": "fiel",
+   "hash": "5f04ffc9456ade43",
+   "fecha": "2026-12-23",
+   "problema": null
+  },
+  "ingenieria-desplegada-en-el-cliente#rag#db908846": {
+   "veredicto": "fiel",
+   "hash": "05c38e23d48d9f86",
+   "fecha": "2026-12-23",
+   "problema": null
+  }
+ }
+}

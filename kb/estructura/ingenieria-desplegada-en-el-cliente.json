@@ -1,0 +1,76 @@
+{
+ "area": "ATL:00771",
+ "nodos": [
+  {
+   "id": "ATL:00771",
+   "tipo": "area",
+   "padre": "ATL:00001",
+   "orden": 24,
+   "titulo": {
+    "en": "Forward Deployed Engineering",
+    "es": "Ingeniería desplegada en el cliente (FDE)"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   },
+   "relaciones": []
+  },
+  {
+   "id": "ATL:00772",
+   "tipo": "tema",
+   "padre": "ATL:00771",
+   "orden": 1,
+   "titulo": {
+    "en": "The Forward Deployed Engineer Role",
+    "es": "El rol del ingeniero desplegado en el cliente"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00773",
+   "tipo": "tema",
+   "padre": "ATL:00771",
+   "orden": 2,
+   "titulo": {
+    "en": "Requirements at the Customer Boundary",
+    "es": "Requisitos en la frontera con el cliente"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00774",
+   "tipo": "tema",
+   "padre": "ATL:00771",
+   "orden": 3,
+   "titulo": {
+    "en": "Model Context Protocol",
+    "es": "Protocolo de contexto de modelo (MCP)"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  },
+  {
+   "id": "ATL:00775",
+   "tipo": "tema",
+   "padre": "ATL:00771",
+   "orden": 4,
+   "titulo": {
+    "en": "Retrieval-Augmented Generation",
+    "es": "Generación aumentada por recuperación (RAG)"
+   },
+   "mapeos": {
+    "swebok_v4a": null,
+    "acm_ccs2012": null
+   }
+  }
+ ]
+}

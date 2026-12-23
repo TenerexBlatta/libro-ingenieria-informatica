@@ -1,0 +1,293 @@
+{
+ "id": "ATL:00774",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-23",
+ "resumen": "MCP es un protocolo abierto para conectar modelos de IA con herramientas y datos externos mediante un servidor que ofrece herramientas, recursos y plantillas de petición. Dos fuentes lo estudian desde la seguridad y coinciden en que el ecosistema es joven y que su superficie de ataque es nueva.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Según Hou et al. (preprint), el Protocolo de contexto de modelo (MCP) es un estándar abierto emergente que define un protocolo de comunicación bidireccional y de descubrimiento dinámico entre modelos de IA y herramientas o recursos externos, con el fin de mejorar la interoperabilidad y reducir la fragmentación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hou-2025-mcp",
+     "loc": "resumen, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "an emerging open standard that defines a unified, bi-directional communication and dynamic discovery protocol between AI models and external tools or resources",
+    "problema": null
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Hou et al. (preprint) describen que, antes de MCP, los desarrolladores debían establecer conexiones manuales con cada herramienta o servicio, con autenticación, transformación de datos y manejo de errores a medida para cada integración.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:hou-2025-mcp",
+     "loc": "secc. 2.1.1, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "developers had to establish manual API connections for each tool or service... custom authentication, data transformation, and error handling for every integration",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Hou et al. (preprint) sostienen que RAG se limita a la recuperación pasiva de información, mientras que MCP ofrece un protocolo estándar tanto para recuperar información como para actuar.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:hou-2025-mcp",
+     "loc": "secc. 2.1.4, p. 4"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "it was limited to passive retrieval of information... MCP extends beyond passive information retrieval by providing a standardized protocol for both retrieval and action",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Hou et al. (preprint) describen la arquitectura de MCP con tres componentes principales: el anfitrión MCP, el cliente MCP y el servidor MCP.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hou-2025-mcp",
+     "loc": "secc. 3.1, p. 5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The MCP architecture is composed of three core components: MCP host, MCP client, and MCP server.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Hou et al. (preprint) definen el anfitrión MCP como la aplicación de IA que da el entorno para ejecutar tareas de IA mientras corre el cliente MCP.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hou-2025-mcp",
+     "loc": "secc. 3.1.1, p. 5"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "The MCP host is an AI application that provides the environment for executing AI-based tasks while running the MCP client.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Según Hou et al. (preprint), el cliente MCP actúa de intermediario dentro del anfitrión y mantiene un vínculo de comunicación uno a uno con su servidor MCP.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hou-2025-mcp",
+     "loc": "secc. 3.1.2, pp. 5-6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the MCP client acts as an intermediary component within the host environment, maintaining a one-to-one communication link with its corresponding MCP server",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "Según Hou et al. (preprint), el servidor MCP ofrece tres capacidades principales: herramientas, recursos y plantillas de petición (prompts).",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hou-2025-mcp",
+     "loc": "secc. 3.1.3, p. 6"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "offering three core capabilities: tools, resources, and prompts.",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "Hou et al. (preprint) definen el ciclo de vida de un servidor MCP en cuatro fases (creación, despliegue, operación y mantenimiento), descompuestas en 16 actividades clave.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hou-2025-mcp",
+     "loc": "resumen, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the full lifecycle of an MCP server, comprising four phases (creation, deployment, operation, and maintenance), further decomposed into 16 key activities",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Hou et al. (preprint) construyen una taxonomía de amenazas con cuatro tipos de atacante (desarrolladores maliciosos, atacantes externos, usuarios maliciosos y fallos de seguridad) y 16 escenarios de amenaza.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:hou-2025-mcp",
+     "loc": "resumen, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a comprehensive threat taxonomy that categorizes security and privacy risks across four major attacker types: malicious developers, external attackers, malicious users, and security flaws, encompassing 16 distinct threat scenarios",
+    "problema": "El contenido es fiel, pero la afirmación describe cómo los autores organizan las amenazas (una clasificación propia), no un resultado empírico; encaja mejor como Convención o estándar, igual que el ciclo de vida de c8.",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Hou et al. (preprint) afirman que el ecosistema de MCP está en una etapa temprana y que áreas clave como la seguridad, el descubrimiento de herramientas y el despliegue remoto carecen de soluciones completas.",
+   "estatus": "Consenso de manuales",
+   "fuentes": [
+    {
+     "ref": "SRC:hou-2025-mcp",
+     "loc": "secc. 1, p. 2"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "its ecosystem is still in the early stages, with key areas such as security, tool discoverability, and remote deployment lacking comprehensive solutions",
+    "problema": "Contenido fiel; el estatus Evidencia empírica no encaja porque es una valoración de los autores presentada sin medición en ese pasaje (también aparece en secc. 2.2, p. 5); mejor Consenso de manuales.",
+    "estatus_sugerido": "Consenso de manuales"
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Nandish, Misra y Balasubramaniam revisan sistemáticamente 18 estudios académicos publicados entre 2024 y 2025 sobre la seguridad de MCP y encuentran que el 50 % de la investigación se centra en ataques adversarios sofisticados, como el envenenamiento de herramientas y los rug pulls.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:nandish-2027-mcp",
+     "loc": "resumen, p. 144"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a systematic survey of 18 key academic studies published between 2024 and 2025... 50% of current research focuses on sophisticated adversarial attacks (e.g., Tool Poisoning, Rug Pulls)",
+    "problema": null
+   }
+  },
+  {
+   "id": "a12",
+   "texto": "Nandish, Misra y Balasubramaniam sostienen que, según análisis empíricos, el ecosistema benigno de MCP ya está comprometido por deficiencias estructurales fundamentales.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:nandish-2027-mcp",
+     "loc": "resumen, p. 144"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "extensive empirical analysis reveals that the benign ecosystem is already compromised by fundamental structural deficits",
+    "problema": null
+   }
+  },
+  {
+   "id": "a13",
+   "texto": "Nandish, Misra y Balasubramaniam proponen la Taxonomía de Riesgo Inherente de MCP (MIRT), que clasifica los riesgos en deficiencias de capacidad, de privilegio, de calidad y de cadena de suministro.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:nandish-2027-mcp",
+     "loc": "resumen, p. 144"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "we propose the MCP Inherent Risk Taxonomy (MIRT), categorizing risks into Capability, Privilege, Quality, and Supply Chain deficits",
+    "problema": "Contenido fiel; sin embargo la afirmación describe una taxonomía propuesta (una clasificación), no un hallazgo empírico; encaja mejor como Convención o estándar. Solo se leyó el resumen.",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a14",
+   "texto": "Nandish, Misra y Balasubramaniam sostienen que los marcos defensivos actuales, como la confianza cero y las barreras de protección (guardrails), tratan los síntomas de los ataques maliciosos pero no remedian los fallos arquitectónicos de fondo.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:nandish-2027-mcp",
+     "loc": "resumen, p. 144"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "current defensive frameworks (e.g., Zero Trust, Guardrails) address the symptoms of malicious attacks but fail to remediate these underlying architectural flaws",
+    "problema": null
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "MCP funciona como un enchufe estándar: en lugar de cablear cada aparato a la pared con un cable propio, el aparato (herramienta) y el tomacorriente (cliente) siguen una misma forma.",
+  "donde_falla": "Un enchufe físico solo transmite corriente en un sentido y no negocia nada, mientras que MCP incluye comunicación bidireccional y descubrimiento de capacidades; y la analogía no capta que lo que entra por el enchufe también puede ser un ataque."
+ },
+ "para_pensar": [
+  "Si una herramienta de un servidor MCP cambia su descripción después de que el usuario la aprobó, ¿qué parte de la arquitectura de Hou et al. debería detectarlo?",
+  "¿Qué diferencia práctica hay entre defender un servidor contra un atacante activo y corregir una deficiencia de privilegios que ya existe de fábrica?"
+ ],
+ "mirada_critica": "Hou et al. no tienen revisión confirmada y de Nandish et al. solo se leyó el resumen. Ninguna de las dos define MCP desde un organismo de estandarización: describen la especificación pública tal como la entienden. Las comparaciones con RAG y con las llamadas a funciones son interpretaciones de Hou et al. y conviene tomarlas como una postura. Los resultados empíricos que cita Nandish et al. no se comprobaron en el texto completo.",
+ "vacios": [
+  "No se leyó la especificación oficial de MCP, que pertenece a una empresa y no pasa el filtro de la capa 1.",
+  "No se confirmó la versión publicada de Hou et al. (dl.acm.org respondió con una verificación anti-bot).",
+  "No se leyó el texto completo de Nandish et al.; solo su resumen."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:hou-2025-mcp",
+   "loc": "secc. 4 a 6 (ciclo de vida, amenazas y salvaguardas)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-23",
+   "cambio": "Ficha inicial desde Hou et al. 2025 (preprint) y el resumen de Nandish et al. (Springer)."
+  },
+  {
+   "fecha": "2026-12-23",
+   "cambio": "Verificación independiente aplicada a 14 afirmaciones."
+  }
+ ]
+}

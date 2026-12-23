@@ -215,7 +215,8 @@
       "algoritmos"
      ],
      "llevaA": [
-      "tecnologias-emergentes"
+      "tecnologias-emergentes",
+      "ingenieria-desplegada-en-el-cliente"
      ]
     }
    ]
@@ -252,7 +253,8 @@
      "llevaA": [
       "modelamiento-y-diseno",
       "pruebas",
-      "experiencia-de-usuario"
+      "experiencia-de-usuario",
+      "ingenieria-desplegada-en-el-cliente"
      ]
     },
     {
@@ -282,7 +284,8 @@
       "modelamiento-y-diseno"
      ],
      "llevaA": [
-      "web-y-movil"
+      "web-y-movil",
+      "ingenieria-desplegada-en-el-cliente"
      ]
     },
     {
@@ -353,7 +356,9 @@
      "antes": [
       "construccion"
      ],
-     "llevaA": []
+     "llevaA": [
+      "ingenieria-desplegada-en-el-cliente"
+     ]
     },
     {
      "clave": "proceso-y-gestion",
@@ -432,6 +437,28 @@
      "antes": [
       "inteligencia-artificial",
       "ciberseguridad"
+     ],
+     "llevaA": []
+    }
+   ]
+  },
+  {
+   "clave": "temas-en-boga",
+   "numero": "VII",
+   "titulo": "Temas en boga",
+   "capitulos": [
+    {
+     "clave": "ingenieria-desplegada-en-el-cliente",
+     "numero": 30,
+     "titulo": "Ingeniería desplegada en el cliente (FDE)",
+     "cubre": [
+      "ATL:00771"
+     ],
+     "antes": [
+      "inteligencia-artificial",
+      "requisitos",
+      "arquitectura",
+      "configuracion-y-operaciones"
      ],
      "llevaA": []
     }

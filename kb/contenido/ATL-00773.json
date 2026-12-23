@@ -1,0 +1,238 @@
+{
+ "id": "ATL:00773",
+ "estado": "fuente-unica",
+ "actualizado": "2026-12-23",
+ "resumen": "El descubrimiento de requisitos es el punto donde el trabajo de un FDE se juega. Bhatnagar sostiene que falta una capa de requisitos duradera entre lo que se hace para un cliente y lo que el producto ofrece de forma estable, y Liu et al. miden, en un caso de texto a SQL, cuánto de ese descubrimiento logran hacer agentes de IA y dónde falla la entrega.",
+ "afirmaciones": [
+  {
+   "id": "a1",
+   "texto": "Bhatnagar sostiene que el principal cuello de botella para escalar la ingeniería desplegada en el cliente es la ausencia de una capa de requisitos duradera que conecte la entrega específica de cada cliente con una capacidad de producto estable.",
+   "estatus": "Disputado o abierto",
+   "fuentes": [
+    {
+     "ref": "SRC:bhatnagar-2026-requirements",
+     "loc": "resumen"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "This paper argues that the main scaling bottleneck in FDE is the absence of a durable requirements layer connecting customer-specific delivery to stable product capability.",
+    "problema": "El veredicto sobre el texto es fiel, pero el estatus no encaja: es una tesis argumentada por un solo autor (artículo de posición con descripciones de puestos y una viñeta), no una medición; ninguna etiqueta encaja bien y la menos mala es Disputado o abierto. Además, la cita del paquete es la referencia bibliográfica, no el pasaje.",
+    "estatus_sugerido": "Disputado o abierto"
+   }
+  },
+  {
+   "id": "a2",
+   "texto": "Bhatnagar caracteriza la ingeniería desplegada en el cliente como un rol de frontera de requisitos.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:bhatnagar-2026-requirements",
+     "loc": "resumen"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "the paper characterizes FDE as a requirements boundary role",
+    "problema": null
+   }
+  },
+  {
+   "id": "a3",
+   "texto": "Bhatnagar basa su análisis en descripciones públicas de puestos, en literatura adyacente de ingeniería de requisitos y en una viñeta anonimizada de un despliegue.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:bhatnagar-2026-requirements",
+     "loc": "resumen"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Using public role descriptions, adjacent requirements engineering literature, and an anonymized deployment vignette",
+    "problema": null
+   }
+  },
+  {
+   "id": "a4",
+   "texto": "Bhatnagar identifica cuatro puntos de decisión de requisitos que se repiten: la alineación del éxito entre las partes interesadas, la elección entre convertir algo en producto o mantenerlo como alcance a medida, la deriva de requisitos durante el despliegue y la evidencia de aceptación operativa.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:bhatnagar-2026-requirements",
+     "loc": "resumen"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "four recurrent requirement decision points: stakeholder success alignment, productization versus bespoke scope, requirement drift during deployment, and operational acceptance evidence",
+    "problema": null
+   }
+  },
+  {
+   "id": "a5",
+   "texto": "Bhatnagar propone la FDE-RE Layer, un marco ligero de artefactos para conservar, a lo largo de los traspasos, la alineación entre partes interesadas, la justificación de qué se convierte en producto, el aprendizaje del despliegue y la evidencia de aceptación.",
+   "estatus": "Convención o estándar",
+   "fuentes": [
+    {
+     "ref": "SRC:bhatnagar-2026-requirements",
+     "loc": "resumen"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "proposes the FDE-RE Layer, a lightweight artifact framework for preserving stakeholder alignment, productization rationale, deployment learning, and acceptance evidence across handoff",
+    "problema": "El veredicto sobre el texto es fiel, pero el estatus no encaja: es una propuesta de marco, sin evaluación empírica visible en el texto disponible (solo resumen e introducción); lo más próximo en la lista es Convención o estándar, o conviene aclarar que es propuesta del autor.",
+    "estatus_sugerido": "Convención o estándar"
+   }
+  },
+  {
+   "id": "a6",
+   "texto": "Liu et al. (preprint) estudian un compromiso real de texto a SQL empresarial en el que un cliente simulado, basado en los requisitos del caso real, empieza con una petición ambigua y el agente debe descubrir en la fase de descubrimiento los criterios de aceptación, los permisos sobre los datos y las restricciones de hardware.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:liu-2026-fde",
+     "loc": "resumen, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "a simulated customer, grounded in the real use case's requirements, starts with an ambiguous request. An agent must discover acceptance criteria, data permissions, and hardware constraints in the discovery phase",
+    "problema": null
+   }
+  },
+  {
+   "id": "a7",
+   "texto": "En el estudio de Liu et al. (preprint), con 15 modelos, los más fuertes descubren más del 80 % de los requisitos retenidos y los modelos de pesos abiertos descubren entre el 40 % y el 50 %.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:liu-2026-fde",
+     "loc": "resumen, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "Across 15 models, the strongest discover over 80% of withheld requirements and open-weight models discover 40-50%",
+    "problema": null
+   }
+  },
+  {
+   "id": "a8",
+   "texto": "En la fase de entrega del estudio de Liu et al. (preprint), solo el 25 % de las ejecuciones, entre ocho configuraciones de agentes de programación, cumple todos los criterios de aceptación.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:liu-2026-fde",
+     "loc": "resumen, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "in the delivery phase, only 25% of runs across eight coding-agent configurations pass all acceptance criteria",
+    "problema": null
+   }
+  },
+  {
+   "id": "a9",
+   "texto": "Liu et al. (preprint) encuentran que el descubrimiento incompleto es uno de los cuellos de botella, con un 40 % de los requisitos retenidos ausentes o mal representados.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:liu-2026-fde",
+     "loc": "resumen, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "incomplete discovery, with 40% of withheld requirements missing or misrepresented",
+    "problema": null
+   }
+  },
+  {
+   "id": "a10",
+   "texto": "Liu et al. (preprint) concluyen que la exactitud en un benchmark no garantiza que el sistema esté listo para producción.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:liu-2026-fde",
+     "loc": "resumen, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "benchmark accuracy does not guarantee production readiness",
+    "problema": null
+   }
+  },
+  {
+   "id": "a11",
+   "texto": "Liu et al. (preprint) sugieren la revisión humana de los requisitos descubiertos, la supervisión del plan del agente durante la ejecución y una especificación explícita del entorno de experimento que cubra el hardware, el alcance del presupuesto y las comprobaciones de producción.",
+   "estatus": "Evidencia empírica",
+   "fuentes": [
+    {
+     "ref": "SRC:liu-2026-fde",
+     "loc": "resumen, p. 1"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "respaldada",
+    "fecha": "2026-12-23",
+    "metodo": "subagente independiente (solo afirmación y pasaje fuente)",
+    "cita": "We suggest human review of discovered requirements, monitoring of the agent's plan during execution, and an explicit experiment-environment specification covering hardware, budget scope, and production checks.",
+    "problema": "Observación menor: son recomendaciones de los autores derivadas de los cuellos de botella, no un resultado medido; el verbo 'sugieren' ya lo refleja, así que el estatus se acepta."
+   }
+  }
+ ],
+ "adaptacion": {
+  "texto": "Un FDE que entrega sin una capa de requisitos es como un cocinero que prepara un banquete a pedido sin guardar ninguna receta: cada cena sale bien, pero la cocina no aprende y el siguiente banquete empieza de cero.",
+  "donde_falla": "En una cocina las recetas son completas y no cambian a mitad del banquete, mientras que las fuentes hablan de requisitos incompletos que derivan durante el despliegue; y la analogía no dice nada de la evidencia de aceptación ni de los agentes de IA."
+ },
+ "para_pensar": [
+  "Si el 40 % de los requisitos retenidos queda ausente o mal representado tras el descubrimiento, ¿quién debería revisarlos antes de empezar a construir, y con qué artefacto?",
+  "¿Qué diferencia hay entre un requisito que se resuelve preguntándole al cliente y uno que solo se resuelve inspeccionando su entorno?"
+ ],
+ "mirada_critica": "Interpretación: las dos fuentes se refuerzan, pero no se pueden sumar. Bhatnagar propone un marco conceptual sin que se haya podido leer la evidencia que lo respalda, y Liu et al. estudian un único compromiso con un cliente simulado por un modelo, de modo que los porcentajes no se generalizan sin más a otros casos ni a clientes reales. Los resultados de Liu et al. vienen de un preprint sin revisión.",
+ "vacios": [
+  "No se leyó el texto completo de Bhatnagar; su viñeta y su marco no se pudieron contrastar.",
+  "La evidencia empírica sobre agentes proviene de un único preprint y de un único caso; falta una fuente revisada que la reproduzca.",
+  "No se ha cruzado este nodo con la ficha de Requisitos de software (ATL:00002); falta una relación con fuente."
+ ],
+ "siguiente_lectura": [
+  {
+   "ref": "SRC:liu-2026-fde",
+   "loc": "secc. 4, p. 3-4 (resultados del descubrimiento)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-23",
+   "cambio": "Ficha inicial a partir del resumen de Bhatnagar 2026 y del estudio de Liu et al. 2026."
+  },
+  {
+   "fecha": "2026-12-23",
+   "cambio": "Verificación independiente aplicada a 11 afirmaciones."
+  }
+ ]
+}
